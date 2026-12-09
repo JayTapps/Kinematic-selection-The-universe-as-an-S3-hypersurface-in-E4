@@ -1,0 +1,3 @@
+# Licence
+
+Everything in this repository is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/, as are its Zenodo deposits.

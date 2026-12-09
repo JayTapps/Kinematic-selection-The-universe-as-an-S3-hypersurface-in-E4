@@ -1,0 +1,145 @@
+# W4 run log — final run, 2026-12-08
+
+Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_3021_ext8_unruh_rindler | 10 | 10 | 0 | 0 | 1 s |
+| test_612_time_from_reconstruction | 12 | 12 | 0 | 0 | 2 s |
+| test_622_advance_forced | 12 | 12 | 0 | 0 | 2 s |
+| test_631_gemini_extensions_two | 7 | 7 | 0 | 0 | 5 s |
+| test_652_massive_positivity_the_turn | 17 | 17 | 0 | 0 | 106 s |
+| test_656_the_hurwitz_lattice | 8 | 8 | 0 | 0 | 16 s |
+| test_658_the_quarter_turn_of_the_budget | 10 | 10 | 0 | 0 | 3 s |
+| test_670_bunch_davies_is_the_measures_vacuum | 7 | 7 | 0 | 0 | 94 s |
+
+Total: 83 checks, 0 failures.
+
+```
+################ test_3021_ext8_unruh_rindler.py   (exit 0, 1 s)
+[PASS] P1 Flat-E^4 Rindler circle chord identity and KMS Mittag-Leffler image sum (a=1.7)   (max_chord_err=2.22e-16, max_ml_rel_err=2.13e-12)
+[PASS] P2 Rindler lapse N(r)=a*r and §2 budget catenary x(w)=cosh(a w)/a: arc length, u_w^2+u_x^2=1, hyperbola, kappa   (lapse=3.30e-13, arc=4.31e-12, u^2-1=1.14e-11, hyp=1.26e-10, kap=1.65e-11)
+[PASS] P3 Closed-leaf S^3(ell) Deser-Levin from conformal geodesic curvature & Schwarzschild near-horizon limit   (max_dl_err=3.42e-11, Schwarzschild T_U/(T_H/N)=0.9999999800)
+[PASS] P4 §4a.2 detector spectra (G_conf, 2 G_P, G_min), G_P mode sum, and asymmetric-contour detailed balance   (gp_mode=4.61e-12, conf=1.58e-14, 2GP=3.45e-09, min=8.60e-11, asym_contour=5.80e-15, db_err=5.85e-15)
+[PASS] C1 [control] Wrong temperature beta=1.5 beta_U breaks Mittag-Leffler sum; T_U alone breaks Deser-Levin spectrum   (ml_wrong_beta_rel_err=0.385, min_rel_err(T_U only)=0.089)
+[PASS] P5 Bisognano-Wichmann Kontorovich-Lebedev thermal propagator identity (incl. dtheta=pi)   (max_rel_err=2.89e-15)
+[PASS] C2 [control] Replacing cosh(Om(pi - dtheta)) with cosh(Om dtheta) breaks Bisognano-Wichmann identity   (rel_err_wrong=3.198e-01)
+[PASS] P6 Casini-Huerta-Myers SO(4,1) Mobius map B^3(R)->{x'>0}: covariance, center circle, modular pullback   (cov_err=0.00e+00, circ_err=8.88e-16, pullback_err=3.89e-15)
+[PASS] C3 [control] Exterior point |x| > R maps into left Rindler wedge (x' < 0)   (x'=-0.332491 < 0)
+[PASS] P7 KS hard step wall: W_Lam(t,r) closed form, Phi(nu=1.2, Z) profile, and finite P_total^wall at Lam/a=20   (W_err=2.90e-12, Phi(25,10,4,1,0.3)=(1.00000000,1.0000000,0.99785,0.52397,0.02766), P_tot=7.6147e-04, a*tau_eff=7.4976)
+
+ALL PASS
+
+################ test_612_time_from_reconstruction.py   (exit 0, 2 s)
+P1  [numeric] positive generator => reflection positivity; an oscillating kernel fails
+  [PASS] completely monotone G: PSD reflection matrix; e^{-u} cos 3u: not PSD  -- min eig ratio -2.2e-16 (CM), -1.000 (oscillating)
+P2  [exact + numeric] the arrow: complete monotonicity; positive generator on the round leaf
+  [PASS] (-1)^m G^(m) >= 0, m = 0..12; B = n > 0 on every level
+P3  [exact] the budget; the tilt angle is the Gudermannian of the rapidity
+  [PASS] u_w = sqrt(1 - v^2); d tau^2 = dt^2 - dx^2; sin gd = tanh, cos gd = sech; tilts do not add, rapidities do  -- gd(0.8) = 0.726205 vs gd(0.3) + gd(0.5) = 0.775980
+P4  [exact] the quarter turn
+  [PASS] lapse 0 at pi/2; (i dt)^2 = -dt^2; de Sitter cos chi = sqrt(1 - R^2/l^2); inside: sqrt(1-2M/r) = i sqrt(2M/r-1)
+P5  [exact] mass as reach along the advance
+  [PASS] (m/E)^2 + (p/E)^2 = 1  <=>  E^2 = m^2 + p^2; m = 0 gives u_w = 0
+P6  [exact] the photon's measure is scale-blind in four dimensions
+  [PASS] |F|^2 dV ~ Omega^{n-2k}: n=4,k=2 -> 1; n=4,k=1 -> Omega^2
+P7  [numeric] the boost count: 3 for parallel leaves, 0 for concentric
+  [PASS] parallel: 6 - 3 = 3 boosts; concentric: 6 - 6 = 0  -- stabiliser of e_w has dim 3
+P8  [numeric] free Dirac fields: the forward reflection kernel is a projector; the backward one is negative
+  [PASS] Clifford; R(+) projector {0,0,1,1}; R(-) {-1,-1,0,0}; chirality mixing = m; gamma_4 P_L gamma_4 = P_R  -- m=0.00: mix 0.0000; m=0.00: mix 0.0000; m=0.46: mix 0.4634; m=0.18: mix 0.1797; m=1.45: mix 1.4497; m=2.65: mix 2.6468; m=0.22: mix 0.2181; m=2.77: mix 2.7664
+P9  [exact] Newton's potential is the Flamm lift's slope along the advance
+  [PASS] Flamm lift (r > 2M): g_rr = 1/(1 - 2M/r); tilt sqrt(1 - 2M/r); -(1/2)|grad w|^2 = -M/r
+P10 [exact] a mass term depends on the leaf; the massless conformal field does not
+  [PASS] r^3 (Delta_4 - m^2)(g/r) = g'' - (n^2 + m^2 e^{2u}) g; at m = 0 the generator is n on every leaf  -- operator on e^(kappa u): kappa**2 - l**2 - 2*l - m**2*r**2 - 1
+P11 [exact] parallel copies: outward forever, inward to a focal point
+  [PASS] k/(1 + dk) solves dk/dd = -k^2, positive for d > 0, divergent at d = -1/k; (1, 1/2, 1/3) focus first at -1
+P12 [exact] the nucleated leaf grows after continuation
+  [PASS] x^2 + tau^2 = R^2 at tau = i t is r^2 - t^2 = R^2; dr/dt = 0 at nucleation, > 0 after, -> 1
+run time 1.1 s
+test_612: ALL PASS
+
+################ test_622_advance_forced.py   (exit 0, 2 s)
+[PASS] P1a principal curvature of the parallel hypersurface is k/(1 + dk) (Riccati: dk/dd = -k^2)
+[PASS] P1b outward (d > 0): k/(1+dk) finite and positive for all d >= 0
+[PASS] P1c inward: focal point at d = -1/k, where the curvature blows up
+[PASS] P1d triaxial curvatures (1, 1/2, 1/3): the inward family focuses first at d = -1/k_max = -1
+[PASS] P2 round leaf k = 1/a: focal distance a, the centre
+[PASS] P3 Steiner chain dW_k/da = (k+1)W_{k+1}, every rung non-decreasing; dS/da = 3 pi^2 a/G > 0
+[PASS] P4a x^2 + tau^2 = R^2 continued (tau = i t) is r^2 - t^2 = R^2
+[PASS] P4b at rest at nucleation, growing after, dr/dt -> 1
+[PASS] P4c de Sitter throat a = l cosh(tau/l): a' = 0 at the throat, a' > 0 after
+[PASS] P5 positive spectral measure: completely monotone to n = 6; e^{+tau H} grows without bound with the spectrum
+[PASS] P6 outward speed adot - Vdot cos chi > 0 for all chi iff |Vdot| < adot
+[PASS] P7 closed FRW with w = -1: H^2 > 0 for every a >= 1 (no turnover)   (min H^2/H0^2 = 0.6850)
+
+ALL PASS
+
+################ test_631_gemini_extensions_two.py   (exit 0, 5 s)
+[PASS] P1 I = eN: I^2 = -1, eI = N, NI = -e, ~I = -I; w = e dX = dl + dn I, w ~w = dl^2 + dn^2
+[PASS] P2 omega = theta T torsion-free; Gauss and Codazzi for b = theta T; A+ = 2 theta T flat, A- = 0; CS(A+) = 1   (CS(A+) = 1)
+[PASS] P3 Ric = s1 K - K^2, R = 2 s2, G = -adj K, tr(adj K K) = 3 det K; det(I + tK) = 1 + t s1 + t^2 s2 + t^3 s3; the unit sphere's collar is (pi^2/2)((1+d)^4 - 1)
+[PASS] P4 Tr_zeta(delta^2 J on TT) = 0 (polynomial sum and continuation to s = -1); zeta_TT(0) + 2 zeta_scal(0) = 0   (polynomial 0.0, continued -6.03e-22)
+[PASS] P5 Flamm leaf + tilt = Schwarzschild; PPN beta = gamma = 1; Nordstrom gamma = -1; deflection 4M/b against 0   (KS 4*M/b, Nordstrom 0)
+[PASS] P6 centraliser 4-dim, stabiliser of the normal 1-dim (L_i - R_i); o(6) n sp(6) = 9; hypercharges, charges, anomalies; the Z6 kernel; the quaternion Yukawa   (kernel order 6)
+[PASS] P7 phi_{p,q}(a + b l) = p a p-bar + (q b p-bar) l is an octonion automorphism; (-1, 1) gives a - b l; (-1, -1) is trivial
+
+ALL PASS
+
+################ test_652_massive_positivity_the_turn.py   (exit 0, 106 s)
+PASS P1 K_{iOm}(mu e^u) is an eigenfunction of -d_u^2 + mu^2 e^{2u} with eigenvalue Om^2   (max rel err 3.14e-29)
+PASS P2 the full turn: (1/pi^2) int cosh(Om(pi-dth)) K K dOm = K0(mu d)/2pi (incl. dth = pi)   (max rel err 1.34e-15)
+PASS C1 [control] cosh(Om dth) in place of cosh(Om(pi - dth)) breaks the identity   (rel err 0.859)
+PASS P3a cosh(Om(pi - th1 - th2)) is a positive sum of products f(th1) f(th2)
+PASS P3b the massive kernel reflected through theta = 0 is positive semi-definite (mu = 0.3, 1, 4)   (min eig / max eig = 6.43e-10)
+PASS P4a the turn's 2D kernel, summed over transverse momentum, is the 4D massive kernel m K1(mR)/4pi^2 R   (max rel err 3.37e-31)
+PASS P4b the 4D massive measure reflected through the leaf is positive semi-definite (m = 0.3, 1, 4)   (min eig / max eig = 1.33e-06)
+PASS P5a the dilation's level-by-level Green function I_nu K_nu sums to the same 4D kernel   (rel err 1.22e-31)
+PASS P5b inversion through a leaf: positive at m = 0 (Prop 4a.2) ...   (min/max eig -3.3e-17)
+PASS P5c ... and indefinite for m > 0 (Prop 4a.2b from the measure: the dilation cannot carry a mass)   (min/max eig m=0.5: -0.01, m=1.0: -0.02, m=2.0: -0.04)
+PASS P6a the turn's eigenfunction quarter-turned: K_{iOm}(i m tau) = -(i pi/2) e^{pi Om/2} H2_{iOm}(m tau)   (max rel err 1.87e-31)
+PASS P6b it solves the massive mode equation on the expanding (Milne) leaf   (max rel residual 7.64e-31)
+PASS P6c and is positive-frequency: d(phase)/d tau -> -m   (rate -1.00017)
+PASS P7a (D + m^2)(cosh s h) = cosh^3 s (-h'' + n^2 h - (2 - m^2) sech^2 s h): the mass lowers the well
+PASS P7b the n = 1 floor is 1 - lambda^2 > 0 for every m > 0 and n^2 once m^2 > 2 (zero only at m = 0: row 77)   (m^2=0.1: 0.0663 vs 0.0663, m^2=0.5: 0.3229 vs 0.3229, m^2=1.0: 0.6180 vs 0.6180, m^2=2.5: 1.0438 >= 1)
+PASS P7c reflection through de Sitter's reflection leaf is positive for every m > 0 (n = 1, 2, 3)   (min eig / max eig = -1.1e-17)
+PASS C2 [control] the same well off the reflection leaf breaks positivity   (min/max eig -0.006)
+ALL PASS
+
+################ test_656_the_hurwitz_lattice.py   (exit 0, 16 s)
+=== test_656: the Hurwitz lattice ===
+[PASS] P1 W(B4) (384) and W(F4) (1152) contain the advance reflection, the quarter turn into the leaf and -I; W(F4) permutes the 24 Hurwitz units, a group under multiplication  --  |B4| = 384, |F4| = 1152, units permuted: True, closed: True
+[PASS] P2 invariant tensors: W(F4) has O(4)'s through rank 4 and only a symmetric extra at rank 6; W(B4) has a symmetric extra at rank 4 and non-symmetric extras at rank 6  --  F4: N2..N6 = 1,0,3,0,16, Sym4 1, Sym6 2; B4: N2,N4,N6 = 1,4,31, Sym4 2, Sym6 3; O(4) pairings rank 15/15
+[PASS] C1 [control] the Kogut-Susskind lattice (leaf discrete, advance exact) has two rank-2 invariants: the advance's and the leaf's kinetic coefficients renormalise separately  --  |G| = 96, N_2 = 2
+[PASS] P3 the Hurwitz units are a spherical 5-design and not a 6-design; the hypercubic shell is not a 4-design  --  Hurwitz deviations k=2,4,6: 1.7e-16, 1.5e-16, 1.48e-02; hypercubic k=4: 1.15e-01
+[PASS] P4 the hypercubic p^4 term is anisotropic; the Hurwitz p^4 term is c(p^2)^2 and its p^6 term anisotropic; hypercubic eta at the wall exceeds the cosmic-ray bounds  --  hypercubic a^2 term = -sum p^4/12; Hurwitz a^2 term = -1/24*(p^2)^2; |eta| in [5.89e-03, 8.84e-03] vs 1e-6 (1e-3 in a band); (E/Lambda)^4 at 1e20 eV = 1.3e-35
+[PASS] P5 the Hurwitz lattice is D4 rotated; every triangle lies in two adjacent layers; the triangle action is isotropic; the free scalar is reflection positive  --  units -> D4 roots: True; triangles through a site 96, max layer spread 1; bivector moment = 48 I: True; sites 648, min eig -1.97e-16
+[PASS] C3 [control] a wrong-sign coupling straight across the reflection layer breaks positivity  --  min eig -5.07e-03
+[PASS] C2 [control] sum p_mu^2 F_mu nu^2 is W(B4)-invariant, not rotation-invariant, not s-invariant: a hypercubic dimension-6 anisotropy that W(F4) forbids  --  W(B4) change 7.1e-15; rotation 0.732; s 15.138
+
+8 checks, 8 pass, 0 fail
+
+################ test_658_the_quarter_turn_of_the_budget.py   (exit 0, 3 s)
+=== test_658: the quarter turn of the budget ===
+[PASS] P1 the tilt continues to the rapidity: cos a = gamma, sin a = -i gamma beta, tan a = -i beta, |v| < 1  --  a = -i eta
+[PASS] P2 the unit circle continues to the unit hyperboloid, u.u = -1; the metric diag(1,1) becomes diag(-1,1)  --  u.u = -1, pulled back metric = [-1, 0, 0, 1]
+[PASS] P3 rotations in the (w, x) plane continue to boosts, angles to rapidities, tangent addition to Einstein's  --  R(-i eta) on (t, x) = boost(eta); tan addition -> (b1 + b2)/(1 + b1 b2)
+[PASS] P4 the complex null cone of w^2 + x^2 becomes the light cone x = +-t  --  w = [-I*x, I*x]; with w = i t: x = [-t, t]
+[PASS] P5 the Euclidean pole continues to the mass shell; divided by E^2 it is the budget circle, u_w = m/E  --  poles [-I*sqrt(k**2 + m**2), sqrt(-k**2 - m**2)]; (m/E)^2 + (k/E)^2 = 1; u_w = m/(gamma m) = 1/gamma
+[PASS] P6 the advance kernel is (pi/E) e^{-E w}; continued it is a positive frequency e^{-i E t}  --  kernel = pi*exp(-E*w)/E
+[PASS] P7 the turned graph leaf is spacelike iff |grad f| < 1 (the ceiling); on the stack |d chi| = |d eta|  --  det = -f_x**2 - f_y**2 - f_z**2 + 1; radial null: d chi = [-deta, deta]
+[PASS] P8 the ratio circle's angle theta = gd(eta) and the E^4 tilt a = -i eta: cos theta cos a = 1; the ratio circle is u.u = -1 over gamma^2  --  cos theta = sech eta, sin theta = tanh eta, tan theta = sinh eta
+[PASS] C1 [control] without the turn tan a is unbounded and tangent addition has no limit speed  --  tan(0.6 + 0.6) = 2.572 > 1
+[PASS] C2 [control] read without the turn, 1/sqrt(1 + v^2) differs from sqrt(1 - v^2) at O(v^4); with the turn it is gamma exactly  --  difference = v**4/2
+
+10 checks, 10 pass, 0 fail
+
+################ test_670_bunch_davies_is_the_measures_vacuum.py   (exit 0, 94 s)
+[PASS] P1 G_E solves the S^4 equation off the diagonal (5 masses, 4 points each)   (max residual 3.87e-41)
+[PASS] P2 G_E -> 1/(4 pi^2 s^2) at short distance   (max |ratio - 1| 5.46e-9)
+[PASS] P3 G_E finite at the antipode Z = -1   (0.357569, 0.0139702, 0.00633257, 0.000786165, 2.18523e-5)
+[PASS] P4 G_E(M1) - G_E(M2) equals the spectral sum of (-Lap + M^2)^-1   (max rel. diff 5.1e-8 (4000 modes))
+[PASS] P5 exponents at the antipode are 0 and -1; G_E(-Z) ~ 1/(8 pi^2 l^2 (1+Z)) there   (residues 1.0, 1.0, 1.0, 1.0, 1.0)
+[PASS] P6 alpha-vacua solve the equation off the diagonal but diverge at the antipode (a != 0); BD does not   (max residual 1.07e-40)
+[PASS] P7 M^2 l^2 = 2 (m = 0, xi = 1/6): G_E = 1/(8 pi^2 l^2 (1 - Z)), the conformal vacuum   (max dev 1.14e-39)
+ALL PASS
+```

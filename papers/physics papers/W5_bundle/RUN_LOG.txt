@@ -1,0 +1,75 @@
+# W5 run log — final run, 2026-12-08
+
+Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_322_ks_cosmology_refit | 6 | 6 | 0 | 0 | 66 s |
+| test_613_closed_leaf_cosmology | 9 | 9 | 0 | 0 | 5 s |
+| test_653_the_tension_does_not_gravitate | 12 | 12 | 0 | 0 | 5 s |
+| test_670_bunch_davies_is_the_measures_vacuum | 7 | 7 | 0 | 0 | 94 s |
+
+Total: 34 checks, 0 failures.
+
+```
+################ test_322_ks_cosmology_refit.py   (exit 0, 66 s)
+P1  the pipeline
+  [PASS] r_d ~ 147 Mpc, z_* ~ 1090; flat LCDM fit to DESI+CMB in range  -- r_d = 147.06, z_* = 1091.9; Omega_m = 0.3031, H0 = 68.66, chi2 = 13.63
+P2  DESI's preference for w0waCDM
+  [PASS] dchi2(flat LCDM -> w0wa) > 4, with w0 > -1 and wa < 0  -- dchi2 = 7.12; w0 = -0.464, wa = -1.607
+P3-P6  the KS window
+  [PASS] the KS window's best fit is its flat edge, chi2 = flat LCDM's (both prior sets)  -- flat: Ok = -9.9e-13, chi2_KS - chi2_LCDM = -2.7e-10; open: Ok = -9.9e-13, chi2_KS - chi2_LCDM = -5.5e-11
+  [PASS] Omega_k = -0.0045 (Remark 5.6's smallest leaf) excluded at dchi2 >= 9 (both sets)  -- flat: dchi2 = 24.88; open: dchi2 = 14.08
+  [PASS] dchi2 = 4 floor at |Omega_k| in (0.001, 0.0025): smallest radius > 1.7e62 l_p, (Lambda a)^2/2 > 2.8e125  -- flat: |Ok| < 0.00121, a > 2.40e+62 l_p, (La)^2/2 > 5.41e+125; open: |Ok| < 0.00226, a > 1.74e+62 l_p, (La)^2/2 > 2.87e+125
+  [PASS] H0 in the KS window equals flat LCDM's to 0.05 km/s/Mpc  -- flat: 68.66; open: 68.95
+
+test_322: ALL PASS
+
+################ test_613_closed_leaf_cosmology.py   (exit 0, 5 s)
+P1  [exact] the tension's stress (w = -1; sweep counts E^4 distance and does not gravitate, see test_653)
+  [PASS] T = -sigma g: p = -rho, w = -1; proper-time sweep -S_E(tau = it) = i S_L
+P2  [exact] the lift is the closed-slice curvature perturbation
+  [PASS] R = 6/a^2 - (4/a^2)(Delta + 3) eps zeta + O(eps^2)  -- R0 = 6/a**2
+P3  [exact] the tensor composite lies above the one-graviton level
+  [PASS] (L+4)^2 - L(L+2) = 6L + 16 > 0; L = 2..10^4
+P4  [exact] the ladder ratio sigma W0/(W2/4piG) = (Lambda a)^2/2
+  [PASS] = (Lambda a)^2/2 = 3 pi a^2
+P5  [exact + numeric] rho_Lambda/sigma = 1/(Lambda l)^2; today's numbers
+  [PASS] identity; sigma/rho_Lambda ~ 1.9e123; Lambda l ~ 4.4e61 (re-posed from 2.5e61)  -- sigma/rho_L = 1.907e+123, Lambda l = 4.367e+61
+P6  [numeric] the leaf's size from the curvature data
+  [PASS] flat at 2.1 sigma; |Omega_k| < 0.00088; a > 2.8e62 l_p; ratio > 7e125 (earlier: 1.74e62, 2.8e125)  -- z = 2.09, |Ok| = 0.00088, a = 2.812e+62, ratio = 7.45e+125; earlier a = 1.742e+62, ratio = 2.86e+125
+P7  [exact] Starobinsky's r against the bound and a 0.001 target
+  [PASS] r = 12/N^2 = 0.0048, 0.0040, 0.0033: below 0.034, above 3 x 0.001  -- [0.0048, 0.003966942148760331, 0.0033333333333333335]
+P8  [exact] the selection rule: two corrugations reach TT level L only from l1 + l2 >= L + 2
+  [PASS] min l1 + l2 = L + 2 for L = 2..60, so n1 + n2 >= L + 4 > sqrt(L(L + 2))  -- L = 2, 3, 10, 60: 4, 5, 12, 62
+P9  [exact] no elementary axion: eps F F is odd under the reflection, and the coupling is a phase
+  [PASS] eps F F odd under x4 -> -x4; the reflected two-point kernel is positive; the coupling is the phase i  -- eps F F = 8*(F01*F23 - F02*F13 + F03*F12)
+run time 3.9 s
+test_613: ALL PASS
+
+################ test_653_the_tension_does_not_gravitate.py   (exit 0, 5 s)
+[PASS] P1 kernel: K = (sigma+c)I gives g = (sigma+c)I, flat; control c0 + c1 x1 curves it   (R = 0; control R = 3*c1**2/(2*(c0 + c1*x1 + sigma)**3))
+[PASS] P2 first-order form gives (sigma + c) delta
+[PASS] P3 null equation: lambda g_ab gives T_kk = 0; fluid gives (rho+p)(u.k)^2; control dust > 0   (T_kk(vacuum) = 0; dust control = 0.582406)
+[PASS] P4(a) free N: H^2 + 1/a^2 = (8 pi G/3)(sigma + rho), sigma gravitates   (constraint = 3*pi*a(t)**3/(4*G) x claim)
+[PASS] P4(b) volume fixed (N a^3 = 1): sigma absent from the a-equation; H^2 + 1/a^2 = (8 pi G/3)(rho + rho_L), rho_L = sigma + C/2pi^2 free   (d(EL)/dsigma = 0: True)
+[PASS] P4(c) lapse fixed (mimetic), N = 1 before varying: sigma stays in the a-equation and C enters as C/a^3
+[PASS] P5 rho_L = 3/(8 pi G l^2) = sigma/(Lambda l)^2
+[PASS] P6 throat: rho = 3/8 pi G l^2, Lambda_eff = 3/l^2, F = rho W0
+[PASS] P7 E^4 sweep sigma*int W0 da is a boundary term in the history; the proper-time sweep is not   (EL(E4) = 0; EL(proper time) = 6*pi**2*sigma*a(t)**2)
+[PASS] P8 det(sigma I + T): first order sigma^3 trT; radiation 0, dust -sigma^3 rho
+[PASS] P9 lapse fixed, tension as the E^4 sweep: sigma absent; H^2 + 1/a^2 = (8 pi G/3)(rho + rho_w) + C/a^3
+[PASS] P10 history in E^4's label: varying N_a gives H^2 + 1/a^2 = (8 pi G/3) rho, sigma absent; control (tension on proper volume) puts sigma back   (constraint = 3*pi*A_**3/(4*G) x claim)
+
+12/12 checks passed
+
+################ test_670_bunch_davies_is_the_measures_vacuum.py   (exit 0, 94 s)
+[PASS] P1 G_E solves the S^4 equation off the diagonal (5 masses, 4 points each)   (max residual 3.87e-41)
+[PASS] P2 G_E -> 1/(4 pi^2 s^2) at short distance   (max |ratio - 1| 5.46e-9)
+[PASS] P3 G_E finite at the antipode Z = -1   (0.357569, 0.0139702, 0.00633257, 0.000786165, 2.18523e-5)
+[PASS] P4 G_E(M1) - G_E(M2) equals the spectral sum of (-Lap + M^2)^-1   (max rel. diff 5.1e-8 (4000 modes))
+[PASS] P5 exponents at the antipode are 0 and -1; G_E(-Z) ~ 1/(8 pi^2 l^2 (1+Z)) there   (residues 1.0, 1.0, 1.0, 1.0, 1.0)
+[PASS] P6 alpha-vacua solve the equation off the diagonal but diverge at the antipode (a != 0); BD does not   (max residual 1.07e-40)
+[PASS] P7 M^2 l^2 = 2 (m = 0, xi = 1/6): G_E = 1/(8 pi^2 l^2 (1 - Z)), the conformal vacuum   (max dev 1.14e-39)
+ALL PASS
+```

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the archive, or the paper you use by its own DOI."
+title: "Kinematic Selection: the universe as an S3 hypersurface in E4"
+authors:
+  - family-names: Thrussell
+    given-names: Jay
+    orcid: "https://orcid.org/0009-0004-7707-7871"
+doi: 10.5281/zenodo.21264118
+license: CC-BY-4.0
+url: "https://research.jtapps.co.uk"

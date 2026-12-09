@@ -1,0 +1,34 @@
+# S5 run log — final run, 2026-11-30
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_609_collective_field | 11 | 11 | 0 | 0 | 3 s |
+
+Total: 11 checks, 0 failures.
+
+```
+################ test_609_collective_field.py   (exit 0, 3 s)
+P1  [exact] the closed-sphere Green function with l = 0, 1 removed
+  [PASS] (a) L G = -1/2pi^2 - 2cos chi/pi^2
+  [PASS] (b) G ~ 1/(4 pi chi) at 0; finite at pi  -- G(pi) = 13/(24*pi**2)
+  [PASS] (c) int G = 0, int G cos chi = 0  -- 0, 0
+P2  [exact] Newton near each node
+  [PASS] zeta - G m/r has a finite limit as r -> 0  -- limit = -5*G_N*m/(6*pi*a)
+P3  [exact] conjugation by sin chi: -(d^2/dchi^2 + 4), multiplier n^2 - 4
+  [PASS] L(g/sin) = -(g'' + 4g)/sin; multiplier n^2 - 4
+P4  [numeric] ln det_zeta L on l >= 2 = -zeta_L'(0) = 0.76862...
+  [PASS] two routes agree to 1e-25; value 0.76862  -- route 1 0.76861544660649630907, route 2 0.76861544660649630907
+P5  [exact + numeric] the Jacobian's content: current plus Fisher; int rho Q = Fisher/8
+  [PASS] |grad psi|^2 = rho|grad S|^2 + |grad rho|^2/4rho; int rho Q = (1/8) int |grad rho|^2/rho on S^3  -- int rho Q = 0.055703861774, Fisher/8 = 0.055703861774
+P6  [exact + numeric] fermions: Das-Jevicki's cubic in 1D; Thomas-Fermi on the 3-sphere
+  [PASS] (a) 1D: E = pi^2 (N^3 - N)/(6L^2); (pi^2/6) int rho^3 is its leading term  -- E = pi**2*N*(N - 1)*(N + 1)/(6*L**2)
+  [PASS] (b) S^3 shell sum vs Thomas-Fermi: rel. error < 3e-3 at K = 500, falling ~ 1/K  -- K=500: 8.32e-06; K=1000: 2.08e-06; K=2000: 5.21e-07; K=4000: 1.30e-07
+P8  [exact + numeric] the Thomas-Fermi error is 25/(12 K^2): the leaf's curvature, (5/48) int R rho
+  [PASS] E_TF/E - 1 = 25/(12K^2) - 25/(12K^3) + ...; E = E_TF - (5/48) int R rho + O(K); numbers of P6(b)  -- K=500: K^2 err = 2.07917; K=1000: K^2 err = 2.08125; K=2000: K^2 err = 2.08229; K=4000: K^2 err = 2.08281
+P7  [exact] 1/(4 sinh^2(t/2)) = sum n e^{-nt}; t^2 coefficient 1/240 = zeta(-3)/2 = -B_4/8
+  [PASS] identity; Laurent 1/t^2 - 1/12 + t^2/240; = zeta(-3)/2 = -B_4/8  -- t^2 coeff = 1/240
+run time 2.0 s
+test_609: ALL PASS
+```

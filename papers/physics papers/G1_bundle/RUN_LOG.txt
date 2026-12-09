@@ -1,0 +1,194 @@
+# G1 run log — final run, 2026-12-08
+
+Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_3001_item1_J_gradient | 7 | 7 | 0 | 0 | 4 s |
+| test_3019_ext6_cubic_AF_and_mellin | 7 | 7 | 0 | 0 | 1 s |
+| test_3020_ext7_noether_ladder | 14 | 14 | 0 | 0 | 7 s |
+| test_3021_ext8_unruh_rindler | 10 | 10 | 0 | 0 | 1 s |
+| test_310_closing_the_matrix | 24 | 24 | 0 | 0 | 15 s |
+| test_324_atlas_worked_connections | 8 | 8 | 0 | 0 | 41 s |
+| test_605_ladder_thermodynamics | 21 | 21 | 0 | 0 | 19 s |
+| test_661_the_steiner_quartic | 6 | 6 | 0 | 0 | 23 s |
+| test_668_skyrme_gauss_map | 5 | 5 | 0 | 0 | 79 s |
+
+Total: 102 checks, 0 failures.
+
+```
+################ test_3001_item1_J_gradient.py   (exit 0, 4 s)
+[PASS] P1 [exact]: det(M) * det(g) == det(-G_{ab}) to jet degree D-2 on generic curved g_arb   (det(-G)(0)=116978915323/859963392000, diff(0)=0)
+[PASS] P2 [exact]: anisotropic metric g_aniso has M(0)=diag(1,4,9), det M(0)=36, and nabla J(0) != 0   (M_diag=[Fraction(1, 1), Fraction(4, 1), Fraction(9, 1)], detM(0)=36, gradJ_00=-42297247/12441600)
+[PASS] P3 [exact]: d/dtau(sqrt(det M) sqrt(det g)) == -(1/2) K~^{ab} delta G_{ab}(h) sqrt(det g) at y=0   (lhs=93/40, rhs=93/40, diff=0)
+[PASS] P4 [exact]: Euler-Lagrange identity d/dtau(L_J) == h_{bi}(nabla J)^{bi} sqrt(g) + partial_p(sqrt(g) W^p) at y=0   (lhs=93/40, pairing=4811911/414720, div_W=-3847687/414720, diff=0)
+[PASS] P5 [exact]: curved g_arb has nonzero double-curl curvature remainder at y=0 (resolved in test_3002)   (rem_00=-327329/4976640)
+[PASS] C1 [control]: wrong divergence sign or wrong nabla J prefactor breaks Euler-Lagrange identity at y=0   (bad_sign_diff=-3847687/207360, bad_pref_diff=-4811911/414720)
+[PASS] C2 [control]: flat metric g=I_3 has zero double-curl curvature remainder at y=0   (flat_rem_00=0)
+
+ALL PASS
+
+################ test_3019_ext6_cubic_AF_and_mellin.py   (exit 0, 1 s)
+[PASS] P1 Reilly / MA Lemma 4.6(2) pairing on non-zonal finite dent: avg(det L_zeta) == (1/3) avg(zeta sigma_2(L_zeta))   (avg(zeta)=0, avg(det L_zeta)=16057/3456000, (1/3) avg(zeta s2)=16057/3456000)
+[PASS] P2 Exact all-orders W_1^2 - 3 W_0 W_2 identity at finite amplitude (a=3/2)   (def2=92431489/163840000, rhs=92431489/163840000)
+[PASS] P3 Ferus-potential skewness pairing on z=x0^2-1/4: tr(L_phi)=(1/2)sigma_2(L_z) and avg(det L_z)=-(2/3)avg(phi(B^2-4)z)   ((B^2-4)z=5z on S^3: True, avg(det L_z)=5/64, rhs=5/64, avg(det L_-z)=-5/64)
+[PASS] P4 Modular inversion E(u)=E(pi^2/u) and completed-zeta Mellin identity pi^{-s} M[E](s)=(1/8)(s^2-1)Lambda(2+s)Lambda(2-s)   (inv_err=1.54e-16, dir_vs_lam=5.14e-16, quad_vs_lam=7.19e-16)
+[PASS] C1 [control] Omitting quartic term def1^2/9 or flipping cubic sign breaks finite-amplitude def2 identity   (res(no_quartic)=2093809/163840000, res(bad_cubic)=-433539/1024000)
+[PASS] C2 [control] Perturbed Ferus potential (+x0^2/4) breaks tr(L_phi)=(1/2)sigma_2(L_z) and skewness pairing   (L2_err^2=17/32, avg(det L_z)=5/64 != rhs_bad=-5/192)
+[PASS] C3 [control] Omitting (s^2-1) or shifting Lambda(2-s)->Lambda(s) breaks Mellin identity (>10% error)   (min_rel_err(no s^2-1)=0.810, min_rel_err(Lambda(s))=0.394)
+
+ALL PASS
+
+################ test_3020_ext7_noether_ladder.py   (exit 0, 7 s)
+[PASS] P1 Noether I: 16 translation laws, 3 scaling laws, invariant I_2 and I_3, depressed Steiner cubic, u_crit^2 > 0   (I_2=1447/9600, I_3/27=16057/3456000, u_crit^2=1447/86400 (u_crit=0.129413))
+[PASS] P2 Zonal quadrupole +/- (x0^2 - 1/4): C_3/(2pi^2)=+/-5/64, I_2=15/16, w_0(u_crit) flips sign   (c3=+/-5/64, i2=15/16, w0(u_crit)=(+0.010886, -0.145364))
+[PASS] C1 [control] Perturbed combination w_2^2 - 2 w_1 w_3 is not invariant across delta in {0, 1/2, 3, -1/3}   (distinct values=4/4: [Fraction(174247, 14400), Fraction(271447, 14400)]...)
+[PASS] P3 Noether II 4th-order nabla W_1(g) on generic anisotropic non-realizable metric in U: EL and trace law   (el_res=0, tr_res=0, diag(nabla W_1)=[Fraction(288409387, 49766400), Fraction(-13131215, 497664), Fraction(134930989, 3110400)])
+[PASS] P4 Realizable triaxial leaf K(0)=diag(1,2,4)+cubic: EL=0, trace=0, D_B.K=0, (nabla W_1).K=R/2   (D_B.K=0, (nabla W_1).K=14, R/2=14)
+[PASS] P5 Degree-5 jet Noether II Bianchi law div_g(nabla W_1(g)) == [0, 0, 0] on anisotropic 5-jet   (div=[Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], max|nabla W_1(0)|=23084527/497664)
+[PASS] C2 [control] Omitting 4th-order double-curl term D_B breaks off-shell EL and degree-5 Bianchi law   (EL_adm_only_res=-510699703/24883200, div_g(adm_part)=[Fraction(235, 864), Fraction(-259, 54), Fraction(-45, 32)])
+[PASS] P6 Exact S^3 TT modes n=3,4,5: delta M=-(n^2-1)h/2, 4-rung lam_0..3, AF1_TT == AF2_TT == (3/4)(n^2-1)^2   (n=3: AF=48, n=4: AF=675/4, n=5: AF=432)
+[PASS] P7 4-rung TT zeta-regularized traces from polynomials 2(n^2-4) lam_k(n): [-5,-9,-4,0] and Tr_zeta(AF)=+3   (Tr_zeta(lam_0..3)=[Fraction(-5, 1), Fraction(-9, 1), Fraction(-4, 1), Fraction(0, 1)], Tr_zeta(AF1)=3, Tr_zeta(AF2)=3, direct=3)
+[PASS] P8 Global Milnor Smarr/AF identity from Koszul connection: w_2^2-3w_1w_3 == (3/2) Vol^2 ||M^{tf}||_F^2 >= 0   (verified across 4 Milnor points (round S^3 gives 0, anisotropic points > 0))
+[PASS] C3 [control] Outside U_Milnor (1,1,5) has negative M eigenvalue; perturbed AF1 coeff breaks AF1==AF2   (M_eigs(1,1,5)=[Fraction(5, 1), Fraction(5, 1), Fraction(-11, 1)], perturbed AF1!=AF2 at n=3,4,5: True)
+[PASS] P9 Relativistic uniform and non-uniform anisotropic stars: Q_Komar=F(m+4pi r^3 p_r) and Tolman dQ/dr   (unif_err=2.17e-16, unif_m_err=2.17e-16, nu_err=1.05e-15, nu_tol=4.12e-16)
+[PASS] P10 E^4 Flamm horizon (M=5): vertex curvature kappa == (1/2)f'(2M) == 1/(4M) and Q_Wald == T_H S_H == M/2   (kappa=1/20, A_H/pi=400, Q_Wald=5/2, M/2=5/2)
+[PASS] C4 [control] Omitting focusing factor F(r) breaks Q_Komar identity inside both stars at r=0.4 R_s   (unif_rel_err_noF=0.427, nu_rel_err_noF=0.193)
+
+ALL PASS
+
+################ test_3021_ext8_unruh_rindler.py   (exit 0, 1 s)
+[PASS] P1 Flat-E^4 Rindler circle chord identity and KMS Mittag-Leffler image sum (a=1.7)   (max_chord_err=2.22e-16, max_ml_rel_err=2.13e-12)
+[PASS] P2 Rindler lapse N(r)=a*r and §2 budget catenary x(w)=cosh(a w)/a: arc length, u_w^2+u_x^2=1, hyperbola, kappa   (lapse=3.30e-13, arc=4.31e-12, u^2-1=1.14e-11, hyp=1.26e-10, kap=1.65e-11)
+[PASS] P3 Closed-leaf S^3(ell) Deser-Levin from conformal geodesic curvature & Schwarzschild near-horizon limit   (max_dl_err=3.42e-11, Schwarzschild T_U/(T_H/N)=0.9999999800)
+[PASS] P4 §4a.2 detector spectra (G_conf, 2 G_P, G_min), G_P mode sum, and asymmetric-contour detailed balance   (gp_mode=4.61e-12, conf=1.58e-14, 2GP=3.45e-09, min=8.60e-11, asym_contour=5.80e-15, db_err=5.85e-15)
+[PASS] C1 [control] Wrong temperature beta=1.5 beta_U breaks Mittag-Leffler sum; T_U alone breaks Deser-Levin spectrum   (ml_wrong_beta_rel_err=0.385, min_rel_err(T_U only)=0.089)
+[PASS] P5 Bisognano-Wichmann Kontorovich-Lebedev thermal propagator identity (incl. dtheta=pi)   (max_rel_err=2.89e-15)
+[PASS] C2 [control] Replacing cosh(Om(pi - dtheta)) with cosh(Om dtheta) breaks Bisognano-Wichmann identity   (rel_err_wrong=3.198e-01)
+[PASS] P6 Casini-Huerta-Myers SO(4,1) Mobius map B^3(R)->{x'>0}: covariance, center circle, modular pullback   (cov_err=0.00e+00, circ_err=8.88e-16, pullback_err=3.89e-15)
+[PASS] C3 [control] Exterior point |x| > R maps into left Rindler wedge (x' < 0)   (x'=-0.332491 < 0)
+[PASS] P7 KS hard step wall: W_Lam(t,r) closed form, Phi(nu=1.2, Z) profile, and finite P_total^wall at Lam/a=20   (W_err=2.90e-12, Phi(25,10,4,1,0.3)=(1.00000000,1.0000000,0.99785,0.52397,0.02766), P_tot=7.6147e-04, a*tau_eff=7.4976)
+
+ALL PASS
+
+################ test_310_closing_the_matrix.py   (exit 0, 15 s)
+P1  cell 17.8: matter moves the spectral zeta only through the leaf-mean pressure
+  [PASS] sum_mu dY dY over level n = (lambda n^2/6 pi^2) h, at random points, n = 2, 3, 4
+  [PASS] sum_mu Y^2 = n^2/2 pi^2 (the addition theorem at coincident points)
+  [PASS] stage operator: d zeta'(0) = -eps [zeta(-2) - zeta(0)] = -eps/2, so log det moves by exactly eps/2  -- -0.5
+  [PASS] stage level trace: sum n^2 lambda_n (sigma n^2)^(-s-1) = sigma^(-s-1)[zeta(2s-2) - zeta(2s)] at s = 3
+P2  cell 26.7: the native measure's one-leaf entropy is -zeta(3)/8 pi^2
+  [PASS] zeta_P(0) = zeta(-2) = 0 for zeta_P(s) = (2 sigma a^2)^-s zeta(s - 2)
+  [PASS] H = 1/2 zeta_P'(0) = -zeta(3)/(8 pi^2) with prefactor 4.5  -- -0.0152242285291966
+  [PASS] H = 1/2 zeta_P'(0) = -zeta(3)/(8 pi^2) with prefactor 0.37  -- -0.0152242285291966
+  [PASS] H = 1/2 zeta_P'(0) = -zeta(3)/(8 pi^2) with prefactor 12.0  -- -0.0152242285291966
+  [PASS] walled sum: sum_{n<=N} n^2 ln n has constant term ln A_2 = -zeta'(-2) = zeta(3)/4 pi^2  -- 0.0304484570584
+P3  cell 21.3: the Gauss map's degree is the difference of the chiral Chern-Simons levels
+  [PASS] deg(x) = 1, deg(x^2) = 2, deg(x^3) = 3 by the Jacobian integral (one orientation)  -- 1.00000, 2.00000, 3.00000
+  [PASS] twisted adapted frame: nu = p qbar = x (the round leaf's normal) with p = x x^2, q = x^2
+  [PASS] so deg nu = deg p - deg q = 3 - 2 = 1 = CS(A+) - CS(A-), frame independent
+  [PASS] CS(g^-1 dg) = +-deg g: |CS| = 1 for g = x and 2 for g = x^2, one sign  -- -1.00000, -2.00000
+P4  cell 7.6: the leaf's Hopf fibration carries the Landau levels
+  [PASS] |u_i v_j - u_j v_i|^2 = (1 - n_i.n_j)/2 with n the Hopf image
+  [PASS] holomorphic monomials u^a v^(Nphi-a) are harmonic in E^4: level n = Nphi + 1, n of them
+  [PASS] the filled LLL's Slater determinant is prod_{i<j}(u_j v_i - u_i v_j): the beta = 2 plasma
+  [PASS] alpha ^ d alpha = +-2 vol on the unit leaf: the Hopf field has curl xi = 2 xi
+P5  cell 7.7: Voiculescu's free entropy on a great circle
+  [PASS] int int ln|e^is - e^it| = 0 for the uniform measure, < 0 otherwise  -- -8.08e-15, -0.09000
+P6  cell 28.5: the closed leaf forces the jellium
+  [PASS] Lap[(pi - chi) cot chi / 4 pi^2] = 1/(2 pi^2) away from the pole  -- 1/(2*pi**2)
+  [PASS] and a unit point source at the pole: -Lap G = delta - 1/2 pi^2  -- 1
+P7  7.4's amplitude is the primordial one
+  [PASS] Delta^2(n) = A_P n^2/(8 pi^2 (n^2 - 1)) -> A_s at large n with A_P = 8 pi^2 A_s = 1.66e-7  -- 1.658e-7
+P8  14.7's whole-leaf entropy on the closed leaf
+  [PASS] closed leaf: a second fold at the static radius, x_R^3 ~ mu sqrt(pi) A^2/(8 h*)  -- A=100: x_R=9.84, A=300: x_R=20.46, A=1000: x_R=45.66
+  [PASS] whole-leaf material branch entropy -> 0.39851 nats, the difference falling exactly as A^-2  -- 0.39569346, 0.39819877, 0.39848276; diff x A^2 = 28.17, 28.09, 28.08
+P9  cell 3.4: no pointwise cap on guidance
+  [PASS] psi = x + i y near its node: |grad S| = 1/r, so |v| = hbar/(m r) is unbounded
+
+test_310: ALL PASS
+
+################ test_324_atlas_worked_connections.py   (exit 0, 41 s)
+P1  32.8: the temperature is the reciprocal of a spectral residue
+  [PASS] Res_{3/2} = V/4pi^2, Res_{1/2} = int R/48pi^2 on a computed non-round spectrum; R = 2 sigma_2; 1/(8 pi Res_{1/2}) = the ladder's T  -- eps = 0.1: a0/V - 1 = -3.8e-13, a1/(int R/6) - 1 = 1.6e-10, |R - 2 sigma_2| = 1.2e-32, T_spec = 0.1655839, T_ladder = 0.1655839; round residues 0.50000000, 0.25000000
+P2  34.4: a shellwise density has an angular quantum potential when the shells' centres drift
+  [PASS] Delta_g A = sqrt(1-k) E^2/(H Phi^2) d_r[Phi^2 sqrt(1-k) A'/(H E^2)]; for S = e^{wr}: Delta r = 2/r - 3wz + O(w^2)  -- z(p = 3/4, r = 1) = -0.2800; Q's angular term 3 hbar^2 w z/(2 m r)
+P3  34.8: every shell is intrinsically round
+  [PASS] shell metric Phi^2/E^2 (dp^2 + dq^2) has K = 1/Phi^2 for every P, Q, S; Z_shell(0) = -2/3, so ln det' shifts by (4/3) ln Phi  -- primed heat constant at t = 1e-3, 1e-4: -0.666600, -0.6666600
+P4  36.6: a folded family's temperature, absolute curvature and branch entropy, computed together
+  [PASS] fold at eps = 1/5; degree one; the source's T, J_abs/2pi^2 and branch entropy reproduced to 1e-6 by leaf-side integration  -- eps 0: T 0.159155, J 1.000000, H 0.000000; eps 0.1: T 0.158333, J 1.000000, H 0.000000; eps 0.2: T 0.155378, J 1.000000, H 0.000000; eps 0.25: T 0.153006, J 1.123731, H 0.400199; eps 0.3: T 0.150085, J 1.313753, H 0.543536; eps 0.4: T 0.142970, J 1.726191, H 0.684765
+P5  36.6: the fold's birth: absolute curvature as delta^{3/2}, branch entropy as delta^{1/2}
+  [PASS] beta - pi/2 = -(25/4) delta x + (3/2) x^3; J_abs/2pi^2 - 1 ~ (500/9 sqrt2 pi) delta^{3/2}; H ~ C_H delta^{1/2} with C_H from the cubic normal form  -- J ratios ['0.99737', '0.99974']; H exponent 0.4998; I_h = 3.81909, C_H normal form 1.8481, numerical 1.8478
+P6  37.5: the conformal family's density is the critical spinor's
+  [PASS] -i sigma.grad phi = (3/2)|phi| phi with |phi| = 2/(1+|x|^2); the Moebius density u^3 is normalised  -- int u^3 dV/2pi^2 = ['1.000000000000000', '1.000000000000000']
+P7  31.4: the scalar density and quantum-potential channel sits in the realizability kernel
+  [PASS] first variation of the graph is 2 eps f gamma a^2 (in ker DF, 31.2); delta Q_n = hbar^2 (n^2-1) delta rho_n/(4 m rho0 a^2)
+P8  36.4: a fold of the Gauss observation is not a node of the leaf's state
+  [PASS] pushed-forward density f(0)/sqrt(y); flat-y Q = -5 hbar^2/(32 m y^2); on the branch metric a uniform density has Q = 0  -- flat Q = -5*hbar**2/(32*m*y**2)
+
+test_324: ALL PASS
+
+################ test_605_ladder_thermodynamics.py   (exit 0, 19 s)
+P1  [exact] Gauss, GHY and Myers densities in a flat ambient
+  [PASS] (a) R = 2 sigma_2
+  [PASS] (b) K = sigma_1
+  [PASS] (c) J - 2 G^_ab K^ab = 4 sigma_3  -- = 4*k1*k2*k3
+P2  [exact] round leaf: first law, free energy, Smarr, ladder temperature
+  [PASS] E = W2/4piG, F = W2/8piG, E = 2TS, 3W3/(2pi W2) = 1/(2 pi a)  -- E = 3*pi*a/(2*G), F = 3*pi*a/(4*G)
+P3  [exact] Schwarzschild profile: r(Z) = 2M + Z^2/8M; vertex curvature = f'(2M)/2
+  [PASS] Z'^2 = 1/f - 1; r(Z) = 2M + Z^2/8M; curvature at vertex = 1/4M = f'(2M)/2  -- curvature = 1/(4*M)
+P4  [exact] ball + segment: chain, AF deficit, Smarr defect, E T, entropy bound, mean support function
+  [PASS] (a) dW_k/d delta = (k+1) W_{k+1}; W_3 = 2 pi^2  -- W2 = 2*pi*(3*pi*delta + 3*pi*r + 4*t)
+  [PASS] (b) W2^2 - 3 W1 W3 = 64 pi^2 t^2  -- = 64*pi**2*t**2
+  [PASS] (c) T = 3W3/2piW2; E - 2TS = AF/(4 pi G W2); F - W2/8piG = AF/(8 pi G W2)
+  [PASS] (d) E T = 3/(4G)
+  [PASS] (e) (2/3) G E^2 - S = 8 t^2/(3G) >= 0, zero iff t = 0  -- = 8*t**2/(3*G)
+  [PASS] (f) mean |nu_1| = 4/(3 pi); 1/(2 pi T) = mean support function; d(1/T)/d delta = 2 pi  -- mean |nu_1| = 4/(3*pi)
+P5  [numeric] ellipsoids: degree, round control, volume, chain, Minkowski, Alexandrov-Fenchel
+  [PASS] (a) W_3 = 2 pi^2 (ellipsoid)  -- |W3 - 2pi^2| = 1.31e-13
+  [PASS] (b) round control: W_k = binom(3,k) 2 pi^2 a^(3-k)  -- max dev = 5.68e-13
+  [PASS] (c) (1/4) int H e3 d nu = (pi^2/2) a1 a2 a3 a4  -- dev = 5.68e-14
+  [PASS] (d) parallel family follows the chain polynomials  -- max dev = 2.84e-14
+  [PASS] (e) mean support function = W_2/(3 W_3)  -- dev = 8.44e-15, mean h = 1.2768328244
+  [PASS] (f) AF strict off round, equality on control; E > 2TS and S < (2/3) G E^2  -- deficits 404.533154, 541.860173; control 0.0e+00, 3.8e-16; E - 2TS = 0.425754
+P6  [numeric] spectral residues of the bare Laplacian on the round S^3
+  [PASS] Res_{3/2} = V/4pi^2, Res_{1/2} = W2/24pi^2, T = 1/(8 pi Res_{1/2}) = 1/(2 pi a)  -- a=1.0: Res1/2 = 0.25, T = 0.159154943092; a=1.7: Res1/2 = 0.425, T = 0.0936205547599
+P7  [exact] the conformally coupled operator has no s = 1/2 pole
+  [PASS] eigenvalues n^2 with multiplicity n^2: Z = zeta(2s - 2), residue 0 at s = 1/2
+P8  [exact + numeric] E^2 - 3S/2G is the AF deficit over 16 pi^2 G^2, constant along the flow
+  [PASS] E^2 - 3S/2G = AF/(16 pi^2 G^2); = 4t^2/G^2 for ball + segment; constant along the ellipsoid's flow  -- ball+segment: 4*t**2/G**2; ellipsoid (G = 1): 2.5617361267, spread 2.1e-13
+P9  [exact + numeric] the second Alexandrov-Fenchel inequality: S^2 >= (3 pi/4G) V E and E^3/V >= 27 pi/16G^3
+  [PASS] S^2 - (3pi/4G) V E = (W1^2 - 3 W0 W2)/16G^2; E^3/V >= 27 pi/16G^3, equality on round, strict off it  -- ellipsoid E^3/V = 6.582762 against 27 pi/16 = 5.301438
+run time 18.3 s
+test_605: ALL PASS
+
+################ test_661_the_steiner_quartic.py   (exit 0, 23 s)
+      round leaf: [-1.0002+0.j     -1.    +0.0002j -1.    -0.0002j -0.9998+0.j    ]
+      l = 2, eps = 0.02: convex True; zeros [-1.07961+0.j      -0.9763 +0.01579j -0.9763 -0.01579j -0.96779+0.j     ]; Newton gaps ['1.44e-02', '1.53e-02', '1.62e-02']
+      l = 2, eps = 0.05: convex True; zeros [-1.19903+0.j      -0.94075+0.03948j -0.94075-0.03948j -0.91948+0.j     ]; Newton gaps ['7.41e-02', '8.67e-02', '1.01e-01']
+      l = 2, eps = 0.1: convex True; zeros [-1.39806+0.j      -0.88149+0.07897j -0.88149-0.07897j -0.83896+0.j     ]; Newton gaps ['2.10e-01', '2.91e-01', '4.06e-01']
+      l = 3, eps = 0.02: convex True; zeros [-1.11015+0.j      -1.     +0.05032j -1.     -0.05032j -0.88985+0.j     ]; Newton gaps ['3.99e-02', '3.90e-02', '3.90e-02']
+      l = 3, eps = 0.05: convex True; zeros [-1.27536+0.j     -1.     +0.1258j -1.     -0.1258j -0.72464+0.j    ]; Newton gaps ['2.80e-01', '2.46e-01', '2.44e-01']
+      l = 3, eps = 0.1: convex False; zeros [-1.55073+0.j     -1.     +0.2516j -1.     -0.2516j -0.44927+0.j    ]; Newton gaps ['1.54e+00', '1.01e+00', '9.74e-01']
+PASS  P1 the advance acts on the quartic by shifts (zeros move by -0.3 under an advance of 0.3)
+PASS  P2 Alexandrov-Fenchel is Newton's inequalities: real zeros imply them; all equalities iff a fourfold zero
+PASS  P3 the round leaf: one fourfold zero at -R, every Newton inequality an equality
+PASS  P4 smooth convex zonal deformations: Newton strict, two real zeros and a complex pair, linear in eps
+      4-cube zeros: ['-1.55745', '-1.03305', '-0.59208', '-0.212723']
+PASS  P5 the 4-cube, its parallel bodies and two boxes have four real zeros: real zeros do not select roundness
+PASS  P6 control, two dimensions: real zeros <=> isoperimetric inequality, true for every convex body
+
+ALL PASS
+
+################ test_668_skyrme_gauss_map.py   (exit 0, 79 s)
+PASS  P1 sigma_1(K^2) = |K|^2, sigma_2(K^2) = |adj K|^2 = tr M^2, sigma_3(K^2) = det M
+      ellipsoid: int det K dV / 2 pi^2 = 1.0000000000
+PASS  P2 the Gauss map's strain is K^2 (finite differences on an ellipsoid of E^4); its degree is 1
+PASS  P3 the completed square: E >= 3 sqrt(kappa2 kappa4) J >= 6 pi^2 sqrt(kappa2 kappa4)
+      ellipsoid's Skyrme energy (kappa2 = kappa4 = 1): 89.174278, bound 6 pi^2 = 59.217626
+PASS  P4 equality only on the round leaf of radius sqrt(kappa4/kappa2); the ellipsoid lies above
+      kappa2 = 1/(2*pi*G), kappa4 = 31/(720*pi**2), l^2 = 31*G/(360*pi), Lambda l = sqrt(465)/30 = 0.7188
+PASS  P5 canon's round-leaf coefficients: l^2 = 31 G/360 pi, Lambda l = sqrt(31/60) < 1
+
+ALL PASS
+```

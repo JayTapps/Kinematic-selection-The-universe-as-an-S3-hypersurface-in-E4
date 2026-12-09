@@ -1,0 +1,72 @@
+Scripts in this folder that print no PASS/FAIL verdict, with their status (7 December 2026).
+
+Every other script prints PASS or FAIL against stated criteria and exits 1 on a failure. Scripts carrying the
+September exit-code wrapper also exit 1 on a crash or a nonzero sys.exit; for the ones below that print no verdict,
+the wrapper says so and exits 0, which is a statement that there is nothing to gate, not a pass.
+
+G-11 (27 November) classified the 71 scripts this file used to list: 30 now print gated checks (they are no longer
+here), and the rest are below. Cleanup item 9 (7 December) classified the eight found when the wrapper's verdict
+patterns were widened, restored test_105's helpers inline (test_105 now prints gated checks), and listed under
+Replaced the seven scripts that carry September's "SUPERSEDED" banner and no wrapper.
+
+Exploratory (output for reading; no claim rests on them alone):
+  test_106_perturbed_normal_flow.py
+  test_119_TT_content_probe.py
+  test_129_admissibility_signature.py
+  test_142_G_scalar_derivation.py
+  test_147_branch_pole_artefact.py
+  test_15_embedding_rigidity.py
+  test_23_wrinkle_gravitation.py
+  test_32_anisotropy_discriminator.py
+  test_39_constrained_advance_phase_space.py
+  test_96_convexity_gate.py
+  test_bh_entropy.py
+  test_christodoulou_rovelli.py
+  test_equivalence_principle.py
+
+Replaced (the named test holds the result):
+  test_103_l1_gauge_status.py  ->  test_339_second_order_round_base.py
+  test_104_horizon_cap_periodicity.py  ->  test_218_horizon_cap_general.py
+  test_111_degree_identity_corrugation.py  ->  test_347_degree_identity.py
+  test_112_conformal_sector.py  ->  test_348_second_variation_conformal.py
+  test_113_szekeres_dipole_degree.py  ->  test_603_szekeres_doppler.py
+  test_114_szekeres_vs_graph_pair.py  ->  test_328_swept_spheres_and_the_tilt.py
+  test_115_radial_graph_control.py  ->  test_58_radial_graph_embedding.py
+  test_116_stationarity_ellipsoid.py  ->  test_355_J_stationary_quartic_sign_isolated_onset.py
+  test_117_stationarity_nonround.py  ->  test_355_J_stationary_quartic_sign_isolated_onset.py
+  test_120_transverse_nonround.py  ->  test_348_second_variation_conformal.py
+  test_121_york_decomposition_shell.py  ->  test_348_second_variation_conformal.py
+  test_122_TT_construction.py  ->  test_348_second_variation_conformal.py
+  test_123_TT_laplacian_norms.py  ->  test_348_second_variation_conformal.py
+  test_124_delta2J_TT_measurement.py  ->  test_348_second_variation_conformal.py
+  test_125_TT_tower_eigenmodes.py  ->  test_348_second_variation_conformal.py
+  test_126a_delta2J_law_predict.py  ->  test_158_reduction_vs_J.py
+  test_126b_delta2J_law_measure.py  ->  test_158_reduction_vs_J.py
+  test_134_a1_embedding_bound.py  ->  test_136_a2_no_constraint.py
+  test_144_adjK_newton_parity.py  ->  test_155_adjK_verification.py
+  test_146_canaltie_quartic_law.py  ->  test_348_second_variation_conformal.py
+  test_150_D_prefactor_forms.py  ->  test_337_shell_metrics_first_order.py
+  test_159_cross_column_probe.py  ->  test_159c_quarter_pin.py
+  test_159b_cross_column_refine.py  ->  test_159c_quarter_pin.py
+  test_161_pincer_template.py  ->  test_161d_milnor_scan.py
+  test_161b_adjudicator.py  ->  test_161d_milnor_scan.py  (prints OVERALL: FAIL, its record that the Milnor-algebra pipeline misses the Berger gate while the coordinate one meets it up to the factor 4 of its normalisation; exits 0)
+  test_161c_pincer_scan.py  ->  test_161d_milnor_scan.py
+  test_164_feasibility_map.py  ->  test_164b_the_wall.py
+  test_164b_anatomy.py  ->  test_164b_the_wall.py
+  test_45_page_curve.py  ->  test_614_bridge_one_leaf.py
+  test_46_boundary_evolution.py  ->  test_617_no_remnants.py
+  test_59_residual_budget_estimate.py  ->  test_70_sigw_kernel.py
+  test_63b_sigw_amplitude.py  ->  test_70_sigw_kernel.py
+  test_97_rotating_leaf_falloff.py  ->  test_604_kerr_free_fall_no_drift.py
+  test_gw_polarisations.py  ->  test_319_radiative_sector.py
+  test_hawking_temperature.py  ->  test_614_bridge_one_leaf.py
+  test_kerr.py  ->  test_621_exact_kerr_leaf.py
+
+Retired (RETRACTIONS F1 or F5, or a kill test whose candidate died; test_24 prints that verdict, FAIL, and exits 1):
+  test_102_york_decomposition_OJ2.py
+  test_16_void_bulge_threshold.py
+  test_17_void_reconciliation.py
+  test_18_J_sensitivity.py
+  test_19_KOA_leaf_embedding.py
+  test_20_predictions_vs_KOA.py
+  test_24_rar_shape.py

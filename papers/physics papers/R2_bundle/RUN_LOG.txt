@@ -1,0 +1,80 @@
+# R2 run log — final run, 2026-11-30
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_600_static_lapse_factorisation | 14 | 14 | 0 | 0 | 7 s |
+| test_601_uniform_star | 14 | 14 | 0 | 0 | 7 s |
+| test_602_tolman_vii | 9 | 9 | 0 | 0 | 1 s |
+
+Total: 37 checks, 0 failures.
+
+```
+################ test_600_static_lapse_factorisation.py   (exit 0, 7 s)
+P1  [M] Flamm's embedding of the slice: induced metric, tilt, principal curvatures, Gauss
+  [PASS] induced metric sec^2(alpha) dr^2 + r^2 dOmega^2; normal (-sin a omega, cos a)
+  [PASS] principal curvatures k_mer = (sin a)', k_sph = sin a / r (twice)
+  [PASS] intrinsic K(th,ph) = 2Gm/r^3, K(r,th) = Gm'/r^2 - Gm/r^3; Gauss: k_sph^2 = Q, k_mer k_sph = P
+  [PASS] tilt cos(alpha) = sqrt(1 - 2Gm/r), sec^2(alpha) = g_rr; controls: m = 0 flat, m = M Flamm's paraboloid, k_mer = -k_sph/2
+P2  [OS] radial light: the geodesic equation, R_kk, Raychaudhuri, T_kk
+  [PASS] null; d2r/dlam2 from the geodesic equation = -(E^2/N^2 h)(ln N sqrt h)'
+  [PASS] R_kk = (2E^2/(r N^2 h))(ln N sqrt h)' = -2 rddot/r; Raychaudhuri for theta = 2 rdot/r
+  [PASS] T_kk = (rho + p_r) E^2/N^2; R_kk = G_kk = 8 pi G (rho + p_r) E^2/N^2
+P3  [OS] the factorisation N = cos(alpha) F
+  [PASS] rho = m'/(4 pi r^2); (ln N sqrt h)' = 4 pi G r h (rho + p_r) for every N(r), m(r)
+  [PASS] F := N sqrt h = E dlam/dr, N = cos(alpha) F; F = 1 on the Schwarzschild exterior
+P4  [OS] rho + p_r = 0: Schwarzschild, Reissner-Nordstrom, de Sitter, Kottler; Einstein static as control
+  [PASS] rho + p_r = 0 and N = cos(alpha) exactly in all four; RN is Einstein-Maxwell with T = (Q^2/8pi r^4)diag(-1,-1,1,1)
+  [PASS] negative control: Einstein static universe has rho + p_r = 1/(4 pi G a^2), N != cos(alpha), identity holds  -- rho + p_r = 1/(4*pi*G*a**2)
+P5  [OS] the tidal field: C_(trtr) = (2/3)(P - Q) + c (p_t - p_r)
+  [PASS] C_(trtr) - (2/3)(P - Q) = c (p_t - p_r) with c a constant; isotropic: (8 pi G/3)(rho - rhobar); Schwarzschild -2GM/r^3  -- c = 8*pi*G/3
+P6  [Newtonian] inner mass plus outer shells
+  [PASS] Phi_in + Phi_out: Poisson, Phi(R) = -GM/R, Phi' = G m/r^2; ln cos(alpha) = -G m/r + O(G^2)
+P7  [OS] a hollow shell: rho + p_r = 0 inside, N/N_tilt constant and below one
+  [PASS] inside the shell rho + p_r = 0 (flat interior) and N_tilt = 1, yet N = F(R1) < 1 is constant  -- N0 = 0.93009439529, F(R1) = 0.93009439529
+run time 7.1 s
+test_600: ALL PASS
+
+################ test_601_uniform_star.py   (exit 0, 7 s)
+P1  [M] background: the cap, its density, the circle profile, the matched slope
+  [PASS] unit S^3 has R = 6; cap has R = 6/A_c^2
+  [PASS] h = 1/(1 - r^2/A_c^2), m = r^3/(2 A_c^2), rho = 3/(8 pi A_c^2); profile a circle; tilt matches at R
+P2  [OS] Schwarzschild's interior on the cap
+  [PASS] G^a_b = 8 pi T^a_b, all components (isotropic p)
+  [PASS] p(R) = 0, N(R) = c_R, N'(R) = exterior's
+P3  [OS] tilt times focusing on the cap
+  [PASS] F = (3c_R - cos chi)/(2 cos chi): d ln F/dr = 4 pi r h (rho + p), F(R) = 1, 1 - F = (3/2)(cos chi - c_R)/cos chi
+  [PASS] (rho + p) N = rho c_R (constant); d ln F/dchi = (3c_R/2) tan chi / N
+P4  [OS] the centre and Buchdahl's bound
+  [PASS] N(0) = F(0) = (3c_R - 1)/2; zero exactly at 2M/R = 8/9; p(0) -> oo as c_R -> 1/3+
+  [PASS] 2M/R = 4/15: N(0) = (3 sqrt(11/15) - 1)/2  -- N(0) = 0.784523257866513
+P5  [M] the optical geometry: constant curvature A^2 - B^2; Buchdahl as its sign
+  [PASS] Ric(g0/u^2) = 2(A^2 - B^2) g for u = A - B cos chi (symbolic A, B)
+  [PASS] K = u^2 K0 + 2u phi - |grad u|^2 on S^3; flat controls give the unit sphere and hyperbolic space
+  [PASS] star: K A_c^2 = (9 c_R^2 - 1)/4; K > 0 iff 2M/R < 8/9; K < 0 puts N = 0 at cos chi = 3 c_R inside the cap
+P6  [OS] conformal flatness for every (A, B)
+  [PASS] C_abcd = 0 identically
+P7  [Newtonian] the uniform star: inner mass plus outer shells
+  [PASS] ln N = -eps(3 - x^2)/2 + O(eps^2) = Newton; ln cos(alpha) -> Phi_in, ln F -> Phi_out at first order
+  [PASS] the tilt alone: central potential 0, force +2 eps x (outward, twice Newton's)
+run time 6.4 s
+test_601: ALL PASS
+
+################ test_602_tolman_vii.py   (exit 0, 1 s)
+P1  [OS] the lapse equation in x = r^2; Tolman VII's closed form; the matching
+  [PASS] N (G^r_r - G^th_th) = -x [4 Z n'' + 2 Z' n' + ((x Z' - Z + 1)/x^2) n]; rho = m'/(4 pi r^2)
+  [PASS] Tolman VII: (x Z' - Z + 1)/x^2 = b; rho = rho_c(1 - r^2); n = C1 cos phi + C2 sin phi solves it
+  [PASS] matching inverse; p(1) = 0 for every q
+P2  [OS] the star at 2M/R = 3/10
+  [PASS] a = 3/4, b = 9/20, Z(1) = 7/10, p(1) = 0 (40 digits)  -- p(1) = 0.0
+  [PASS] p > 0, rho + p > 0, N > 0 on [0, 1) (101 points)  -- p(1e-5) = 0.01024305136
+  [PASS] not umbilic: P - Q = -(8 pi/5) rho_c r^2; 4 pi (rhobar - rho)(1/2) = 9/80
+P3  [OS] tilt times focusing, 40 digits
+  [PASS] N = sqrt(Z) F at r = 0, 1/4, 1/2, 3/4  -- max |N - sqrt(Z) F| = 1.15e-41
+  [PASS] N <= sqrt(Z); centre: sqrt(Z) = 1, N(0) = F(0)  -- N(0) = 0.692521561392
+P4  [Newtonian] weak field: each factor its own half of Newton's potential
+  [PASS] deviations are O(q^2): ratio between q = 1e-4 and 1e-5 in [50, 200]  -- dev(1e-4) = 6.84e-9, dev(1e-5) = 6.84e-11, ratio = 100.01
+run time 1.2 s
+test_602: ALL PASS
+```

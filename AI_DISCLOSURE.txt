@@ -1,0 +1,16 @@
+AI disclosure
+
+This work was produced by a human author with substantial AI assistance.
+Claude (Anthropic) -- the Fable model -- served as drafting partner,
+mathematical assistant and implementer of the numbered test suite, and ran
+red-team review passes. A separate Claude Opus instance performed the
+independent code audit and independent adversarial review; those documents
+are published in verification/. No result entered any manuscript without
+passing a numbered test script with explicit pass criteria, and the
+adversarial process is part of the public record rather than a private
+assurance.
+
+The framing, the claims, the decisions, and the final text are the author's,
+and responsibility for any errors is the author's alone.
+
+-- Jay Thrussell, July 2026

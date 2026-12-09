@@ -1,0 +1,57 @@
+RUN LOG -- verification scripts for J. Thrussell, 'Degenerate and folded realizations in Euclidean four-
+space: nonnegative scalar curvature and 2-convexity, the chiral spinor Weitzenböck identity, 1-jet fold-
+seam recovery, and the $A_{2m-1}$ fold-birth hierarchy' (December 2026).
+
+Final runs of every script in its bundled form on 9 December 2026 under python3 -I. No script was edited
+after its run.
+Python 3.13.18; sympy 1.14.0; numpy 2.5.3; scipy 1.18.1; mpmath 1.3.0.
+
+==================================================================================================
+test_3039_ext_e_posR_spinors_seams_folds.py   (exit 0, 3.6 s, 13 PASS, 0 FAIL)
+==================================================================================================
+=== test_3039: Extension E (R >= 0, Chiral Spinors, Fold Seams, A_{2m-1} Hierarchy) ===
+[PASS] P1a [symbolic]: Thm 33(1) R >= 0 on U_- forces T_1(-K_tilde) > 0 & exact R = 0 formula   (1/k1-(1/k2+1/k3)=0, R=0 diffs=(0,0))
+[PASS] C1a [control]: R < 0 metric on U_- (K=diag(2,3,-3), R=-18) fails 2-convexity for both signs   (R=-18, min eig T1(K)=-1, min eig T1(-K)=-5)
+[PASS] P1b [symbolic + numeric, tol 1e-13]: Thm 33(2) Flamm paraboloid R=0, J_sheet=pi^2, J_complete=2pi^2 (all m > 0)   (R=0, J_sheet=pi**2, J_complete=2*pi**2, max_num_err=3.55e-15)
+[PASS] P2a [symbolic]: Thm 34 exact chiral Weitzenbock identity on general non-homogeneous O(2)xO(2) (both + and -, nonzero Cod defect)   (cliff=True, lich=True, Dpm_shift=True, both_signs=True, cod_defect_0=(-(k1(th) - k2(th))*B(th)*Derivative(A(th), th) - (k1(th) - k3(th))*A(th)*Derivative(B(th), th) + (Derivative(k2(th), th) + Derivative(k3(th), th))*A(th)*B(th))/(A(th)*B(th)))
+[PASS] C1b [control]: Thm 34 breaks if Codazzi sign is flipped or Gauss R = 2 sigma_2(K) fails   (flip_nonzero=True, off_gauss_residual=(1/4)(R-2sigma2)psi: True)
+[PASS] P2b [symbolic]: Thm 34 on unit round S^3: constant spinors are nabla^+-parallel & nabla^- checks 9 - 3 = 6   (nabla^+_parallel=True, nabla^-_check=True)
+[PASS] P3a [symbolic]: Thm 36(1) frame-independent (nabla_s M)|_{E0}=diag(al k3, al k2), det M = m1 mu2 mu3 s^2 + O(s^3), exact recovery   (dM_E0=[al*k3, al*k2], detM_coeffs=(0,0,0), rec=(k2,k3,al))
+[PASS] C1c [control]: non-transverse fold k1=beta s^2 (al=0) gives (d_s M)|_{E0}=0 and det M = O(s^4)   (low_order_coeffs=[0, 0, 0, 0], s^4_coeff=beta**2*k2**2*k3**2 - 2*beta*k2**2*k3*p2**2 - 2*beta*k2*k3**2*p3**2 + k2**2*p2**4 + 2*k2*k3*p2**2*p3**2 + k3**2*p3**4)
+[PASS] P3b [symbolic]: Thm 36(2) S^2 x S^1 tube: g, N, K, M=adj K=M_intr, int det K dV=0, J=4pi^2, exact seam recovery   (int_detK=0, J=4*pi**2, seam_rec=(1/r_min,1/r_min,1/(R_maj*r_min)))
+[PASS] P4a [symbolic]: Thm 37(1) Codazzi-constrained 1-jet rank = 7 (10 eqs in 4 vars -> codim 6 >= 2; unconstrained 12 -> codim 8)   (unconstrained=3+9=12 (codim 8), Codazzi_constrained=3+7=10 (codim 6))
+[PASS] P4b [symbolic]: Thm 37(2) exact A_{2m-1} integral I_m = 8pi m^2/((2m+1)(4m+1)) & exact m=1,2,3 prefactors   (I_m=8*pi*m**2/(8*m**2 + 6*m + 1), prefs=(32*sqrt(2)*pi/15, 128*pi/45, 288*pi/91))
+[PASS] P4c [numeric, tol 1e-4]: Thm 37(2) 3D quadrature with higher-weight perturbations matches A_{2m-1} law for m=1,2,3   (m=1: ratio=1.0000000 slope=2.50000, m=2: ratio=0.9999997 slope=2.25000, m=3: ratio=0.9999944 slope=2.16666)
+[PASS] C1d [control]: m=1 (delta^{5/2}) scaling fails on m=2 A_3 onset (blows up by factor ~10 over 4 decades)   (blowup_factor=10.0002 (expected ~10.0 = 10^{4/4}))
+=== SUMMARY: 0 failure(s) ===
+
+==================================================================================================
+test_355_J_stationary_quartic_sign_isolated_onset.py   (exit 0, 31.4 s, 4 PASS, 0 FAIL)
+==================================================================================================
+P1  the Chern-Simons algebra
+  [PASS] tr TTT = -eps/4; tr b^3 = -(3/2) det Kt; the transgression identity; the variation formula  -- (i) True (ii) True (iii) True (iv) True
+P2  Q(df (x) df) against the conformal quartic coefficient
+  [PASS] Q(df (x) df)/2pi^2 = -1/24 for x0 x1 and 0 for x0^2, as in Proposition 5.7(3)  -- x0 x1: -1/24 [13s]; x0^2: 0 [2s]
+P3  the isolated first loss of convexity
+  [PASS] unit-ball integral 8 pi/15; ellipsoid integral; coefficient 32 sqrt2 pi/15  -- coefficient 32*sqrt(2)*pi/15
+P4  scope examples
+  [PASS] (a) convex and degenerate at eps = 1/5; (b) the tube S^2 x S^1; (c) a flattened pole; (d) 2k|A| is needed; (e) the axis is hit at A = 3  -- (d) J/2pi^2 = 1.04942678646, (e) rho(pi/2) = -0.0393569022459
+test_355: ALL PASS
+
+==================================================================================================
+test_666_R_nonnegative_TT_elliptic.py   (exit 0, 0.8 s, 4 PASS, 0 FAIL)
+==================================================================================================
+PASS  P1 det K > 0 and sigma_2 >= 0 force T_1 definite (both branches, symbolic)
+PASS  P2 no counterexample in 2e5 random shape operators
+      diag(-3,-2,1.5): R = -3.0, T_1 = [-0.5, -1.5, -5.0];  diag(2,3,-3): R = -18, T_1 = [0, -1, 5]
+PASS  P3 controls: R < 0 with T_1 definite (the exact condition c < min(a,b) is weaker); §88.2's diag(2,3,-3) not
+      Schwarzschild exterior: checked at 100 radii, R = 2 sigma_2(K~) and T_1 definite: True
+      Plummer, m = 0.01, lambda = 1: checked at 199 radii, R = 2 sigma_2(K~) and T_1 definite: True
+      uniform ball, m = 0.02, radius 5: checked at 99 radii, R = 2 sigma_2(K~) and T_1 definite: True
+PASS  P4 static leaves with rho >= 0: T_1 definite wherever det M > 0, funnels included
+
+ALL PASS
+
+==================================================================================================
+TOTAL: 3 scripts, 21 PASS, 0 FAIL, exit 0 for every script (35.8 s)
+==================================================================================================

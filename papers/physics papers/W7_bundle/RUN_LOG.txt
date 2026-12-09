@@ -1,0 +1,358 @@
+# W7 run log — final run, 2026-12-08
+
+Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_218_horizon_cap_general | 5 | 5 | 0 | 0 | 2 s |
+| test_219_nothing_closes_and_horizon | 5 | 5 | 0 | 0 | 1 s |
+| test_3033_ext19_statmech_gsl | 20 | 20 | 0 | 0 | 2 s |
+| test_614_bridge_one_leaf | 7 | 7 | 0 | 0 | 18 s |
+| test_654_the_page_turnover | 11 | 11 | 0 | 0 | 192 s |
+
+Total: 48 checks, 0 failures.
+
+```
+################ test_218_horizon_cap_general.py   (exit 0, 2 s)
+==========================================================================
+P1 -- the identity is general, from the embedding condition alone
+==========================================================================
+  static metric  ds^2 = -f dt^2 + dr^2/f + r^2 dOmega^2
+  the spatial slice embeds in E^4 with profile Z(r) satisfying
+      1 + Z'^2 = 1/f      =>      Z'^2 = (1-f)/f
+
+  near a simple horizon, f ~ f'(r_+) (r - r_+):
+      Z = Int dx / sqrt(f'(r_+) x) = 2*sqrt(x)/sqrt(c)
+      inverting:  r - r_+ = Z**2*c/4
+      vertex curvature r''(0) = c/2
+
+  and the surface gravity of a static horizon is kappa_sg = f'(r_+)/2.
+[PASS] P1 kappa_profile = f'(r_+)/2 = kappa_sg for every static f   (one line from the embedding condition; no case analysis needed)
+
+==========================================================================
+P2 -- the specific cases, including the sign for a cosmological horizon
+==========================================================================
+  metric                                               kappa_sg
+  Schwarzschild                                         1/(4*M)
+  Reissner-Nordstrom         (M*(M + sqrt(M**2 - Q**2)) - Q**2)/(M + sqrt(M**2 - Q**2))**3
+  de Sitter (cosmological)              -sqrt(3)*sqrt(Lambda)/3
+
+  Schwarzschild: kappa = 1/(4*M), beta = 2 pi/kappa = 8*pi*M   [8 pi M, correct]
+  de Sitter:     kappa = -sqrt(3)*sqrt(Lambda)/3, |kappa| = sqrt(3)*sqrt(Lambda)/3 = H
+                 beta = 2 pi/|kappa| = 2*sqrt(3)*pi/sqrt(Lambda)
+
+  The de Sitter sign is negative because f DECREASES through a
+  cosmological horizon rather than increasing. The magnitude is H and
+  beta = 2 pi/H is the correct de Sitter temperature.
+[PASS] P2 all three cases give the standard surface gravity   (Schwarzschild beta = 8 pi M; de Sitter |kappa| = H)
+
+==========================================================================
+P3 -- Z IS the Euclidean cap radius, exactly
+==========================================================================
+  The Euclidean section near a horizon is the cigar
+
+      ds^2 ~ kappa^2 rho^2 dtau_E^2 + drho^2 ,
+      rho = 2 sqrt( (r - r_+) / f'(r_+) ) .
+
+  And the embedding coordinate, from P1, is
+      Z   = 2*sqrt(x)/sqrt(c)
+      rho = 2*sqrt(x)/sqrt(c)
+      Z - rho = 0
+
+  EXACTLY equal -- not up to normalisation. So the vertex of the KS profile
+  IS the tip of the Euclidean cigar, and the advance direction near a horizon
+  plays the role of the Euclidean section's radial coordinate.
+
+  That is why the identity of P1 is not a coincidence: both quantities are the
+  leading behaviour of f at its zero, read in the same coordinate.
+[PASS] P3 Z = rho exactly near the horizon   (the profile vertex is the tip of the Euclidean cap)
+
+==========================================================================
+P4 -- what the framework does differently
+==========================================================================
+  The standard Euclidean derivation needs a PERIODICITY condition: the tip
+  of the cigar is smooth only if the angle kappa tau_E has period 2 pi, which
+  forces beta = 2 pi/kappa. The temperature comes from removing a conical
+  defect.
+
+  The embedding has NO SUCH CIRCLE. Z is a coordinate on E^4, not an angle, and
+  there is nothing to make periodic. The temperature is read off the profile's
+  vertex curvature directly:
+
+      beta = 2 pi / kappa_profile .
+
+  So the two routes agree on the answer and differ on what supplies the 2 pi:
+  in the Euclidean section it is the smoothness of a cone; here it is the same
+  2 pi that appears in the relation between a curvature and a period, with no
+  identification imposed.
+
+  That is a genuine difference in what is assumed, and it is worth stating
+  precisely because it is easy to present as a derivation of something it
+  merely re-derives.
+[PASS] P4 the periodicity condition is not needed in the embedding picture   (same answer, one fewer identification imposed)
+
+==========================================================================
+P5 -- grading, and what dynamical would require
+==========================================================================
+  GRADING. P1 is C1: once the embedding condition 1 + Z'^2 = 1/f is written
+  down, both kappa_profile and kappa_sg are the leading behaviour of f at its
+  zero, and their equality is a computation rather than a coincidence. It could
+  not have come out differently.
+
+  BUT THE GENERALITY IS WORTH HAVING. The corpus recorded two verified cases and
+  a general claim; this is the general claim with its one-line proof, and it
+  covers cosmological horizons as well, which the tested cases did not.
+
+  WHAT "DYNAMICAL" WOULD REQUIRE, and why it is not a small step. Every quantity
+  above uses staticity twice: f = f(r) alone, so the profile is a curve rather
+  than a surface; and kappa_sg is defined by a Killing vector, which a dynamical
+  horizon does not have. Extending the identity needs a replacement for BOTH --
+  a time-dependent embedding, and one of the several inequivalent definitions of
+  dynamical surface gravity. Choosing among those is a physics decision, not a
+  computation, and the corpus should say so rather than listing the extension as
+  merely unfinished.
+[PASS] P5 the static identity is general; dynamical needs two new inputs   (a time-dependent embedding and a choice of dynamical surface gravity)
+
+==========================================================================
+ALL CHECKS PASSED.
+
+RESULT.  The cap identity holds for every static metric, not case by case, and
+the embedding coordinate is exactly the Euclidean cap radius.
+
+    From 1 + Z'^2 = 1/f alone, near a simple horizon f ~ f'(r_+)(r - r_+):
+        Z = 2 sqrt( (r - r_+)/f'(r_+) ),   r - r_+ = f'(r_+) Z^2 / 4,
+        vertex curvature = f'(r_+)/2 = kappa_sg .
+
+Verified on Schwarzschild (beta = 8 pi M), Reissner-Nordstrom, and de Sitter --
+where the sign is negative because f decreases through a cosmological horizon,
+and |kappa| = H gives the correct temperature. The corpus had two cases; this is
+all of them.
+
+AND Z IS rho, THE EUCLIDEAN CIGAR RADIUS, exactly rather than up to scale. The
+profile vertex IS the tip of the Euclidean cap, which is why the identity is not
+a coincidence: both quantities read the leading behaviour of f at its zero in
+the same coordinate.
+
+WHAT DIFFERS FROM THE STANDARD DERIVATION. The Euclidean-section argument needs
+a periodicity condition -- the cigar tip is smooth only if kappa tau_E has period
+2 pi -- and the temperature comes from removing a conical defect. The embedding
+has no such circle: Z is a coordinate on E^4, not an angle, and the temperature
+is read off the vertex curvature directly. Same answer, one fewer identification
+imposed.
+
+GRADING: C1. Once the embedding condition is written down the identity is forced.
+The value is the generality, not the surprise.
+
+ON THE DYNAMICAL CASE. Staticity is used twice -- f = f(r) makes the profile a
+curve, and kappa_sg is defined by a Killing vector. Extending needs a
+time-dependent embedding AND a choice among the inequivalent definitions of
+dynamical surface gravity. The second is a physics decision, not a computation,
+and the corpus should record it that way rather than as unfinished work.
+
+################ test_219_nothing_closes_and_horizon.py   (exit 0, 1 s)
+==========================================================================
+P1 -- the throat is a smooth strict minimum, and a 2-sphere
+==========================================================================
+  Flamm profile  r(Z) = 2*M + Z**2/(8*M)
+    r(0)        = 2*M
+    r(-Z)       = 2*M + Z**2/(8*M)     [symmetric]
+    dr/dZ|_0    = 0          [smooth, not a cusp]
+    d2r/dZ2     = 1/(4*M)      [> 0, strict minimum]
+    throat area = 4 pi r(0)^2 = 16*pi*M**2
+[PASS] P1 the throat is a smooth strict minimum with a 2-sphere of area 16 pi M^2   (not a cusp, not a point)
+
+==========================================================================
+P2 -- the comparison that makes 'nothing closes' a statement
+==========================================================================
+  test_218: Z = rho EXACTLY, where rho is the radial coordinate of the
+  Euclidean section's cigar near the horizon. But the ranges differ:
+
+      Euclidean section:  rho >= 0. The tau_E circle shrinks to a point at
+                          rho = 0 and the geometry CLOSES OFF there -- that is
+                          the cap, and it is what makes the section compact.
+
+      KS leaf:            Z in R, both signs. The profile passes THROUGH Z = 0
+                          into a second sheet.
+
+  So the leaf is a DOUBLE COVER of the cigar's radial direction, and the second
+  sheet is the second exterior of the maximally extended solution -- the
+  Einstein-Rosen bridge.
+
+  THAT IS WHAT S35a's "NOTHING CLOSES" SAYS, and stating it this way makes it a
+  comparison rather than an assertion: the object that closes is the Euclidean
+  section, the object that does not is the leaf, and they share a coordinate.
+
+  It also says WHY they differ. The Euclidean section closes because a CIRCLE
+  shrinks. The leaf has no circle to shrink -- Z is a coordinate on E^4, not an
+  angle, which is the same observation that removed the periodicity condition in
+  test_218.
+[PASS] P2 the leaf double-covers the cigar's radial direction   (rho >= 0 closes; Z in R does not; same coordinate, different range)
+
+==========================================================================
+P3 -- what a horizon IS, in advance terms
+==========================================================================
+  the leaf is the surface of revolution |x| = r(Z) in E^4 = R^3 x R.
+  in the (Z, r) plane:
+    tangent to the profile = (1, dr/dZ) = (1, Z/(4*M))
+    normal                 = (-dr/dZ, 1)/|.|
+    at Z = 0:  dr/dZ = 0,  so the normal is (0, 1)
+
+  PURELY RADIAL. The leaf's normal at the throat has NO component along the
+  advance axis Z, so the advance direction lies IN the leaf's tangent space
+  there.
+
+  And the leaf moves along its own normal. So at the throat it does not move in
+  the advance direction at all.
+
+  *** A STATIC HORIZON IS THE LOCUS WHERE THE ADVANCE IS TANGENT TO THE LEAF. ***
+
+  That is what "static" means, read off the embedding: the place the advance
+  cannot push.
+[PASS] P3 the leaf's normal at the throat is orthogonal to the advance axis   (advance is tangent to the leaf exactly at the throat)
+
+==========================================================================
+P4 -- checked on Reissner-Nordstrom
+==========================================================================
+  f_RN = -2*M/r + Q**2/r**2 + 1
+  r_+  = M + sqrt(M**2 - Q**2)
+  f'(r_+) = 2*(M*(M + sqrt(M**2 - Q**2)) - Q**2)/(M + sqrt(M**2 - Q**2))**3
+  profile near the throat:  r(Z) = r_+ + f'(r_+) Z^2 / 4
+    dr/dZ|_0 = 0
+    d2r/dZ2  = (M*(M + sqrt(M**2 - Q**2)) - Q**2)/(M + sqrt(M**2 - Q**2))**3 = f'(r_+)/2 = kappa_sg
+
+  Same structure: smooth minimum, advance tangent at the throat, and the
+  vertex curvature is the surface gravity. The characterisation is not
+  special to Schwarzschild -- by test_218 it holds for every static f
+  with a simple horizon.
+[PASS] P4 the characterisation holds for Reissner-Nordstrom too   (general for static f by the argument of test_218)
+
+==========================================================================
+P5 -- what this does NOT give
+==========================================================================
+  IT DOES NOT ADDRESS S1.2. The connectedness question is whether a monotone
+  advance of finite duration bounds the rate at which a neck can pinch. Nothing
+  above bears on it, and the reason is worth stating rather than glossing:
+
+  every object here is STATIC. The Flamm profile does not evolve, the throat
+  does not move, and "the advance is tangent at the throat" is a statement that
+  the configuration is stationary -- which is the opposite of the dynamical
+  situation a pinch describes.
+
+  So the conformal frame has now supplied three things -- the ceiling as the
+  spacelike condition (test_217), the general cap identity (test_218), and this
+  -- and none of them touches S1.2. That question needs a time-dependent family,
+  which is the same input test_218 identified as missing for dynamical horizons.
+
+  THE TWO OPEN ITEMS SHARE A MISSING INGREDIENT. Dynamical horizons and the
+  connectedness question both need the leaf family to evolve, and the corpus has
+  the static family only. That is one gap, not two, and it should be recorded as
+  one.
+[PASS] P5 S1.2 is untouched, and shares its missing input with the dynamical case   (both need a time-dependent leaf family)
+
+==========================================================================
+ALL CHECKS PASSED.
+
+RESULT.  Two things, one of which the corpus did not have.
+
+"NOTHING CLOSES" IS NOW A COMPARISON RATHER THAN AN ASSERTION. Since Z = rho
+exactly, the leaf and the Euclidean section share a coordinate and differ only
+in its range: rho >= 0, with the tau_E circle shrinking to a point and the
+geometry closing off; Z in R, with the profile passing through into a second
+sheet. The leaf DOUBLE-COVERS the cigar's radial direction, and the second sheet
+is the second exterior of the maximally extended solution.
+
+And it says why. The Euclidean section closes because a CIRCLE shrinks. The leaf
+has no circle -- Z is a coordinate on E^4, not an angle -- which is the same
+observation that removed the periodicity condition from the cap identity.
+
+A STATIC HORIZON IS WHERE THE ADVANCE IS TANGENT TO THE LEAF. At the throat
+dr/dZ = 0, so the normal is purely radial with no component along the advance
+axis. The leaf moves along its normal, so at the throat it does not move in the
+advance direction at all. That is what "static" means read off the embedding:
+the place the advance cannot push. Checked on Reissner-Nordstrom, and general
+for every static f by test_218's argument.
+
+WHAT IT DOES NOT GIVE. Nothing here touches S1.2. Every object is static -- the
+profile does not evolve, the throat does not move, and "the advance is tangent
+at the throat" is a statement that the configuration is STATIONARY, which is the
+opposite of a pinch.
+
+AND THAT LOCATES A SHARED GAP. The dynamical horizon question and the
+connectedness question both need the leaf family to evolve, and the corpus has
+only the static family. They are ONE missing ingredient, not two open problems,
+and should be recorded that way.
+
+SEVERITY: C1 for P1 and P4, which are computations. C2 for P3 -- the
+characterisation of a horizon as the locus where the advance is tangent to the
+leaf is not in the corpus and follows from nothing that was already written down.
+
+################ test_3033_ext19_statmech_gsl.py   (exit 0, 2 s)
+=== A. Boltzmann / Quantum H-Theorem, Relativistic Juttner H^3 EOS, & Unitary Thermalization ===
+[PASS] P1.1 MB 2->2 collision kinetics H-theorem, conservation, and equilibrium convergence   (dS/dt==sigma err=2.2e-15, cons err=3.6e-15, S: 3.9727->4.8147 (eq err=3.8e-11))
+[PASS] P1.2 FD 2->2 collision kinetics H-theorem, conservation, and equilibrium convergence   (dS/dt==sigma err=2.7e-15, cons err=8.9e-16, S: 3.5518->4.6079 (eq err=1.3e-09))
+[PASS] P1.3 BE 2->2 collision kinetics H-theorem, conservation, and equilibrium convergence   (dS/dt==sigma err=7.1e-15, cons err=3.6e-15, S: 5.1978->6.0528 (eq err=7.8e-16))
+[PASS] C1 [control] Breaking detailed balance in MB 2->2 kernel drives Gibbs state to lower entropy   (S_broken - S_eq = -0.2130 < -1e-2)
+[PASS] P2 Relativistic Maxwell-Juttner EOS on KS H^3 (P=nT, Gibbs-Duhem, K_3/K_2 enthalpy)   (w(50,1,0.01)=(0.01940,0.29670,0.33333), pv/gd/K3K2 errs=(5.2e-15,3.6e-14,8.5e-16))
+[PASS] P3 Pure unitary 1+28 oscillator thermalization and Q1 S^3 de Bruijn / Log-Sobolev   (S_A: 0.0e+00->0.5345, de Bruijn err=3.6e-10, H_max-H=0.06658 <= I/6=0.07768)
+
+=== B. Curved-Leaf Relativistic Equilibrium: TOV Radiation Star, Tolman-Ehrenfest, & SWZ Turning Point ===
+[PASS] P4 TOV radiation star Tolman-Ehrenfest T_loc(r)*N(r)=T_inf and SWZ First Law dS/drho_c=(1/T_inf)dM/drho_c   (max Tolman err=1.26e-11, max First-Law err=3.30e-09)
+[PASS] C2 [control] Perturbed Tolman exponent (0.8) violates Tolman-Ehrenfest and SWZ First Law   (Tolman err=0.1645 > 0.05, First-Law err=0.6130 > 0.05)
+[PASS] P5 SWZ (1981) turning point coincidence (M and S peak at same rho_c, 2M/R=0.4929) and collapse entropy jump   (rho_c(M)=0.4390, rel_diff(M,S peaks)=1.13e-07, 2M/R=0.4926, S_BH/S_rad(1e10 l_p)=1.03e+05)
+[PASS] P6 KS Flamm wall-collar Tolman-Ehrenfest T_loc(Z_s=1/Lam) == Lam/(2 pi) from exact metric lapse   (M=1e+04, T_loc(r_wall)=0.69098830 M_Pl vs Lam/(2pi)=0.69098830 M_Pl (rel err=2.21e-11))
+
+=== C. Generalized Second Law Across a Flamm Horizon (Bekenstein, Casini-Wall, & W7 Evaporation) ===
+[PASS] P7 Cavity Bekenstein bound (TR in [1,4]) and Page (1982) low-T vacuum-mixing counterexample (TR=0.15)   (boson=1.1743, fermion=1.1750 < 2pi=6.2832; low-T Page=6.88 > 2pi (E=1.07e-13))
+[PASS] P8 Casini-Wall relative-entropy GSL Delta S_GSL == D(rho || sigma_H) >= 0 across 5 quantum states   (max|Delta S - D_KL|=2.2e-16, |Delta S(KMS)|=0.0e+00, coh <n> err=0.0e+00)
+[PASS] P9 Wall (2012) CPTP horizon monotonicity: D(rho_v || sigma_H) strictly decreases   (D: 4.4832 -> 0.9653, max step increase=-6.08e-03)
+[PASS] C3 [control] Wrong horizon temperature violates GSL (Delta S < 0) and non-KMS channel increases D_KL   (Delta S(2*beta_H, beta=1.6)=-0.0970 < -1e-2; flipped CPTP D_KL: 0.0000 -> 0.0281)
+[PASS] P10 Real-channel W7 Hawking evaporation GSL, Page turnover, and final burst (R_KS=1.7406)   (S_star=0.5000, M_Page/M0=0.7969, S_gen_fin/S0=1.7406, dS_burst=+0.370 nat)
+
+=== D. Four-Ensemble Dent Sign Law & Closed-Form Oppenheimer-Snyder Collapse Theorem on S^3(a) ===
+[PASS] P11 Four-ensemble perturbative dent sign theorem (exact Fraction n=2..6 + direct E^4 hypersurface geometry)   (exact_Fr=True, E^4 max|c_num - c_ex|=1.73e-08, Gauss-Bonnet |dW_3/W_3|=9.00e-16)
+[PASS] C4 [control] Fixed mean-width (W_2) ensemble reverses dent sign to strictly negative for n >= 3   (exact dS/S|_W2 = -(n^2-4)/3 < 0; E^4 numerical (n, dS/S|_W2)=[(3, -1.6667), (4, -4.0)])
+[PASS] P12 Nonlinear Oppenheimer-Snyder collapse theorem (Steiner first law, AF1 monotonicity, Delta S_geom > S_BH)   (quad_err=2.5e-14, W3_err=3.6e-15, dW_err=1.5e-08, Steiner_err=2.3e-09, dS_geom=80.67 > S_BH=12.57)
+
+=== E. Cosmological GSL (§81.2), Cosmic Entropy Budget, Penrose Row-24 Split, & Hard-Wall Caps ===
+[PASS] P13 Cosmic entropy hierarchy (a_0=1.7e62 l_p), Penrose Row-24 split, and hard-wall / Prop. 40.3 caps   (S_CMB=6.06e+92 < S_dS=2.27e+122 < S_leaf=4.28e+125, S_wall/pi=1/4, S_ign/pi=2, tail(15)=1.953e-04 (err 1.4e-06), T_cap=0.5031 < T_max=0.6910 (s_max=1.916, S_CNB=5.78e+92))
+[PASS] C5 [control] T = T_max_wall violates Prop. 40.3 stiffness cap and T = Lam breaks large-x blackbody asymptotics   (rho(T_max)/sigma_0=3.56 > 3.0; deficit(x=1)=0.965 > 0.90 (asymp err=0.061 > 0.05))
+
+ALL PASS
+
+################ test_614_bridge_one_leaf.py   (exit 0, 18 s)
+P1  [exact] the Flamm profile through both sheets
+  [PASS] rho(Z) polynomial; (dZ/drho)^2 = 1/f - 1 on both sheets; Z -> -Z symmetric
+P2  [exact] the throat is the only stationary sphere; mean-convex on each side
+  [PASS] A'(Z) = 0 only at Z = 0; A''(0) = 4 pi; H = 2 sqrt(1-2M/rho)/rho > 0 off the throat, 0 on it  -- crit [0], A'' = 4*pi
+P3  [exact] the Page point of the two saddles
+  [PASS] exchange at A = A0/2; M_Page = M0/sqrt 2; peak A0/8
+P4  [numeric] the thermofield double reduces to the thermal state at beta = 8 pi M
+  [PASS] reduced TFD = thermal (trace distance < 1e-12); beta = 2 pi/kappa  -- trace distance 1.7e-16
+P5  [exact] one entropy: the ratio is independent of Lambda
+  [PASS] S_EE/(A/4G) = k/(4 pi c1)  -- k/(4*pi*c1)
+P6  [numeric] the degree bar on pinch-off
+  [PASS] W3 = 2 pi^2 along a smooth family (20 ellipsoids); two components would give 4 pi^2  -- max dev 2.6e-13
+P7  [numeric] a non-convex leaf: W3 = 2 pi^2 still (degree 1)
+  [PASS] peanut leaf (K of both signs): W3 = 2 pi^2, degree 1  -- W3/(2 pi^2) - 1 = -3.1e-13; K from -2.500 to 5.411
+run time 17.5 s
+test_614: ALL PASS
+
+################ test_654_the_page_turnover.py   (exit 0, 192 s)
+=== test_654: the Page turnover ===
+[PASS] P1 M_Page = sqrt(beta/(1+beta)) M_0; beta = 1 gives M_0/sqrt2; t_Page/tau = 1 - (beta/(1+beta))^(3/2)  --  M_Page = M_0*sqrt(beta)/sqrt(beta + 1), t_Page/tau = -beta**(3/2)/(beta + 1)**(3/2) + 1
+[PASS] P2 s(Gamma n) > Gamma n x mode by mode (bosons and fermions, 0 < Gamma <= 1): Sdot > P/T, beta > 1 strictly  --  identities to 5.6e-17; s'' = -1/n(1+n), -1/n(1-n); min relative excess B 1.667e-02, F 1.667e-02
+[PASS] P3 blackbody beta = 4/3 (bosons and fermions); M_Page = sqrt(4/7) M_0  --  beta_B = 4/3, beta_F = 4/3, M_Page = 0.7559 M_0
+[PASS] C1 [control] amplification Gamma = 50 violates s(Gamma n) > Gamma n x  --  s - Gamma n x = -24.711
+[PASS] P4 greybody factors: flux conservation, Gamma_0 -> 16 M^2 w^2, capture 27 pi M^2, reading radius  --  max|Gamma+|R|^2-1| = 1.1e-09; Gamma_0/16w^2 = 1.00158 at Mw = 0.00025, slope 6.317 (2 pi = 6.283); sigma/27piM^2 = 0.9729; reading-radius drift 1.7e-06
+... computing the four channels' spectra
+    M^2 P: scalar 7.4387e-05, photon 3.3639e-05, graviton 3.8367e-06, neutrino (one two-component) 4.0918e-05
+    beta : scalar 1.8543, photon 1.5003, graviton 1.3482, neutrino 1.6390
+[PASS] P5 Page's fluxes and entropy ratios reproduced (photon, graviton, neutrino)  --  photon 3.364e-05/1.5003, graviton 3.837e-06/1.3482, neutrino 4.092e-05/1.6390; massless scalar 7.439e-05/1.8543
+[PASS] P6 the leaf (photons + one corrugation field) against GR (photons + gravitons)  --  leaf: beta 1.7441, M_Page 0.7972 M_0, t_Page/tau 0.4933; GR: beta 1.4847, M_Page 0.7730 M_0, t_Page/tau 0.5381, area lost 0.4025
+[PASS] P7 with massless neutrinos; the leaf's power and evaporation time  --  one massless flavour: leaf beta 1.6988 (0.7934 M_0), GR 1.5905 (0.7836 M_0); three massless flavours: leaf beta 1.6711 (0.7910 M_0), GR 1.6186 (0.7862 M_0); M^2 P leaf 1.0803e-04 vs GR 3.7475e-05, tau_leaf/tau_GR = 0.3469
+[PASS] C2 [control] the idealised saddle (beta = 1) gives M_0/sqrt2 and fails P2's strict bound  --  M_Page(beta = 1) = 0.707107 M_0
+[PASS] C3 [control] unit greybody for s = 0 overshoots the scalar power by > 10x  --  ratio 137.2
+[PASS] C4 [control] adding a TT channel beside the corrugation moves beta by > 0.01  --  beta with both 1.7305 vs 1.7441
+
+11 checks, 11 pass, 0 fail
+```

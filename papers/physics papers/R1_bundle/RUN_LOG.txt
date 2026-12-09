@@ -1,0 +1,35 @@
+# R1 run log — final run, 2026-11-30
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_603_szekeres_doppler | 13 | 13 | 0 | 0 | 2 s |
+
+Total: 13 checks, 0 failures.
+
+```
+################ test_603_szekeres_doppler.py   (exit 0, 2 s)
+P1  [M] background: (dp^2 + dq^2)/E^2 is a unit sphere
+  [PASS] Gauss curvature 1 for all (P, Q, S); control: standard stereographic sphere
+P2  [M] the light-cone model (MA Prop 7.6)
+  [PASS] Q(V) = 1, Q(N) = 0, E = B(V, N)/2, -Q(dV) = hyperbolic metric; Minkowski form of B
+P3  [M] E/E0 is the Doppler factor gamma (1 - v.k)
+  [PASS] |v| < 1 (1 - v^2 = 1/gamma^2); E0 = (1 + p^2 + q^2)/2; E/E0 = gamma (1 - v.k)
+P4  [M] V's rest frame: aberration, the sky direction, the celestial sphere
+  [PASS] A in SL(2,C) maps V to the reference observer and N(p,q) to S N(u,v)
+  [PASS] n = -k': the direction cosines are the sky direction seen by V
+  [PASS] shell metric = V's celestial sphere in (u,v) = (E0/E)^2 x reference sky metric
+P5  [M] E'/E is the Doppler dipole of the boost from shell to shell
+  [PASS] E'/E = -W.n for an arbitrary curve (P, Q, S)(r)
+  [PASS] A(r) V'(r) = Minkowski (0, -W): relative velocity -W dr in shell r's frame  -- image = [0, -Derivative(P(r), r)/S(r), -Derivative(Q(r), r)/S(r), -Derivative(S(r), r)/S(r)]
+  [PASS] rapidity rate |W| = sqrt(-Q(V')); S = e^(wr): cosh eta = B(V1, V2) = cosh w(r2 - r1)
+P6  [M] no shell crossing as a rapidity bound
+  [PASS] H = Phi' + Phi W.n; min over the sphere is Phi' - Phi|W| at n = -W/|W|
+  [PASS] example Phi = r, S = e^(wr): H = 1 + w r n3; control W = 0: H = Phi'
+P7  [M] a Moebius relabelling of the sky is a change of reference observer
+  [PASS] A in SL(2,C) induces z' on the labels; A M_N A^dagger = |1 - z|^2 M_N(z')
+  [PASS] V^ = A^-1 V A^-dagger is a shell vector V(P^, Q^, S^) (S^ > 0 sampled); shell metric invariant
+run time 1.8 s
+test_603: ALL PASS
+```

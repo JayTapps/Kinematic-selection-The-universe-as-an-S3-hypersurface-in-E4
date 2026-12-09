@@ -1,0 +1,163 @@
+# W3 run log — final run, 2026-12-01
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_305_shannon_and_dyson_on_the_stack | 13 | 13 | 0 | 0 | 5 s |
+| test_307_penrose_first_leaves_jost_charged_throat_firewall | 45 | 45 | 0 | 0 | 3 s |
+| test_308_matrix_rederivation_checked | 40 | 40 | 0 | 0 | 6 s |
+| test_617_no_remnants | 5 | 5 | 0 | 0 | 1 s |
+
+Total: 103 checks, 0 failures.
+
+```
+################ test_305_shannon_and_dyson_on_the_stack.py   (exit 0, 5 s)
+P1  de Bruijn's identity on the leaf
+  [PASS] dH/dt = J under the heat flow on S^3 (and H rises)  -- t=0.02: dH/dt=0.968060648953, J=0.968060648953; t=0.1: dH/dt=0.347892554047, J=0.347892554047
+P2  Heisenberg from the Jacobian
+  [PASS] J Var >= 1 and <p^2> = hbar^2 J/4, so Dx Dp >= hbar/2; equality only for the Gaussian  -- Gaussian: J Var = 1.0, Dx Dp/hbar = 0.5; two bumps: J Var = 1.100801, Dx Dp/hbar = 0.52459532; sech^2: J Var = 1.0966227, Dx Dp/hbar = 0.52359878
+P3  Shannon's maximum entropy: the measure and the wall
+  [PASS] (a) at fixed variance the Gaussian has the largest entropy  -- Gaussian: 1.4189, uniform: 1.2425, Laplace: 1.3466, mixture: 1.3806
+  [PASS] (b) Gibbs weights: the entropy's gradient lies in the constraint span (stationary) and S is strictly concave, so a strict maximum; a non-Gibbs law is not stationary  -- projected gradient: Gibbs 2.4e-16, power law 0.14
+P4  sampling: smooth and discrete at once
+  [PASS] the walled leaf has sum n^2 ~ (Lambda a)^3/3 dimensions: finite, and volume-like, not area-like  -- dim/(La)^3: 0.3588, 0.3459, 0.3396, 0.3365
+  [PASS] a band-limited zonal configuration (12 levels) is rebuilt exactly from 12 samples
+P5  the last quantum carries the last bit
+  [PASS] S = 1 nat at 2 sqrt6 M_end; M = T at 2 sqrt3 M_end with S = 1/2 nat (Proposition 41.5)  -- M_nat=0.28209, M_T=0.19947 m_P
+  [PASS] one bit sits between them: the hole reaches one quantum just after it falls below one bit  -- M_bit=0.23486 m_P; at the last quantum S = 0.7213 bits
+P6  the Paneitz kernel is the four-dimensional Coulomb gas
+  [PASS] ln r: Delta^2 = 0 in four dimensions and Delta = 0 in two, away from the origin (and Delta ln r = 2/r^2 in 4D)
+  [PASS] on the unit S^3 the chord at angle chi is 2 sin(chi/2): G_P is Dyson's circular log-gas potential
+  [PASS] beta = 2: the log-gas Boltzmann weight = the Vandermonde = the squared Slater determinant of free fermions  -- 1.756535e-01
+P7  Lee-Yang: positivity puts the zeros on the circle
+  [PASS] ferromagnetic ring: every zero in the fugacity on |z| = 1  -- |z| in [1.000000, 1.000000]
+  [PASS] antiferromagnetic ring: zeros leave the circle  -- |z| in [0.005, 208.228]
+
+test_305: ALL PASS
+
+################ test_307_penrose_first_leaves_jost_charged_throat_firewall.py   (exit 0, 3 s)
+P1  the Penrose route is a boundary term
+  [PASS] graph 1: Gauss-equation R equals the flat divergence of V  -- R = -0.232672723083728, div V = -0.232672723083728
+  [PASS] graph 2: Gauss-equation R equals the flat divergence of V  -- R = 0.154348477717461, div V = 0.154348477717461
+  [PASS] Flamm: flux of V through r = 2.001 M is 16 pi M  -- flux/(16 pi M) = 1.0
+  [PASS] Flamm: flux of V through r = 3 M is 16 pi M  -- flux/(16 pi M) = 1.0
+  [PASS] Flamm: flux of V through r = 10 M is 16 pi M  -- flux/(16 pi M) = 1.0
+  [PASS] Flamm: flux of V through r = 1000 M is 16 pi M  -- flux/(16 pi M) = 1.0
+  [PASS] throat: V.nu = 1/M is the round S^2's mean curvature 2/r
+  [PASS] Penrose with equality on the Flamm throat: (1/16 pi) oint H dA = M = sqrt(A/16 pi)
+  [PASS] Minkowski on the round sphere: oint H dA = sqrt(16 pi A)  -- ratio 1.000000000000
+  [PASS] Minkowski on the ellipsoid (1, 1.5, 2): oint H dA > sqrt(16 pi A)  -- ratio 1.029427
+  [PASS] Minkowski on the ellipsoid (1, 1, 3): oint H dA > sqrt(16 pi A)  -- ratio 1.155407
+  [PASS] Minkowski on the ellipsoid (2, 2, 0.5): oint H dA > sqrt(16 pi A)  -- ratio 1.070339
+P2  the first leaves have no shape
+  [PASS] below Lambda a = sqrt 8 exactly 5 modes are born (l = 0: 1, l = 1: 4)
+  [PASS] a translation of E^4 by e moves the unit S^3 normally by e.x: the four l = 1 harmonics (Lap = -3)
+  [PASS] the six rotations of E^4 give zero normal displacement; the dilation gives l = 0
+  [PASS] so the 5 born modes are 1 + 4 = E^4's dilation and translations: 0 physical shape modes
+  [PASS] born count at Lambda a = 30 against (Lambda a)^3/3  -- ratio 1.05056
+  [PASS] born count at Lambda a = 300 against (Lambda a)^3/3  -- ratio 1.00501
+  [PASS] [OS] closed FRW, -dt^2 + a(t)^2 gamma_{S^3}: every Weyl component vanishes identically  -- 0 nonzero components
+P3  Jost's complex boost is a real rotation in the plane of the advance
+  [PASS] the boost of rapidity i pi is -1 on (t, x), as is the rotation by pi
+  [PASS] Euclidean gammas: {g_mu, g_nu} = 2 delta
+  [PASS] Spin(4): the rotation by 2 pi in the plane of the advance is -1 on spinors
+  [PASS] pi in the (4,1) plane and pi in the (2,3) plane: +-gamma_5 on spinors (Jost's PCT)
+  [PASS] and x -> -x on vectors: R_41(pi) R_23(pi) = -1 in SO(4)
+  [PASS] Theorem 4b.3's forward eigenvalues {0, 0, 2w, 2w} at six random (p, m)
+P4  the curvature shift is the heat kernel's R/6
+  [PASS] t = 0.05: sum n^2 e^(-(n^2-1)t) = Vol/(4 pi t)^(3/2) e^t  -- rel. diff 0.0 (e^(-pi^2/t) = 1.88e-86)
+  [PASS] t = 0.1: sum n^2 e^(-(n^2-1)t) = Vol/(4 pi t)^(3/2) e^t  -- rel. diff 9.86e-32 (e^(-pi^2/t) = 1.37e-43)
+  [PASS] t = 0.3: sum n^2 e^(-(n^2-1)t) = Vol/(4 pi t)^(3/2) e^t  -- rel. diff 6.68e-13 (e^(-pi^2/t) = 5.16e-15)
+  [PASS] so a_1 = 1 = R/6 on the unit S^3 (R = 6), and -Lap + R/6 keeps the Weyl term alone
+  [PASS] Euler-Maclaurin: sum n e^(-eps n) - 1/eps^2 -> -1/12 = zeta(-1) = -B_2/2
+  [PASS] Proposition 41.5's M_end/T_end = pi/(2 G Lambda^2) = 1/12 with G Lambda^2 = 6 pi
+P5  the charged throat goes flat at extremality
+  [PASS] Q/M = 0.0: vertex curvature = surface gravity (r+ - r-)/(2 r+^2)  -- vertex 0.25, kappa 0.25
+  [PASS] Q/M = 0.5: vertex curvature = surface gravity (r+ - r-)/(2 r+^2)  -- vertex 0.248711306, kappa 0.248711306
+  [PASS] Q/M = 0.9: vertex curvature = surface gravity (r+ - r-)/(2 r+^2)  -- vertex 0.2114143793, kappa 0.2114143793
+  [PASS] Q/M = 0.99: vertex curvature = surface gravity (r+ - r-)/(2 r+^2)  -- vertex 0.1083437774, kappa 0.1083437774
+  [PASS] Q = 0 gives 1/4M (Proposition 30.1)
+  [PASS] extremal throat: depth grows as M ln(1/(r - M)), without bound  -- slope 1.0000109
+  [PASS] the electron's q/(m sqrt G) = sqrt(alpha) m_P/m_e is 2.04e21 > 1  -- 2.041e+21
+P6  a firewall cannot sit on its horizon
+  [PASS] layer/hole = 16 pi sigma_0 M/Lambda = 6 Lambda M
+  [PASS] = 3/2 at M_end = 1/(4 Lambda)
+  [PASS] the horizon of hole + layer lies outside the layer for M > (2/sqrt3) M_end
+  [PASS] which covers every hole with quanta left (M > 2 sqrt3 M_end, Prop 41.5)
+  [PASS] solar mass: vertex curvature 1/4M = 6e-40 Lambda; layer/hole = 2.4e39  -- 6.3e-40, 2.38e+39
+P7  the closed leaf's curvature range
+  [PASS] Remark 5.6's smallest leaf at |Omega_k| = 0.0045 is 1.27e62 l_p  -- 1.266e+62
+  [PASS] closed leaf: Omega_k = -(c/(a H0))^2 is negative for every a
+
+test_307: ALL PASS
+
+################ test_308_matrix_rederivation_checked.py   (exit 0, 6 s)
+P1  the Gaussian seam
+  [PASS] rho = rhobar/3 root is A6's 1.51122 widths  -- 1.51121855632765658
+  [PASS] gamma(5/2, x^2) = gamma(3/2, x^2) there (factor one)  -- 1.0
+  [PASS] F'(x) = 4x^2(x^2 - 1)e^{-x^2}
+  [PASS] F < 0 at x = 1 and F -> Gamma(3/2) > 0: one positive root
+  [PASS] the seam is where M(r)/r is stationary  -- 2.69e-37
+P2  Proposition 4b.6's boundary operator: the exact eta invariant
+  [PASS] towers +n with (n-2)(n-1), -n with (n+1)(n+2), two zero modes
+  [PASS] eta(4) = -6 zeta(3)
+  [PASS] eta(5) = -6 zeta(4)
+  [PASS] eta(0) = 1/2 by an exponential regulator (finite part)  -- 0.4999975, 0.499999975
+  [PASS] eta(0) = -6 zeta(-1) = 1/2; -eta/2 = 3 zeta(-1) = -1/4
+  [PASS] reduced eta (eta + h)/2 = 5/4, i.e. 1/4 mod Z
+P3  the exact shape count
+  [PASS] shape dimension = N(N+1)(2N+1)/6 - 5 against the direct count of births
+  [PASS] values 0, 0, 9, 25, 50, 86 for N = 1..6
+P4  the radial quantum potential and the Fisher identity
+  [PASS] (u'' + u)/u = Lap_gamma R / R for every zonal R
+  [PASS] int rho Q dV_h = (hbar^2/8m) int |grad rho|^2/rho dV_h at radius a  -- 0.143841742197 vs 0.143841742197
+  [PASS] Q = -(hbar^2/2ma^2)(u''/u + 1) at a sample point
+P5  the lift's Fisher functional
+  [PASS] (-Lap - 3) Y_n = (n^2 - 4) Y_n for n = 3
+  [PASS] (-Lap - 3) Y_n = (n^2 - 4) Y_n for n = 4
+  [PASS] J^(2) = (c^2/(rho0 a^2)) lambda(lambda-3)^2 eps^2 for n = 3  -- ratio 0.999998
+  [PASS] J^(2) = (c^2/(rho0 a^2)) lambda(lambda-3)^2 eps^2 for n = 4  -- ratio 1.000000
+P6  information forms
+  [PASS] Fisher (1/2)Tr(A^-1 dA A^-1 dA) = Hessian of the exact covariance KL  -- 0.08993267/0.08993266, 0.02956015/0.02956012
+  [PASS] mean shift: KL = (1/2) h.A h, Hessian A
+  [PASS] sqrt(g) g^-1 = K for g = (det K)^(1/2) K^-1 (Prop 34k.1)
+  [PASS] isotropic K = alpha I gives g = alpha I: conformal
+  [PASS] det K > 0 with two negative eigenvalues: positivity needs K > 0
+P7  the Gauss map's entropy
+  [PASS] convex curve: H(Y) = H(X) + E log kappa (ellipse, nonuniform curvature)  -- 1.303020678698 vs 1.303020678698
+  [PASS] fold Y = X^2, asymmetric density: H(Y) = H(X) + E log|J| - H(b|Y)  -- -0.3068528194 vs -0.3068528197
+P8  the charged throat
+  [PASS] fixed charge: T -> 0 while S -> pi G M^2 (= pi q^2; G = q = 1 here)  -- T 0.000224, S 3.150491
+  [PASS] ceiling family: kappa = Lambda, S = delta^2/24 = -zeta(-1) delta^2/2, q^2 and mu as stated
+  [PASS] delta = 1 is Prop 41.5's endpoint: M = 1/(4 Lambda), S = 1/24, T = Lambda/2pi
+P9  the conformal curvature functional
+  [PASS] R of a^2 e^{2 zeta} gamma = a^-2 e^{-2 zeta}(6 - 4 Lap zeta - 2|grad zeta|^2)
+  [PASS] int R dV_h = a int e^zeta (6 + 2|grad zeta|^2) dV_gamma  -- 144.569436550537 vs 144.569436550537
+P10 band limits and nodal domains
+  [PASS] degree <= L on a great circle winds at most L times (200 random cases), L attained
+  [PASS] six generic central hyperplanes in E^4: 2 sum_{r<=3} C(5, r) = 52 regions
+  [PASS] the Vandermonde normals (1, j, j^2, j^3): any four are independent (general position)
+  [PASS] sampling S^3 against six random hyperplanes finds 52 sign regions  -- 52 found
+  [PASS] the Vandermonde arrangement itself: 52 open regions by max-slack LP  -- 52 feasible
+  [PASS] so 52 nodal domains at harmonic degree <= 6, above N^2 = 49 (N = 7)
+P11 dispersion
+  [PASS] Maxwell (m/a) and stage (n/a) spectra: no dispersion
+  [PASS] the slope operator's sqrt(n^2 - 1) disperses
+
+test_308: ALL PASS
+
+################ test_617_no_remnants.py   (exit 0, 1 s)
+P1  [exact] the end of evaporation at the ceiling
+  [PASS] M_end = 1/(4G Lambda); T_end = Lambda/2pi; S = 1/24; M/T = 1/12 = -zeta(-1); M_end = 0.0576  -- S_end = 1/24, M/T = 1/12
+P2  [exact] the hole runs out of quanta first
+  [PASS] M = T at 2 sqrt3 M_end (S = 1/2); S = 1 at 2 sqrt6 M_end; curvatures 0.289, 0.204 Lambda  -- 0.289, 0.204
+P3  [exact] Reissner-Nordstrom: vertex curvature = surface gravity; infinite throat at extremality
+  [PASS] kappa_RN = (r+ - r-)/(2 r+^2) -> 0 at extremality; extremal throat depth ~ M ln(1/(r - M))  -- kappa = (-r_m + r_p)/(2*r_p**2), leading ratio = 1
+P4  [numeric] the electron's weak-gravity ratio
+  [PASS] sqrt(alpha) m_P/m_e = 2.0e21  -- 2.041e+21
+P5  [exact] cobordism: the leaf bounds a ball; W3 = 2 pi^2 chi(B^4)
+  [PASS] W3 = 2 pi^2 chi(B^4) = 2 pi^2
+run time 0.2 s
+test_617: ALL PASS
+```

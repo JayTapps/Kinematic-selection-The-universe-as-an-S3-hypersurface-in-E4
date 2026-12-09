@@ -1,0 +1,176 @@
+# W1 run log — final run, 2026-12-08
+
+Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_259_G_with_matter | 4 | 4 | 0 | 0 | 3 s |
+| test_262_primordial_tensor_conformal_stack | 6 | 6 | 0 | 0 | 4 s |
+| test_312_conformal_fisher_and_sigma | 15 | 15 | 0 | 0 | 4 s |
+| test_611_one_wall | 17 | 17 | 0 | 0 | 13 s |
+| test_659_the_count_gives_G | 13 | 13 | 0 | 0 | 2 s |
+| test_669_action_to_einstein | 8 | 8 | 0 | 0 | 92 s |
+
+Total: 63 checks, 0 failures.
+
+```
+################ test_259_G_with_matter.py   (exit 0, 3 s)
+  [E4] n_eff = sqrt(lambda*sigma_s/sigma_a + 1)
+[PASS] P1 [E4] matter enters each harmonic's decay rate only through gamma = sigma_s/sigma_a
+   gamma    W2 coefficient / vacuum value    cosh(ln(gamma)/2)
+     0.5       1.060657487                 1.060660172
+     0.9       1.001391145                 1.001387926
+     1.0       1.000003229                 1.0
+     1.1       1.001138767                 1.001135719
+     2.0       1.060659033                 1.060660172
+[PASS] P2 [E4] with matter the W2 coefficient scales by cosh(ln(gamma)/2)
+  [E4] G_T/G = 2*sqrt(gamma)/(gamma + 1);  at gamma = 1 + e: 1 - e**2/8
+[PASS] P3 [E4] G unchanged for isotropic matter, and unchanged at first order for any matter
+  [OS] gamma = (p + sigma)/(-rho + sigma);  vacuum energy (p = -rho): gamma = 1;  delta G/G = -(p + rho)**2/(8*sigma**2)
+[PASS] P4 [OS] vacuum energy leaves G exactly unchanged; ordinary matter at second order in (rho+p)/sigma
+
+==========================================================================
+ALL CHECKS PASSED.
+
+RESULT. In the leaf-by-leaf measure, matter in the kernel changes G only through
+the ratio gamma of its leaf and advance stiffnesses, as G_T/G = 2 sqrt(gamma)/(1+gamma).
+Isotropic matter leaves G exactly unchanged; any matter leaves it unchanged at first
+order. Through OS, vacuum energy leaves it exactly unchanged, and ordinary matter
+shifts it by -(rho+p)^2/(8 sigma^2) -- a medium effect suppressed by the square of
+(density / Planck density). Corollary 34k.2 holds in the leaf-by-leaf measure to
+first order, with that second-order correction.
+
+################ test_262_primordial_tensor_conformal_stack.py   (exit 0, 4 s)
+  [E4] Vol(S^3) = 19.7392088022;  Rayleigh quotients l=1,2,3: 3.00000000, 8.00000000, 15.00000000
+[PASS] P0 [E4] round-S^3 background (ks_speclib)
+  [E4] -d_a(a^3 d_a f) + lambda a f = -ft'' + (lambda + 1) ft;  general b(eta): + b''/b;  e^eta: b''/b = 1
+  [E4] G_l = exp(-n|d eta|)/(2 sigma n a a') = test_258's a'^l/(2 sigma n a^(l+2)),  n^2 = lambda + 1
+[PASS] P1 [E4] the stack is a conformal frame: minimal coupling on flat E^4 is conformal coupling on it
+  [E4] TT at level L: SO(4) reps ((L+-2)/2, (L-+2)/2), -Laplacian L(L+2) - 2, count 2(L+3)(L-1)
+  [E4] lowest pairs (l1, l2) feeding TT level L:  {2: [(2, 2), (3, 3), (4, 4)], 3: [(2, 3), (3, 4), (4, 5)], 4: [(2, 4), (3, 3), (3, 5)]}
+  [E4] l = 1 control: dx_a (x) dx_b + dx_b (x) dx_a = Hess(x_a x_b) + 2 x_a x_b gamma  (no TT)
+[PASS] P2 [E4] TT content of df (x) df needs l1 + l2 >= L + 2 and |l1 - l2| <= L - 2   (lowest pair (2, 2) at L = 2)
+  [OS] TT level L composite: frequencies n1 + n2 >= L+4 (steps of 2);  free graviton at sqrt(L(L+2)) < L+1
+  [OS] L = 2 composite Gram matrix at reflected leaves: min eigenvalue -1.319e-23 (>= 0)
+[PASS] P3 [OS] the composite is reflection positive and continues to a two-corrugon continuum from L + 4 up   (no one-graviton level)
+  [M]  conformal: u'' + n^2 u = 0 for ANY a(t).  minimal on closed dS: |f|^2 -> H**2, conformal |f|^2 -> 0
+  [E4] radial graph r = a + f over S^3: induced metric = (a + f)^2 gamma + df (x) df exactly; TF strain = (dft (x) dft)^TF / a^4
+[PASS] P4 [M] no amplification: conformal on any FRW; the strain of a displaced leaf falls as a^-4 per pair   (minimal coupling would freeze at H)
+  [M]  leaf radius at recombination >= 1.7e+59 l_p;  Lambda a >= 7.6e+59
+  [M]  composite tensor power at L <= 1e4 (estimate): < 5.8e-164
+  [M]  Starobinsky r = 12/N^2: N=50: 0.0048, N=60: 0.0033, N=65: 0.0028
+  [M]  second-order scalar sourcing (inherited GR): down by a further factor ~ Delta_zeta^2 ~ 2e-9
+[PASS] P5 [M] the composite is negligible at CMB scales; Starobinsky's r sits above 1e-3
+
+==========================================================================
+ALL CHECKS PASSED.
+
+RESULT. On the S^3 stack the corrugation is conformally coupled, because flat E^4 written
+in ln a is a conformal frame: the +1 that gave the EH rung is the conformal term, and
+nothing chooses it. Its tensor composite reaches TT level L only from pairs with
+l1 + l2 >= L + 2, so through OS it is a reflection-positive two-corrugon continuum starting
+at frequency L + 4, never at a one-graviton level. Conformal fields are not amplified by
+expansion, so the composite never freezes out: the strain of each mode pair falls as a^-4.
+
+So the earlier chain's amplified, minimally coupled de Sitter spectrum (test_242 P3-P5) put
+a Lorentzian scale factor into a Euclidean action, and TODO 1.3's "xi = 0" premise rests on the same step.
+The corrugation gives no primordial tensor spectrum at CMB scales; what remains is the
+second-order sourcing by the scalar perturbations. Starobinsky's r = 12/N^2 ~ 0.003 is in
+reach of planned experiments, and a detection at that level would falsify this sector.
+The scalar spectrum must come from a non-conformal field; this test does not touch it.
+
+################ test_312_conformal_fisher_and_sigma.py   (exit 0, 4 s)
+P1  Route 2 on the S^d stack
+  [PASS] mode sums give c0 and c2 for d = 2..5 and two wall shapes  -- worst 8.3e-05
+  [PASS] saturating the ceiling gives sigma = c0 Lambda^(d+1): every wall, every d  -- worst 2.1e-05
+  [PASS] at d = 3 with the step: c0 = 1/16 pi^2 and c2 = 1/24 pi^2 (Route 2)
+P2  sigma in Planck units depends on the wall; the step is its minimum
+  [PASS] sigma G^2 = 9/4 for the step and 9/2 for the Gaussian (Theorem 34j.3, L17)  -- 9/4, 9/2
+  [PASS] (1-u)^alpha gives (9/2)(alpha+1)/(alpha+2): 9/4 only at alpha = 0
+  [PASS] 300 random admissible walls: sigma G^2 >= 9/4, and a sharpening wall tends to 9/4  -- min 2.25049, sharp 2.2500018
+P3  the dimension scan
+  [PASS] sigma in Planck units is rational only at d = 3, under both conventions, and is 9/4 there  -- {'4pi': [3], 'S_(d-1)': [3]}
+  [PASS] d^2/(d+1) = (d/2)^2 only at d = 3, i.e. in E^4
+P4  the native one-leaf measure is conformally invariant
+  [PASS] the one-leaf covariance is 1/(4 pi^2 sigma |x - y|^2), the 4D Green function on the leaf
+  [PASS] a leaf-preserving Moebius map keeps the leaf and has |phi x - phi y|^2 = Omega(x) Omega(y) |x - y|^2, so f -> Omega f(phi x) leaves the measure invariant (weight one)
+P5  information along the conformal family
+  [PASS] the KL divergence along a conformal map of the leaf is the same at sigma = 1 and sigma = 9/4: an orbit does not see sigma
+  [PASS] as the regulator is removed (r -> 1) the divergence tends to (1/2) sum (Omega^-2 - 1 + 2 ln Omega), the coincident-point term alone: separated points carry no information along the conformal maps  -- r=0.9999: 1.012957649 against 1.012957659
+P6  the tilt's two informations
+  [PASS] the field's tilt information is sigma S_d a^(d+1), sigma times the four-volume per unit advance, d = 2..6
+  [PASS] the tilt's radial density has score 3 x_4, the conformal dilation's score (up to the map's direction): Fisher 9 <x_4^2> = 9/4 for both
+  [PASS] so sigma l_p^4 = 9/4 says: per Planck four-cell, the field's tilt information equals the leaf measure's, which holds only in E^4 with the step (P2, P3)
+
+test_312: ALL PASS
+
+################ test_611_one_wall.py   (exit 0, 13 s)
+P1  [exact] the flat ceiling
+  [PASS] <|grad f|^2> = Lambda^4/(16 pi^2 sigma)  -- Lambda**4/(16*pi**2*sigma)
+P2  [exact] conformal coupling on the stack is automatic
+  [PASS] Delta_4 (g(ln r)/r) = r^-3 (g_uu - n^2 g)
+P3  [numeric] vacuum energy along the advance: (K^4/4)M1 + (K^2/4)M0 + 31/240
+  [PASS] residual < 1e-4 at K = 200 and shrinking at K = 400, three walls  -- exp(-x): 1.2e-6, 2.99e-7; exp(-x^4): -2.29e-20, -8.95e-23; (1-x)^6: 7.17e-6, 1.79e-6
+P4  [numeric] a wall on the unshifted spectrum gives no Einstein-Hilbert term
+  [PASS] (1/2) sum n^3 phi(n^2/K^2) = (K^4/4) M1 + 1/240 + o(1)  -- exp(-x): 4.96e-8, 1.24e-8; exp(-x^4): -4.12e-21, -1.61e-23; (1-x)^6: 2.97e-7, 7.44e-8
+P5  [numeric] the ceiling on the stack: sum n(n^2-1) phi = (K^4/2) M1 - 19/120 + o(1)
+  [PASS] ceiling sum = (K^4/2) M1 - 19/120 + o(1)  -- exp(-x): -1.57e-6, -3.92e-7; exp(-x^4): -7.11e-20, -2.78e-22; (1-x)^6: -9.41e-6, -2.35e-6
+P6  [exact] G, sigma and sigma G^2 for any wall
+  [PASS] G = 6pi/(Lambda^2 M0); sigma G^2 = (9/2) M1/M0^2; W_0 coefficient = sigma
+  [PASS] step: 6pi/Lambda^2, 9/4, Lambda = sqrt(6pi), sigma = 9/4; exp(-x): 9/2; (1-x)^alpha: (9/2)(alpha+1)/(alpha+2)
+P7  [numeric] bathtub: M1/M0^2 >= 1/2, equality only for the step
+  [PASS] min M1/M0^2 over 4000 random walls >= 1/2; step = 1/2  -- min 0.530306, step 0.500000
+P8  [exact] the Casimir term 31/240 = 1/240 + 1/8
+  [PASS] 31/240 = zeta(-3)/2 + 1/8; (1/576pi^2) int R^2 dV = 1/(8a)
+P9  [numeric] gauge bosons: no Einstein-Hilbert term under the one wall
+  [PASS] one wall: (K^4/2) M1 - 19/120 + o(1); frequency wall: -(K^2/2) M0  -- exp(-x): one wall -1.57e-6; frequency wall K^2 coeff + M0/2 = 5.73e-7; exp(-x^4): one wall -7.11e-20; frequency wall K^2 coeff + M0/2 = 5.73e-7; (1-x)^6: one wall -9.41e-6; frequency wall K^2 coeff + M0/2 = 5.73e-7
+P10 [exact] the hard wall needs the smooth limit: the literal staircase has no definite K^2 coefficient
+  [PASS] staircase averages: uniform K^2/8, per e-fold K^2/6 (differ); smooth limit K^2/4 (definite)  -- uniform K**4/8 + K**2/8 + 1/60; per e-fold K**4/8 + K**2/6 + 11/240
+P11 [numeric] the physical leaf: bumps split the levels, and the sharp cut has the smooth part's coefficients
+  [PASS] round: weighted means -1/8 (p = 0) and -1/12 (p = -1); the staircase grows as K  -- K=1000: max/K 0.235, means -0.1248, -0.0833; K=10000: max/K 0.234, means -0.1248, -0.0833; K=100000: max/K 0.234, means -0.1248, -0.0833
+  [PASS] generic bumps: max|R|/K^2 <= 3 zeta(3)/(8 pi^3 eps^2 K) (x1.1), falls as 1/K, weight-independent  -- eps=0.05,K=1000: eps^2 K max 0.0083, means 2.3e-04/2.3e-04; eps=0.05,K=10000: eps^2 K max 0.0119, means -1.1e-05/-1.1e-05; eps=0.05,K=100000: eps^2 K max 0.0105, means -1.3e-06/-1.3e-06; eps=0.1,K=10000: eps^2 K max 0.0120, means -5.2e-06/-5.2e-06; eps=0.025,K=10000: eps^2 K max 0.0058, means 4.1e-06/4.1e-06; eps=0.0125,K=10000: eps^2 K max 0.0118, means 2.6e-05/2.6e-05; bound 0.0160
+  [PASS] symmetric bumps: eps max|R|/K^2 stays between 0.01 and zeta(2)/(4 pi^2) (x1.1): no decay  -- eps=0.05,K=1000: 0.0286; eps=0.05,K=10000: 0.0267; eps=0.05,K=100000: 0.0304; eps=0.1,K=10000: 0.0290; eps=0.025,K=10000: 0.0302; eps=0.0125,K=10000: 0.0154; bound 0.0458
+  [PASS] longdouble residual = 40-digit mpmath residual at K = 1e5  -- -4.203912e-05 vs -4.203913e-05
+P12 [exact] the staircase averaged with weight X^p: K^2 coefficient (3 - p)/24, and p = q under the expansion
+  [PASS] weight X^p: K^4/8 + ((3 - p)/24) K^2 + (p-1)(p-2)(p+12)/1440, P10's at p = 0, -1  -- K^2: -(p - 3)/24; K^0: (p - 2)*(p - 1)*(p + 12)/1440
+  [PASS] weight dt/da = 1/(aH) has exponent q; G = 6/(3 - q) x 6 pi/Lambda^2; today 1.70, Gdot/G, G_BBN/G_0  -- q0 = -0.5275, G_eff/G today 1.701, Gdot/G = -1.897e-11/yr, G_BBN/G_0 = 1.764
+run time 12.1 s
+test_611: ALL PASS
+
+################ test_659_the_count_gives_G.py   (exit 0, 2 s)
+PASS  P1 count per unit advance = X^4/(16a), one term
+PASS  P1 Route 2's zero-point sum = X^4/(8a), one term
+PASS  P2 count = Lambda^4 a^3/16 + Lambda^2 a/8 + 1/(16a)
+PASS  P2 Route 2's local part = 2 x count, term by term
+PASS  P3 counting the modes under the wall gives G = 6 pi/Lambda^2
+PASS  P4 the Einstein-Hilbert action per unit advance is half the energy rung: E = 2F
+PASS  P5 the count is the step-cutoff heat-kernel expansion on the cylinder
+PASS  P5 twice its R^2 term is (1/576 pi^2) int R^2 = 1/(8a)
+      mean of (discrete count - X^4/16) over one unit of X at X = 300: -99.28  (X^2/8 = 11250)
+PASS  P6 discreteness adds no X^2 term
+      zero-point sum/count at d = 1..4: [1, pi/2, 2, 3*pi/4]
+PASS  P7 the ratio is pi/((d+1) B(d/2, 3/2)) = 1, pi/2, 2, 3 pi/4
+      direct sums, d = 3, X = 400: 2.0104
+      direct sums, d = 2, X = 400: 1.5769
+PASS  P7 direct sums at X = 400 give 2 (d = 3) and pi/2 (d = 2)
+PASS  P8 the d-dimensional ladder has E/F = d - 1
+PASS  P8 the two ratios agree at d = 3 only (d = 2..12)
+
+ALL PASS
+
+################ test_669_action_to_einstein.py   (exit 0, 92 s)
+      at {tau: 1/3, r: 1/2}: EL_A = 1.06873423803
+      at {tau: -2/5, r: 7/4}: EL_A = 0.963543247054
+PASS  P1 Hilbert: the Euler-Lagrange expressions of sqrt(g) R are -sqrt(g) G^ab (A, B, C, D, two points)
+      lapse equation: H^2 = 8*pi*G*rho(a(lambda))/3 - 1/a(lambda)**2;  proper-volume reading: H^2 = (8*pi*G*(sigma + rho(a(lambda)))*a(lambda)**2 - 3)/(3*a(lambda)**2)
+PASS  P2 the sweep is a total derivative; the lapse gives H^2 + 1/a^2 = (8 pi G/3) rho with sigma absent
+PASS  P3 the reflection leaf's well: Lambda_obs = 3/l^2, S^4(l) solves G + Lambda_obs g = 0, rho_L = sigma/(Lambda l)^2
+PASS  P4 sigma = 9/4, 1/16 pi G = Lambda^2/96 pi^2; the Einstein-Hilbert rung 3 pi a/2G = d(W_1/8 pi G)/da
+PASS  P5 tau = it takes L_E to -L_L (I_E = -i S_L); the Euclidean constraint continues to Friedmann's
+PASS  P6(a) Gauss-Bonnet's Euler-Lagrange expressions vanish identically (FRW minisuperspace)
+PASS  P6(b) R^2 and Ric^2 vary to zero on S^4 and on Euclidean Schwarzschild: GR's vacua are exact
+      nuclear density: R = 4.293e-9 m^-2, Lambda^2 = 7.216e+70 m^-2, R/Lambda^2 = 5.949e-80
+PASS  P6(c) inside matter the correction is O(R/Lambda^2): about 1e-79 at nuclear density
+
+ALL PASS
+```

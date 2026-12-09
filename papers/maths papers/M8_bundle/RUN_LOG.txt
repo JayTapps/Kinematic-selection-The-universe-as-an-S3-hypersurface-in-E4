@@ -1,0 +1,76 @@
+RUN LOG -- verification scripts for J. Thrussell, 'Local geometry of the realizable set, variational
+stability of the Einstein volume, and the DeWitt cone on three-manifolds' (December 2026).
+
+Final runs of every script in its bundled form on 9 December 2026 under python3 -I. No script was edited
+after its run.
+Python 3.13.18; sympy 1.14.0; numpy 2.5.3; scipy 1.18.1; mpmath 1.3.0.
+
+==================================================================================================
+test_3034_ext_bc_variational_symbol_coercivity.py   (exit 0, 14.9 s, 17 PASS, 0 FAIL)
+==================================================================================================
+=== test_3034: Extensions B & C + Theorem 35 (Variational, Symbol, Coercivity) ===
+[PASS] P1a [symbolic]: Prop 3 exact 4th-order symbol matches direct (D adj_K)^{-1} solve   (diff=0)
+[PASS] P1b [symbolic]: Prop 3 symbol vanishes on {xi (o) v} and span{P K P}   (gauge=0, K_perp=0)
+[PASS] P1c [symbolic]: Prop 3 at round sphere on TT equals -(1/8)|h|^2   (val=-h11**2/4 - h12**2/4)
+[PASS] P1d [symbolic]: Prop 3 on U_- (ab < 0) has hyperbolic signature (1,1) (+ and - directions)   (pos_dir=1/4, neg_dir=-1/8)
+[PASS] P2a [symbolic]: Ext B Step 1 identities tr(Y)=0, (K_tilde Y)^anti=0, div_1(Y)=0 on general Bianchi IX   (tr=0, div1=[0, 0, 0])
+[PASS] P2b [symbolic]: Prop 4(1) exact J'_g(h) = -(1/4) int tr((curl h) Y) dV on general Bianchi IX (all 3 axes)   (diffs=[0, 0, 0])
+[PASS] P2c [symbolic]: Thm 7 exact normal variation on general Bianchi IX & Berger ([MB] rad-2: -24, unit-S^3 rad-1: -48)   (bianchi_diff=0, MB_rad2=24*pi**2*r**3*(r - 1)**2*(r + 1)**2/(3*r**2 - 4), unit_rad1=48*pi**2*r**3*(r - 1)**2*(r + 1)**2/(3*r**2 - 4))
+[PASS] C1a [control]: replacing K_tilde with diag(1,2,3) breaks Theorem 7 identity on Berger r=1/2   (diff=9.872591e-01)
+[PASS] P3 [numeric, tol 1e-10]: Thm 7 exact normal variation on non-homogeneous O(2)xO(2) metric with non-constant phi(theta)   (J'(phi K)=-6.205196117115, RHS=-6.205196117199, rel_err=1.35e-11, KY_sym_diff=0)
+[PASS] P4a [symbolic]: Thm 5 Step 1 wedge identity eps_{kij} beta^k = psi_i ^ theta_j - psi_j ^ theta_i (non-symmetric traceless Z)   (all 27 (i,j; p<q) components match identically)
+[PASS] P4b [symbolic]: Thm 5 Step 4 Alexandrov-Reilly matrix identities tr(T(A,B)A) and tr(T(A,B)B)   (id1_diff=0, id2_diff=0)
+[PASS] P5 [symbolic]: Thm 8(2) 1st-order system L_{g_0}(Z) has full rank 9 (trivial kernel) on U_+   (generic_nullity=0, rank_on_U+=9)
+[PASS] C1b [control]: Thm 8(2) system L_{g_0} loses injectivity on U_- at M-null covector (ab = 0, det K != 0)   (detK=-1, rank=8/9)
+[PASS] P6a [symbolic]: Thm 35(1) exact 4-term sum-of-squares |sigma(xi) h|^2 on S_xi   (diff=0)
+[PASS] P6b [symbolic]: Thm 35(1) past TT-wall (K=diag(2,3,-3), xi=e_1): S_xi gives (9/4)t^2+(1/4)u^2 > 0 while TT has kernel   (S_xi_norm2=9*t**2/4 + u**2/4, TT_ker_norm2=0)
+[PASS] P6c [symbolic]: Thm 35(1) on M-null cone (b=0, det K != 0) matches strictly positive formula   (null_norm2=(a**4*t**2 + a**2*q**2*t**2 + (a*p*t + 2*q*u)**2)/(8*q**4))
+[PASS] C1c [control]: Thm 35(1) 4-term quadratic numerator degenerates at singular K (b=q=0)   (numerator_at_(t=0,u=1)=0)
+=== SUMMARY: 0 failure(s) ===
+
+==================================================================================================
+test_3037_ext_d1_global_j_flow_ym.py   (exit 0, 1.9 s, 13 PASS, 0 FAIL)
+==================================================================================================
+=== test_3037: Extension D Part 1 (Global J <= 2pi^2, Monotone Flow, Yang-Mills) ===
+[PASS] P1a [symbolic]: Thm 26 A^2 B^2 det M = (A'A'')(-B'B'') and endpoint integral = 1   (boundary_int=1)
+[PASS] P1b [numeric, tol 1e-13]: Thm 26 non-realizable toral metric lies in U_+, J/(2pi^2)=0.9649121315, deficit exact   (J/(2pi^2)=0.9649121315, deficit_err=1.11e-14)
+[PASS] C1c [control]: non-realizable toral metric has strictly J < 2 pi^2   (J/(2pi^2)=0.9649121315 < 1)
+[PASS] P1c [numeric, tol 1e-13]: Thm 26(3) non-round convex toral ellipse (a=1.3, b=0.8) has J/(2pi^2) = 1 exactly   (J_ell/(2pi^2)=1.000000000000000, err=4.44e-16)
+[PASS] P2a [symbolic]: Thm 27(1) maximum-principle eigenvalues of M(u) at max are 1 + nu_j + nu_k >= 1 > 0   (diag=[nu2 + nu3 + 1, nu1 + nu3 + 1, nu1 + nu2 + 1])
+[PASS] P2b [numeric]: Thm 27(3) finite-amplitude conformal sampling (150 draws in H2+H3+H4): 0 in U_-, J <= 2pi^2 < int(R/6)^{3/2}   (n_U+=84/150, n_U-=0, max_J/(2pi^2)=0.9999991186, min_Yam/(2pi^2)=1.0009890799)
+[PASS] P3a [symbolic]: Thm 28(1) exact 2nd-order Fourier symbol (-X)_{11}, (-X)_{22}, (-X)_{12}   (diffs=(0,0,0))
+[PASS] P3b [symbolic]: Thm 28(2) double-eigenvalue -ab/(2 det K), K_perp zero mode (-X=diag(0,0,-1/2)), & scalar form on S_xi   (e1=True, e2=True, e3=True, qform_diff=0)
+[PASS] C1a [control]: on U_- (ab < 0), Thm 28 symbol eigenvalue flips sign to > 0 (backward parabolic)   (lam_indef=1/2 > 0)
+[PASS] P3c [symbolic]: Thm 28(3) volume-preserving flow on Berger sphere has dVol/dt = 0 and dJ/dt = +(1/4) int |K^{1/2} Y K^{-1/2}|^2 dV   (dVol/dt=0, dJ/dt=-12.0*pi**2*r**3*(1.0*r - 1.0)**2*(1.0*r + 1.0)**2/(0.75*r**2 - 1.0))
+[PASS] P4a [symbolic]: Thm 32 exact |Y|^2 - |M|^2 sum-of-squares, tr(Y^2)=|M|^2, and exact sharpness on (k_min, k_max) slot   (trY2_eq_M2=True, diff_YM=0, slot_ratio_diff=0)
+[PASS] C1b [control]: antisymmetric Y != 0 (violating (K Y)^anti = 0) has tr(Y^2) < 0   (tr(Y_anti^2)=-2 < 0)
+[PASS] P4b [numeric]: Thm 32 integrated Yang-Mills bound (1/8) inf(2k/(1+k^2)) E <= dJ/dt <= (1/8) E on O(2)xO(2) metric   (lo=4.043334 <= dJ/dt=4.798142 <= hi=5.054168, max_cond=2.0000)
+=== SUMMARY: 0 failure(s) ===
+
+==================================================================================================
+test_3042_m8_dewitt_cones_and_flow_threshold.py   (exit 0, 8.8 s, 15 PASS, 0 FAIL)
+==================================================================================================
+========================================================================
+test_3042 -- M8 DeWitt cones, radial-graph threshold, flow alpha=1/2, DN symbol
+========================================================================
+[PASS] P1a [symbolic]: G_DW on Sym^2(R^3) has exact Lorentzian eigenvalues (-2, 1, 1, 1, 1, 1)   (eigs={-2: 1, 1: 5})
+[PASS] P1b [symbolic]: G_DW(K, K) = -R and G_DW(2 phi K, 2 phi K) = -4 phi^2 R identically   (diff_KK=0, diff_2phiK=0)
+[PASS] P1c [symbolic]: exact DeWitt evaluations on S^3, Berger g_r, and U_- (timelike/null/spacelike)   (S3_int=-48*pi**2, Berger_pt=2*r**2 - 8, U_-=(-6, 0, 18))
+[PASS] C1 [control, must fail]: wrong DeWitt sign (+tr*tr) fails G_DW(K,K) = -R by 2 (tr K)^2   (residual=2*(k11 + k22 + k33)**2)
+[PASS] P2a [symbolic]: [MB] Ex 6.2 equatorial ladder eps = 1/5 (convex), 3/11 (DeWitt null), 1/3 (2-convex)   (k_mer(pi/2)=-(5*eps - 1)/(eps - 1)**2, R(pi/2)=2*(11*eps - 3)/(eps - 1)**3, (k_mer+k_sph)(pi/2)=-2*(3*eps - 1)/(eps - 1)**2)
+[PASS] P2b [symbolic]: eps=1/2 has R(pole)>0 (timelike), R(eq)=-40<0 (spacelike), unique transverse R=0 root   (R(0)=392/27, R(pi/2)=-40, z_0=0.051340343094)
+[PASS] P3a [symbolic]: Q_alpha(M) = (det M)^alpha M^{-1} exact eigenmodes for all alpha in R   (lambda_1=lambda_2=-(1/2)(det M)^{a-1}(ab), lambda_3=-(a-1/2)(det M)^{a-1}(ab))
+[PASS] P3b [symbolic]: alpha=1 (Chow-Hamilton XCF) is isotropic; alpha=1/2 hits exact lambda_3=0   (lam3(1)=-a*b/2, lam3(1/2)=0)
+[PASS] C2 [control, must fail]: alpha=1/4 < 1/2 turns lambda_3 > 0 (backward parabolic on U_+)   (lam3(1/4; a=2,b=3) = 3/2 > 0)
+[PASS] P3c [symbolic]: J'_g(-(det M)^alpha M^{-1}) = +(1/4)(det M)^{alpha-1/2} Vol tr(Y^2) on Bianchi IX   (diff=0)
+[PASS] P4a [symbolic]: Lemma 1 identity (I+E)(S+Z)=(S-Z)(I+E^T) <=> 2Z+EZ+ZE^T = SE^T-ES, det(L_0)=8   (det(L_0)=8)
+[PASS] P4b [symbolic]: Thm 1(2) S^3 slice: u gamma + L_{X_u} gamma = 0 for k=1, nonzero div-free for k=2   (tr_slice(k)=(k + 3)*(2*k - 2)/(k**2 + 2*k - 2), k=2 tr/u=5/3)
+[PASS] P4c [symbolic]: Prop 4(3) Combescure kernel: delta(det M) = -(det M) tr(h) and delta b = 0   (delta K_tilde = -(1/2) K_tilde h => delta b = 0)
+[PASS] P5 [symbolic]: 13x6 Douglis-Nirenberg symbol has full rank 6 on U_+, TT-wall U_-, and M-null U_-   (ranks=(6, 6, 6))
+[PASS] C3 [control, must fail]: TT gauge tr(h)=0 drops 13x6 DN symbol rank from 6 to 5 past TT-wall   (TT-gauge rank=5 (< 6))
+------------------------------------------------------------------------
+ALL CHECKS PASSED (15/15).
+
+==================================================================================================
+TOTAL: 3 scripts, 45 PASS, 0 FAIL, exit 0 for every script (25.6 s)
+==================================================================================================

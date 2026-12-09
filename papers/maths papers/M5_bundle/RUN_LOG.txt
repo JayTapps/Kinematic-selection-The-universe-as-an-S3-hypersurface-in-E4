@@ -1,0 +1,149 @@
+RUN LOG -- verification scripts for J. Thrussell, 'The conformal Fisher ladder $d^2/(d+1)$: spherical
+Cauchy families, $d$-leg tripod extrema, spectral bathtub inequalities, and characterisations of dimension
+three' (December 2026).
+
+Final runs of every script in its bundled form on 9 December 2026 under python3 -I. No script was edited
+after its run.
+Python 3.13.18; sympy 1.14.0; numpy 2.5.3; scipy 1.18.1; mpmath 1.3.0.
+
+==================================================================================================
+test_3017_items_6_to_13.py   (exit 0, 0.1 s, 9 PASS, 0 FAIL)
+==================================================================================================
+[PASS] P1 Item 6: hyperboloid chord identity and differential inversive distance   (max chord err=8.88e-15, max diff err=6.77e-13)
+[PASS] P2 Items 7 & 8: static star curvature split, -|nabla z|^2/2=-m/r, and det M=0 seam at rho=bar_rho/3   (max err=1.19e-12, M^th_th(0.7R)=+4.120e-03, M^th_th(x_*)=+0.00e+00, M^th_th(0.95R)=-8.300e-04, M^th_th(1.5R)=-5.926e-04)
+[PASS] P3 Item 9: hard step wall moments M_0=1, M_1=1/2 give sigma G^2=9/4 and 2GM/R=(Lam R)^2=1 at R=1/Lam   (M_0=1, M_1=1/2, sigma*G^2=9/4, 2M_1/M_0=1)
+[PASS] P4 Items 10 & 12: S^3 scalar -Delta (n=1..4), TT curl=-n (n=3..5), cubic T(T^2-1), trace duality (n=1..24)   (scalar -Delta=n^2-1, TT curl=-n, Tr_{TT,n}(delta^2 J) == -(1/8) Tr_{scal,n}((B^2-1)(B^2-4)) for n=1..24)
+[PASS] P5 Item 11: exact S^3 polynomial integration of W_2^2-3W_1W_3 and O(eps^2) W_1^2-3W_0W_2 ratio a^2   (D1(f0)=0, D1(f1)=0, avg(f_perp (B^2-4) f_perp)=179/3456; a=3/2: c2(D2)/c2(D1)=9/4, a=5/3: c2(D2)/c2(D1)=25/9)
+[PASS] P6 Item 13: E(u)=E(pi^2/u), stationary identity, lemniscatic I'(pi), I''(pi), and pi/1440 sum rule   (inv_err=1.96e-16, stat=3.47e-18, dI'=5.20e-18, dI''=2.60e-18, dSum=8.67e-19)
+[PASS] C1 [control] Smooth/exponential wall weights break Ceiling-Flamm 2 M_1 / M_0 == 1   ((1-u): 2/3, (1-u)^2: 1/2, e^-u: 2)
+[PASS] C2 [control] Replacing (B^2-4) with -Delta fails to kill n=2 mode f_1 and breaks W_2^2-3W_1W_3   (avg(f1 (-Delta) f1)=29/294 != 0, deficit=179/18432 != rhs_bad=59623/1806336)
+[PASS] C3 [control] Off-self-dual u=2 breaks stationary identity and sigma_2 breaks pi/1440 sum rule   (stat(u=2)=4.825e-02, |sum(sigma_2) - pi/1440|=7.571e-06)
+
+ALL PASS
+
+==================================================================================================
+test_3046_m5_ladder_bathtub_and_uniqueness.py   (exit 0, 1.0 s, 7 PASS, 0 FAIL)
+==================================================================================================
+[PASS] P1 General-d Dirichlet-Neumann pullback int (d_i u_0) B_d (d_j u_0) d mu = 2 delta_{ij} (d=2..12) & prefactor 2d^2/(d+1) = d^2/2 iff d=3   (int du B_d du=2, g_F/g_H=d**2/(d + 1), prefactor=2*d**2/(d + 1), sol=[3])
+[PASS] P2 Tripod AM-HM sum-of-squares identity (d=2..5) & three unique algebraic characterisations of d = 3   (rungs=[4/3, 9/4, 16/5, 25/6], sols=([3], [3], [3]))
+[PASS] P3 General-d bathtub minimality (d=2..7) & exact rationality of I_d[1_{[0,1]}] ONLY at d = 3 across 2 <= d <= 25   (rat_4pi=[3] (d=3: 9/4), rat_S=[3] (d=3: 9/4))
+[PASS] P4 All-d cylinder Weyl-ratio uniqueness: rho_spec(d) = sqrt(pi) Gamma((d+1)/2)/Gamma(d/2) < sqrt(pi d/2) < d - 1 for all d >= 4 (unique match at d = 3)   (vals(1..4)=[1, pi/2, 2, 3*pi/4], 9-2pi=2.71681)
+[PASS] C1 [control] Asymmetric arms (1,1,2) give 20/9 < 9/4 (deficit 1/36); sign-flipped D_+ gives 9/5 < 20/11 (reverses extremum)   (asym=20/9, deficit=1/36, D_+ eq=9/5 < asym=20/11)
+[PASS] C2 [control] Non-step cutoffs (1-u), (1-u)^2, e^{-u} strictly exceed I_3 = 9/4 (values 3, 27/8, 9/2)   ((1-u)=3, (1-u)^2=27/8, exp=9/2)
+[PASS] C3 [control] Cylinder Weyl ratio fails d - 1 at d = 2 (pi/2 != 1) and d = 4 (3pi/4 != 3)   (d=2: pi/2 - 1 = 0.570796, d=4: 3pi/4 - 3 = -0.643806)
+
+SUMMARY: 7/7 checks passed.
+ALL PASS
+
+==================================================================================================
+test_311_native_17.8_shape_fisher_polya.py   (exit 0, 1.5 s, 15 PASS, 0 FAIL)
+==================================================================================================
+P1  17.8 on the native measure
+  [PASS] chi_n = (A + B)/2 sigma + (A - B)/(2 sigma n^2) from Route 2's radial Green function, n = 2..6
+  [PASS] 4D-isotropic stress (A = B): chi_n is the same at every level, a pure rescaling (numerical)  -- chi = 0.133333333333
+P2  the shape-splitting Fisher law
+  [PASS] P_n f P_n has eigenvalues 1 - 2j(j+1)/(n^2-1), multiplicity 2j+1, n = 2..5
+  [PASS] trace zero at every level
+  [PASS] intra-level Fisher information 2 Tr[(P_n f P_n)^2] = 2n^2/3 at every level
+  [PASS] f = 4 cos^2 chi - 1 has unit norm on the probability measure
+  [PASS] the 4D Green function on r = a e^(eps f): G = G_0 (1 - eps (f + f')) to first order
+P3  the conformal Fisher ladder
+  [PASS] d = 2: normalised, Fisher = (d^2/(d+1))/s^2 = 4/3 for size and centre  -- 1.333333333
+  [PASS] d = 3: normalised, Fisher = (d^2/(d+1))/s^2 = 9/4 for size and centre  -- 2.25
+  [PASS] d = 4: normalised, Fisher = (d^2/(d+1))/s^2 = 16/5 for size and centre  -- 3.2
+P4  Polya's kernel on the stack, with the intake's two slips corrected
+  [PASS] (d^2/du^2 - 1/4) psi~ = sum 2 pi n^2 (2 pi n^2 e^(2u) - 3) e^(5u/2) exp(-pi n^2 e^(2u))  -- 0.366974289385 vs 0.366974289385
+  [PASS] and it is even: Phi(u) = Phi(-u) (theta inversion)
+  [PASS] Xi(t) = 2 int_0^inf Phi cos(tu) du at t = 0, 5, 20, and zero at t = 14.1347
+  [PASS] Phi = sum n^(-1/2) Phi_1(u + ln n): the ignition comb convolved with one mode's kernel
+  [PASS] the single-mode factor is zero-free in the strip; its zero at s = 1 cancels zeta's pole
+
+test_311: ALL PASS
+
+==================================================================================================
+test_312_conformal_fisher_and_sigma.py   (exit 0, 1.5 s, 15 PASS, 0 FAIL)
+==================================================================================================
+P1  Route 2 on the S^d stack
+  [PASS] mode sums give c0 and c2 for d = 2..5 and two wall shapes  -- worst 8.3e-05
+  [PASS] saturating the ceiling gives sigma = c0 Lambda^(d+1): every wall, every d  -- worst 2.1e-05
+  [PASS] at d = 3 with the step: c0 = 1/16 pi^2 and c2 = 1/24 pi^2 (Route 2)
+P2  sigma in Planck units depends on the wall; the step is its minimum
+  [PASS] sigma G^2 = 9/4 for the step and 9/2 for the Gaussian (Theorem 34j.3, L17)  -- 9/4, 9/2
+  [PASS] (1-u)^alpha gives (9/2)(alpha+1)/(alpha+2): 9/4 only at alpha = 0
+  [PASS] 300 random admissible walls: sigma G^2 >= 9/4, and a sharpening wall tends to 9/4  -- min 2.25049, sharp 2.2500018
+P3  the dimension scan
+  [PASS] sigma in Planck units is rational only at d = 3, under both conventions, and is 9/4 there  -- {'4pi': [3], 'S_(d-1)': [3]}
+  [PASS] d^2/(d+1) = (d/2)^2 only at d = 3, i.e. in E^4
+P4  the native one-leaf measure is conformally invariant
+  [PASS] the one-leaf covariance is 1/(4 pi^2 sigma |x - y|^2), the 4D Green function on the leaf
+  [PASS] a leaf-preserving Moebius map keeps the leaf and has |phi x - phi y|^2 = Omega(x) Omega(y) |x - y|^2, so f -> Omega f(phi x) leaves the measure invariant (weight one)
+P5  information along the conformal family
+  [PASS] the KL divergence along a conformal map of the leaf is the same at sigma = 1 and sigma = 9/4: an orbit does not see sigma
+  [PASS] as the regulator is removed (r -> 1) the divergence tends to (1/2) sum (Omega^-2 - 1 + 2 ln Omega), the coincident-point term alone: separated points carry no information along the conformal maps  -- r=0.9999: 1.012957649 against 1.012957659
+P6  the tilt's two informations
+  [PASS] the field's tilt information is sigma S_d a^(d+1), sigma times the four-volume per unit advance, d = 2..6
+  [PASS] the tilt's radial density has score 3 x_4, the conformal dilation's score (up to the map's direction): Fisher 9 <x_4^2> = 9/4 for both
+  [PASS] so sigma l_p^4 = 9/4 says: per Planck four-cell, the field's tilt information equals the leaf measure's, which holds only in E^4 with the step (P2, P3)
+
+test_312: ALL PASS
+
+==================================================================================================
+test_606_one_operator.py   (exit 0, 1.3 s, 9 PASS, 0 FAIL)
+==================================================================================================
+P1  [exact] two-sided Dirichlet-to-Neumann map of the unit S^3 in R^4
+  [PASS] harmonic; DtN_in = l, DtN_out = l + 2, half-sum = l + 1 = B  -- in l, out l + 2
+P2  [numeric] restrictions of R^4's Green functions of Delta and Delta^2
+  [PASS] (a) 1/(4 pi^2 |x-y|^2) -> 1/(2(l+1)) = (2B)^-1, l = 0..8  -- max dev 6.16e-33
+  [PASS] (b) -(1/8pi^2) ln|x-y| -> 1/(4(l+1)((l+1)^2-1)) = (4P_3)^-1, l = 1..8  -- max dev 1.93e-34
+P3  [exact] P_{2gamma} = Gamma(B + 1/2 + gamma)/Gamma(B + 1/2 - gamma)
+  [PASS] P_1 = B, P_2 = -Delta + R/8, P_3 = B(B^2 - 1)  -- P_2 = B**2 - 1/4, P_3 = B*(B - 1)*(B + 1)
+P4  [exact] linearisations at the round solution and their one kernel
+  [PASS] B^2 - 4, P_1 - 2, P_3 - 6 = (B-2)(B^2+2B+3); zero on B in {1..39} only at B = 2  -- zeros [[2], [2], [2]]
+P5  [exact + numeric] the l = 1 kernel: translations and infinitesimal Moebius maps
+  [PASS] x.b has degree one; u_b = 1 + 2 x.b + O(b^2); int u_b^3 d mu = 1  -- int u^3 = 1.00000000000000
+P6  [exact + numeric] Fisher metric of the conformal family: (9/4) g_H; d^2/(d+1) on S^d
+  [PASS] b = 0: g_F = 9 delta = (9/4) g_H = (9/2) int du P_1 du d mu (exact)
+  [PASS] b = (0.3, 0.2, 0, 0): g_F = (9/4) g_H, all components  -- max dev 4.17e-12
+  [PASS] S^d base-point constant d^2/(d+1), d = 1..5; equals (d/2)^2 only at d = 3  -- constants [1/2, 4/3, 9/4, 16/5, 25/6]
+run time 0.9 s
+test_606: ALL PASS
+
+==================================================================================================
+test_651_tripod_rate_is_the_fisher_ladder.py   (exit 0, 0.5 s, 8 PASS, 0 FAIL)
+==================================================================================================
+PASS P1 total wire length = (d-1) * sum(a), d = 2..6
+PASS P2 equal-arm ratio = d^2/(d+1) for all d
+PASS P2 rungs 4/3, 9/4, 16/5 at d = 2, 3, 4 (shells, leaf, instanton)
+PASS P3 D_*(1,1,1) = 8/3 and 6/(8/3) = 9/4
+PASS P4 Euclidean rate sum(a) = 3 gives ratio 2
+PASS P5 ratio <= d^2/(d+1) for every arm vector (AM-HM bound identity 0; max excess 0.00e+00)
+PASS P6 d^2/(d+1) = (d/2)^2 only at d = 3 (solutions [3])
+PASS P6 rung(d-1)*rung(d) = d only at d = 3 (solutions [3]); 3/(4/3) = 9/4
+ALL PASS
+
+==================================================================================================
+test_659_the_count_gives_G.py   (exit 0, 0.6 s, 13 PASS, 0 FAIL)
+==================================================================================================
+PASS  P1 count per unit advance = X^4/(16a), one term
+PASS  P1 Route 2's zero-point sum = X^4/(8a), one term
+PASS  P2 count = Lambda^4 a^3/16 + Lambda^2 a/8 + 1/(16a)
+PASS  P2 Route 2's local part = 2 x count, term by term
+PASS  P3 counting the modes under the wall gives G = 6 pi/Lambda^2
+PASS  P4 the Einstein-Hilbert action per unit advance is half the energy rung: E = 2F
+PASS  P5 the count is the step-cutoff heat-kernel expansion on the cylinder
+PASS  P5 twice its R^2 term is (1/576 pi^2) int R^2 = 1/(8a)
+      mean of (discrete count - X^4/16) over one unit of X at X = 300: -99.28  (X^2/8 = 11250)
+PASS  P6 discreteness adds no X^2 term
+      zero-point sum/count at d = 1..4: [1, pi/2, 2, 3*pi/4]
+PASS  P7 the ratio is pi/((d+1) B(d/2, 3/2)) = 1, pi/2, 2, 3 pi/4
+      direct sums, d = 3, X = 400: 2.0104
+      direct sums, d = 2, X = 400: 1.5769
+PASS  P7 direct sums at X = 400 give 2 (d = 3) and pi/2 (d = 2)
+PASS  P8 the d-dimensional ladder has E/F = d - 1
+PASS  P8 the two ratios agree at d = 3 only (d = 2..12)
+
+ALL PASS
+
+==================================================================================================
+TOTAL: 7 scripts, 76 PASS, 0 FAIL, exit 0 for every script (6.6 s)
+==================================================================================================

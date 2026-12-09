@@ -1,0 +1,29 @@
+# W6 run log — final run, 2026-11-30
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_615_censorship_ceiling | 7 | 7 | 0 | 0 | 1 s |
+
+Total: 7 checks, 0 failures.
+
+```
+################ test_615_censorship_ceiling.py   (exit 0, 1 s)
+P1  [exact] the kernel's caps
+  [PASS] K > 0 iff rho < sigma and -t_i < sigma; gauge field (E^2+B^2)/2 < sigma
+P2  [exact] Ceiling-Flamm in mean-density form
+  [PASS] 2M/R = (8pi/3) rho R^2 = (Lambda R)^2 at sigma; horizon at R = sqrt(sigma/rho)/Lambda; H^2 = Lambda^2
+P3  [exact + numeric] the LTB counterexample in GR
+  [PASS] t_c = sqrt(2r^3/9M), t_AH = t_c - 4M/3; small cloud naked in GR, large cloud covered  -- small: min t_AH - t_c(0) = 0.0000; large: outer t_AH = 0.2998 < t_c(0) = 0.5150
+P4  [exact + numeric] with the ceiling the centre stops first, at a visible point
+  [PASS] t* = t_c(0)(1 - sqrt(rho_c/sigma)) < t_c(0); max 2M/R at t* <= 0.1  -- t* = 2.1497, t_c(0) = 2.3033, max 2M/R = 0.0809
+P5  [numeric] the light ray from the centre at t* escapes; the ceiling region it crosses is below 1/Lambda
+  [PASS] ray untrapped to the edge and out; crosses rho > sigma only within R < 0.12/Lambda  -- max 2M/R 0.1148; edge at t = 2.4727 < t_AH = 2.9171; ceiling stretch ends at R = 0.0225 = 0.098/Lambda
+P6  [exact + numeric] the Kretschmann scalar of collapsing dust, and its bound below the cap
+  [PASS] Kretschmann = 48 mu^2 - 128 pi mu rho + 192 pi^2 rho^2; below (832/3) pi^2 sigma^2 under the cap  -- max relative difference 2.6e-16
+P7  [exact] the sharp supremum: 192 pi^2 sigma^2
+  [PASS] positive definite; vertex values 0, 256/3, 192, 320/3 (pi^2 sigma^2); supremum 192 pi^2 sigma^2  -- vertices [0, 192, 256/3, 320/3]
+run time 0.8 s
+test_615: ALL PASS
+```

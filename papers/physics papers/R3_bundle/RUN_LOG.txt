@@ -1,0 +1,108 @@
+# R3 run log — final run, 2026-12-08
+
+Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_3016_ext5_kerr_BL_and_HT | 10 | 10 | 0 | 0 | 2 s |
+| test_604_kerr_free_fall_no_drift | 6 | 6 | 0 | 0 | 7 s |
+| test_619_hartle_thorne_drift | 5 | 5 | 0 | 0 | 11 s |
+| test_620_hartle_j_is_inverse_focusing | 4 | 4 | 0 | 0 | 3 s |
+| test_621_exact_kerr_leaf | 16 | 16 | 0 | 0 | 35 s |
+
+Total: 41 checks, 0 failures.
+
+```
+################ test_3016_ext5_kerr_BL_and_HT.py   (exit 0, 2 s)
+[PASS] P1 Flamm control (a=0, r=3, x=1/2, M=1): R=0, M=diag(2/27,-1/27,-1/27), det M=2/3^9, R_poly=0/9   (Rs=0, Mdiag=(2/27,-1/27,-1/27), detM=2/19683, R_nz=0/9)
+[PASS] P2 Slow-spin Kerr BL (a=1/10, r=3, x=1/2, M=1): det M > 0 with 4/9 nonzero R_poly components   (detM=+1.009783e-04, R_nz=4/9)
+[PASS] P3 Kerr BL horizon limit M^r_r -> K_Gauss(H) at a=4/5 M, r=r_+ + 1e-6, x in {0, 1/2, 9/10}   (max rel err=1.76e-06 < 1e-5)
+[PASS] P4 Near-pole M^r_r and det M sign flip across Smarr bound a = (sqrt(3)/2) M   (a=4/5: Kg=+0.0625, Mrr=+0.0630, detM=+6.20e-05; a=12/13: Kg=-0.0833, Mrr=-0.0828, detM=-1.43e-04; a=24/25: Kg=-0.1719, Mrr=-0.1714, detM=-1.26e-03)
+[PASS] P5 Hartle-Thorne O(c) h_{rr} cancellation from 4D eikonal equation at 4 rational u_0=sqrt(1-f)   (w' matches -A(2-f)/(2 f sqrt(1-f)) and h_rr = 1 + 0*c exactly)
+[PASS] P6 Legendre Laurent series Q_2^2, Q_2^1, K in Q[[u]] through u^5 and numeric check at x_r=20   (u^3..u^5: Q22=(8/5,0,64/35), Q21=(2/5,0,13/35), K=(-8/5,4/5,-64/35); x=20 errs=(4.58e-03,9.31e-04,4.44e-03))
+[PASS] P7 Universal O(Q/r^5) M^i_j/Q: HT and Kerr Doran match M_closed across all 9 comps, R and det M verified   (max_err_ht=8.69e-33, max_err_kerr=2.48e-15, min_det_num=9)
+[PASS] C1 [control] Perturbed g_{rr} coeff (alpha=3/2) breaks O(c) h_{rr} cancellation   (h_rr^(1)=-21/110 (expected -21/110, nonzero))
+[PASS] C2 [control] Flipped HT shift h_{rx} sign breaks match against M_closed   (max_err_bad=6.66e-04 > 1e-4)
+[PASS] C3 [control] Away from horizon (r=3 M, a=4/5 M, x=0), M^r_r differs from K_Gauss(H)   (Mrr(r=3)=+0.076931, K_Gauss(H)=+0.488281, rel_err=0.842 > 0.5)
+
+ALL PASS
+
+################ test_604_kerr_free_fall_no_drift.py   (exit 0, 7 s)
+P1  [OS] control: the Kerr inverse metric; Painleve-Gullstrand at a = 0
+  [PASS] g g^-1 = 1 exactly; a = 0: W'^2 = (1 - f)/f^2
+P2  [OS] Kerr, E = 1, L = 0: the equation separates with no theta dependence
+  [PASS] rho^2 (g^ab dS dS + 1) = Delta W_r^2 + W_th^2 - [(r^2+a^2)^2/Delta - r^2 - a^2]; bracket theta-free
+P3  [OS] the truncated metric of section 32: a theta-dependent O(J^2) source, and the corpus's W2
+  [PASS] coefficient of J^2 in g^tt is +4 sin^2/(f^2 r^4): theta-dependent  -- J^2 coeff = 4*sin(theta)**2/(r**2*(2*M - r)**2)
+  [PASS] W = W0 + J^2 (-2 sin^2 I), I' = 1/(f^2 r^4 sqrt(1-f)) solves the O(J^0) and O(J^2) equations  -- O(J^2) residual = 0
+P4  [OS] the truncated metric is not Kerr at O(a^2)
+  [PASS] Kerr - truncated = O(a^2), nonzero in g_tt, g_rr, g_thth, g_phph  -- g_tt: -2*M*cos(theta)**2/r**3; g_rr: (-2*M*cos(theta)**2 + r*cos(theta)**2 - r)/(r*(-2*M + r)**2); g_thth: cos(theta)**2; g_phph: (2*M*sin(theta)**2 + r)*sin(theta)**2/r
+P5  [OS] Kerr's O(a^2) terms cancel the theta-dependent source
+  [PASS] the O(a^0..a^2) parts of rho^2 (g^ab dS dS + 1) with W = W0(r) are theta-free
+run time 6.0 s
+test_604: ALL PASS
+
+################ test_619_hartle_thorne_drift.py   (exit 0, 11 s)
+P1  [numeric] the quadrupole perturbation solves the linearised vacuum equations
+  [PASS] O(eps) Ricci = 0 at five points (relative < 1e-20); Q22 x^3 -> 8/5  -- worst relative 5.0e-163; Q22 x^3 at r = 1e6 M: 1.6000000
+P2  [exact] the free-fall congruence: theta-dependent source proportional to A
+  [PASS] w' = -A(2 - f)/(2 f sqrt(1 - f)); K absent; u_theta = (3/2) eps w sin 2theta  -- w' = sqrt(2)*sqrt(r)*(2*M + r)*A(r)/(4*sqrt(M)*(2*M - r))
+P3  [numeric] the Newtonian limit: the quadrupole's tangential pull
+  [PASS] GR w' / Newtonian w' = (1 + 2M/r)/(1 - 2M/r) -> 1 (1.0004 at r = 1e4 M)  -- ratio 1.000400
+P4  [exact] the congruence is future-directed and ingoing
+  [PASS] u_t = -1 (E = 1); u^t = 1/f > 0; u^r = -f W0' < 0  -- u^t = r/(-2*M + r), u^r = -sqrt(2)*sqrt(M)/sqrt(r)
+P5  [exact] the amplitude: the far field is the excess mass quadrupole's Newtonian potential
+  [PASS] r^3 (-f c A) -> +2 (Q - Q_Kerr) = -2 x (Newtonian dPhi coefficient)  -- r^3 A/M^3 -> 8/5; far-field coefficient 2*DeltaQ
+run time 9.9 s
+test_619: ALL PASS
+
+################ test_620_hartle_j_is_inverse_focusing.py   (exit 0, 3 s)
+P1  [exact] j = 1/(N sqrt g_rr) = 1/F
+  [PASS] j = 1/(N sqrt g_rr) = 1/F
+P2  [exact] (ln j)' = -4 pi G r g_rr (rho + p) = -(ln F)'
+  [PASS] G^r_r - G^t_t = e^{-lambda}(nu' + lambda')/r; (ln j)' = -4 pi G r g_rr (rho + p) = -(ln F)'
+P3  [numeric] uniform star: 1/(N sqrt g_rr) = R2's F
+  [PASS] 1/(N sqrt g_rr) = 1/F at r/R = 0..1 (i.e. j = 1/F)  -- max dev 8.9e-16
+P4  [exact] vacuum: omega = 2GJ/r^3
+  [PASS] (r^4 bar-omega')' = 0 with omega = 2GJ/r^3; r^4 omega' = -6GJ
+run time 2.0 s
+test_620: ALL PASS
+
+################ test_621_exact_kerr_leaf.py   (exit 0, 35 s)
+==========================================================================
+P1  Hamilton-Jacobi, exact at every spin
+==========================================================================
+[PASS] P1 g^{mu nu} dS dS = -1 with W' = alpha/Delta, theta-independent: no meridional drift
+==========================================================================
+P2  the leaf metric is a sum of three squares
+==========================================================================
+[PASS] P2a induced metric, twisted, equals the three-squares form
+[PASS] P2b det h = Sig^2 in (r, x, phi~), i.e. Sig^2 sin^2 th in (r, th, phi~), independent of M
+[PASS] P2c no factor of Delta in any denominator: smooth through the ergosphere and r_+
+[PASS] P2d at M = 0 the leaf is flat space in oblate spheroidal coordinates
+==========================================================================
+P3  the exact scalar curvature
+==========================================================================
+[PASS] P3 R(h) = -4 M a^2 r P2(cos th)/Sig^3 exactly, every a, every r > 0   (R = -2*M*a**2*r*(3*x**2 - 1)/(a**2*x**2 + r**2)**3)
+==========================================================================
+P4  two more routes
+==========================================================================
+[PASS] P4a R of the untwisted Boyer-Lindquist induced metric is the same
+[PASS] P4c K_mu nu = nabla_mu u_nu is symmetric
+[PASS] P4b vacuum Hamiltonian constraint R = K_ij K^ij - K^2 gives the same R
+[PASS] P4d the expansion is K = nabla.u = -alpha'/Sig < 0: the infalling congruence converges   (alpha' = M(3r^2 + a^2)/alpha)
+==========================================================================
+P5  limits
+==========================================================================
+[PASS] P5a a = 0: R = 0, the flat Painleve-Gullstrand leaf
+[PASS] P5b O(a) is pure gauge: phi~ = phi^ - (2/3) a sqrt(2M) r^(-3/2) removes it; orthonormal generator r sin th f ~ r^(-1/2) -> 0   (h_r phi~ = sqrt(2)*sqrt(M)*a*(x**2 - 1)/sqrt(r) + O(a^3))
+[PASS] P5c O(a^2): R = -4 M a^2 P2(cos th)/r^5, zero average on every sphere
+[PASS] P5d O(a^4): +6 M a^4 x^2 (3x^2 - 1)/r^7
+==========================================================================
+P6  not conformally flat: the Cotton tensor
+==========================================================================
+[PASS] P6a at (r, x, a, M) = (2, 1/2, 1, 5), alpha = 10: R = 320/4913 (as P3) and the Cotton tensor is nonzero   (C_rrx = -8944/24565, C_xrx = 4952/4913)
+[PASS] P6b control: at M = 0 (flat oblate spheroidal) R = 0 and every Cotton component is 0
+
+ALL PASS
+```

@@ -1,0 +1,27 @@
+# W2 run log — final run, 2026-11-30
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_616_weyl_from_ceiling | 6 | 6 | 0 | 0 | 3 s |
+
+Total: 6 checks, 0 failures.
+
+```
+################ test_616_weyl_from_ceiling.py   (exit 0, 3 s)
+P1  [exact] the modes under the wall
+  [PASS] 1 mode below sqrt 3, 5 from sqrt 3 to sqrt 8, none shape; shape count formula; 0,0,9,25,50,86  -- below sqrt 3: 1; from sqrt 3: 5; just below sqrt 8: 5; seq [0, 0, 9, 25, 50, 86]
+P2  [exact] the five modes are the dilation and the translations
+  [PASS] dilation's normal part = e; translations' = x.b (degree 1); rotations tangent
+P3  [exact] the first shape mode's birth
+  [PASS] l = 2 at Lambda a = sqrt 8: a = 0.651 l_p  -- a = 0.6515
+P4  [exact] closed FRW is conformally flat for any a(t)
+  [PASS] Weyl tensor of closed FRW = 0 for arbitrary a(t) (exact; and numerically at random points)
+P5  [numeric] the shape count grows as (Lambda a)^3/3
+  [PASS] ratio at Lambda a = 300 is 1.005 +- 0.002  -- ratio = 1.00500
+P6  [exact + numeric] the dipole on the support function is an exact translation
+  [PASS] support function of the translated sphere = a + b.n exactly; the radial graph has an l = 2 part at O(b^2/a)  -- sampled max vs a + b.n: 4.4e-16; radial O(eps^2) term b**2*(c**2 - 1)/(2*a); l = 2 projection pi*b**2/(16*a)
+run time 3.0 s
+test_616: ALL PASS
+```

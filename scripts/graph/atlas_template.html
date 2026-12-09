@@ -1,0 +1,629 @@
+<title>Octality Atlas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a working instrument. The 3D map takes the stage; a reading panel sits beside it (below it on phones). */
+:root {
+  --bg: #eef0ec;          /* pale grey-green paper */
+  --surface: #f8f9f6;
+  --ink: #18212b;
+  --muted: #5b6672;
+  --rule: #cfd5cf;
+  --accent: #2f4fc4;      /* cobalt: selection, routes, the worked result */
+  --accent-soft: rgba(47, 79, 196, 0.12);
+  --f1: #0072b2; --f2: #d55e00; --f3: #009e73; --f4: #cc79a7;
+  --f5: #3fa0d8; --f6: #e69f00; --f7: #b9a400; --f8: #4d4d4d;
+  --op: #7a3e9d; --sym: #1f7a74; --qty: #a35a10; --mech: #3d5a80; --num: #8a8f98;
+  --ok: #2e7d4f; --warn: #a66a00; --lead: #7a3e9d;
+  --display: "Spectral", Georgia, "Times New Roman", serif;
+  --ui: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11161c; --surface: #171e26; --ink: #e6eaee; --muted: #9aa5b1; --rule: #2a333d;
+    --accent: #93a9ff; --accent-soft: rgba(147, 169, 255, 0.14);
+    --f1: #4ba3e3; --f2: #f08a4b; --f3: #3cc49a; --f4: #e39ac4; --f5: #7cc6f0; --f6: #f2b84b; --f7: #e9dc5c; --f8: #c3c8cf;
+    --op: #c08fe0; --sym: #5cc2b9; --qty: #e0a35e; --mech: #8fb0d8; --num: #8b939c;
+    --ok: #6cc795; --warn: #e3b25a; --lead: #c08fe0;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11161c; --surface: #171e26; --ink: #e6eaee; --muted: #9aa5b1; --rule: #2a333d;
+  --accent: #93a9ff; --accent-soft: rgba(147, 169, 255, 0.14);
+  --f1: #4ba3e3; --f2: #f08a4b; --f3: #3cc49a; --f4: #e39ac4; --f5: #7cc6f0; --f6: #f2b84b; --f7: #e9dc5c; --f8: #c3c8cf;
+  --op: #c08fe0; --sym: #5cc2b9; --qty: #e0a35e; --mech: #8fb0d8; --num: #8b939c;
+  --ok: #6cc795; --warn: #e3b25a; --lead: #c08fe0;
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--ui); font-size: 14px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 12px 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px;
+}
+* { box-sizing: border-box; }
+header.top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; }
+header.top h1 { font-family: var(--display); font-weight: 600; font-size: 1.55rem; margin: 0; letter-spacing: 0.01em; text-wrap: balance; }
+header.top .sub { color: var(--muted); font-size: 0.86rem; font-variant-numeric: tabular-nums; }
+.atlas { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 410px); gap: 12px; }
+.stage { position: relative; min-width: 0; min-height: 420px; border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); overflow: hidden; }
+canvas#view { width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+canvas#view:active { cursor: grabbing; }
+.controls { position: absolute; top: 10px; left: 10px; right: 10px; display: flex; flex-wrap: wrap; gap: 6px; pointer-events: none; }
+.controls > * { pointer-events: auto; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 7px; overflow: hidden; background: var(--surface); }
+.seg button, .tog { font: 500 0.8rem var(--ui); color: var(--ink); background: var(--surface); border: 0; padding: 5px 10px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
+.tog { border: 1px solid var(--rule); border-radius: 7px; }
+.tog[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.legend { position: absolute; left: 10px; bottom: 10px; right: 10px; display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 0.74rem; color: var(--muted); pointer-events: none; }
+.legend span { display: inline-flex; align-items: center; gap: 5px; }
+.legend i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.legend .hubkey i { border-radius: 1px; transform: rotate(45deg); width: 8px; height: 8px; background: transparent; border: 1.5px solid var(--muted); }
+.hint { position: absolute; right: 10px; bottom: 10px; font-size: 0.72rem; color: var(--muted); text-align: right; pointer-events: none; }
+aside.panel { min-width: 0; display: flex; flex-direction: column; border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); overflow: hidden; }
+.tabs { display: flex; border-bottom: 1px solid var(--rule); }
+.tabs button { flex: 1; font: 500 0.82rem var(--ui); color: var(--muted); background: none; border: 0; padding: 9px 4px; cursor: pointer; border-bottom: 2px solid transparent; }
+.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.pane { padding: 14px 16px 18px; overflow-y: auto; min-height: 0; flex: 1; }
+.search { display: flex; gap: 6px; margin-bottom: 12px; }
+.search input { flex: 1; min-width: 0; font: 0.85rem var(--ui); color: var(--ink); background: var(--bg); border: 1px solid var(--rule); border-radius: 7px; padding: 6px 9px; }
+.cid { font-family: var(--mono); font-weight: 500; font-variant-numeric: tabular-nums; }
+.eyebrow { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 4px; }
+h2.cellhead { font-family: var(--display); font-weight: 600; font-size: 1.2rem; margin: 0 0 2px; text-wrap: balance; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0 10px; }
+.pill { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; border: 1px solid currentColor; }
+.pill.checked, .pill.verified { color: var(--ok); }
+.pill.proved { color: var(--ok); }
+.pill.stated { color: var(--muted); }
+.pill.thin, .pill.lead { color: var(--lead); }
+.pill.blank, .pill.proposal { color: var(--warn); }
+.pill.consistency { color: var(--accent); }
+.pill.blocked { color: var(--muted); border-style: dashed; }
+.fieldtag { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; }
+.fieldtag i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.body { font-size: 0.92rem; line-height: 1.6; overflow-wrap: anywhere; }
+.body code, .mono { font-family: var(--mono); font-size: 0.82rem; }
+.body math { font-size: 1.04em; }
+h3.sec { font: 600 0.78rem var(--ui); text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); margin: 16px 0 6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.chip { font: 500 0.76rem var(--ui); color: var(--ink); background: var(--bg); border: 1px solid var(--rule); border-radius: 6px; padding: 2px 7px; cursor: pointer; }
+.chip .dot { display: inline-block; width: 7px; height: 7px; transform: rotate(45deg); margin-right: 5px; border: 1.5px solid currentColor; vertical-align: 1px; }
+.chip:hover { border-color: var(--accent); }
+.linklist { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
+.linklist li button { width: 100%; text-align: left; font: 0.82rem var(--ui); color: var(--ink); background: none; border: 1px solid transparent; border-radius: 6px; padding: 4px 6px; cursor: pointer; display: grid; grid-template-columns: auto 1fr; gap: 8px; align-items: baseline; }
+.linklist li button:hover { border-color: var(--rule); background: var(--bg); }
+.linklist .why { color: var(--muted); font-size: 0.76rem; }
+.card { border: 1px solid var(--rule); border-radius: 9px; padding: 11px 12px; margin-bottom: 10px; background: var(--surface); }
+.card.on { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.card h4 { margin: 4px 0 6px; font-family: var(--display); font-weight: 600; font-size: 1.02rem; text-wrap: balance; }
+.card .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.card .next { color: var(--muted); font-size: 0.8rem; margin-top: 6px; }
+.card button.show { font: 500 0.78rem var(--ui); color: var(--accent); background: none; border: 1px solid var(--accent); border-radius: 6px; padding: 3px 8px; cursor: pointer; }
+.note { color: var(--muted); font-size: 0.8rem; }
+.routebox { display: grid; gap: 8px; }
+.routebox .ends { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: center; font-size: 0.85rem; }
+.steps { list-style: none; padding: 0; margin: 8px 0 0; counter-reset: s; }
+.steps li { padding: 6px 0 6px 28px; position: relative; border-top: 1px dashed var(--rule); font-size: 0.85rem; }
+.steps li::before { counter-increment: s; content: counter(s); position: absolute; left: 4px; top: 6px; font: 500 0.75rem var(--mono); color: var(--muted); }
+.filter { display: flex; align-items: center; gap: 8px; font-size: 0.8rem; color: var(--muted); margin: 6px 0 8px; }
+.dom { font: 500 0.74rem var(--ui); color: var(--ink); border: 1px dashed var(--muted); border-radius: 5px; padding: 1px 6px; display: inline-block; }
+.edges { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; font-size: 0.82rem; }
+.edges li { border-left: 2px solid var(--rule); padding-left: 8px; }
+.edges li.cross { border-left-color: var(--warn); }
+.domline { font-size: 0.76rem; color: var(--muted); }
+.domline.change { color: var(--ink); }
+.domline.conflict, .flag { color: var(--warn); font-weight: 500; }
+@media (max-width: 900px) {
+  .atlas { grid-template-columns: minmax(0, 1fr); }
+  .stage { height: 62vh; min-height: 340px; }
+  aside.panel { min-height: 420px; }
+  .hint { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<header class="top">
+  <h1>Octality Atlas</h1>
+  <span class="sub" id="stats"></span>
+</header>
+
+<main class="atlas">
+  <section class="stage" aria-label="Three-dimensional map of the matrix">
+    <canvas id="view"></canvas>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Layout">
+        <button id="lay-grid" aria-pressed="true">Table</button>
+        <button id="lay-hub" aria-pressed="false">Hubs</button>
+      </div>
+      <button class="tog" id="t-refs" aria-pressed="true">References</button>
+      <button class="tog" id="t-hubs" aria-pressed="false">Hub links</button>
+      <button class="tog" id="t-cands" aria-pressed="true">Leads</button>
+      <button class="tog" id="t-reset" aria-pressed="false">Reset view</button>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="hint">Drag to turn · scroll or pinch to zoom · click a cell</div>
+  </section>
+
+  <aside class="panel">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tab-cell" aria-selected="false">Cell</button>
+      <button role="tab" id="tab-route" aria-selected="false">Route</button>
+      <button role="tab" id="tab-leads" aria-selected="true">Leads</button>
+      <button role="tab" id="tab-blanks" aria-selected="false">Blanks</button>
+    </div>
+    <div class="pane" id="pane"></div>
+  </aside>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>
+const DATA = /*__DATA__*/;
+
+(function () {
+  "use strict";
+  const D = DATA;
+  const FIELD_SHORT = ["E⁴ geometry", "GR, cosmology", "QFT, gauge", "de Broglie–Bohm", "Liouville, strings", "Thermo, stat. mech.", "Shannon, Fisher", "Number theory"];
+  const FAMILY = { operator: "--op", symmetry: "--sym", quantity: "--qty", mechanism: "--mech", number: "--num" };
+  const FAMILY_LAYER = { operator: 4, symmetry: 3, mechanism: 2, quantity: 1, number: 0 };
+  const cells = new Map(D.cells.map(c => [c.id, c]));
+  const hubs = new Map(D.hubs.map(h => [h.id, h]));
+  const curated = D.curated;
+  const DOM = new Map(D.domains.map(d => [d.id, d.label]));
+  // '' when the domains agree or one is untagged; 'change' when they differ; 'conflict' when the two sides
+  // sit in sectors that exclude each other (the step needs a restriction or an extension first)
+  function domainStep(da, db) {
+    if (!da.length || !db.length || (da.length === db.length && da.every(x => db.includes(x)))) return "";
+    for (const [x, y] of D.conflicts) for (const [p, q] of [[x, y], [y, x]])
+      if (da.includes(p) && db.includes(q) && !da.includes(q) && !db.includes(p)) return "conflict";
+    return "change";
+  }
+  function domList(ds) { return ds.map(d => DOM.get(d) || d).join(", "); }
+  function domChips(ds) { return ds.map(d => `<span class="dom">${esc(DOM.get(d) || d)}</span>`).join(" "); }
+  function domFlag(kind) { return kind === "conflict" ? ` · <span class="flag">⚠ sectors exclude each other</span>` : kind === "change" ? " · domains differ" : ""; }
+
+  // ---------------------------------------------------------------- tokens
+  let T = {};
+  function readTokens() {
+    const cs = getComputedStyle(document.documentElement);
+    const g = n => cs.getPropertyValue(n).trim();
+    T = { bg: g("--bg"), surface: g("--surface"), ink: g("--ink"), muted: g("--muted"), rule: g("--rule"), accent: g("--accent"),
+          f: [1, 2, 3, 4, 5, 6, 7, 8].map(i => g("--f" + i)), fam: {} };
+    for (const k in FAMILY) T.fam[k] = g(FAMILY[k]);
+    T.warn = g("--warn"); T.lead = g("--lead"); T.ok = g("--ok");
+  }
+  readTokens();
+  try { matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { readTokens(); draw(); }); } catch (e) {}
+  new MutationObserver(() => { readTokens(); draw(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
+  // ---------------------------------------------------------------- text
+  function esc(s) { return s.replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch])); }
+  function inline(s) {
+    return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\*([^*]+)\*/g, "<em>$1</em>");
+  }
+  function rich(text) {
+    const parts = text.split(/(\$[^$]+\$)/g);
+    return parts.map(p => {
+      if (p.length > 1 && p[0] === "$" && p[p.length - 1] === "$") {
+        const tex = p.slice(1, -1);
+        try { if (window.katex) return katex.renderToString(tex, { output: "mathml", throwOnError: false, strict: false }); } catch (e) {}
+        return "<code>" + esc(tex) + "</code>";
+      }
+      return inline(p);
+    }).join("");
+  }
+  // an object's title as plain text: its trailing citation in brackets dropped, its math turned into readable symbols
+  const SYM = { zeta: "ζ", delta: "δ", ell: "ℓ", sigma: "σ", Lambda: "Λ", theta: "θ", nu: "ν", tau: "τ", sqrt: "√", int: "∫", det: "det ", cdot: "·", ln: "ln " };
+  function plainTitle(t) {
+    let s = t.replace(/\s*\((?:[^()]|\([^()]*\))*\)\s*$/, "");
+    s = s.replace(/\$([^$]+)\$/g, (m, x) => x.replace(/\\(?:mathrm|mathbf|mathbb|mathcal|tilde|rm)\s*\{?([^{}\s]*)\}?/g, "$1")
+      .replace(/\\(?:lvert|rvert|,|;|!)/g, "").replace(/\\([a-zA-Z]+)/g, (m2, n) => SYM[n] || "").replace(/[{}^_]/g, ""));
+    return s.replace(/\s+/g, " ").trim();
+  }
+
+  // ---------------------------------------------------------------- graph
+  const nodes = [];      // {key, type, id, x,y,z, gx,gy,gz, hx,hy,hz}
+  const nodeIndex = new Map();
+  function addNode(key, type, id) { const n = { key, type, id }; nodeIndex.set(key, nodes.length); nodes.push(n); return n; }
+  for (const c of D.cells) addNode("c:" + c.id, "cell", c.id);
+  for (const o of D.objects) addNode("r:" + o.row, "row", o.row);
+  for (const h of D.hubs) addNode("h:" + h.id, "hub", h.id);
+  const N = k => nodes[nodeIndex.get(k)];
+  const memberEdges = [], hubEdges = [], refEdges = [], rowRefEdges = [];
+  for (const c of D.cells) memberEdges.push(["c:" + c.id, "r:" + c.row]);
+  for (const h of D.hubs) for (const m of h.members) hubEdges.push(["c:" + m, "h:" + h.id, h.family]);
+  for (const [a, b] of D.ref_edges) refEdges.push(["c:" + a, "c:" + b]);
+  for (const [a, r] of D.row_refs) rowRefEdges.push(["c:" + a, "r:" + r]);
+  const incoming = new Map();
+  for (const c of D.cells) for (const t of c.refs_cells) { if (!incoming.has(t)) incoming.set(t, []); incoming.get(t).push(c.id); }
+
+  // grid layout
+  for (const n of nodes) {
+    if (n.type === "cell") { const c = cells.get(n.id); n.gx = (c.col - 4.5) * 1.9; n.gy = (19 - c.row) * 0.5; n.gz = 0; }
+    else if (n.type === "row") { n.gx = -4.5 * 1.9 - 1.7; n.gy = (19 - n.id) * 0.5; n.gz = 0; }
+  }
+  for (const h of D.hubs) {
+    const n = N("h:" + h.id); let sx = 0, sy = 0;
+    for (const m of h.members) { const c = N("c:" + m); sx += c.gx; sy += c.gy; }
+    n.gx = sx / h.members.length; n.gy = sy / h.members.length; n.gz = 2.4 + FAMILY_LAYER[h.family] * 1.25;
+  }
+  // hub layout: a small 3D force simulation, seeded from the grid
+  (function forceLayout() {
+    let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647) - 0.5;
+    for (const n of nodes) { n.hx = n.gx * 0.6 + rnd(); n.hy = n.gy * 0.6 + rnd(); n.hz = (n.gz || 0) * 0.4 + rnd() * 2; }
+    const springs = [];
+    for (const [a, b] of memberEdges) springs.push([nodeIndex.get(a), nodeIndex.get(b), 1.6, 0.06]);
+    for (const [a, b, fam] of hubEdges) springs.push([nodeIndex.get(a), nodeIndex.get(b), 2.0, fam === "number" ? 0.02 : 0.05]);
+    for (const [a, b] of refEdges) springs.push([nodeIndex.get(a), nodeIndex.get(b), 1.4, 0.08]);
+    const n = nodes.length, fx = new Float64Array(n), fy = new Float64Array(n), fz = new Float64Array(n);
+    for (let it = 0; it < 260; it++) {
+      fx.fill(0); fy.fill(0); fz.fill(0);
+      for (let i = 0; i < n; i++) {
+        const a = nodes[i];
+        for (let j = i + 1; j < n; j++) {
+          const b = nodes[j]; let dx = a.hx - b.hx, dy = a.hy - b.hy, dz = a.hz - b.hz;
+          let d2 = dx * dx + dy * dy + dz * dz + 0.01; if (d2 > 64) continue;
+          const f = 0.9 / d2; fx[i] += dx * f; fy[i] += dy * f; fz[i] += dz * f; fx[j] -= dx * f; fy[j] -= dy * f; fz[j] -= dz * f;
+        }
+      }
+      for (const [i, j, L, k] of springs) {
+        const a = nodes[i], b = nodes[j]; const dx = b.hx - a.hx, dy = b.hy - a.hy, dz = b.hz - a.hz;
+        const d = Math.sqrt(dx * dx + dy * dy + dz * dz) + 1e-6; const f = k * (d - L) / d;
+        fx[i] += dx * f; fy[i] += dy * f; fz[i] += dz * f; fx[j] -= dx * f; fy[j] -= dy * f; fz[j] -= dz * f;
+      }
+      const step = 0.6 * (1 - it / 300);
+      for (let i = 0; i < n; i++) {
+        const a = nodes[i]; a.hx += Math.max(-1, Math.min(1, fx[i])) * step - a.hx * 0.002;
+        a.hy += Math.max(-1, Math.min(1, fy[i])) * step - a.hy * 0.002; a.hz += Math.max(-1, Math.min(1, fz[i])) * step - a.hz * 0.002;
+      }
+    }
+    let cx = 0, cy = 0, cz = 0; for (const a of nodes) { cx += a.hx; cy += a.hy; cz += a.hz; }
+    cx /= n; cy /= n; cz /= n; let r = 0;
+    for (const a of nodes) { a.hx -= cx; a.hy -= cy; a.hz -= cz; r = Math.max(r, Math.hypot(a.hx, a.hy, a.hz)); }
+    const s = 11 / r; for (const a of nodes) { a.hx *= s; a.hy *= s; a.hz *= s; }
+  })();
+  for (const n of nodes) { n.x = n.gx; n.y = n.gy; n.z = n.gz; }
+
+  // ---------------------------------------------------------------- state
+  const S = { layout: "grid", refs: true, hubLinks: false, cands: true, sel: null, hubSel: null, pair: null, route: null,
+              routeFrom: null, routeTo: null, focusCard: "W1", tab: "leads", yaw: -0.5, pitch: 0.42, dist: 30, panX: 0, panY: 0 };
+  const DEFAULT_VIEW = { yaw: -0.5, pitch: 0.42, dist: 30 };
+
+  // ---------------------------------------------------------------- canvas
+  const cv = document.getElementById("view"), ctx = cv.getContext("2d");
+  let W = 0, H = 0, DPR = 1;
+  function resize() {
+    const r = cv.getBoundingClientRect(); DPR = Math.min(2, window.devicePixelRatio || 1);
+    W = r.width; H = r.height; cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR); ctx.setTransform(DPR, 0, 0, DPR, 0, 0); draw();
+  }
+  new ResizeObserver(resize).observe(cv);
+
+  function project(x, y, z) {
+    const cyw = Math.cos(S.yaw), syw = Math.sin(S.yaw), cp = Math.cos(S.pitch), sp = Math.sin(S.pitch);
+    let X = cyw * x + syw * z, Z = -syw * x + cyw * z, Y = y;
+    let Y2 = cp * Y - sp * Z, Z2 = sp * Y + cp * Z;
+    const f = Math.min(W, H) * 1.15 / Math.max(2, S.dist - Z2);
+    return { sx: W / 2 + (X + S.panX) * f, sy: H / 2 - (Y2 + S.panY) * f, depth: Z2, f };
+  }
+  const P = new Map();
+  function colorOfCell(c) { return T.f[c.col - 1]; }
+  function alpha(hexOrRgb, a) {
+    const s = hexOrRgb.trim();
+    if (s.startsWith("#")) { const h = s.length === 4 ? s.slice(1).split("").map(ch => ch + ch).join("") : s.slice(1);
+      const v = parseInt(h, 16); return `rgba(${(v >> 16) & 255},${(v >> 8) & 255},${v & 255},${a})`; }
+    if (s.startsWith("rgba")) return s.replace(/[\d.]+\)$/, a + ")");
+    if (s.startsWith("rgb")) return s.replace("rgb(", "rgba(").replace(")", "," + a + ")");
+    return s;
+  }
+  function line(a, b, col, w) { ctx.strokeStyle = col; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(a.sx, a.sy); ctx.lineTo(b.sx, b.sy); ctx.stroke(); }
+  function arc(ka, kb, col, w, dash) {
+    const a = N(ka), b = N(kb);
+    const lift = 0.5 + 0.12 * Math.hypot(a.x - b.x, a.y - b.y, a.z - b.z);
+    ctx.strokeStyle = col; ctx.lineWidth = w; ctx.setLineDash(dash || []); ctx.beginPath();
+    for (let i = 0; i <= 12; i++) {
+      const t = i / 12, x = a.x + (b.x - a.x) * t, y = a.y + (b.y - a.y) * t, z = a.z + (b.z - a.z) * t + lift * 4 * t * (1 - t);
+      const p = project(x, y, z); if (i === 0) ctx.moveTo(p.sx, p.sy); else ctx.lineTo(p.sx, p.sy);
+    }
+    ctx.stroke(); ctx.setLineDash([]);
+  }
+  function highlightSet() {
+    const s = new Set();
+    if (S.sel) { s.add("c:" + S.sel); const c = cells.get(S.sel); c.refs_cells.forEach(t => s.add("c:" + t)); (incoming.get(S.sel) || []).forEach(t => s.add("c:" + t)); c.hubs.forEach(h => s.add("h:" + h)); }
+    if (S.hubSel) { s.add("h:" + S.hubSel); hubs.get(S.hubSel).members.forEach(m => s.add("c:" + m)); }
+    if (S.route) S.route.forEach(k => s.add(k));
+    const card = curated.find(c => c.id === S.focusCard); if (card && S.tab === "leads") card.cells.forEach(id => s.add("c:" + id));
+    if (S.pair) S.pair.forEach(id => s.add("c:" + id));
+    return s;
+  }
+  function draw() {
+    if (!W) return;
+    ctx.fillStyle = T.surface; ctx.fillRect(0, 0, W, H);
+    for (const n of nodes) P.set(n.key, project(n.x, n.y, n.z));
+    const hl = highlightSet(), dim = hl.size > 0;
+    // grid guide: faint column bands in table layout
+    if (S.layout === "grid" && S.anim >= 1) {}
+    // hub links
+    for (const [a, b, fam] of hubEdges) {
+      const on = hl.has(a) && hl.has(b) && (S.hubSel ? b === "h:" + S.hubSel : true);
+      if (!S.hubLinks && !on) continue;
+      line(P.get(a), P.get(b), alpha(T.fam[fam], on ? 0.55 : 0.08), on ? 1.2 : 0.7);
+    }
+    // row references (a cell naming a whole row)
+    if (S.refs) for (const [a, r] of rowRefEdges) { const on = hl.has(a); if (dim && !on) continue; arc(a, r, alpha(T.muted, on ? 0.5 : 0.18), 0.8, [2, 3]); }
+    // cell references
+    if (S.refs) for (const [a, b] of refEdges) { const on = hl.has(a) && hl.has(b); arc(a, b, alpha(T.ink, on ? 0.75 : (dim ? 0.1 : 0.35)), on ? 1.6 : 1); }
+    // leads: curated edges, the focused card in accent
+    if (S.cands) for (const card of curated) {
+      const focused = card.id === S.focusCard && S.tab === "leads";
+      const col = card.status === "verified" ? T.accent : card.status === "lead" ? T.lead : card.status === "consistency" ? T.accent : card.status === "blocked" ? T.muted : T.warn;
+      for (const e of card.edges) arc("c:" + e.a, "c:" + e.b, alpha(col, focused ? 0.95 : (dim ? 0.12 : 0.35)), focused ? 2.2 : 1.1, card.status === "verified" ? [] : [5, 4]);
+    }
+    if (S.pair) arc("c:" + S.pair[0], "c:" + S.pair[1], alpha(T.accent, 0.9), 2, [6, 4]);
+    // route
+    if (S.route) for (let i = 1; i < S.route.length; i++) arc(S.route[i - 1], S.route[i], alpha(T.accent, 0.95), 2.6);
+    // nodes, back to front
+    const order = nodes.slice().sort((a, b) => P.get(a.key).depth - P.get(b.key).depth);
+    for (const n of order) {
+      const p = P.get(n.key), on = hl.has(n.key), fade = dim && !on ? 0.22 : 1;
+      if (n.type === "cell") {
+        const c = cells.get(n.id), r = Math.max(2.2, Math.min(6.5, p.f * 0.16)) * (on ? 1.25 : 1);
+        ctx.beginPath(); ctx.arc(p.sx, p.sy, r, 0, Math.PI * 2);
+        if (c.evidence === "blank") { ctx.setLineDash([2, 2]); ctx.strokeStyle = alpha(T.warn, fade); ctx.lineWidth = 1.4; ctx.stroke(); ctx.setLineDash([]); }
+        else { ctx.fillStyle = alpha(colorOfCell(c), fade); ctx.fill(); if (c.evidence === "thin" || c.evidence === "lead") { ctx.strokeStyle = alpha(T.lead, fade); ctx.lineWidth = 1; ctx.stroke(); } }
+        if (n.id === S.sel || (S.route && (n.key === S.route[0] || n.key === S.route[S.route.length - 1]))) {
+          ctx.beginPath(); ctx.arc(p.sx, p.sy, r + 4, 0, Math.PI * 2); ctx.strokeStyle = T.accent; ctx.lineWidth = 2; ctx.stroke();
+        }
+      } else if (n.type === "hub") {
+        const h = hubs.get(n.id), r = Math.max(3, Math.min(8, p.f * 0.2)) * (on ? 1.3 : 1);
+        ctx.save(); ctx.translate(p.sx, p.sy); ctx.rotate(Math.PI / 4);
+        ctx.fillStyle = alpha(T.surface, fade); ctx.strokeStyle = alpha(T.fam[h.family], fade); ctx.lineWidth = on ? 2.2 : 1.5;
+        ctx.fillRect(-r, -r, 2 * r, 2 * r); ctx.strokeRect(-r, -r, 2 * r, 2 * r); ctx.restore();
+      } else {
+        const r = 2.4; ctx.fillStyle = alpha(T.muted, fade * 0.7); ctx.fillRect(p.sx - r, p.sy - r, 2 * r, 2 * r);
+      }
+    }
+    // labels
+    ctx.font = "500 11px " + getComputedStyle(document.body).getPropertyValue("--mono");
+    ctx.textBaseline = "middle";
+    const labelled = new Set(hl); if (S.hover) labelled.add(S.hover);
+    for (const k of labelled) {
+      const n = N(k); if (!n) continue; const p = P.get(k);
+      let txt = n.type === "cell" ? n.id : n.type === "hub" ? hubs.get(n.id).label : "row " + n.id;
+      if (n.type === "hub" && !(S.hubSel === n.id || S.hover === k)) txt = txt.split(" ")[0] === "the" ? txt.split(" ").slice(0, 3).join(" ") : txt.split(" (")[0].split(" /")[0];
+      ctx.fillStyle = alpha(T.surface, 0.85); const w = ctx.measureText(txt).width; ctx.fillRect(p.sx + 7, p.sy - 8, w + 6, 16);
+      ctx.fillStyle = T.ink; ctx.fillText(txt, p.sx + 10, p.sy);
+    }
+    if (S.layout === "grid") {
+      ctx.font = "600 11px " + getComputedStyle(document.body).getPropertyValue("--ui"); ctx.textBaseline = "alphabetic";
+      for (let c = 1; c <= 8; c++) { const p = project((c - 4.5) * 1.9, 19.9 * 0.5 + 0.3, 0); ctx.fillStyle = alpha(T.f[c - 1], 0.95); ctx.textAlign = "center"; ctx.fillText(String(c), p.sx, p.sy); }
+      ctx.textAlign = "left";
+    }
+  }
+
+  // ---------------------------------------------------------------- animation between layouts
+  function setLayout(which) {
+    S.layout = which; document.getElementById("lay-grid").setAttribute("aria-pressed", which === "grid");
+    document.getElementById("lay-hub").setAttribute("aria-pressed", which === "hub");
+    const from = nodes.map(n => [n.x, n.y, n.z]);
+    const to = nodes.map(n => which === "grid" ? [n.gx, n.gy, n.gz] : [n.hx, n.hy, n.hz]);
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, t0 = performance.now(), dur = reduce ? 0 : 650;
+    function step(now) {
+      const t = dur ? Math.min(1, (now - t0) / dur) : 1, e = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+      nodes.forEach((n, i) => { n.x = from[i][0] + (to[i][0] - from[i][0]) * e; n.y = from[i][1] + (to[i][1] - from[i][1]) * e; n.z = from[i][2] + (to[i][2] - from[i][2]) * e; });
+      draw(); if (t < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  // ---------------------------------------------------------------- pointer
+  const pointers = new Map(); let dragStart = null, moved = 0, pinch0 = null;
+  cv.addEventListener("pointerdown", e => { cv.setPointerCapture(e.pointerId); pointers.set(e.pointerId, [e.clientX, e.clientY]); dragStart = [e.clientX, e.clientY, S.yaw, S.pitch]; moved = 0;
+    if (pointers.size === 2) { const [a, b] = [...pointers.values()]; pinch0 = [Math.hypot(a[0] - b[0], a[1] - b[1]), S.dist]; } });
+  cv.addEventListener("pointermove", e => {
+    if (pointers.has(e.pointerId)) {
+      pointers.set(e.pointerId, [e.clientX, e.clientY]);
+      if (pointers.size === 2 && pinch0) { const [a, b] = [...pointers.values()]; const d = Math.hypot(a[0] - b[0], a[1] - b[1]); S.dist = Math.max(8, Math.min(70, pinch0[1] * pinch0[0] / Math.max(10, d))); moved = 99; draw(); return; }
+      const dx = e.clientX - dragStart[0], dy = e.clientY - dragStart[1]; moved = Math.max(moved, Math.hypot(dx, dy));
+      S.yaw = dragStart[2] + dx * 0.008; S.pitch = Math.max(-1.45, Math.min(1.45, dragStart[3] + dy * 0.008)); draw();
+    } else {
+      const k = pick(e); if (k !== S.hover) { S.hover = k; draw(); }
+    }
+  });
+  cv.addEventListener("pointerup", e => {
+    pointers.delete(e.pointerId); if (pointers.size < 2) pinch0 = null;
+    if (moved < 5) { const k = pick(e); if (k) onPick(k); }
+  });
+  cv.addEventListener("pointerleave", () => { if (S.hover) { S.hover = null; draw(); } });
+  cv.addEventListener("wheel", e => { e.preventDefault(); S.dist = Math.max(8, Math.min(70, S.dist * Math.exp(e.deltaY * 0.0012))); draw(); }, { passive: false });
+  function pick(e) {
+    const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = null, bd = 14 * 14;
+    for (const n of nodes) { const p = P.get(n.key); if (!p) continue; const d = (p.sx - x) ** 2 + (p.sy - y) ** 2; if (d < bd) { bd = d; best = n.key; } }
+    return best;
+  }
+  function onPick(k) {
+    const n = N(k);
+    if (n.type === "cell") { selectCell(n.id); }
+    else if (n.type === "hub") { S.hubSel = S.hubSel === n.id ? null : n.id; draw(); if (S.tab === "cell") renderPane(); }
+    else { const first = n.id + ".1"; selectCell(first); }
+  }
+
+  // ---------------------------------------------------------------- routes (Dijkstra on the mechanism graph)
+  const adj = new Map();
+  function addAdj(a, b, w, why) { if (!adj.has(a)) adj.set(a, []); if (!adj.has(b)) adj.set(b, []); adj.get(a).push([b, w, why]); adj.get(b).push([a, w, why]); }
+  for (const [a, b] of refEdges) addAdj(a, b, 1, "reference");
+  for (const [a, r] of rowRefEdges) addAdj(a, r, 1.3, "names the row");
+  for (const [a, r] of memberEdges) addAdj(a, r, 1.5, "same object");
+  for (const [a, h, fam] of hubEdges) addAdj(a, h, fam === "number" ? 3.5 : fam === "operator" || fam === "symmetry" ? 1.2 : 1.6, fam);
+  // verified links carry their operation; proposals and leads are not used for routing
+  for (const k of curated) if (k.status === "verified") for (const e of k.edges)
+    addAdj("c:" + e.a, "c:" + e.b, 0.8, `${k.id}: ${e.op} (${e.domain})`);
+  function route(fromKey, toKey) {
+    const dist = new Map([[fromKey, 0]]), prev = new Map(), done = new Set(), q = [[0, fromKey]];
+    while (q.length) {
+      q.sort((a, b) => a[0] - b[0]); const [d, u] = q.shift(); if (done.has(u)) continue; done.add(u); if (u === toKey) break;
+      for (const [v, w, why] of adj.get(u) || []) { const nd = d + w; if (nd < (dist.get(v) ?? Infinity)) { dist.set(v, nd); prev.set(v, [u, why]); q.push([nd, v]); } }
+    }
+    if (!dist.has(toKey)) return null;
+    const path = [toKey], whys = []; let cur = toKey;
+    while (cur !== fromKey) { const [p, why] = prev.get(cur); whys.unshift(why); path.unshift(p); cur = p; }
+    return { path, whys, cost: dist.get(toKey) };
+  }
+
+  // ---------------------------------------------------------------- panel
+  const pane = document.getElementById("pane");
+  function fieldTag(col) { return `<span class="fieldtag"><i style="background:var(--f${col})"></i>${FIELD_SHORT[col - 1]}</span>`; }
+  function cellButton(id, why) {
+    const c = cells.get(id); if (!c) return "";
+    return `<li><button data-cell="${id}"><span class="cid">${id}</span><span>${esc(plainTitle(c.object.replace(/^\d+\.\s*/, "")))} · ${FIELD_SHORT[c.col - 1]}${why ? `<br><span class="why">${why}</span>` : ""}</span></button></li>`;
+  }
+  function hubChip(h) { const hb = hubs.get(h); if (!hb) return ""; return `<button class="chip" data-hub="${h}" style="color:var(${FAMILY[hb.family]})"><span class="dot"></span><span style="color:var(--ink)">${esc(hb.label)}</span></button>`; }
+
+  function renderCell() {
+    if (!S.sel) return `<p class="note">Click a cell on the map, or type a cell like <span class="cid">31.8</span> or a word like <em>Fisher</em>.</p>`;
+    const c = cells.get(S.sel);
+    const out = c.refs_cells.map(t => cellButton(t, "named here")).join("") + c.refs_rows.map(r => cellButton(r + "." + c.col, "row " + r + " is named here (shown in this field)")).join("");
+    const inc = (incoming.get(c.id) || []).map(t => cellButton(t, "names this cell")).join("");
+    const cands = D.candidates.filter(r => r.a === c.id || r.b === c.id).slice(0, 8)
+      .map(r => cellButton(r.a === c.id ? r.b : r.a, esc("shares " + r.shared.map(h => hubs.get(h)?.label.split(" (")[0] || h).join(", ")) + (r.cocited && r.cocited.length ? "" : " · not yet written") + domFlag(r.domain))).join("");
+    const cards = curated.filter(k => k.cells.includes(c.id));
+    const ops = curated.flatMap(k => k.edges.filter(e => e.a === c.id || e.b === c.id).map(e => ({ k, e })));
+    return `
+      <p class="eyebrow">${esc(plainTitle(c.object))}</p>
+      <h2 class="cellhead"><span class="cid">${c.id}</span></h2>
+      <div class="meta">${fieldTag(c.col)}<span class="pill ${c.evidence}">${c.evidence}</span></div>
+      <div class="body">${c.evidence === "blank" ? `<p class="note">This cell is empty in the matrix.</p>` : rich(c.text)}</div>
+      ${c.domains.length ? `<h3 class="sec">Domain, as the text states it</h3><div class="chips">${domChips(c.domains)}</div>` : ""}
+      ${c.hubs.length ? `<h3 class="sec">Hubs</h3><div class="chips">${c.hubs.map(hubChip).join("")}</div>` : ""}
+      ${ops.length ? `<h3 class="sec">Worked links, with their operation</h3><ul class="edges">${ops.map(({ k, e }) => edgeItem(k, e)).join("")}</ul>` : ""}
+      ${S.hubSel ? `<p class="note" style="margin-top:8px">Showing every cell on <strong>${esc(hubs.get(S.hubSel).label)}</strong>. Click the hub again to clear.</p>` : ""}
+      ${cards.length ? `<h3 class="sec">In the leads</h3><ul class="linklist">${cards.map(k => `<li><button data-card="${k.id}"><span class="pill ${k.status}">${k.status}</span><span>${esc(k.title)}</span></button></li>`).join("")}</ul>` : ""}
+      ${out ? `<h3 class="sec">Names</h3><ul class="linklist">${out}</ul>` : ""}
+      ${inc ? `<h3 class="sec">Named by</h3><ul class="linklist">${inc}</ul>` : ""}
+      ${cands ? `<h3 class="sec">Unwritten links through a shared hub</h3><ul class="linklist">${cands}</ul>` : ""}
+      <h3 class="sec">Route</h3>
+      <div class="chips"><button class="chip" data-route-from="${c.id}">Route from here</button><button class="chip" data-route-to="${c.id}">Route to here</button></div>`;
+  }
+  function renderRoute() {
+    const f = S.routeFrom, t = S.routeTo;
+    let res = "";
+    if (f && t) {
+      const r = route("c:" + f, "c:" + t);
+      if (!r) res = `<p class="note">No route between these cells.</p>`;
+      else {
+        S.route = r.path;
+        let lastCell = null, changes = 0, conflicts = 0;
+        const steps = r.path.map((k, i) => {
+          const n = N(k); const why = i ? r.whys[i - 1] : "start";
+          let domHtml = "";
+          if (n.type === "cell") {
+            const c = cells.get(n.id);
+            if (lastCell) {
+              const kind = domainStep(lastCell.domains, c.domains);
+              if (kind === "conflict") { conflicts++; domHtml = `<br><span class="domline conflict">⚠ ${esc(domList(lastCell.domains))} → ${esc(domList(c.domains))}: these sectors exclude each other; restrict or extend before carrying anything across</span>`; }
+              else if (kind === "change") { changes++; domHtml = `<br><span class="domline change">domain changes: ${esc(domList(lastCell.domains))} → ${esc(domList(c.domains))}</span>`; }
+            }
+            if (!domHtml && c.domains.length) domHtml = `<br><span class="domline">domain: ${esc(domList(c.domains))}</span>`;
+            lastCell = c;
+          }
+          const label = n.type === "cell" ? `<span class="cid">${n.id}</span> ${esc(plainTitle(cells.get(n.id).object.replace(/^\d+\.\s*/, "")))} · ${FIELD_SHORT[cells.get(n.id).col - 1]}`
+            : n.type === "hub" ? `hub: <strong>${esc(hubs.get(n.id).label)}</strong>` : `row ${n.id}: ${esc(plainTitle(D.objects[n.id - 1].title))}`;
+          return `<li>${label}<br><span class="note">${why === "start" ? "start" : "via " + esc(why)}</span>${domHtml}</li>`;
+        }).join("");
+        const summary = conflicts ? `<p class="flag">⚠ This route crosses ${conflicts} pair${conflicts > 1 ? "s" : ""} of sectors that exclude each other.</p>`
+          : changes ? `<p class="note">The domain changes ${changes} time${changes > 1 ? "s" : ""} along this route; check each step holds on both sides.</p>` : "";
+        res = summary + `<ol class="steps">${steps}</ol>`;
+      }
+    }
+    return `<div class="routebox">
+      <p class="note">A route chains cells through what they share: verified links first, with their operation, then written references, a common operator or symmetry, and a common quantity. A shared number counts least. Each step shows where the domain its cells state changes; a step between sectors that exclude each other is flagged.</p>
+      <div class="ends"><span class="eyebrow">From</span><span>${f ? `<span class="cid">${f}</span>` : "pick a cell, then “Route from here”"}</span>
+      <span class="eyebrow">To</span><span>${t ? `<span class="cid">${t}</span>` : "pick a cell, then “Route to here”"}</span></div>
+      <div class="chips"><button class="chip" data-route-swap>Swap</button><button class="chip" data-route-clear>Clear</button></div>
+      ${res}</div>`;
+  }
+  function edgeItem(k, e) {
+    return `<li class="${e.crosses ? "cross" : ""}"><button class="chip" data-cell="${e.a}"><span class="cid">${e.a}</span></button> → <button class="chip" data-cell="${e.b}"><span class="cid">${e.b}</span></button>
+      <span class="pill ${k.status}" style="margin-left:4px">${k.id}</span><br>${esc(e.op)}<br><span class="domline ${e.crosses ? "conflict" : ""}">${e.crosses ? "⚠ crosses domains: " : "domain: "}${esc(e.domain)}</span></li>`;
+  }
+  let hideNumbers = true;
+  function renderLeads() {
+    const cards = curated.map(k => `
+      <div class="card ${k.id === S.focusCard ? "on" : ""}">
+        <div class="row"><span class="pill ${k.status}">${k.status}</span><span class="note">${esc(k.where)}</span></div>
+        <h4>${esc(k.title)}</h4>
+        <div class="body">${rich(k.text)}</div>
+        <ul class="edges">${k.edges.map(e => edgeItem(k, e)).join("")}</ul>
+        <div class="next">${rich(k.next)}</div>
+        <div class="row" style="margin-top:8px"><button class="show" data-card="${k.id}">Show on the map</button>
+        ${k.cells.map(id => `<button class="chip" data-cell="${id}"><span class="cid">${id}</span></button>`).join("")}</div>
+      </div>`).join("");
+    const list = (hideNumbers ? D.candidates : D.candidates.concat(D.leads).sort((a, b) => b.score - a.score)).slice(0, 40)
+      .map(r => `<li><button data-pair="${r.a}|${r.b}"><span class="cid">${r.a} ~ ${r.b}</span><span>${FIELD_SHORT[cells.get(r.a).col - 1]} ↔ ${FIELD_SHORT[cells.get(r.b).col - 1]}<br><span class="why">${esc(r.shared.map(h => hubs.get(h)?.label.split(" (")[0] || h).join(" · "))} · score ${r.score.toFixed(2)}${domFlag(r.domain || "")}</span></span></button></li>`).join("");
+    return `<p class="note">Picked by hand from the graph, then the machine's ranking. Each worked link names its operation and the domain it holds on; a link that crosses domains is marked. The ranking pairs cells in different rows and fields that share a hub with no reference or citation between them. A shared operator or symmetry counts most, a shared number least.</p>
+      ${cards}
+      <h3 class="sec">Ranked by the graph</h3>
+      <label class="filter"><input type="checkbox" id="hide-num" ${hideNumbers ? "checked" : ""}> Hide pairs that share only a number</label>
+      <ul class="linklist">${list}</ul>`;
+  }
+  function renderBlanks() {
+    return `<p class="note">Each empty cell, with the hubs its row uses and the cells of its field that carry them: the routes by which it could be filled.</p>` +
+      D.blanks.map(b => {
+        const card = curated.find(k => k.cells.includes(b.cell) && (k.status === "blocked" ? k.cells.slice(0, 2).includes(b.cell) || k.edges.some(e => e.b === b.cell) : (k.status === "verified" || k.status === "proposal") && k.edges.some(e => e.b === b.cell)));
+        return `<div class="card">
+          <div class="row"><span class="cid">${b.cell}</span>${fieldTag(+b.cell.split(".")[1])}${card ? `<span class="pill ${card.status}">${card.status === "verified" ? "filled" : card.status === "blocked" ? "open: blocked" : "proposal"}</span>` : ""}</div>
+          <h4>${esc(plainTitle(b.object))}</h4>
+          ${card ? `<p class="body" style="margin:0 0 6px">${esc(card.title)}. <button class="show" data-card="${card.id}">Open</button></p>` : ""}
+          ${b.proposals.length ? `<ul class="linklist">${b.proposals.map(p => `<li><div class="chips" style="margin:4px 0">${hubChip(p.hub)}</div><div class="chips">${p.field_cells.map(id => `<button class="chip" data-cell="${id}"><span class="cid">${id}</span></button>`).join("")}</div></li>`).join("")}</ul>` : `<p class="note">No strong hub of this row appears in this field yet.</p>`}
+        </div>`;
+      }).join("");
+  }
+  function renderPane() {
+    S.route = S.tab === "route" ? S.route : null;
+    pane.innerHTML = `<div class="search"><input id="q" type="search" placeholder="Cell (31.8) or a word (Fisher, Möbius)" aria-label="Find a cell"><button class="chip" id="go">Find</button></div>` +
+      (S.tab === "cell" ? renderCell() : S.tab === "route" ? renderRoute() : S.tab === "leads" ? renderLeads() : renderBlanks());
+    for (const t of ["cell", "route", "leads", "blanks"]) document.getElementById("tab-" + t).setAttribute("aria-selected", S.tab === t);
+    draw();
+  }
+  function selectCell(id) { S.sel = id; S.pair = null; S.tab = "cell"; renderPane(); pane.scrollTop = 0; }
+  pane.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.cell) selectCell(b.dataset.cell);
+    else if (b.dataset.hub) { S.hubSel = S.hubSel === b.dataset.hub ? null : b.dataset.hub; renderPane(); }
+    else if (b.dataset.card) { S.focusCard = b.dataset.card; S.tab = "leads"; S.pair = null; renderPane(); const el = pane.querySelector(".card.on"); if (el) el.scrollIntoView({ block: "nearest" }); }
+    else if (b.dataset.pair) { const [a, c] = b.dataset.pair.split("|"); S.pair = [a, c]; S.focusCard = null; draw(); }
+    else if (b.dataset.routeFrom) { S.routeFrom = b.dataset.routeFrom; S.tab = "route"; renderPane(); }
+    else if (b.dataset.routeTo) { S.routeTo = b.dataset.routeTo; S.tab = "route"; renderPane(); }
+    else if ("routeSwap" in b.dataset) { [S.routeFrom, S.routeTo] = [S.routeTo, S.routeFrom]; renderPane(); }
+    else if ("routeClear" in b.dataset) { S.routeFrom = S.routeTo = null; S.route = null; renderPane(); }
+    else if (b.id === "go") find();
+  });
+  pane.addEventListener("change", e => { if (e.target.id === "hide-num") { hideNumbers = e.target.checked; renderPane(); } });
+  pane.addEventListener("keydown", e => { if (e.target.id === "q" && e.key === "Enter") find(); });
+  function find() {
+    const q = (document.getElementById("q").value || "").trim(); if (!q) return;
+    if (/^\d{1,2}\.\d$/.test(q) && cells.has(q)) { selectCell(q); return; }
+    const h = D.hubs.find(h => h.label.toLowerCase().includes(q.toLowerCase())); if (h) { S.hubSel = h.id; S.sel = h.members[0]; S.tab = "cell"; renderPane(); return; }
+    const c = D.cells.find(c => c.text.toLowerCase().includes(q.toLowerCase())); if (c) selectCell(c.id);
+  }
+  for (const t of ["cell", "route", "leads", "blanks"]) document.getElementById("tab-" + t).addEventListener("click", () => { S.tab = t; renderPane(); });
+  document.getElementById("lay-grid").addEventListener("click", () => setLayout("grid"));
+  document.getElementById("lay-hub").addEventListener("click", () => setLayout("hub"));
+  function toggle(id, key) { const b = document.getElementById(id); b.addEventListener("click", () => { S[key] = !S[key]; b.setAttribute("aria-pressed", S[key]); draw(); }); }
+  toggle("t-refs", "refs"); toggle("t-hubs", "hubLinks"); toggle("t-cands", "cands");
+  document.getElementById("t-reset").addEventListener("click", () => { Object.assign(S, DEFAULT_VIEW, { panX: 0, panY: 0 }); draw(); });
+
+  // legend and stats
+  document.getElementById("legend").innerHTML = FIELD_SHORT.map((f, i) => `<span><i style="background:var(--f${i + 1})"></i>${i + 1} ${f}</span>`).join("") +
+    `<span class="hubkey"><i></i>hub</span>`;
+  const st = D.stats;
+  document.getElementById("stats").textContent = `37 objects × 8 fields · ${st.cells} cells · ${st.blanks} blank · ${st.hubs} hubs · ${st.ref_edges} cell references · ${st.row_refs} row references · ${st.domain_tagged} cells state a domain`;
+  renderPane();
+  resize();
+})();
+</script>

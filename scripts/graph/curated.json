@@ -1,0 +1,428 @@
+[
+  {
+    "id": "W1",
+    "status": "verified",
+    "title": "What two leaves share has exactly three terms",
+    "cells": [
+      "35.7",
+      "35.8",
+      "8.6",
+      "26.7",
+      "8.3",
+      "27.3",
+      "26.6"
+    ],
+    "edges": [
+      {
+        "a": "35.7",
+        "b": "35.8",
+        "op": "expand the logarithm into a Lambert series, then take the Mellin transform",
+        "domain": "full field, every level n ≥ 1"
+      },
+      {
+        "a": "35.8",
+        "b": "8.6",
+        "op": "residue at s = 3: the leading term",
+        "domain": "full field, small separation"
+      },
+      {
+        "a": "35.8",
+        "b": "26.7",
+        "op": "residue at s = 0: the constant, ½ζ′(−2)",
+        "domain": "full field; 26.7 is one leaf's entropy",
+        "crosses": true
+      },
+      {
+        "a": "35.8",
+        "b": "8.3",
+        "op": "residue at s = −1: the linear term, ½ζ(−3)",
+        "domain": "full field; the advance's oscillators"
+      },
+      {
+        "a": "35.8",
+        "b": "27.3",
+        "op": "residue at s = −1, as for 8.3",
+        "domain": "full field"
+      }
+    ],
+    "text": "Found from the proposal for blank 35.8. The full field's shared information $I(u) = -\\tfrac12\\sum n^2\\ln(1 - e^{-2nu})$ (35.7, L33) has Mellin transform $\\tfrac12\\Gamma(s)2^{-s}\\zeta(s+1)\\zeta(s-2)$, and its small-separation expansion stops: $I(u) = \\pi^4/720u^3 - \\zeta(3)/8\\pi^2 + u/240$ up to terms of order $u^{-2}e^{-2\\pi^2/u}$. The three terms are three other cells: Stefan–Boltzmann's coefficient (8.6), the one-leaf entropy's finite part $\\tfrac12\\zeta'(-2)$ (26.7), and the advance's Casimir energy $\\tfrac12\\zeta(-3) = 1/240$ (8.3, 27.3). Dressing $I$ with that zero-point energy removes the linear term. On the shape band alone it does not stop: each missing mode adds a logarithm. *The remainder was first given as order $e^{-2\\pi^2/u}$; GPT's review (25 October) found the polynomial prefactor, corrected in place.*",
+    "next": "`test_323` P1–P4, all pass (P4 re-posed after its first run). Written up as L39 / §86. Its modular side is W2.",
+    "where": "35.7 → 35.8, through number theory"
+  },
+  {
+    "id": "W2",
+    "status": "verified",
+    "title": "Near and far leaves: the duality",
+    "cells": [
+      "35.7",
+      "35.8",
+      "26.6",
+      "26.7"
+    ],
+    "edges": [
+      {
+        "a": "35.8",
+        "b": "26.6",
+        "op": "both stop by a modular transformation: E₄'s (weight four) for 35.8, Jacobi's theta for 26.6",
+        "domain": "full field; 26.6 is the heat trace of D₀",
+        "crosses": true
+      },
+      {
+        "a": "35.8",
+        "b": "26.7",
+        "op": "integrate the duality twice more: Ramanujan's formula for ζ(3)",
+        "domain": "full field; 26.7 is one leaf's entropy",
+        "crosses": true
+      }
+    ],
+    "text": "From GPT's review of the Atlas (25 October), which closed this lead. $I'(u) = (1 - E_4(iu/\\pi))/240$, and $E_4$'s weight-four transformation gives $I'(u) - 1/240 = (\\pi/u)^4[I'(\\pi^2/u) - 1/240]$ exactly. Integrated, the remainder to every order is $R(u) = -\\sum_m\\sigma_3(m)(\\pi^2/2mu^2 + 1/2m^2u + 1/4m^3\\pi^2)e^{-2m\\pi^2/u}$, whose first part is $-(\\pi^2/u^2)I(\\pi^2/u)$: beyond the three terms, near leaves share what the paired separation $\\pi^2/u$ fixes. Integrated twice more it is Ramanujan's formula for $\\zeta(3)$, so 26.7's constant is Ramanujan's $\\zeta(3)$; at the self-paired separation $u = \\pi$ it is $\\zeta(3) = 7\\pi^3/180 - 2\\sum k^{-3}/(e^{2\\pi k} - 1)$. The heat trace (26.6) stops by theta's inversion, the same kind of transformation at another weight, and its remainder carries a prefactor too, $-\\pi^{5/2}t^{-5/2}e^{-\\pi^2/t}$.",
+    "next": "`test_323` P5–P9, all pass (P9 re-posed after its first run). Written up as L39.4 / §86.4.",
+    "where": "35.8 ↔ 26.6 and 26.7, through modularity"
+  },
+  {
+    "id": "W3",
+    "status": "verified",
+    "title": "The temperature is a spectral residue (fills 32.8)",
+    "cells": [
+      "32.1",
+      "32.8",
+      "21.6",
+      "9.6",
+      "29.8",
+      "26.6",
+      "32.6"
+    ],
+    "edges": [
+      {
+        "a": "32.1",
+        "b": "32.8",
+        "op": "heat coefficients of the bare Laplacian, then Mellin residues",
+        "domain": "smooth closed leaf; bare −Δ, zero mode omitted"
+      },
+      {
+        "a": "29.8",
+        "b": "32.8",
+        "op": "Gauss: R = 2σ₂",
+        "domain": "a leaf in flat E⁴"
+      },
+      {
+        "a": "32.8",
+        "b": "21.6",
+        "op": "the ladder's ratio: T = 1/(8π Res_{1/2})",
+        "domain": "degree one; ∫σ₂ ≠ 0"
+      },
+      {
+        "a": "32.8",
+        "b": "9.6",
+        "op": "E = (6π/G) Res_{1/2}",
+        "domain": "§34g's definitions off the round leaf"
+      },
+      {
+        "a": "32.8",
+        "b": "26.6",
+        "op": "the stage operator's +1 = R/6 cancels the s = ½ residue",
+        "domain": "round leaf; bare against shifted operator",
+        "crosses": true
+      }
+    ],
+    "text": "From GPT's worked connections, checked on a computed non-round spectrum (L40.1). The bare Laplacian's primed zeta has $\\mathrm{Res}_{3/2} = V/4\\pi^2$ and $\\mathrm{Res}_{1/2} = \\int R/48\\pi^2 = \\int\\sigma_2/24\\pi^2$, so $E = (6\\pi/G)\\,\\mathrm{Res}_{1/2}$ and $T = 1/(8\\pi\\,\\mathrm{Res}_{1/2})$: the ladder's temperature and energy are spectral invariants. On the round leaf the stage operator's $+1$ cancels exactly this residue, which is why the stage heat trace (26.6) stops at the Weyl term.",
+    "next": "`test_324` P1 (re-posed after its first run: a pointwise check's double-precision cancellation at the poles), all pass. L40.1 / §87.1.",
+    "where": "32.1 → 32.8 → 21.6, 9.6; and back to 26.6"
+  },
+  {
+    "id": "P3",
+    "status": "verified",
+    "title": "Folds, temperature and entropy, computed together (fills 36.6)",
+    "cells": [
+      "36.6",
+      "36.1",
+      "21.6",
+      "36.7",
+      "37.4",
+      "14.7"
+    ],
+    "edges": [
+      {
+        "a": "21.6",
+        "b": "36.6",
+        "op": "T = 3∫σ₃/(2π∫σ₂), computed along the family",
+        "domain": "fixed-volume folded family; §34g's T off the round leaf"
+      },
+      {
+        "a": "36.1",
+        "b": "36.6",
+        "op": "the Gauss map's cubic normal form at the fold: J_abs − 2π² ∝ δ^{3/2}",
+        "domain": "the one-parameter family r ∝ 1 + ε cos 2χ"
+      },
+      {
+        "a": "37.4",
+        "b": "36.6",
+        "op": "the uniform leaf measure as the probability",
+        "domain": "smooth leaf"
+      },
+      {
+        "a": "36.7",
+        "b": "36.6",
+        "op": "conditional entropy of the branch given the normal, by coarea",
+        "domain": "local at a normal → integrated over the leaf",
+        "crosses": true
+      }
+    ],
+    "text": "From GPT's worked connections (25 October), checked by an independent leaf-side integration (L40.3). On the fixed-volume family $r \\propto 1 + \\varepsilon\\cos2\\chi$ folds start at $\\varepsilon = 1/5$. The ladder's $T$ moves before any fold, so folds do not set it. After the fold a belt of normals has three preimages, and the branch entropy, with the uniform leaf measure (37.4), starts continuously: $H \\simeq 1.848\\,\\delta^{1/2}$ while $J_{\\rm abs}/2\\pi^2 - 1 \\simeq (500/9\\sqrt2\\pi)\\,\\delta^{3/2}$, so $H \\propto (J_{\\rm abs} - 2\\pi^2)^{1/3}$. The constant comes from the cubic normal form. The seam's $\\ln 2$ (14.7, 36.7) is the value at the belt's edge.",
+    "next": "`test_324` P4, P5, all pass. Written up as L40.3 / §87.3. The first version of this card (folds at fixed T, ln 2 per pair) was corrected on 25 October and then computed.",
+    "where": "21.6 + 36.1 + 37.4 + 36.7 → 36.6"
+  },
+  {
+    "id": "W4",
+    "status": "verified",
+    "title": "One shell is round; the shells together are not (fills 34.4, 34.8)",
+    "cells": [
+      "34.1",
+      "34.4",
+      "34.5",
+      "34.8",
+      "35.7"
+    ],
+    "edges": [
+      {
+        "a": "34.1",
+        "b": "34.4",
+        "op": "the full leaf's Laplace–Beltrami at fixed chart labels",
+        "domain": "H > 0, 1 − k > 0; amplitude constant on each shell"
+      },
+      {
+        "a": "34.5",
+        "b": "34.8",
+        "op": "each shell's round spectrum and heat constant",
+        "domain": "one S² shell, zero mode omitted"
+      },
+      {
+        "a": "34.8",
+        "b": "34.4",
+        "op": "one shell's spectrum is blind to the drift that the leaf's Q sees",
+        "domain": "one shell against the whole leaf",
+        "crosses": true
+      }
+    ],
+    "text": "A density uniform on every shell has an angular quantum potential wherever the chart drifts: with $S = e^{wr}$, $Q = -\\hbar^2/mr^2 + 3\\hbar^2wz/2mr + O(w^2)$. Yet each shell is intrinsically round, $Z_{\\rm shell}(0) = -\\tfrac23$, $\\ln\\det'$ shifting by $\\tfrac43\\ln\\Phi$ whatever $P, Q, S$. The same split as row 35: one leaf cannot see placement, two leaves can (L33).",
+    "next": "`test_324` P2, P3, all pass. L40.2 / §87.2.",
+    "where": "34.1 → 34.4; 34.5 → 34.8"
+  },
+  {
+    "id": "W5",
+    "status": "verified",
+    "title": "The conformal family is a critical spinor's density (fills 37.5)",
+    "cells": [
+      "37.1",
+      "37.5",
+      "12.7",
+      "34.5",
+      "37.4"
+    ],
+    "edges": [
+      {
+        "a": "37.1",
+        "b": "37.5",
+        "op": "carry the restricted Killing spinor by a Möbius map; Dirac's conformal covariance",
+        "domain": "round leaf, Möbius family"
+      },
+      {
+        "a": "37.5",
+        "b": "12.7",
+        "op": "|φ|³ = u³: the same density, so the same 9/4 Fisher metric",
+        "domain": "round leaf, Möbius family"
+      },
+      {
+        "a": "37.5",
+        "b": "34.5",
+        "op": "its logarithm solves P₃ω + 2 = 2e^{3ω}",
+        "domain": "round leaf, Möbius family"
+      }
+    ],
+    "text": "$\\phi = u\\psi_F$ solves the critical Dirac equation $D\\phi = \\tfrac32\\lvert\\phi\\rvert\\phi$ with $\\lvert\\phi\\rvert^3 = u^3$, the conformal family's density. So the family has three descriptions: Liouville's (34.5), the $\\tfrac94$ Fisher family (12.7) and the critical spinor's. The cubic norm is the conformal one; the Born density would be $\\lvert\\phi\\rvert^2$. Known mathematics (Borrelli–Malchiodi–Wu); new is where it lands. No fermion interaction is added.",
+    "next": "`test_324` P6, all pass. L40.4 / §87.4.",
+    "where": "37.1 → 37.5 → 12.7, 34.5"
+  },
+  {
+    "id": "W6",
+    "status": "verified",
+    "title": "Two structural entries (fill 31.4, 36.4)",
+    "cells": [
+      "31.2",
+      "31.4",
+      "37.4",
+      "36.4",
+      "36.7"
+    ],
+    "edges": [
+      {
+        "a": "31.2",
+        "b": "31.4",
+        "op": "the graph's first variation is pure trace, h = 2ζγ, in ker DF",
+        "domain": "first order about the round leaf, n ≥ 3"
+      },
+      {
+        "a": "37.4",
+        "b": "36.4",
+        "op": "uniform density on the leaf: Q = 0",
+        "domain": "the leaf's own density"
+      },
+      {
+        "a": "36.4",
+        "b": "36.7",
+        "op": "push-forward through a fold: singular f(0)/√y; what is lost is the branch label",
+        "domain": "coarse-grained density against the leaf's own",
+        "crosses": true
+      }
+    ],
+    "text": "31.4: a density mode and its quantum potential, $\\delta Q_n = \\hbar^2(n^2-1)\\delta\\rho_n/4m\\rho_0a^2$, come with the graph's conformal first variation, in the round kernel: no forbidden TT deformation is needed. 36.4: pushed through a fold, a smooth density becomes $f(0)/\\sqrt y$ with flat $Q = -5\\hbar^2/32my^2$, while on the leaf a uniform density keeps $Q = 0$: a fold of the Gauss observation is not a node of the leaf's state.",
+    "next": "`test_324` P7, P8, all pass. L40.5 / §87.5.",
+    "where": "31.2 → 31.4; 37.4 → 36.4 → 36.7"
+  },
+  {
+    "id": "C1",
+    "status": "consistency",
+    "title": "Ten = six rotations + four for the Liouville family",
+    "cells": [
+      "31.8",
+      "12.8",
+      "34.5",
+      "7.5"
+    ],
+    "edges": [
+      {
+        "a": "31.8",
+        "b": "12.8",
+        "op": "split the regularized count ζ(0) = 10 as 6 + 4",
+        "domain": "31.8 counts TT modes; 12.8 is ℓ = 1",
+        "crosses": true
+      },
+      {
+        "a": "12.8",
+        "b": "34.5",
+        "op": "the conformal family's tangent",
+        "domain": "ℓ = 1"
+      },
+      {
+        "a": "34.5",
+        "b": "31.8",
+        "op": "dim SO(4,1) = 10",
+        "domain": "a group's dimension against a TT mode count",
+        "crosses": true
+      }
+    ],
+    "text": "The TT sector's regularized count is $\\zeta(0) = 10 = \\dim SO(4,1)$ (31.8). The critical Liouville equation's solutions are the conformal family, the hyperbolic ball of dimension four (34.5, 7.5), whose tangent is the shared kernel $B = 2$, $\\ell = 1$ (12.8). Ten is six rotations plus those four directions: a loop to check, not a new claim. The loop crosses sectors twice, so each side has to be counted on its own domain.",
+    "next": "A loop check in a test: count the pieces separately.",
+    "where": "a triangle across number theory and Liouville"
+  },
+  {
+    "id": "L1",
+    "status": "lead",
+    "title": "Does the measure's deformation fix the lapse's focusing?",
+    "cells": [
+      "17.8",
+      "26.1",
+      "17.2"
+    ],
+    "edges": [
+      {
+        "a": "17.8",
+        "b": "26.1",
+        "op": "both are linear in ρ + p; no mechanism yet",
+        "domain": "17.8 deforms the measure level by level; the focusing (L36) is along radial light",
+        "crosses": true
+      }
+    ],
+    "text": "Matter shifts the native measure's precision by $(A+B)/2\\sigma + (A-B)/2\\sigma n^2$, and the level-dependent part is $\\rho + p$ (17.8). The same $\\rho + p$ focuses radial light and sets a star's lapse (L36). Both are linear in $\\rho + p$; whether a fixed ratio ties the measure's $1/B^2$ deformation to the focusing needs a mechanism, which the graph cannot supply.",
+    "next": "Look for the mechanism before computing anything.",
+    "where": "17.8 ↔ 26.1 through the stage operator"
+  },
+  {
+    "id": "P1",
+    "status": "blocked",
+    "title": "The fold certificate as a field (fills 36.3)",
+    "cells": [
+      "36.3",
+      "36.8",
+      "26.3",
+      "8.3",
+      "31.8"
+    ],
+    "edges": [
+      {
+        "a": "36.8",
+        "b": "36.3",
+        "op": "read the TT Hessian −P₁P₃/16 as a Gaussian field's precision",
+        "domain": "TT"
+      },
+      {
+        "a": "26.3",
+        "b": "36.3",
+        "op": "Schwinger's formula: the one-loop term is ln det_ζ",
+        "domain": "26.3 is on every level of the stage operator; 36.3 on TT",
+        "crosses": true
+      },
+      {
+        "a": "8.3",
+        "b": "36.3",
+        "op": "ζ-regularize the zero-point sum ½Σω",
+        "domain": "8.3 is the advance's oscillators, every level; 36.3 on TT",
+        "crosses": true
+      }
+    ],
+    "text": "On TT tensors the absolute curvature's Hessian is $-P_1P_3/16$ (36.8). The proposal read it as a Gaussian field's precision, with a one-loop determinant (Schwinger, 26.3) and a zero-point energy $\\zeta$-regularized as in 8.3. *Blocked, 25 October (GPT's worked connections; L40.6):* the Hessian is negative (36.2), so the reading needs a sign flip and a kinetic term KS does not supply. 36.8's determinant stands as mathematics, not as a field's one-loop term. Both crossing steps were flagged by the domain tags before the review.",
+    "next": "Open until KS supplies a TT field with a kinetic term; nothing to compute until then.",
+    "where": "36.8 → 36.3 through the QFT column's determinant and zero-point rules"
+  },
+  {
+    "id": "P2",
+    "status": "blocked",
+    "title": "The obstruction's information (fills 31.7)",
+    "cells": [
+      "31.7",
+      "31.8",
+      "4.7",
+      "12.7"
+    ],
+    "edges": [
+      {
+        "a": "31.8",
+        "b": "31.7",
+        "op": "a Gaussian penalty's Fisher metric is its precision",
+        "domain": "TT"
+      },
+      {
+        "a": "4.7",
+        "b": "31.7",
+        "op": "take the ratio of the two precisions, level by level",
+        "domain": "4.7 is the native measure on every level; 31.7 on TT",
+        "crosses": true
+      },
+      {
+        "a": "12.7",
+        "b": "31.7",
+        "op": "both are functions of the stage operator",
+        "domain": "12.7 is the conformal family (ℓ = 1); 31.7 on TT",
+        "crosses": true
+      }
+    ],
+    "text": "The proposal read the obstruction as a Gaussian penalty whose Fisher metric is its precision, $DF^*DF = P_3^2/2$ on TT (31.8), against the native measure's $\\tfrac23n^2$ (4.7). *Blocked, 25 October (GPT; L40.6):* the native measure lives on the admitted scalar lifts, TT is the obstructed direction, and $F$ vanishes on admitted leaves, so observing $F$ carries no information about them. A TT ensemble would be a new measure. 31.6 needs the same ensemble.",
+    "next": "Open until a native TT ensemble exists; the ratio $\\tfrac34(n^2-1)^2$ is algebra, not information.",
+    "where": "31.8 → 31.7 through Fisher = precision"
+  },
+  {
+    "id": "O1",
+    "status": "blocked",
+    "title": "31.6 and 36.5 stay open",
+    "cells": [
+      "31.6",
+      "36.5",
+      "31.8",
+      "36.8"
+    ],
+    "edges": [],
+    "text": "31.6 needs a statistical ensemble for TT fluctuations of the obstruction, which KS does not supply (the same gap blocks 31.7). For 36.5, $P_3$'s multipliers match between the scalar and TT sectors, but matching spectra is not a map between the representations, and no Liouville identification follows (GPT, 25 October; L40.6).",
+    "next": "Open; each needs a TT ensemble or a scalar–TT map first.",
+    "where": "no route without a map between the TT and scalar sectors"
+  }
+]

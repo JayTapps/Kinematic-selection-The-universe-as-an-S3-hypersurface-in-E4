@@ -1,0 +1,452 @@
+RUN LOG -- verification scripts for J. Thrussell, 'Closed three-manifolds as hypersurfaces of Euclidean
+four-space: compactness, the homogeneous geometries, and total absolute curvature' (2026).
+
+Final runs of every script in its deposited form: tests 345-352 on 30 October 2026, tests 353 and 355 on
+1 November 2026. No script was edited after its run.
+Tests 624 and 628 were run in their deposited form on 12 November 2026 (Python 3.13.18; sympy 1.14.0; numpy 2.5.3;
+mpmath 1.3.0).
+Test 639 was run in its deposited form on 17 November 2026 (Python 3.13.18; sympy 1.14.0).
+Tests 3001, 3003, 3004, 3005, 3006, 3007, 3008 and 3025 were run in their deposited form on 1 December 2026 (Python 3.13.18; sympy 1.14.0).
+Tests 666, 3019 and 3020 were run in their deposited form on 8 December 2026 (Python 3.12.16; sympy 1.14.0).
+Python 3.13.16; sympy 1.14.0; mpmath 1.3.0
+
+SUMMARY
+  test_345_compact_realizations.py                         7 pass  0 fail   exit 0 [3s]
+  test_346_homogeneous_geometries.py                      22 pass  0 fail   exit 0 [11s]
+  test_347_degree_identity.py                              8 pass  0 fail   exit 0 [63s]
+  test_348_second_variation_conformal.py                  11 pass  0 fail   exit 0 [585s]
+  test_349_embedded_indefinite.py                          6 pass  0 fail   exit 0 [11s]
+  test_350_fold_birth.py                                   4 pass  0 fail   exit 0 [4s]
+  test_351_convex_branch.py                                6 pass  0 fail   exit 0 [41s]
+  test_352_round_characterisations.py                      6 pass  0 fail   exit 0 [273s]
+  test_353_quartic_axis_preimages_poles.py                 6 pass  0 fail   exit 0 [4s]
+  test_355_J_stationary_quartic_sign_isolated_onset.py     4 pass  0 fail   exit 0 [43s]
+  test_624_nonzonal_tt_free.py                                  6 pass  0 fail   exit 0 [18s]
+  test_628_o2_sector_developable.py                             4 pass  0 fail   exit 0 [7s]
+  test_639_conformal_codazzi_closed_form.py                     5 pass  0 fail   exit 0 [22s]
+  test_666_R_nonnegative_TT_elliptic.py                       4 pass  0 fail   exit 0 [3s]
+  test_3001_item1_J_gradient.py                             7 pass  0 fail   exit 0 [1s]
+  test_3003_ext1_milnor_J.py                                8 pass  0 fail   exit 0 [1s]
+  test_3004_item2_open_prob7.py                             8 pass  0 fail   exit 0 [1s]
+  test_3005_item2_l2_classification.py                      4 pass  0 fail   exit 0 [1s]
+  test_3006_ext2_open_prob7_jets_and_l3.py                  6 pass  0 fail   exit 0 [1s]
+  test_3007_ext2b_cartan_open_prob7.py                      9 pass  0 fail   exit 0 [1s]
+  test_3008_ext2c_global_l3.py                              6 pass  0 fail   exit 0 [1s]
+  test_3019_ext6_cubic_AF_and_mellin.py                     7 pass  0 fail   exit 0 [1s]
+  test_3020_ext7_noether_ladder.py                         14 pass  0 fail   exit 0 [7s]
+  test_3025_ext12_aps_eta_chern_simons.py                  12 pass  0 fail   exit 0 [1s]
+  total checks passed: 180
+
+==================================================================================================
+test_345_compact_realizations.py
+==================================================================================================
+P1  the ellipsoid at its farthest point
+  [PASS] K(vertex) = diag(a1/a_j^2) >= 1/a1; det K = a1^3/(a2 a3 a4)^2 >= a1^-3, equality iff round  -- K = [a1/a2**2, a1/a3**2, a1/a4**2]
+P2  non-convex star-shaped hypersurfaces: the bound at the farthest point
+  [PASS] at the maximum of r every principal curvature is >= 1/R, on three non-convex examples  -- ex0: R = 1.35044, min kappa = 1.48125 vs 1/R = 0.740499, indefinite somewhere: True; ex1: R = 1.35, min kappa = 1.49246 vs 1/R = 0.740741, indefinite somewhere: True; ex2: R = 1.35008, min kappa = 1.50845 vs 1/R = 0.740699, indefinite somewhere: True
+P3  Jung's constant in R^4
+  [PASS] circumradius / edge = sqrt(2/5); on the unit S^3 the bound 125/(8 pi^6) < 1 = det M  -- ratio sqrt(10)/5; bound 0.0162525
+P4  the degenerate products, and the space forms
+  [PASS] det M = 0 identically on S^2 x S^1, H^2 x S^1, T^3; M = Id on the round S^3 (so on every S^3/Gamma)  -- S^2(r) x S^1: det M = 0; H^2 x S^1: det M = 0; flat T^3: det M = 0; round S^3: M = Id: True
+P5  the radial graphs r = 1 + eps cos 2chi: where definiteness is lost
+  [PASS] (a) k_mer and k_sph formulas agree with the level-set second fundamental form  -- chi=0.4: err 2.98e-40; chi=1.1: err 2.53e-40; chi=1.4: err 3.44e-40
+  [PASS] (b) at the equator k_sph = 1/(1 - eps) > 0 and the k_mer numerator is (1 - eps)(1 - 5 eps)  -- numerator (epsilon - 1)*(5*epsilon - 1), k_sph 1/sqrt((epsilon - 1)**2)
+  [PASS] (c) definite with det K > 0 below eps = 1/5; det K = 0 first at the equator at eps = 1/5; indefinite only past a zero of det K  -- eps=0.1: min det K 0.76208; eps=0.15: min det K 0.47892; eps=1/5: min det K 0.0 at chi = 1.5708; eps=3/10: det K(equator) -2.0825; definite for chi < 1.2959
+
+test_345: ALL PASS
+exit 0 [3s]
+
+==================================================================================================
+test_346_homogeneous_geometries.py
+==================================================================================================
+P1  the engine against Milnor's formula; the Milnor-frame table
+  [PASS] Milnor frame: Ric = diag(2 mu_j mu_k), M_i = mu_i l_i - mu_j mu_k (symbolic)
+  [PASS] S^3 Id/4; SL2 det -7/64; Nil (-3/4, 1/4, 1/4) det -3/64; Sol diag(-1,-1,1) det +1  -- (1, 1, 1): [1/4, 1/4, 1/4], det 1/64; (1, 1, -1): [1/4, 1/4, -7/4], det -7/64; (1, 0, 0): [-3/4, 1/4, 1/4], det -3/64; (1, -1, 0): [-1, -1, 1], det 1
+  [PASS] Bianchi V (H^3): M = -a^2 Id, det M = -a^6  -- M = [-a**2, -a**2, -a**2]
+  [PASS] Jacobi holds iff n a = 0 (one random example of each)
+P2  Sol^3 in coordinates; the Lie engine; positive controls
+  [PASS] Christoffels: exactly G^x_xz = 1, G^y_yz = -1, G^z_xx = -e^2z, G^z_yy = e^-2z
+  [PASS] Ric = diag(0,0,-2), M = diag(-1,-1,1), K~_ab = diag(-e^2z, -e^-2z, 1)
+  [PASS] nonzero Codazzi (a < b): exactly C_xzx = 2e^2z, C_yzy = -2e^-2z; sum of squares 16 cosh 4z; invariant norm 16  -- components {(0, 2, 0): 2*exp(2*z), (1, 2, 1): -2*exp(-2*z)}; invariant norm 16
+  [PASS] Lie engine on (1,-1,0): orthonormal components of modulus 2, invariant norm 16  -- moduli [2]
+  [PASS] control (a), unit S^3: Ric = 2 gamma, M = Id, residual zero (expand_trig) and < 1e-30 at 5 points  -- max |C| = 0
+  [PASS] control (b), Flamm metric: M = (2m, -m, -m)/rho^3, K~ = -diag(k_mer, k_sph, k_sph) (MA Ex. 3.3), Cod K~ = 0  -- M = [2*m/rho**3, -m/rho**3, -m/rho**3]
+P3  the Minkowski-Hsiung formulas on radial graphs
+  [PASS] int (1 - H1 s) dV = int (H1 - H2 s) dV = 0 on a convex and an indefinite graph; integrands not zero  -- eps=0.1: -1.73e-44, -1.93e-44; int|1-H1 s| = 1.947; eps=0.3: -3.14e-44, -4.52e-44; int|1-H1 s| = 4.43
+  [PASS] 18 (H1^2 - H2) = sum_{i<j} (k_i - k_j)^2
+P4  Berger spheres, exactly; scale
+  [PASS] M = diag(r^2/4, r^2/4, 1-3r^2/4); det = r^4(4-3r^2)/64; Cod(adj M) = r^3(r^2-1)(-1/4, -1/8, 1/8); F = 0 iff r = 1; rank 2 at r = 2/sqrt3  -- components {(0, 1, 2): -r**3*(r - 1)*(r + 1)/4, (0, 2, 1): -r**3*(r - 1)*(r + 1)/8, (1, 2, 0): r**3*(r - 1)*(r + 1)/8}
+  [PASS] homothety multiplies det M by c^-6; the Berger change r = 6/5 flips its sign
+P5  Bianchi IX by algebra
+  [PASS] Cod linear in k; minors +-H/4; kernel k1=k2=k3 where H != 0; R = -H/2; Heron; det M < 0 on H = 0; M scalar => l1 = l2 = l3  -- det M on H = 0: -8*s1**4*s2**4*(s1 + s2)**4
+P6  E(2) and E(1,1)
+  [PASS] R = -(l1-l2)^2/2; det M = -(l1-l2)^4 (3l1+l2)(l1+3l2)/64; rank 2 on the boundary lines  -- det M = -(l1 - l2)**4*(l1 + 3*l2)*(3*l1 + l2)/64
+P7  the degenerate left-invariant metrics
+  [PASS] unimodular: two M-eigenvalues vanish together only where M = 0 (flat)
+  [PASS] class B: det M = -PQST/64; rank M <= 1 iff (n2, n3) = (-a, a), (a, -a); there M ~ (0,0,-4a^2) and the -4a^2 eigenvector is parallel (H^2 x R)  -- solutions [{n2: -a, n3: a}, {n2: a, n3: -a}]
+P8  class B: test_215's algebra from the engine
+  [PASS] all components divisible by (n2-n3); C_231 = -(n2-n3)^2(n2+n3)PQ/8; on n3=-n2 C_122 = 4a n2^2(n2^2-a^2), det M = -(a^2-n2^2)^3; det M = -a^6 at n2 = n3  -- 5 nonzero components
+P9  random left-invariant metrics, exact
+  [PASS] Jacobi for all; every det M > 0, non-scalar sample has Cod(adj M) != 0 exactly; >= 20 of each kind with det M > 0  -- det M > 0 (scalar): {'uni': [112, 0], 'B': [67, 0], 'line': [100, 0]}
+  [PASS] near-round: |Cod|^2/d^2 agrees at d = 1e-3, 1e-6 to 1%; zero at d = 0  -- 0.283518 vs 0.281252
+P10 the product geometries
+  [PASS] H^2 x R: M rank 1, image d_t, d_t parallel; rank-2 K: K adj K = 0, im adj K = ker K; rank adj = 3, 1, 0; cylinder: adj K = M, Cod K = 0  -- (rank K, rank adj K) = [(3, 3), (2, 1), (1, 0)]
+
+test_346: ALL PASS
+exit 0 [11s]
+
+==================================================================================================
+test_347_degree_identity.py
+==================================================================================================
+P1  the revolution reduction, intrinsic and extrinsic
+  [PASS] M = diag((1-rho'^2)/rho^2, -rho''/rho, -rho''/rho); det M rho^4 = sin^4 psi psi'^2 when rho' = cos psi
+  [PASS] extrinsic: principal curvatures psi', sin psi/rho (twice); det K rho^2 = psi' sin^2 psi
+P2  corrugation
+  [PASS] (a) signed integral = 2 pi^2 for every amplitude (exact antiderivative; 1e-25 at the samples)
+  [PASS] (b) unsigned = 2 pi^2 iff 2kA <= 1, exceeding it beyond  -- (k=2, A=0.2, 2kA=0.8): unsigned/2pi^2 = 1.0; (k=2, A=0.25, 2kA=1.0): unsigned/2pi^2 = 1.0; (k=2, A=0.3, 2kA=1.2): unsigned/2pi^2 = 1.049426786; (k=2, A=0.4, 2kA=1.6): unsigned/2pi^2 = 1.224939924; (k=3, A=0.15, 2kA=0.9): unsigned/2pi^2 = 1.0; (k=3, A=0.2, 2kA=1.2): unsigned/2pi^2 = 1.049426786; (k=3, A=0.3, 2kA=1.8): unsigned/2pi^2 = 1.327793992
+  [PASS] (c) each profile closes, rho(pi) = 0, and rho/sin > 0.8 inside
+  [PASS] (d) det M = 0 at the first zero of psi' (outside U); J from the intrinsic M = the unsigned integral  -- det M(s0) = 4.41e-82, J/2pi^2 = 1.04942678646
+P3  J on the Berger family; scale invariance
+  [PASS] J(Berger r) = 2 pi^2 r^3 sqrt(4 - 3r^2), maximal (= 2 pi^2) only at r = 1  -- critical points [1]
+  [PASS] J is scale invariant: det M(c^2 g) = c^-6 det M(g), dV(c^2 g) = c^3 dV
+
+test_347: ALL PASS
+exit 0 [63s]
+
+==================================================================================================
+test_348_second_variation_conformal.py
+==================================================================================================
+P1  TT eigentensors at levels 3-7, and a mirror
+  [PASS] h_n traceless, divergence-free, nabla* nabla h_n = (n^2 - 3) h_n, n = 3..7
+  [PASS] the orientation-reversed h_4 is TT with eigenvalue 13, with a nonzero theta^1 theta^1 component  -- 3s
+P2  J along gamma + t h_n, directly
+  [PASS] J1 = 0 and Q/||h||^2 = -(mu+2)(mu+3)/16 at n = 3..7 and for the mirror  -- n=3: -9/2; n=4: -15; n=5: -75/2; n=6: -315/4; n=7: -147; n=4 mirror: -15
+  [PASS] ingredients: M1 = -(mu+2) h/2 pointwise; int R2 = -(mu-2) ||h||^2/4  -- 231s
+P3  the radical: Lie and conformal directions, and the mixed terms
+  [PASS] Q(L_Y gamma) = 0, Q(u gamma) = 0, Q(h_4 + u gamma + L_Y gamma) = Q(h_4), J1 = 0  -- Q(h_4) = -30*pi**2; 427s
+P4  the conformal sector
+  [PASS] (a) e^{2u} M(e^{2u} gamma) = (1 - Delta u) Id + Hess u - du du, exactly
+  [PASS] (b) c1 = -q, c2 = (sigma2(H) - |p|^2)/2, c3 = (det H + H(p,p))/2
+  [PASS] (c) div T2(Hess f) = -T1(Hess f) grad f on the unit S^3
+  [PASS] (d) int c1 = int c2 = int c3 = 0 for four f, harmonic and not  -- x0x1: [1, 0, 0, 0, -1/24]; x0x1x2: [1, 0, 0, 0, -3/160]; x0x1 + x0x2/2: [1, 0, 0, 0, -25/384]; x0^3 + x1^2 x3: [1, 0, 0, 0, -19/40]
+  [PASS] (e) quartic: -1/24, -3/160, -25/384; zonal x0^2 (through t^6) and x0^3, and the first harmonic x1: 0  -- x0^3+x1^2x3: -19/40; 511s
+P5  the deficit through the full engine; the radial control
+  [PASS] conformal path: J/2pi^2 = 1 - t^4/24 + O(t^5); radial path: 1 + O(t^5); det > 0 at t = 1/5  -- conformal [1, 0, 0, 0, -1/24], radial [1, 0, 0, 0, 0]; 583s
+
+test_348: ALL PASS
+exit 0 [585s]
+
+==================================================================================================
+test_349_embedded_indefinite.py
+==================================================================================================
+P1  SO(3)-symmetric hypersurfaces
+  [PASS] k_mer = -rho''/sqrt(1-rho'^2), k_sph = sqrt(1-rho'^2)/rho; adj K = diag((1-rho'^2)/rho^2, -rho''/rho, -rho''/rho)
+P2  radial graphs: the intrinsic M against the embedding
+  [PASS] intrinsic M = diag(k_sph^2, k_mer k_sph, k_mer k_sph) for every r(chi)
+P3  the family r = 1 + eps cos 2chi
+  [PASS] (a)-(c) embedded; k_sph numerator 1 - eps + 6eps z; k_mer numerator N(z) with N(0) = (1-eps)(1-5eps)  -- N = -12*epsilon**2*z**2 + 12*epsilon**2*z + 5*epsilon**2 + 12*epsilon*z - 6*epsilon + 1
+  [PASS] (d) exactly one root z* in (0,1): indefinite band, two degenerate spheres, definite caps; eps = 1/5 semidefinite  -- eps=3/10: z* = 0.076123586, band |chi - pi/2| < 0.279531; eps=1/2: z* = 0.085786438, band |chi - pi/2| < 0.297251; eps=9/10: z* = 0.017196610, band |chi - pi/2| < 0.131515
+P4  the band is a neck of the orbit radius
+  [PASS] sign k_mer = -sign Phi_ss at eps = 3/10 (the band is where the orbit radius is strictly convex)  -- 399 points
+P5  a realizable path from the round sphere through the degenerate locus
+  [PASS] embedded throughout; definite, then degenerate at t = 2/3, then indefinite; J = 2 pi^2 until 2/3, then above  -- t=0.5: J/2pi^2 = 1.0, beta'(equator) = 0.294; t=0.667: J/2pi^2 = 1.0, beta'(equator) = -1.79e-41; t=0.833: J/2pi^2 = 1.123730778, beta'(equator) = -0.333; t=1.0: J/2pi^2 = 1.313753191, beta'(equator) = -0.714
+
+test_349: ALL PASS
+exit 0 [11s]
+
+==================================================================================================
+test_350_fold_birth.py
+==================================================================================================
+P1  the Gauss map
+  [PASS] beta' = (r^2+2r'^2-rr'')/(r^2+r'^2) = k_mer ds/dchi; k_sph = sin beta/(r sin chi); det K dV = 4pi sin^2 beta dbeta; beta(pi - chi) = pi - beta(chi)
+P2  the cubic normal form
+  [PASS] beta - pi/2 = a1 x + a3 x^3 + O(x^5), a1 = (1-5eps)/(1-eps), a3 = 8eps(6eps^2+eps+1)/(3(1-eps)^3); cusp conditions  -- a1 = (5*epsilon - 1)/(epsilon - 1), a3 = -8*epsilon*(6*epsilon**2 + epsilon + 1)/(3*(epsilon - 1)**3)
+P3  the excess of absolute curvature, exactly
+  [PASS] J_abs - 2pi^2 = 8pi[G(beta(a)) - G(beta(pi-a))] = 2 int_{det K<0}|det K| = quadrature; the archive's values; 2pi^2 at eps <= 1/5  -- eps=1/4: fold at chi = 1.344115125, J_abs/2pi^2 = 1.123730778; eps=3/10: fold at chi = 1.291265172, J_abs/2pi^2 = 1.313753191; eps=2/5: fold at chi = 1.263167523, J_abs/2pi^2 = 1.726191266
+P4  the scaling laws
+  [PASS] x0 ~ (5/sqrt18) delta^1/2, Dbeta ~ (125/(9sqrt2)) delta^3/2, J_abs/2pi^2 - 1 ~ (500/(9sqrt2 pi)) delta^3/2, each within 4 delta, deviations falling tenfold per decade  -- delta=0.001: 0.9968148918, 0.9973694549, 0.997369447; delta=0.0001: 0.9996806492, 0.9997361948, 0.9997361948; delta=1.0e-5: 0.9999680565, 0.9999736119, 0.9999736119
+
+test_350: ALL PASS
+exit 0 [4s]
+
+==================================================================================================
+test_351_convex_branch.py
+==================================================================================================
+P1  the support-function parametrisation
+  [PASS] X_b(x_h) = sum_a (Hess h + h Id)_ab X_a(nu): metric L^2, shape operator L^-1, Gauss map nu
+P2  Gauss for g_h through the curvature engine
+  [PASS] M(g_h) = L_h / det L_h through t^2, exactly
+P3  the straight-line contraction
+  [PASS] L along the line is (1-s) L_h + s Id; positive at 500 points for s in [0, 1]; centring kept; O(4)-equivariant
+P4  Huisken's linearisation at the round sphere
+  [PASS] Delta Y_l = -l(l+2) Y_l and tr L^-1 = 3/R + eps (l(l+2) - 3) Y_l/R^2, l = 1..4: rates -[l(l+2)-3]/R^2
+P5  the cross-curvature threshold on Bianchi IX
+  [PASS] M > 0 iff |e| < (sqrt2 - 1)/2: zero exactly there, positive at 0.2, negative at 0.21  -- M at e*: [0, -48/7 + 40*sqrt(2)/7, 80/7 - 48*sqrt(2)/7]
+P6  the revolution class is convex in u = rho^2
+  [PASS] u_s > 0 inside, nonzero slope at the poles, for s in [0, 1]; no neck at s = 0, a neck at s = 1  -- max rho_zz near the equator: s=0 -1.0, s=1 1.327
+
+test_351: ALL PASS
+exit 0 [41s]
+
+==================================================================================================
+test_352_round_characterisations.py
+==================================================================================================
+P1  parallel hypersurfaces
+  [PASS] H(0) = p1, H'(0) = -p2, H''(0) = 2p3; Newton gives sigma_1..3
+P2  Steiner's formula
+  [PASS] sigma_k of the parallel surface times the Jacobian = sum C(j,k) d^(j-k) sigma_j; dW_k = (k+1) W_{k+1}
+P3  Schneider's normalisation; the capsule
+  [PASS] W0 = 4V1, W1 = 12V2, W2 = 12V3, W3 = 4V4; capsule W_k; W2^2 - 3W1W3 = 64 pi^2 t^2 = 144(V3^2 - V2V4)
+P4  Minkowski's inequality
+  [PASS] W1 = 3 W3^(1/3) W0^(2/3) on the ball, strictly larger on the capsule  -- t/r=1/10: 0.101044; t/r=1: 7.10326; t/r=10: 222.287
+P5  the cubic bound
+  [PASS] AM-GM on 10^4 triples; int |A|^3 = 6 sqrt3 pi^2 on the sphere, larger at eps = 1/10 and 3/10  -- ratios to 6sqrt3 pi^2: 1.0663272, 1.5342908
+P6  the corrugated chain
+  [PASS] int sigma_2 = 4pi int (1 + cos^2 psi) = 6 pi^2 at every amplitude; W1's A^2 coefficient as stated  -- k=2: A^2 coefficient -208*pi**2/225; k=3: A^2 coefficient -1188*pi**2/1225
+
+test_352: ALL PASS
+exit 0 [273s]
+
+==================================================================================================
+test_353_quartic_axis_preimages_poles.py
+==================================================================================================
+P1  the Taylor coefficients of the conformal integrand
+  [PASS] c1 = -q, c2 = (sigma2 - |p|^2)/2, c3 = (det H + H(p,p))/2, c4 = q(det H + H(p,p))/2 - (sigma2 + |p|^2)^2/8 - |Hp|^2/2
+P2  the quartic coefficients of Proposition 5.7(3), through c4 and exact moments
+  [PASS] int c1 = int c2 = int c3 = 0, and int c4/(2 pi^2) = -1/24, -3/160, -25/384, -19/40; 0 for zonal x0, x0^2, x0^3  -- x0*x1: -1/24; x0*x1*x2: -3/160; x0*x1 + x0*x2/2: -25/384; x0**3 + x1**2*x3: -19/40; x0: 0; x0**2: 0; x0**3: 0
+P3  Example 5.3: the corrugated profiles stay off the axis for |A| < 2/pi
+  [PASS] cos psi(pi - s) = -cos psi(s) (k = 2..6); rho >= sin sigma - |A| sigma > 0 on (0, pi/2] for |A| <= 0.63 < 2/pi  -- min rho on the grids = 0.0004; 2/pi = 0.6366; largest amplitude used in MB 0.4
+P4  Theorem 6.4(3): beta stays in (0, pi), folds once, and the belt has exactly one det K < 0 preimage
+  [PASS] k_sph numerator 1 - eps + 6 eps cos^2 chi > 0; beta in (0, pi); two turning points; 3 preimages (one with det K < 0) inside the belt, 1 outside  -- eps=0.25: belt (1.5222, 1.6194); eps=0.3: belt (1.4470, 1.6946); eps=0.4: belt (1.2773, 1.8643); eps=0.9: belt (0.4043, 2.7372)
+P5  Proposition 7.4: the radial graphs are smooth at the poles in the (zeta, u) description
+  [PASS] Z = (1 - eps + 2 eps c^2) c, u = r^2 (1 - c^2) polynomial in c; dZ/dc = 1 - eps + 6 eps c^2 > 0; u(+-1) = 0, du/dc(+-1) = -+2(1 + eps)^2
+P6  the algebra of Theorem 5.5(2)'s proof
+  [PASS] sqrt det expansions; int R^(2) = -(mu - 2)/4; Q = -(mu + 2)(mu + 3)/16
+
+[5s]
+test_353: ALL PASS
+exit 0 [4s]
+
+==================================================================================================
+test_355_J_stationary_quartic_sign_isolated_onset.py
+==================================================================================================
+P1  the Chern-Simons algebra
+  [PASS] tr TTT = -eps/4; tr b^3 = -(3/2) det Kt; the transgression identity; the variation formula  -- (i) True (ii) True (iii) True (iv) True
+P2  Q(df (x) df) against the conformal quartic coefficient
+  [PASS] Q(df (x) df)/2pi^2 = -1/24 for x0 x1 and 0 for x0^2, as in Proposition 5.7(3)  -- x0 x1: -1/24 [19s]; x0^2: 0 [2s]
+P3  the isolated first loss of convexity
+  [PASS] unit-ball integral 8 pi/15; ellipsoid integral; coefficient 32 sqrt2 pi/15  -- coefficient 32*sqrt(2)*pi/15
+P4  scope examples
+  [PASS] (a) convex and degenerate at eps = 1/5; (b) the tube S^2 x S^1; (c) a flattened pole; (d) 2k|A| is needed; (e) the axis is hit at A = 3  -- (d) J/2pi^2 = 1.04942678646, (e) rho(pi/2) = -0.0393569022459
+test_355: ALL PASS
+exit 0 [43s]
+
+==================================================================================================
+test_624_nonzonal_tt_free.py
+==================================================================================================
+[PASS] P1 F = v psi(x0/v), v = 1 + b x1: rank D^2 F <= 1 (psi = s^2, s^3, sin s)
+[PASS] P2 the linearised Riemann tensor of dF (x) dF vanishes identically (psi = s^2, s^3, sin s)
+[PASS] P3 test_353's quartic coefficient: controls x0 x1 -> -1/24, x0^2 -> 0; the three non-zonal f give Q = 0   (x0^2/(1 + 0.3 x1): Q/2pi^2 = -4.6e-16; x0^2/(1 + 0.6 x1): Q/2pi^2 = -3.3e-16; x0^3/(1 + 0.5 x1)^2: Q/2pi^2 = -6.6e-15; control -0.041666666667)
+[PASS] P4 f = x0^2/(1 + 0.3 x1) is not zonal about any axis in the (x0, x1) plane   (smallest gap 0.099)
+[PASS] P5 polynomial non-zonal solutions x0^2 + x1, x0^3 + x1: Q = 0, not zonal   (x0^2 + x1: Q/2pi^2 = 5.2e-16; x0^3 + x1: Q/2pi^2 = 9.1e-16; gap 0.488)
+[PASS] P6 the Moebius images psi(x0/v) are not solutions (Q < 0); the weighted v (x0/v)^2 is   (x0/v: -5.16e-04; (x0/v)^2: -3.74e-04; (x0/v)^3: -4.76e-04; v (x0/v)^2: 2.1e-16)
+
+ALL PASS
+exit 0 [18s]
+
+==================================================================================================
+test_628_o2_sector_developable.py
+==================================================================================================
+[PASS] P1 the 2-d Saint-Venant operator on dF (x) dF is -2 det D^2 F
+[PASS] P2 L_{Y^T} gamma = iota^* L_Y delta - 2 (x0 A + x1 B) gamma; iota^* L_Y delta has no phi components
+[PASS] P3 O(2)-invariant F with det D^2 F != 0 have Q < 0   (x0 x1: -4.1667e-02; x0^2 + x1^2: -6.6667e-01; x0^2 - x1^2 + x0 x1: -1.0417e+00)
+[PASS] P4 a tangent developable: det D^2 F = 0, neither cone nor cylinder, Q = 0, not zonal   (max |det|/scale^2 = 1.86e-31; Q/2pi^2 = 8.5e-15; gap 0.259)
+
+ALL PASS
+exit 0 [7s]
+
+==================================================================================================
+test_639_conformal_codazzi_closed_form.py
+==================================================================================================
+[PASS] P1 DF_gamma(H) = Cod_gamma(Ric' - R' gamma/4 - 2H) for general H at two rational points
+[PASS] P2 on e^{2tf} gamma: K~ = P + g/2 + t^2 (adj_gamma L_f - sigma_2 gamma/2) + O(t^3), two points, two f
+[PASS] P3 DF_gamma(df (x) df) = Cod_gamma(-adj_gamma L_f + sigma_2(L_f) gamma/2); zero exactly for the Prop 5.12 solutions   (x0 x1: nonzero, x0^2: 0, x0^2 + x1: 0, x0^2/(1 + x1/3): 0, cubic: nonzero)
+[PASS] P4 tr S_f = sigma_2/2 (S_f = 0 iff rank L_f <= 1); for x0^2/v, S_f != 0 and L_f + (x0/v)^2 gamma has rank one
+[PASS] P5 identically on S^3: Cod S_f = 0 for x0^2 + x1 and x0^2/(1 + x1/3), not for x0 x1; S_{x0^2} = L_phi, phi = -x0^4/6   (frame brackets 2 eps: True; {'x0^2 + x1': True, 'x0^2/(1 + x1/3)': True, 'x0 x1': False}; zonal: True)
+
+ALL PASS
+exit 0 [22s]
+
+==================================================================================================
+test_3001_item1_J_gradient.py
+==================================================================================================
+[PASS] P1 [exact]: det(M) * det(g) == det(-G_{ab}) to jet degree D-2 on generic curved g_arb   (det(-G)(0)=116978915323/859963392000, diff(0)=0)
+[PASS] P2 [exact]: anisotropic metric g_aniso has M(0)=diag(1,4,9), det M(0)=36, and nabla J(0) != 0   (M_diag=[Fraction(1, 1), Fraction(4, 1), Fraction(9, 1)], detM(0)=36, gradJ_00=-42297247/12441600)
+[PASS] P3 [exact]: d/dtau(sqrt(det M) sqrt(det g)) == -(1/2) K~^{ab} delta G_{ab}(h) sqrt(det g) at y=0   (lhs=93/40, rhs=93/40, diff=0)
+[PASS] P4 [exact]: Euler-Lagrange identity d/dtau(L_J) == h_{bi}(nabla J)^{bi} sqrt(g) + partial_p(sqrt(g) W^p) at y=0   (lhs=93/40, pairing=4811911/414720, div_W=-3847687/414720, diff=0)
+[PASS] P5 [exact]: curved g_arb has nonzero double-curl curvature remainder at y=0 (resolved in test_3002)   (rem_00=-327329/4976640)
+[PASS] C1 [control]: wrong divergence sign or wrong nabla J prefactor breaks Euler-Lagrange identity at y=0   (bad_sign_diff=-3847687/207360, bad_pref_diff=-4811911/414720)
+[PASS] C2 [control]: flat metric g=I_3 has zero double-curl curvature remainder at y=0   (flat_rem_00=0)
+
+ALL PASS
+
+==================================================================================================
+test_3003_ext1_milnor_J.py
+==================================================================================================
+=== 1. Milnor Metrics on S^3 = SU(2): Empty Indefinite Branch, Global J <= 2 pi^2, Critical Points ===
+[PASS] P1 [exact]: P_2 > 0 and P_3 > 0 for all 500 random ordered Milnor triples A >= B >= C > 0   (500 triples tested, 57 in U_Milnor)
+[PASS] P2 [exact]: rational identity F_J == 512 P1 P2 P3 (P1+P2)(P2+P3)(P3+P1)/prod(S+Pi)^2 <= 1 (< 1 if non-round)   (57 triples in U_Milnor)
+[PASS] P3 [exact]: strict derivative inequality d(ln F_J)/dP_min - d(ln F_J)/dP_max > (P_max-P_min)/(2 P_min P_max)   (57 non-round triples in U_Milnor)
+[PASS] C1 [control]: non-U Milnor metric (A,B,C)=(5,1,1) has P_1 < 0, P_2,P_3 > 0, det M < 0   ((P1,P2,P3)=(-55,25,25))
+
+=== 2. Tensorial 4th-Order Gradient (1/4) Sym(curl_g *F(g)) vs Analytic Variation on U_Milnor ===
+[PASS] P4 [exact]: tensorial nabla J / sqrt(det M) matches analytic diag((A/2) d(ln F_J)/dA, ...) with trace 0   ((1,1,1)->0; (1,1,1/2)->-9/13; (10,11,12)->40913701/7003799; (11,12,13)->8429547/2549872; (12,13,14)->1839743/780689)
+[PASS] C2 [control]: non-round Berger and triaxial metrics in U_Milnor fail stationarity (nabla J != 0)   (all 4 non-round triples have nonzero nabla J)
+
+=== 3. Exact Degree-5 Jet Verification of Noether Bianchi Identity div_g(nabla J(g)) == 0 ===
+[PASS] P5 [exact]: degree-5 anisotropic 5-jet has nabla J(0) != 0 and exact div_g(nabla J)(0) == (0, 0, 0)   (max|nabla J(0)|=24041/1536, div=[Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)])
+[PASS] C3 [control]: substituting non-cofactor K_bad = -G_cov into Sym(curl_g *Cod_g(.)) gives div != 0   (T_bad(0)_00=-109/2, div_bad=[Fraction(0, 1), Fraction(0, 1), Fraction(1, 8)])
+
+ALL PASS
+
+==================================================================================================
+test_3004_item2_open_prob7.py
+==================================================================================================
+=== 1. Cod_gamma(L_f) == 0 for Generic f and Non-Family Control ===
+[PASS] P1 [exact]: Cod_gamma(L_f) == 0 to jet degree D-3 for generic f_gen at both points in PTS   (2 rational points, degree 1)
+[PASS] C1 [control]: generic non-family f_gen fails Cod_gamma(S_f) == 0 at PTS[0]   (at least one component of Cod_gamma(S_{f_gen})(0) is nonzero)
+
+=== 2. Double-Eigenvalue Identity & Exact Ferus Potentials (Families 1 & 2) ===
+[PASS] P2a [exact]: Family 2 quadratic x0^2/(1+x1/3) satisfies S_f == psi L_f - (1/2) psi^2 gamma == L_phi
+[PASS] P2b [exact]: Family 2 cubic x0^3/(1+x1/3)^2 satisfies S_f == psi L_f - (1/2) psi^2 gamma == L_phi
+[PASS] P2c [exact]: Family 1 non-zonal (x0+2x2)^2 + 3x1 - x3 satisfies S_f == psi L_f - (1/2) psi^2 gamma == L_phi
+[PASS] C2 [control]: perturbing phiA coefficient -1/6 -> -1/3 breaks S_f == L_phi at PTS[0]
+
+=== 3. Ambient R^4 Hessian Integrability of T_{jk} = (F - x.DF) D^2_{jk} F ===
+[PASS] P3 [exact]: ambient identity partial_i T_{jk} - partial_j T_{ik} == -x^m(F_{mi}F_{jk}-F_{mj}F_{ik}) vanishes for rank-1 F   (rank1_obstruction=[Fraction(0, 1), Fraction(0, 1)])
+[PASS] C3 [control]: rank-2 Hessian F = x0^2 + 2 x1^2 satisfies the identity with nonzero obstruction   (rank2_obstruction=[Fraction(8, 1), Fraction(-8, 1)])
+
+ALL PASS
+
+==================================================================================================
+test_3005_item2_l2_classification.py
+==================================================================================================
+[PASS] P1 [exact]: pure single-axis quadratics (1/2) x_i^2 (i=0,1,2) satisfy Cod_gamma(S_f)(pt) == 0
+[PASS] P2 [exact]: S^3 cross-term sum rule C_01 + C_02 + C_12 == 0 holds across all 9 components   (9 components)
+[PASS] P3 [exact]: (C_01, C_02) has rank 2 at pt (nonzero 2x2 minor)   (components (0, 1, 0), (0, 1, 1): det=-3856912735196160000000000000000/782001369129233917524618567277)
+[PASS] C1 [control]: non-zonal quadratic (lam=1,2,5) fails Cod_gamma(S_f)==0 and matches bilinear expansion   (weights=(-8, -5), max|C_gen|=42144364800000000/3188419326042301)
+
+ALL PASS
+
+==================================================================================================
+test_3006_ext2_open_prob7_jets_and_l3.py
+==================================================================================================
+[PASS] P1: 3-jet map M3 at L(0)=diag(1,2,4) has rank 4, ker dim 6, and verified kernel   (base_Cod0_zero=True, rank=4, dim_ker3=6, ker3_verified=True)
+[PASS] P2: 4-jet map M4 (27x15) has rank 9, ker dim 6, coker dim 18 with w^T M4 = 0   (rank=9, dim_ker4=6, dim_coker4=18, coker_ortho=True)
+[PASS] P3: All 18 cokernel pairings w_i . d1(Cod(S_{f2}))(0) vanish at T = 0   (nonzero=0/18)
+[PASS] P4: d1(Cod(S_{f2+T})) is even in T and all 18 quadratic forms Q_i(t) on ker3 vanish   (even_parity=True, nontrivial_eqs=0/18)
+[PASS] C1 [control]: Off-kernel cubic breaks Cod(S_f)(0) = 0 and triggers 4-jet cokernel obstructions   (nonzero_Cod0=7/9, nonzero_coker4=4/18)
+[PASS] C2 [control]: Wrong trace weight 1 in S_f breaks rank/kernel structure of M3 and M4   (rk3_bad=7 (dim_ker3=3), rk4_bad=15 (dim_ker4=0))
+
+ALL PASS
+
+==================================================================================================
+test_3007_ext2b_cartan_open_prob7.py
+==================================================================================================
+[PASS] P1: All 6 characteristic covectors for L=diag(1,10,26) satisfy (P_xi L P_xi)^tf = 0 over Q[i]   (verified=6/6)
+[PASS] P2: All 6 characteristic plane waves (xi_r . y)^k lie in ker(sigma_k(Cod S_f)) for k=3..6   (verified=24/24)
+[PASS] P3: Flat-R^3 triaxial f=(1/2)(y0^2+2y1^2+5y2^2) satisfies D^2 w = S_f and df(x)df = L_X delta - 2 w delta   (det(D^2 f)=10, S_f_diag=[Fraction(-3, 2), Fraction(7, 2), Fraction(13, 2)], D2w_eq_S=True, gauge_id=True)
+[PASS] P4: S^3 3-jet/4-jet maps at L(0)=diag(1,2,4) have ranks (4, 9), ker dims (6, 6), and solvable generic f234   (rk3=4, ker3=6, rk4=9, ker4=6, f234_resid0=True)
+[PASS] P5: 5-jet map M5 (54x21) has rank 15, ker dim 6, and solvable d2(Cod(S_{f234+f5})) = 0   (rk5=15, ker5=6, solvable=True, d2_resid0=True)
+[PASS] P6: 6-jet map M6 (90x28) on even jet f2+f4 has rank 22, ker dim 6, and solvable d3(Cod) = 0   (rk6=22, ker6=6, solvable=True, d3_resid0=True)
+[PASS] C1 [control]: Non-characteristic covector (1,1,1) fails (P_xi L P_xi)^tf = 0 and sigma_3(Cod S_f) = 0   (char_eq_zero=False, symbol_kills_cube=False)
+[PASS] C2 [control]: Perturbing w -> w + (1/2) y0^2 breaks flat-R^3 identity df(x)df = L_X delta - 2 w delta   (nonzero_components=3/9)
+[PASS] C3 [control]: Off-kernel f3_bad breaks Cod(S)(0) = 0 and renders 4-jet system M4 inconsistent   (nonzero_Cod0=7/9, M4_solvable=False)
+
+ALL PASS
+
+==================================================================================================
+test_3008_ext2c_global_l3.py
+==================================================================================================
+[PASS] P1: Pure-axis cubics x_i^3 (i=0..3) satisfy Cod_gamma(S_f) = 0 at both S^3 test points   (zero_cases=8/8)
+[PASS] P2: 6 cubic cross-term Codazzi tensors C_{ij} across 2 S^3 points have full rank 6   (rank=6/6, matrix=18x6)
+[PASS] P3: Non-zonal l=3 spherical harmonics x0*x1*x2 and x0^2*x1 - x1*x2^2 have Cod_gamma(S_f) != 0   (nz(x0x1x2)=9/9, nz(x0^2x1-x1x2^2)=9/9)
+[PASS] P4: Flat-R^3 triaxial f=(1/2)(y0^2+2y1^2+4y2^2) has S_f=diag(-1,3,5) and inc(df(x)df + 2 w delta) = 0   (det(D^2 f)=8, S_f_diag=[Fraction(-1, 1), Fraction(3, 1), Fraction(5, 1)], inc_identically_zero=True)
+[PASS] C1 [control]: Mixed 2-axis cubic x0^3 + x1^3 on S^3 violates Cod_gamma(S_f) = 0   (nonzero_components=8/9)
+[PASS] C2 [control]: Omitting or perturbing w breaks inc(H) = 0 on flat R^3   (nonzero_inc(w=0)=3/9, nonzero_inc(w_bad)=2/9)
+
+ALL PASS
+
+==================================================================================================
+test_3025_ext12_aps_eta_chern_simons.py
+==================================================================================================
+=== Part 1: Exact Rational Chiral Chern-Simons Sum/Difference Identity ===
+[PASS] P1 Round S^3 chiral split: F(A^+/-)=0, CS_SU2(A^+)-CS_SU2(A^-)=1, avg=CS(omega)   (CS_Pont(A^+)=0, CS_Pont(A^-)=-4, CS_Pont(omega)=-2, diff_SU2=1)
+[PASS] P2 Generic anisotropic chiral sum identity with off-shell Codazzi defect   (tr(b ^ d_omega b)=1171/1764, residual=0)
+[PASS] C1 [control] Off-shell Codazzi breaks sum equality; A^+_bad = omega + 2 b is non-flat   (off-shell sum_discrep=1171/1764 != 0, is_flat(omega+2b)=False)
+
+=== Part 2: Exact 3-Parameter Milnor SU(2) Gravitational Chern-Simons & Schur Obstruction ===
+[PASS] P3 Milnor 3-parameter CS_Pont, Schur S_3 >= 0, U_Milnor -2 < CS_tilde < -1, & KS seam   (6/6 exact triples matched, U_Milnor non-round tested=3, seam Delta CS_Pont=-2/9, eta_sig=-2/27, eta_D=-1/54, float_err=5.55e-16)
+[PASS] C2 [control] Orientation flip reverses CS_Pont; outside-U_Milnor (1,1,2) exits (-2, -1)   (CS_flip=2960042821/1458000000 = -CS_std (-2960042821/1458000000); (1,1,2): M_33=-8 < 0, CS_tilde=-10 <= -2)
+
+=== Part 3: Direct SU(2) Spectral Verification of APS eta_sig & Hitchin eta_D on Berger S^3_lam ===
+[PASS] P4 Berger spectral eta_sig, eta_D (4 lambdas), ratio=4, & round 2(m^2-1) mult   (mult_2(m^2-1)_ok=True, max_sig_err=4.17e-06, max_dir_err=2.95e-07, ratio_err=1.15e-05; lam=0.6: sig=-0.273067, D=-0.068267; lam=1.0: sig=-0.000000, D=+0.000000; lam=2/sqrt3: sig=-0.074074, D=-0.018519; lam=1.5: sig=-1.041662, D=-0.260416)
+[PASS] P5 Hitchin zero mode at lam=4 (mult 2) & spectral-flow jump +4 at lam=4.2   (eig(lam=4)=0.00e+00, eta_D(4.2)=-42.11018, target=-42.14827, err=0.0381)
+[PASS] C3 [control] Omitting +4 spectral jump at lam=4.2 and wrong-sign eta_sig at lam=1.5 both fail   (|eta_D(4.2) - smooth|=4.0381 (~4), |eta_sig(1.5) - (+2/3)(lam^2-1)^2|=2.0833)
+
+=== Part 4: Quadratic n=3 Chiral TT Pairing (Delta CS_Pont vs MB Thm 5.5 Delta J) ===
+[PASS] P6 Exact O(eps^2) n=3 chiral TT variation: Delta CS_Pont = -3||h||^2, Delta J = -9pi^2||h||^2   (dCS/||h||^2=-3, dJ/(pi^2 ||h||^2)=-9, ratio/pi^2=3)
+[PASS] C4 [control] Pure conformal trace mode h=(1/2,1/2,1/2) gives Delta CS_Pont=0, Delta J=0 (not TT law)   (dCS_trace=0 (TT law would give -9/4), dJ_trace/pi^2=0)
+
+=== Part 5: Slip Helicity (Row 72) & Hopf Beltrami -> §40a.6 Threading Berger Squashing ===
+[PASS] P7 Hopf Beltrami (*d alpha = 2 alpha, k_CS = +1) & threading Berger CS/curvature up to Omega^2 = 1/3   (*d alpha=(Fraction(2, 1), Fraction(0, 1), Fraction(0, 1)), 2*alpha=(Fraction(2, 1), Fraction(0, 1), Fraction(0, 1)), k_CS=1, float_err=2.50e-16, seam(Omega^2=1/3): dCS=-2/9, eta_sig=-2/27, eta_D=-1/54)
+[PASS] C5 [control] Supercritical slip Omega^2=9/16 > 1/3 gives M_33 < 0; gradient 1-form has 0 helicity   (Omega=3/4: M_33=-11/16 < 0; ambient dA!=0 (True), pullback helicity=0)
+
+ALL PASS
+
+==================================================================================================
+test_666_R_nonnegative_TT_elliptic.py
+==================================================================================================
+PASS  P1 det K > 0 and sigma_2 >= 0 force T_1 definite (both branches, symbolic)
+PASS  P2 no counterexample in 2e5 random shape operators
+      diag(-3,-2,1.5): R = -3.0, T_1 = [-0.5, -1.5, -5.0];  diag(2,3,-3): R = -18, T_1 = [0, -1, 5]
+PASS  P3 controls: R < 0 with T_1 definite (the exact condition c < min(a,b) is weaker); §88.2's diag(2,3,-3) not
+      Schwarzschild exterior: checked at 100 radii, R = 2 sigma_2(K~) and T_1 definite: True
+      Plummer, m = 0.01, lambda = 1: checked at 199 radii, R = 2 sigma_2(K~) and T_1 definite: True
+      uniform ball, m = 0.02, radius 5: checked at 99 radii, R = 2 sigma_2(K~) and T_1 definite: True
+PASS  P4 static leaves with rho >= 0: T_1 definite wherever det M > 0, funnels included
+
+ALL PASS
+
+==================================================================================================
+test_3019_ext6_cubic_AF_and_mellin.py
+==================================================================================================
+[PASS] P1 Reilly / MA Lemma 4.6(2) pairing on non-zonal finite dent: avg(det L_zeta) == (1/3) avg(zeta sigma_2(L_zeta))   (avg(zeta)=0, avg(det L_zeta)=16057/3456000, (1/3) avg(zeta s2)=16057/3456000)
+[PASS] P2 Exact all-orders W_1^2 - 3 W_0 W_2 identity at finite amplitude (a=3/2)   (def2=92431489/163840000, rhs=92431489/163840000)
+[PASS] P3 Ferus-potential skewness pairing on z=x0^2-1/4: tr(L_phi)=(1/2)sigma_2(L_z) and avg(det L_z)=-(2/3)avg(phi(B^2-4)z)   ((B^2-4)z=5z on S^3: True, avg(det L_z)=5/64, rhs=5/64, avg(det L_-z)=-5/64)
+[PASS] P4 Modular inversion E(u)=E(pi^2/u) and completed-zeta Mellin identity pi^{-s} M[E](s)=(1/8)(s^2-1)Lambda(2+s)Lambda(2-s)   (inv_err=1.54e-16, dir_vs_lam=5.14e-16, quad_vs_lam=7.19e-16)
+[PASS] C1 [control] Omitting quartic term def1^2/9 or flipping cubic sign breaks finite-amplitude def2 identity   (res(no_quartic)=2093809/163840000, res(bad_cubic)=-433539/1024000)
+[PASS] C2 [control] Perturbed Ferus potential (+x0^2/4) breaks tr(L_phi)=(1/2)sigma_2(L_z) and skewness pairing   (L2_err^2=17/32, avg(det L_z)=5/64 != rhs_bad=-5/192)
+[PASS] C3 [control] Omitting (s^2-1) or shifting Lambda(2-s)->Lambda(s) breaks Mellin identity (>10% error)   (min_rel_err(no s^2-1)=0.810, min_rel_err(Lambda(s))=0.394)
+
+ALL PASS
+
+==================================================================================================
+test_3020_ext7_noether_ladder.py
+==================================================================================================
+[PASS] P1 Noether I: 16 translation laws, 3 scaling laws, invariant I_2 and I_3, depressed Steiner cubic, u_crit^2 > 0   (I_2=1447/9600, I_3/27=16057/3456000, u_crit^2=1447/86400 (u_crit=0.129413))
+[PASS] P2 Zonal quadrupole +/- (x0^2 - 1/4): C_3/(2pi^2)=+/-5/64, I_2=15/16, w_0(u_crit) flips sign   (c3=+/-5/64, i2=15/16, w0(u_crit)=(+0.010886, -0.145364))
+[PASS] C1 [control] Perturbed combination w_2^2 - 2 w_1 w_3 is not invariant across delta in {0, 1/2, 3, -1/3}   (distinct values=4/4: [Fraction(174247, 14400), Fraction(271447, 14400)]...)
+[PASS] P3 Noether II 4th-order nabla W_1(g) on generic anisotropic non-realizable metric in U: EL and trace law   (el_res=0, tr_res=0, diag(nabla W_1)=[Fraction(288409387, 49766400), Fraction(-13131215, 497664), Fraction(134930989, 3110400)])
+[PASS] P4 Realizable triaxial leaf K(0)=diag(1,2,4)+cubic: EL=0, trace=0, D_B.K=0, (nabla W_1).K=R/2   (D_B.K=0, (nabla W_1).K=14, R/2=14)
+[PASS] P5 Degree-5 jet Noether II Bianchi law div_g(nabla W_1(g)) == [0, 0, 0] on anisotropic 5-jet   (div=[Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], max|nabla W_1(0)|=23084527/497664)
+[PASS] C2 [control] Omitting 4th-order double-curl term D_B breaks off-shell EL and degree-5 Bianchi law   (EL_adm_only_res=-510699703/24883200, div_g(adm_part)=[Fraction(235, 864), Fraction(-259, 54), Fraction(-45, 32)])
+[PASS] P6 Exact S^3 TT modes n=3,4,5: delta M=-(n^2-1)h/2, 4-rung lam_0..3, AF1_TT == AF2_TT == (3/4)(n^2-1)^2   (n=3: AF=48, n=4: AF=675/4, n=5: AF=432)
+[PASS] P7 4-rung TT zeta-regularized traces from polynomials 2(n^2-4) lam_k(n): [-5,-9,-4,0] and Tr_zeta(AF)=+3   (Tr_zeta(lam_0..3)=[Fraction(-5, 1), Fraction(-9, 1), Fraction(-4, 1), Fraction(0, 1)], Tr_zeta(AF1)=3, Tr_zeta(AF2)=3, direct=3)
+[PASS] P8 Global Milnor Smarr/AF identity from Koszul connection: w_2^2-3w_1w_3 == (3/2) Vol^2 ||M^{tf}||_F^2 >= 0   (verified across 4 Milnor points (round S^3 gives 0, anisotropic points > 0))
+[PASS] C3 [control] Outside U_Milnor (1,1,5) has negative M eigenvalue; perturbed AF1 coeff breaks AF1==AF2   (M_eigs(1,1,5)=[Fraction(5, 1), Fraction(5, 1), Fraction(-11, 1)], perturbed AF1!=AF2 at n=3,4,5: True)
+[PASS] P9 Relativistic uniform and non-uniform anisotropic stars: Q_Komar=F(m+4pi r^3 p_r) and Tolman dQ/dr   (unif_err=2.17e-16, unif_m_err=2.17e-16, nu_err=1.05e-15, nu_tol=4.12e-16)
+[PASS] P10 E^4 Flamm horizon (M=5): vertex curvature kappa == (1/2)f'(2M) == 1/(4M) and Q_Wald == T_H S_H == M/2   (kappa=1/20, A_H/pi=400, Q_Wald=5/2, M/2=5/2)
+[PASS] C4 [control] Omitting focusing factor F(r) breaks Q_Komar identity inside both stars at r=0.4 R_s   (unif_rel_err_noF=0.427, nu_rel_err_noF=0.193)
+
+ALL PASS

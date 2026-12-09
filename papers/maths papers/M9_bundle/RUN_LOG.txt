@@ -1,0 +1,69 @@
+RUN LOG -- verification scripts for J. Thrussell, 'Three-manifolds as hypersurfaces of four-dimensional
+space forms: the shifted Einstein adjugate, unimodular Lie groups, and the eight Thurston geometries'
+(December 2026).
+
+Final runs of every script in its bundled form on 9 December 2026 under python3 -I. No script was edited
+after its run.
+Python 3.13.18; sympy 1.14.0; numpy 2.5.3; scipy 1.18.1; mpmath 1.3.0.
+
+==================================================================================================
+test_3038_ext_d2_spaceforms_bianchi_thurston.py   (exit 0, 6.7 s, 14 PASS, 0 FAIL)
+==================================================================================================
+=== test_3038: Extension D Part 2 (Space Forms, Bianchi IX, Thurston Atlas) ===
+[PASS] P1a [symbolic]: Thm 29(1) space-form shift identities tr(Y_k)=0, (K_k Y_k)^anti=0, div_1(Y_k)=0 for all kappa   (tr=0, div1=[0, 0, 0])
+[PASS] P1b [symbolic]: Thm 29(3)-(4) exact global J'_kappa(h) and J'_kappa(K_kappa) on general Bianchi IX for all kappa   (diffs_3=[0, 0, 0], diff_4=0)
+[PASS] P1c [symbolic]: Thm 29(4) 4D Chern-Gauss-Bonnet identity holds identically with (3/2) kappa^2 on B_r subset S^4(1)   (residual=0)
+[PASS] C1a [control]: pre-audit 4D CGB factor 3 kappa^2 fails on B_r subset S^4(1)   (pre_audit_residual_at_r=pi/2=2*pi**2)
+[PASS] P2a [symbolic]: Thm 30 Milnor M_i, scalar curvature R = -H/2, and constant-K Codazzi 2x2 det = +H/4   (m_ok=True, R_ok=True, det_diff=0)
+[PASS] P2b [symbolic]: Thm 30(2) Cartan q=3 family satisfies R=0, Gauss, Codazzi=0, Cartan identity, & sigma_2(K)=-3 kappa   (R=0, gauss=True, cod=True, cartan=[0, 0, 0], sig2+3k=0)
+[PASS] P2c [symbolic]: Thm 29(2) Berger rank-1 Codazzi forces e_1(a)=e_2(a)=0 & [e_1,e_2](a) = +/-2(r^2-4) -> unique r=2, kappa=4   (da=(0, 0, r - 4/r), [e1,e2](a)=2*r**2 - 8)
+[PASS] C1b [control]: Berger r=3/2 fails rank-1 integrability [e_1,e_2](alpha) != 0   ([e1,e2](a)|_{r=3/2}=-7/2)
+[PASS] P2d [symbolic]: Thm 30 Subcase D2 (lam_3=lam_1+lam_2) forces l1 K00 + l2 K11 = 0, e_1(phi)=e_2(phi)=0, |e_3(phi)|=sqrt(l1 l2) > 0   (alg_cond=K00*l1 + K11*l2, dp=(0, 0, -sqrt(l1)*sqrt(l2)))
+[PASS] P3a [symbolic]: Thm 31 Sol -> H^4(-1): K_c satisfies full Gauss & Codazzi in (x,y,z) and T_s^* K_1 = K_{e^{-s}}   (gauss=True, codazzi=True, sliding=True)
+[PASS] C1c [control]: Sol shifted to kappa = -2 (nondegenerate) fails Codazzi   ((Cod K)_{xzx} = -2*sqrt(3)*exp(2*z)/3 != 0)
+[PASS] P3b [symbolic]: Thm 31 Nil rank-1 shift (kappa=1/4) Codazzi forces e_2(phi)=e_3(phi)=0 and |e_1(phi)|=1/2 (contradicts [e_2,e_3]=e_1)   (dp=(1/2, 0, 0))
+[PASS] P3c [symbolic]: Thm 31 SL2_tilde O(2)-symmetric rank-1 (kappa=b^2/4) forces e_1(phi)=e_2(phi)=0, |e_3(phi)|=(4a+b)/2 > 0   (dp=(0, 0, -2*a_sl - b_sl/2))
+[PASS] P3d [symbolic]: BONUS anisotropic SL2_tilde rank-1 (l1=l2+l3, kappa=-l1 l3) ALSO obstructed: e_0(psi)=e_2(psi)=0, |e_1(psi)|=sqrt(l1 l3)>0   (M_shift=[0, 2*l3_s*(l2_s + l3_s), 0], alg_cond=-K00*(l2_s + l3_s) + K22*l3_s, dp=(0, sqrt(l3_s)*sqrt(l2_s + l3_s), 0))
+=== SUMMARY: 0 failure(s) ===
+
+==================================================================================================
+test_3041_m9_explicit_embeddings_unimodular.py   (exit 0, 4.0 s, 15 PASS, 0 FAIL)
+==================================================================================================
+=== test_3041: M9 Companion (Explicit Sol -> H^4(-1), Cartan SO(3)-Orbits, Unimodular Groups, Thurston Products) ===
+[PASS] P1a [symbolic]: Thm 6.2(1) explicit X(u,v,z) in H^4(-1) induces Sol metric, unit normal N in S^4_{-1}, K=diag(sqrt(2)e^{-z},sqrt(2)e^z,0), Ric=(0,0,-2)   (K_sec=(1,-1,-1), Ric=[0, 0, -2])
+[PASS] P1b [symbolic]: Remark 6.4 exact O^+(4,1) congruence Q * f_BFZ == X and Q * g_BFZ == N   (Q_isom=True, det(Q)=-1, bfz_match=True, normal_match=True)
+[PASS] C1a [control]: BFZ Corollary 15 stated Ricci {-2,-4,-4} (R=-10) disagrees with exact Sol Ricci {0,0,-2} (R=-2)   (R_actual=-2, R_BFZ_Cor15=-10)
+[PASS] P1c [symbolic]: Cor 6.3 H_1 = 2 sqrt(2) cosh(z) has unique minimum at z=0 -> no nontrivial z-shift preserves K   (H1=2*sqrt(2)*cosh(z), H1(s)-H1(0)=2*sqrt(2)*(cosh(s) - 1))
+[PASS] P1d [symbolic]: Thm 6.2(2) complete uniqueness of K on Sol: (Cod K)_{uvz} = -2 k12 = 0 & Codazzi forces d_u psi=d_v psi=0, d_z psi=1   (cod_uvz=-2*k12(u, v, z), d(psi)={du_p: 0, dv_p: 0, dz_p: 1})
+[PASS] P2a [symbolic]: Prop 4.3 Cartan SO(3)-orbit in S^4(1) has a1+a3=a2, H(lam)=0, kappa=1, & exact Thm 4.1 principal curvatures   (H=0, kappa=1, ks_match=True, thm41_match=True)
+[PASS] P2b [symbolic]: Prop 4.3 minimal orbit th=pi/6 gives Berger r=2 (lam=(1/2,2,1/2) ~ (1,4,1)) & K=diag(+sqrt(3),0,-sqrt(3))   (lam(pi/6)=[1/2, 2, 1/2], K(pi/6)=[sqrt(3), 0, -sqrt(3)])
+[PASS] P3a [symbolic]: Thm 5.1 E(2)_tilde (a,b,0) has H=(a-b)^2 & all 3 m_i distinct for a!=b (no rank-1 shift; embeds iff flat)   (H=(a - b)**2, diffs=(-(a - b)*(a + b), -a*(a - b), b*(a - b)))
+[PASS] P3b [symbolic]: Thm 5.1 general E(1,1) (a,-b,0) has H=(a+b)^2 > 0 & rank-1 shift iff a=b (standard Sol at kappa=-a^2)   (H=(a + b)**2, diffs=(-(a - b)*(a + b), -a*(a + b), -b*(a + b)))
+[PASS] C1b [control]: anisotropic E(1,1) at (a=2,b=1) has H=9 > 0 and 3 distinct M-eigenvalues (no rank-1 shift)   (H=9, M=[-15/4, -3/4, 9/4])
+[PASS] P3c [symbolic]: Thms 4.1 & 5.1 universal m_i-m_j factorization & algebraic Codazzi tr(K_perp)=0 on Berger (kills 0<r<1), Nil, & O(2)-SL2_tilde   (c_bg=r_s*(K11 + K22), m3-m1_bg=-4*(r_s - 1)*(r_s + 1), c_nil=K11/2 + K22/2, c_sl=b*(-K11 - K22)/2)
+[PASS] P4a [symbolic]: Thm 6.1 complete H^2(-c) x R (c=sech^2 r0) equidistant tube in H^4(-1) with K=diag(+tanh r0,+tanh r0,+coth r0)   (K_H2=-1/cosh(r0)**2, K_mix=0)
+[PASS] P4b [symbolic]: Thm 6.1 complete S^2(c) x R realized in S^4(1) (c=sec^2 r0 > 1) and in H^4(-1) (c=csch^2 r0 > 0)   (S^4_ok=True, H^4_ok=True)
+[PASS] C1c [control]: H^2(-1) x R shifted to kappa=-1/2 > -1 fails space-form gate det M_kappa > 0   (det M_{-1/2}=-1/8 < 0)
+[PASS] P5 [symbolic]: Thm 3.1 unit-S^3 scaling dJ_kappa/dt = -3 pi^2 kappa sqrt(1-kappa) & non-symmetric Y positivity tr(Y^2) = |K^{1/2} Y K^{-1/2}|^2 >= 0   (dJ_direct=-3*pi**2*kappa*sqrt(1 - kappa), S_sym=True, Y_nonsym=True)
+=== SUMMARY: 0 failure(s) ===
+
+==================================================================================================
+test_671_m9_chern_simons_and_bfz_sol.py   (exit 0, 2.3 s, 12 PASS, 0 FAIL)
+==================================================================================================
+[PASS] P1a [exact]: -(1/8pi^2) * raw integral at the unit round metric = -2   (raw=16*pi**2)
+[PASS] P1b [exact]: Milnor (2, 2, 5/2) lies in U (M > 0) and CS_Pont lies in (-4, -2)   (M=[25/16, 25/16, 5/16], CS_Pont=-17/8)
+[PASS] P1b [exact]: Milnor (9/4, 2, 7/4) lies in U (M > 0) and CS_Pont lies in (-4, -2)   (M=[7/16, 17/16, 23/16], CS_Pont=-44/21)
+[PASS] P2 [symbolic]: CS_Pont on l = (p^2, q^2, (p+q)^2) simplifies to -20 for all p, q > 0   (CS_Pont=-20)
+[PASS] P3 [exact]: Berger l = (2/r, 2/r, 2r): CS_Pont = -2r^4 + 4r^2 - 4 identically   (CS_Pont(r)=-2*(r**4 - 2*r**2 + 2))
+[PASS] C1 [control]: Berger r = 3/2 gives non-integer (1/2) CS_Pont (as it must fail)   ((1/2)CS_Pont=-41/16)
+[PASS] P4a [symbolic]: <f,f> = -1, <g,g> = 1, g orthogonal to f and to f_x, f_y, f_t   ((-1, 1, 0, [0, 0, 0]))
+[PASS] P4b [symbolic]: induced metric in (u, v, z) is e^{2z}du^2 + e^{-2z}dv^2 + dz^2   (Matrix([[exp(2*z), 0, 0], [0, exp(-2*z), 0], [0, 0, 1]]))
+[PASS] P5 [symbolic]: Ricci endomorphism's characteristic polynomial is -lam^2 (lam + 2): eigenvalues {0, 0, -2}   (charpoly=-lam**2*(lam + 2))
+[PASS] P6 [symbolic]: shape operator has det 0, sigma_2 = 2 and trace 2 sqrt2 cosh t, so principal curvatures sqrt2 e^{+t}, sqrt2 e^{-t}, 0   (tr=2*sqrt(2)*cosh(t), sigma2=2, det=0)
+[PASS] C2 [control]: BFZ Cor. 15's {-2,-4,-4} differs from the computed Ricci eigenvalues   (computed=[-2, 0, 0])
+[PASS] C3 [control]: BFZ's stated principal curvatures have product 1, not the computed sigma_2 = 2   (product=1, sigma2=2)
+=== SUMMARY: 0 failure(s) ===
+
+==================================================================================================
+TOTAL: 3 scripts, 41 PASS, 0 FAIL, exit 0 for every script (13.0 s)
+==================================================================================================

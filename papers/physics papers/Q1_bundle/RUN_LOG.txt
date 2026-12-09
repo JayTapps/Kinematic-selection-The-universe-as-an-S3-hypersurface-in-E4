@@ -1,0 +1,50 @@
+# Q1 run log — final run, 2026-11-30
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_324_atlas_worked_connections | 8 | 8 | 0 | 0 | 13 s |
+| test_610_quantum_potential | 7 | 7 | 0 | 0 | 2 s |
+
+Total: 15 checks, 0 failures.
+
+```
+################ test_324_atlas_worked_connections.py   (exit 0, 13 s)
+P1  32.8: the temperature is the reciprocal of a spectral residue
+  [PASS] Res_{3/2} = V/4pi^2, Res_{1/2} = int R/48pi^2 on a computed non-round spectrum; R = 2 sigma_2; 1/(8 pi Res_{1/2}) = the ladder's T  -- eps = 0.1: a0/V - 1 = -3.8e-13, a1/(int R/6) - 1 = 1.6e-10, |R - 2 sigma_2| = 1.2e-32, T_spec = 0.1655839, T_ladder = 0.1655839; round residues 0.50000000, 0.25000000
+P2  34.4: a shellwise density has an angular quantum potential when the shells' centres drift
+  [PASS] Delta_g A = sqrt(1-k) E^2/(H Phi^2) d_r[Phi^2 sqrt(1-k) A'/(H E^2)]; for S = e^{wr}: Delta r = 2/r - 3wz + O(w^2)  -- z(p = 3/4, r = 1) = -0.2800; Q's angular term 3 hbar^2 w z/(2 m r)
+P3  34.8: every shell is intrinsically round
+  [PASS] shell metric Phi^2/E^2 (dp^2 + dq^2) has K = 1/Phi^2 for every P, Q, S; Z_shell(0) = -2/3, so ln det' shifts by (4/3) ln Phi  -- primed heat constant at t = 1e-3, 1e-4: -0.666600, -0.6666600
+P4  36.6: a folded family's temperature, absolute curvature and branch entropy, computed together
+  [PASS] fold at eps = 1/5; degree one; the source's T, J_abs/2pi^2 and branch entropy reproduced to 1e-6 by leaf-side integration  -- eps 0: T 0.159155, J 1.000000, H 0.000000; eps 0.1: T 0.158333, J 1.000000, H 0.000000; eps 0.2: T 0.155378, J 1.000000, H 0.000000; eps 0.25: T 0.153006, J 1.123731, H 0.400199; eps 0.3: T 0.150085, J 1.313753, H 0.543536; eps 0.4: T 0.142970, J 1.726191, H 0.684765
+P5  36.6: the fold's birth: absolute curvature as delta^{3/2}, branch entropy as delta^{1/2}
+  [PASS] beta - pi/2 = -(25/4) delta x + (3/2) x^3; J_abs/2pi^2 - 1 ~ (500/9 sqrt2 pi) delta^{3/2}; H ~ C_H delta^{1/2} with C_H from the cubic normal form  -- J ratios ['0.99737', '0.99974']; H exponent 0.4998; I_h = 3.81909, C_H normal form 1.8481, numerical 1.8478
+P6  37.5: the conformal family's density is the critical spinor's
+  [PASS] -i sigma.grad phi = (3/2)|phi| phi with |phi| = 2/(1+|x|^2); the Moebius density u^3 is normalised  -- int u^3 dV/2pi^2 = ['1.000000000000000', '1.000000000000000']
+P7  31.4: the scalar density and quantum-potential channel sits in the realizability kernel
+  [PASS] first variation of the graph is 2 eps f gamma a^2 (in ker DF, 31.2); delta Q_n = hbar^2 (n^2-1) delta rho_n/(4 m rho0 a^2)
+P8  36.4: a fold of the Gauss observation is not a node of the leaf's state
+  [PASS] pushed-forward density f(0)/sqrt(y); flat-y Q = -5 hbar^2/(32 m y^2); on the branch metric a uniform density has Q = 0  -- flat Q = -5*hbar**2/(32*m*y**2)
+
+test_324: ALL PASS
+
+################ test_610_quantum_potential.py   (exit 0, 2 s)
+P1  [numeric] de Bruijn on S^3: dH/dt = J under the heat flow
+  [PASS] dH/dt = J at t = 0.05, 0.2  -- max rel dev 3.0e-16
+P2  [numeric] Stam: Delta x Delta p >= 1/2, equality only for the Gaussian
+  [PASS] Gaussian = 1/2; two-bump and sech^2 > 1/2  -- Gaussian 0.500000000000, two-bump 0.952372, sech^2 0.523599
+P3  [numeric] the identity on the exact graph r = 1 + 0.3 cos 2chi
+  [PASS] int rho Q_g dV_g = (1/8) int |grad rho|^2/rho dV_g at eps = 0.3  -- 0.428623982404 vs 0.428623982404
+P4  [exact] shells: a shell-uniform density has the angular quantum potential of the Doppler dipole
+  [PASS] Q = -1/r^2 + (3/2)(w/r) z + O(w^2), z from E'/E = -w z  -- Q0 = -1/r**2, dQ/dw = 3*(p**2 + q**2 - 1)/(2*r*(p**2 + q**2 + 1)), z = (p**2 + q**2 - 1)/(p**2 + q**2 + 1)
+P5  [exact] a fold is not a node
+  [PASS] flat Q = -5/(32 y^2); leaf density uniform (2 c0); Q_g = 0  -- flat Q = -5/(32*y**2), rho_g = 2*c0, Q_g = 0
+P6  [exact] the dent channel: dQ = (n^2 - 1) d rho/(4 rho0 a^2)
+  [PASS] first-order Q of rho0(1 + e U_{n-1}) is (n^2 - 1) e U_{n-1}/(4a^2), n = 2..6
+P7  [exact + numeric] W_2(rho^2 gamma) = 3 int rho + Fisher; the log-Sobolev bound
+  [PASS] rho^3 R = rho(6 - 4 Lap zeta - 2|grad zeta|^2); EL of Fisher = -4 Lap sqrt(rho)/sqrt(rho); W_2 = 3 int rho + I; int rho ln rho <= I/6  -- W_2 rel dev 3.4e-11; entropies 2.9964 <= 4.6249, 37.2237 <= 65.6171
+run time 1.2 s
+test_610: ALL PASS
+```

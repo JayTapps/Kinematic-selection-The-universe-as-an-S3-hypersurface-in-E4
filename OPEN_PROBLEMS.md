@@ -1,0 +1,108 @@
+# Open problems
+
+Every open problem and lead of the programme, grouped. Each is a row of `STATUS_LEDGER.md`, which carries its
+routes, its checks and every place it is stated; this list is written from the ledger, and
+`python3 build/check_open_problems.py` confirms that every open or lead row appears here. A problem that standard
+physics shares is not a gap in KS. The work the archive itself still owes is at the end.
+
+## Shared with standard physics
+
+- **What sets the value of $\ell$**, de Sitter's radius (row 24). It is measured, as $H_0$ is. There is no vacuum-energy
+  problem in KS: the tension is stiffness and does not gravitate (row 59, Proposition 34k.7); the hosted fields' vacuum
+  energies enter the tension and need no condition (derivation §97); and the observed term is the multipole sum on the
+  leaf of radius $\ell$, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ with coefficient one (derivation §50, §70.1).
+- **The Yang–Mills gap on a large leaf** (row 60). On every walled leaf the interacting measure is built: finite,
+  reflection positive, a unique vacuum and a gap (§74). Whether the gap stays at $\Lambda_{\rm QCD}$ as the leaf
+  grows, at the wall's actual coupling, is the open part; $\alpha_s$ at the cutoff is row 50.
+
+## Predictions under test
+
+These are definite; the data decide them (derivation §72.2).
+
+- $w = -1$ against DESI and DES (rows 4–5). Closed curvature absorbs none of the evolving-$w$ preference
+  (§85); the refit with Union3 and the full CMB likelihood is row 76.
+- $r \approx 0$ against Starobinsky's $0.0035$ (row 11).
+- $\beta = 0$ against ACT DR6's birefringence at 2.9σ (row 10).
+- A confirmed open universe kills KS (row 6).
+- No spontaneous collapse radiation in the underground experiments, at any sensitivity (row 26): collapse is the
+  conditional wavefunction's, with no noise term.
+- No gravitational-wave echoes after ringdown (row 157).
+- BMV gravitational entanglement positive, with no graviton pole (row 160).
+- CPT exact, with the wall (row 158).
+- No species-dependent speed of light; the first Lorentz violation at $O((E/\Lambda)^4)$ (row 163).
+- The primordial state is Bunch–Davies, with no $\alpha$-vacuum and no non-Bunch–Davies bispectrum (row 183).
+
+## Open
+
+### Major
+
+1. **RH.** Weil's functional $W$ as one of the measure's own positive forms (row 53), with Alexandrov–Fenchel the
+   candidate; the zeros' heights as free-fermion nodes (row 54). The matrix's RH cells are 5.8, 7.8, 9.8 and 23.8.
+2. **What sets $\ell$** (row 24).
+3. **Generations** (row 20; the triality route closed, RETRACTIONS F33).
+
+### Cosmology and the early leaf
+
+- the inflaton's potential from the geometry (row 46); the OS step to first order in the drift of $\ell$ (row 47);
+- the minimally coupled scalar's full action per unit advance on the de Sitter stack (row 48);
+- primordial non-Gaussianity, $f_{\rm NL}$ from the lift's nonlinear geometry (row 73);
+- neutrino masses with the closed-curvature window: on the background distances it tightens $\sum m_\nu$ and favours the
+  normal ordering; with CMB lensing and the full likelihood (row 74);
+- the refit with Union3 and the full CMB likelihood (row 76).
+
+### Matter and fields
+
+- the size of the baryon asymmetry, its sign derived (row 49);
+- $\alpha_s$ at the cutoff from the geometry (row 50);
+- a reflection-positive fermion action on the Hurwitz lattice, the wall for interacting fields (row 163). Wilson's term
+  lifts its 71 doublers, but no $W(F_4)$-symmetric Wilson-type action is reflection positive, while Wilson's hypercubic
+  one is (`test_657`). The lead is Kähler–Dirac fermions on its cells, forms that carry the advance's arrow
+  themselves; the other route is chirality from a wall.
+
+### Gravity and black holes
+
+- the Penrose inequality with the throat's area on general closed leaves (row 57; derived for a non-overhanging region
+  with a convex throat, row 154);
+- censorship beyond spherical symmetry, the hoop form (row 25);
+- how a flow approaches the kernel's density cap (row 66);
+- Kerr at fast spin: whether a leaf crosses a horizon spinning faster than $(\sqrt3/2)M$ (row 80);
+- a binary black hole as one leaf, a closed $S^3$ with two throats (row 71);
+- gravitational-wave energy as the weak-limit defect of $K\wedge K$ (row 70).
+
+### Mathematics of the realizable set
+
+- the $C^{1,1/2}$ estimate for the chiral realizability equations, ½ being the only possible threshold (row 58);
+- conformal factors with $(df\otimes df)^{TT} = 0$ outside the $O(2)$-invariant sector on $S^3$: the Codazzi system of row 147
+  (rows 22, 36); locally the rank-one families are not all the solutions (row 151);
+- whether every indefinite realizable leaf connects to the convex branch (row 67; the revolution class connected, MB Proposition 7.4);
+- §26a carried across the degenerate locus with Theorem 39.2 (row 68);
+- a manifold chart for the realizable set modulo diffeomorphisms, the Ebin–Marsden half (row 69);
+- quantitative almost-rigidity (row 78);
+- the four Sbrana–Cartan classes through the operator (row 79).
+
+### The matrix's rows 31–37
+
+- the full shape derivative of a moving, non-round wall (row 62);
+- a wall-adapted displaced stack (row 63);
+- whether the advance's angular transfer carries material density (row 64);
+- whole-leaf branch weights for absolute curvature (row 65).
+
+## Leads
+
+- the two scalar towers balancing the TT tower (row 40);
+- the Standard Model fibre algebra's identification (row 42);
+- the reflection amplitude that meets $\zeta$, the theta group's cusp scattering (row 52);
+- the step's half as Euler–Maclaurin's (row 55);
+- the primordial lift inside the ceiling down to the lumps' funnels (row 56);
+- an inhomogeneous slip's helicity as a quantized Chern–Simons level (row 72; the homogeneous slip has no leaf);
+- the inflaton as the field that thaws today (row 81).
+- OpenAI's tripod rate as the leaf's Fisher ladder by one mechanism: $D_*$ on $d$ legs as the $d$-leg network
+  tensor's extremal price (row 184).
+
+## Work the archive owes
+
+- **The ledger in full.** The derivation's main results have rows (82–142); its remaining propositions get theirs, each
+  in the Part that proves it.
+- **Severity grading.** Apply §37a's grades to every claim of the derivation.
+- **Cross-checks.** `working docs/current/KS_cross_checks.md` lists what needs checking harder: possible issues,
+  claims that may go further or less far than written, and results nobody has checked independently.

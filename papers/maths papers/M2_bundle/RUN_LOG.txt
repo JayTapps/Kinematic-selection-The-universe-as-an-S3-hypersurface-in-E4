@@ -1,0 +1,106 @@
+RUN LOG -- verification scripts for J. Thrussell, 'The conformal Codazzi equation on three-dimensional
+space forms: Ferus potentials, triply orthogonal systems, and global rigidity' (December 2026).
+
+Final runs of every script in its bundled form on 9 December 2026 under python3 -I. No script was edited
+after its run.
+Python 3.13.18; sympy 1.14.0; numpy 2.5.3; scipy 1.18.1; mpmath 1.3.0.
+
+==================================================================================================
+test_3006_ext2_open_prob7_jets_and_l3.py   (exit 0, 0.6 s, 6 PASS, 0 FAIL)
+==================================================================================================
+[PASS] P1: 3-jet map M3 at L(0)=diag(1,2,4) has rank 4, ker dim 6, and verified kernel   (base_Cod0_zero=True, rank=4, dim_ker3=6, ker3_verified=True)
+[PASS] P2: 4-jet map M4 (27x15) has rank 9, ker dim 6, coker dim 18 with w^T M4 = 0   (rank=9, dim_ker4=6, dim_coker4=18, coker_ortho=True)
+[PASS] P3: All 18 cokernel pairings w_i . d1(Cod(S_{f2}))(0) vanish at T = 0   (nonzero=0/18)
+[PASS] P4: d1(Cod(S_{f2+T})) is even in T and all 18 quadratic forms Q_i(t) on ker3 vanish   (even_parity=True, nontrivial_eqs=0/18)
+[PASS] C1 [control]: Off-kernel cubic breaks Cod(S_f)(0) = 0 and triggers 4-jet cokernel obstructions   (nonzero_Cod0=7/9, nonzero_coker4=4/18)
+[PASS] C2 [control]: Wrong trace weight 1 in S_f breaks rank/kernel structure of M3 and M4   (rk3_bad=7 (dim_ker3=3), rk4_bad=15 (dim_ker4=0))
+
+ALL PASS
+
+==================================================================================================
+test_3007_ext2b_cartan_open_prob7.py   (exit 0, 0.8 s, 9 PASS, 0 FAIL)
+==================================================================================================
+[PASS] P1: All 6 characteristic covectors for L=diag(1,10,26) satisfy (P_xi L P_xi)^tf = 0 over Q[i]   (verified=6/6)
+[PASS] P2: All 6 characteristic plane waves (xi_r . y)^k lie in ker(sigma_k(Cod S_f)) for k=3..6   (verified=24/24)
+[PASS] P3: Flat-R^3 triaxial f=(1/2)(y0^2+2y1^2+5y2^2) satisfies D^2 w = S_f and df(x)df = L_X delta - 2 w delta   (det(D^2 f)=10, S_f_diag=[Fraction(-3, 2), Fraction(7, 2), Fraction(13, 2)], D2w_eq_S=True, gauge_id=True)
+[PASS] P4: S^3 3-jet/4-jet maps at L(0)=diag(1,2,4) have ranks (4, 9), ker dims (6, 6), and solvable generic f234   (rk3=4, ker3=6, rk4=9, ker4=6, f234_resid0=True)
+[PASS] P5: 5-jet map M5 (54x21) has rank 15, ker dim 6, and solvable d2(Cod(S_{f234+f5})) = 0   (rk5=15, ker5=6, solvable=True, d2_resid0=True)
+[PASS] P6: 6-jet map M6 (90x28) on even jet f2+f4 has rank 22, ker dim 6, and solvable d3(Cod) = 0   (rk6=22, ker6=6, solvable=True, d3_resid0=True)
+[PASS] C1 [control]: Non-characteristic covector (1,1,1) fails (P_xi L P_xi)^tf = 0 and sigma_3(Cod S_f) = 0   (char_eq_zero=False, symbol_kills_cube=False)
+[PASS] C2 [control]: Perturbing w -> w + (1/2) y0^2 breaks flat-R^3 identity df(x)df = L_X delta - 2 w delta   (nonzero_components=3/9)
+[PASS] C3 [control]: Off-kernel f3_bad breaks Cod(S)(0) = 0 and renders 4-jet system M4 inconsistent   (nonzero_Cod0=7/9, M4_solvable=False)
+
+ALL PASS
+
+==================================================================================================
+test_3008_ext2c_global_l3.py   (exit 0, 0.7 s, 6 PASS, 0 FAIL)
+==================================================================================================
+[PASS] P1: Pure-axis cubics x_i^3 (i=0..3) satisfy Cod_gamma(S_f) = 0 at both S^3 test points   (zero_cases=8/8)
+[PASS] P2: 6 cubic cross-term Codazzi tensors C_{ij} across 2 S^3 points have full rank 6   (rank=6/6, matrix=18x6)
+[PASS] P3: Non-zonal l=3 spherical harmonics x0*x1*x2 and x0^2*x1 - x1*x2^2 have Cod_gamma(S_f) != 0   (nz(x0x1x2)=9/9, nz(x0^2x1-x1x2^2)=9/9)
+[PASS] P4: Flat-R^3 triaxial f=(1/2)(y0^2+2y1^2+4y2^2) has S_f=diag(-1,3,5) and inc(df(x)df + 2 w delta) = 0   (det(D^2 f)=8, S_f_diag=[Fraction(-1, 1), Fraction(3, 1), Fraction(5, 1)], inc_identically_zero=True)
+[PASS] C1 [control]: Mixed 2-axis cubic x0^3 + x1^3 on S^3 violates Cod_gamma(S_f) = 0   (nonzero_components=8/9)
+[PASS] C2 [control]: Omitting or perturbing w breaks inc(H) = 0 on flat R^3   (nonzero_inc(w=0)=3/9, nonzero_inc(w_bad)=2/9)
+
+ALL PASS
+
+==================================================================================================
+test_3035_ext_a1_cubics_rank1_rigidity.py   (exit 0, 71.9 s, 15 PASS, 0 FAIL)
+==================================================================================================
+=== test_3035: Extension A Part 1 (Cubics and Rank-1 Rigidity) ===
+[PASS] P1a [symbolic]: Prop 10 flat R^3 solution F=x0*x1*x2 satisfies S_F = D^2 phi_flat   (S_flat - D^2 phi_flat == 0)
+[PASS] P1b [symbolic]: Prop 10 S^3 obstruction leading 3-jet Y_f^{(3)} matches exact formula + consistency identities   (Y_12=-6*x0*x1**2 + 6*x0*x2**2, div=[0, 0, 0], tr(L1 Y3)=0)
+[PASS] C1a [control]: Prop 10 flat cubic F=x0*x1*x2 fails Cod_gamma S_f = 0 on S^3 (Y_f^{(3)} != 0)   (Y_12^3=-6*x0*x1**2 + 6*x0*x2**2 != 0)
+[PASS] P2a [symbolic]: Thm 11(1) closed-form linearisation DS_{f_0}(u) matches d/dt S(L_0 + t B)   (all 9 components match identically)
+[PASS] P2b [symbolic]: Thm 11(2) Cod_gamma(DS_{f_0}(a(r) Y_l)) == 0 identically for l=0, 1 and arbitrary f0(r), a(r)   (all 9 independent Codazzi components vanish identically for l=0 and l=1)
+[PASS] P2c [symbolic]: Thm 11(2) tangential S^2 component for l=2, 3 matches (1/2)(l-1)(l+2) alpha a (dY ^ hat_gamma)   (exact symbolic match for l=2 and l=3)
+[PASS] P3a [exact]: Thm 16 (Rev.) non-zonal cone f0=x0^2/(1+x1/3) at p=(1/5,2/5,2/5,4/5): Y(f0)=0 and Y1(u)=0 for all 7 affine-on-rulings u   (all 7 affine modes give exact rational 0)
+[PASS] C1b [control]: Thm 16 (Rev.) non-affine perturbations u=x2^2 and u=x2*x3 give Y1(u)(p) != 0   (||Y1(x2^2)||_inf=153720/83521, ||Y1(x2*x3)||_inf=7128/4913)
+[PASS] P3b [symbolic]: Thm 16 2D Bochner identity Cod_{121}=div_2, Cod_{122}=-div_1 and 2 int|div M|^2 = int(|nabla M|^2 + 2|M|^2)   (2*int|div M|^2 = 192*pi/5, RHS = 192*pi/5)
+[PASS] P4 [symbolic]: Prop 15(2) shift identity S(cI+B) and sigma_2(S(L)) = sigma_1 sigma_3 - (1/4) sigma_2^2   (shift_diff=0, sig2_diff=0)
+[PASS] P5a [symbolic]: Thm 18 exact 0-jet Y_0 at p=(0,0,0,1) matches all 6 symmetric entries   (Y0 - expected_Y0 == 0)
+[PASS] P5b [symbolic]: Thm 18 Case 1 / Prop 15(3) umbilic 2-jet identity for W & full rank 7 killing C   (codW_ok=True, linear_2jet_rank=7/7)
+[PASS] P5c [symbolic]: Thm 18 Case 2 exact 1-jet equations -4(q1-q2)(S+6q0), 4(q0-q2)(S+6q1), 4(q0-q1)(S+6q2)   (diffs=(0, 0, 0))
+[PASS] P5d [symbolic]: Thm 18 Case 3 exact 2-jet coeffs match & rotated zonal solution (q2=-4q0, c201=sqrt(5)q0) gives Y_f == 0 globally   (2jet_diffs=(0,0,0,0), rotated_zonal_Y_is_zero=True)
+[PASS] C1c [control]: Thm 18 Case 3 with wrong c201=q0 (off sqrt(5) q0) gives Y_f != 0   (Y_ctrl_max=480)
+=== SUMMARY: 0 failure(s) ===
+
+==================================================================================================
+test_3036_ext_a2_pythagorean_flat_h3_step7.py   (exit 0, 19.8 s, 12 PASS, 0 FAIL)
+==================================================================================================
+=== test_3036: Extension A Part 2 (Pythagorean Coords, Flat Surfaces, H^3, Step 7) ===
+[PASS] P1 [symbolic]: Thm 14(1) P(L)=L^2-2S(L), tr=(3/2)|L^tf|^2, det=-Delta_eig, and R(P(D^2(xyz)))=0 at (1,1/2,1/3)   (det_P(1,1/2,1/3)=-82657/11664 < 0, Riemann_zero=True)
+[PASS] P2 [symbolic]: Thm 14(2) O(2)xO(2) family satisfies S_f = L_phi, exact P(L_f), and Riemann(P) == 0   (S_eq_Lphi=True, P_match=True, flat=True)
+[PASS] P3 [symbolic]: Thm 19 partial-fraction trio, all 3 curl-Lamé identities, and all 6 straightened characteristics   (pf=True, curl_diffs=(0,0,0), chars_ok=True)
+[PASS] C1a [control]: breaking Pythagorean h_2^2 = h_1^2 + h_3^2 breaks Thm 19 curl-Lamé identity   (nonzero residual when h2^2 = 2 h1^2 + h3^2)
+[PASS] P4 [symbolic]: Thm 20 base curvatures, 2-function wave solution K=c^2, and S^3 flat-surface distance S_f = L_{(f^2-1)/2}   (curv0=True, wave=True, ferus=True)
+[PASS] P5 [symbolic]: Thm 21 1D curvatures, Branch II K=c1 c2 k^2, and global H^3 solution L_f & S_f = L_{z^2/6}   (1D_diffs=(0,0,0), b2=True, H3_ok=True)
+[PASS] C1b [control]: perturbing Thm 21 H^3 solution by +x*y*z breaks Cod_{H^3}(S_f) = 0   ((Cod S_bad)_zxx = 4*z*(x**2 - y**2) != 0)
+[PASS] P6a [symbolic]: Thm 23(1)-(3) on O(2)xO(2): lock w=f^2/2-phi, df(x)df=L_X g+2wg, div V=0, L_V g=T_f (!=0), (1/2)curl V   (Tf_12=-c1*sin(th)**2/2 + c1/2 + c2*sin(th)**2/2, lv_diff_zero=True, half_curlV_diffs=[0, 0, 0])
+[PASS] P6b [symbolic]: Thm 24 weighted-curvature divergence identity cancels a_{22} & a_2 R_2 identically   (diff=0)
+[PASS] P6c [symbolic]: Prop 25(4) post-audit shift phi = phi_c - c f_c + (1/2) c^2 and D_3(L,L,S) = 2 D_3(I,S,S)   (shift_diff=0, D3_diff=0)
+[PASS] C1c [control]: pre-audit sign (-1/2 c^2) fails Prop 25(4) shift recovery   (pre_audit_residual=-c_sh**2)
+[PASS] P7 [numeric, tol 1e-7]: Prop 22 H_2+H_3 analytic gradient & pure-numpy BFGS (unconstrained -> rank-1, barrier -> bounded away from 0)   (grad_err=3.08e-10, max_uncon_L=9.84e-19, max_gap=1.52e-06, min_bar_L=9.05e-05)
+=== SUMMARY: 0 failure(s) ===
+
+==================================================================================================
+test_3043_m2_ferus_ambient_lame_and_h3.py   (exit 0, 20.9 s, 9 PASS, 0 FAIL)
+==================================================================================================
+========================================================================
+test_3043 -- M2 ambient Ferus (all 3 families), Lame forms, H^3 family, pairing
+========================================================================
+[PASS] P1a [symbolic]: exact Schwarz identity d_i(psi F_{jk}) - d_j(psi F_{ik}) = -x^m(F_{mi}F_{jk}-F_{mj}F_{ik})   (all 24 (i<j, k) components match identically)
+[PASS] C1 [control, must fail]: rank-2 F = x0^2 + x1^2 gives nonzero Schwarz obstruction   (obs(0,1,1)=-4*x0)
+[PASS] P1b [symbolic]: closed-form ambient Ferus potentials for Families 1, 2, AND 3 (tangent developable)   (ranks=(1,1,1), Family3 det=0, slope=t)
+[PASS] C2 [control, must fail]: flipping sign of (1/2) psi_3^2 in Family 3 breaks ambient Ferus system   (hess_ok=False, euler_ok=False)
+[PASS] P2a [symbolic]: Thm 13(1) e_k(ln H_i^2) = 2 a_{ki} identically for all 6 pairs (k != i)   (all 6 pairs => d eta^1 = d eta^2 = d eta^3 = 0)
+[PASS] P2b [symbolic]: O(2)xO(2) family S_f = L_phi, exact gaps/Lame 1-forms, and multi-valued X with w = f^2/2 - phi   (S_f=L_phi, df(x)df=L_X g+2wg, all 3 gaps exact)
+[PASS] P3 [symbolic]: 2-parameter H^3 family f_{A,B} = (A x^2 + B y^2)/(2z) has L=diag(Az,Bz,0), S=(-AB)L_{z^2/6}, Cod=0   (L=[A*z, B*z, 0], cod_nonzero=0)
+[PASS] C3 [control, must fail]: perturbing f_{A,B} by + x y z on H^3 breaks Cod_{H^3}(S_f) = 0   (nonzero Cod components=9)
+[PASS] P4 [symbolic]: Ferus-Steiner pairing int det(L_f) = (2/3) int phi (Delta + 3) f on x0^2, x0^3, x0^2-1/4   (x0^2:pi**2/32, x0^3:0, x0^2-1/4:5*pi**2/32)
+------------------------------------------------------------------------
+ALL CHECKS PASSED (9/9).
+
+==================================================================================================
+TOTAL: 6 scripts, 57 PASS, 0 FAIL, exit 0 for every script (114.7 s)
+==================================================================================================
