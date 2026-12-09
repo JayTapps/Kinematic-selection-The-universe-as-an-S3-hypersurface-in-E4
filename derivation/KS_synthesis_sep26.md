@@ -186,6 +186,12 @@ gives everywhere. *§26a, §88.*
 **The Baire step needs no exhaustion** — a relatively closed set with empty relative interior is nowhere-dense
 automatically. An exhaustion bounds the ellipticity ratio, which is a different job.
 
+**Meagre, and near every convex leaf a manifold.** Near the round metric and near every strictly convex realizable
+metric the realizable set is a smooth Banach submanifold, with Ebin's slice a chart modulo diffeomorphisms; there
+$J \le 2\pi^2$ with quantitative $H^2$ stability, equality exactly on the realizable metrics, and $DF$ is coercive off
+umbilics. On every closed hypersurface $J \ge 2\pi^2(1 + g)$ in the Heegaard genus, so $J < 4\pi^2$ only for $S^3$.
+*§111.*
+
 **And the $P$-equation has the same symbol up to a nonzero factor**: rank 2, the same kernel, TT-injective exactly
 where $F$ is, so meagreness carries across unchanged. **What it does not fix is the degeneracy**: on realizable
 metrics both sides carry $\det\mathbb M$ or its gradient, so both vanish identically at $\det\mathbb M = 0$ and the

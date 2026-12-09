@@ -62,7 +62,7 @@ Several folder names contain spaces. Quote them in a shell.
 | `KS_CHAIN_MAP_sep26.md` | the chains of results: what each node uses, what checks it, what it does not claim |
 | `KS_supersession_manifest_sep26.md` | **the live file for every role**, and where the replaced files are |
 | `ARCHIVE_MAP.md` | this map |
-| `TEST_INDEX_sep26.md` | every numbered test to 672 and 3001–3041: what each checks and where it is. *Not a list of passing results* |
+| `TEST_INDEX_sep26.md` | every numbered test to 672 and 3001–3049: what each checks and where it is. *Not a list of passing results* |
 | `WORKING_METHODOLOGY.md` | the rules the work is run by |
 | `HANDOFF_nov26.md` | the handoff between sessions: where the work stands, what is next, the publishing rules, the traps |
 | `PROJECT_CANON.txt` | which files mirror into the claude.ai Project |
@@ -137,7 +137,7 @@ requirements file is in the repository.
 | folder | contents |
 |---|---|
 | `main suite/` | 435 files: 396 numbered and named tests (15–355 and 622–672, with letter variants, the legacy named tests and the twelve scope tests), the helper and audit scripts (`audit2_*`, `run_b*`, `t107d`–`t110`, `g196`–`g200`, `verify*`, `vf2`, `patch4`, `ks_selector_szekeres_gate`), copies of the libraries, and `_SILENT_SCRIPTS.txt` |
-| `gemini/` | tests 3001–3041 (with `RUN_LOG.txt`; 3034–3040 log in `working docs/current/gemini_extended_maths_07dec26/`), self-contained scripts running under `python3 -I` |
+| `gemini/` | tests 3001–3049 (with `RUN_LOG.txt` for 3001–3033; 3034–3049 are logged in the run logs of the maths papers' bundles, `papers/maths papers/M1_bundle/` to `M10_bundle/`), self-contained scripts running under `python3 -I` |
 | `referee_tests/` | tests 180–190, with copies of three libraries. 181–189 are only here; 180 and 190 are identical to the main-suite copies |
 | `libraries/` | `bijet`, `ratjets`, `ks_jlib`, `ks_speclib`, `ks_pathlib`: the master copies. The copies in the test folders are identical. The three `ks_*` libraries carry `__main__` guards; `bijet` runs its self-test on import |
 | `graph/` | the octality matrix as a graph: `build_graph.py`, `build_atlas.py`, `curated.json`, the atlas template and a README |
@@ -151,7 +151,7 @@ MA's and MB's tests are also in their bundles; each physics paper's tests (600�
 The older scripts carry an exit-code wrapper that turns printed verdicts into an exit code and exits 1 on a crash or a
 nonzero `sys.exit`; 30 of them carry G-11's gated checks, and 56 scripts that print no verdict are classified in
 `_SILENT_SCRIPTS.txt` (13 exploratory, 36 replaced, 7 retired) — for those, exit 0 means only that they ran, not a
-pass. Tests 157–355, 600–672, 3001–3041 and the referee tests carry their own gates.
+pass. Tests 157–355, 600–672, 3001–3049 and the referee tests carry their own gates.
 
 **Numbering.** Tests 1–14 exist only under their `testN_` names, in `pre sep 2026 scripts_superseded/`. 118, 127 and
 151 are libraries, not tests. 37, 42 and 43 are not used. Three file names carry a download suffix ` (1)` (190, 200,
@@ -190,8 +190,10 @@ Not papers: the dated working record. `KS_supersession_manifest_sep26.md` lists 
 | `KS_openai_math_repo_review_07oct2026.md` | OpenAI's mathematics release, read against KS |
 | `KS_outreach_list_22oct26.md`, `KS_outreach_contacts_08nov26.md` | outreach |
 | `maths_rewrite/` | MA's and MB's sources and drafting notes |
+| `maths_drafts_dec26/` | the working notes of the maths papers M1–M10: each paper's drafting and polish handoff |
 | `intake_physics_drafts_nov26/` | the drafting record of all seventeen physics papers: the brief, the findings, the notes, W8's draft |
 | `intake_15oct26/`, `intake_17oct26/`, `intake_24oct26/`, `intake_25oct26/`, `intake_gemini_carbon_12nov26/` | intake folders, as received |
+| `gemini_extended_maths_07dec26/`, `m6_m7_research_dec26/`, `paper_dossiers_dec26/`, `downstream_dec26/` | Gemini's December work as received, with its handoffs and Claude's reviews; kept out of the archive's deposit like every intake folder |
 | `graph_08dec26/`, `refit_24oct26/`, `scratch_26oct26/`, `scripts_15oct26/` | working folders; `graph_08dec26/` holds the rebuilt octality graph, and `scripts_15oct26/` holds the run log of tests 273–355 |
 
 `superseded/` — earlier findings and plans, the working plans that have been carried out, and the October handoff.

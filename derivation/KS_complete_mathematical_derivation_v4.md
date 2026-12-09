@@ -4,13 +4,13 @@
 
 ---
 
-**How to read this.** There is one argument here, set out by topic. The Parts are ordered so that, as far as the topics allow, a result comes after what it uses; a mention of a later section points to where a result is extended or applied. Standard theorems are stated with their hypotheses, and the hypotheses are then verified to hold in the case at hand rather than assumed. A reader should be able to begin at §1 and reach the end without taking anything on trust. Where a proof is long and its home is one of the two mathematics papers, MA or MB, the result is stated here with its hypotheses and the theorem cited; those papers are part of the record, with their scripts. The physics papers are cited by key: R1–R3, G1, S1, S2, S4, S5, Q1 and W1–W8, each deposited at Zenodo with its DOI in `README_sep26.md` (W8 in preparation). Papers I–VIII and mathematics papers 1–5 are the earlier deposits that MA, MB and these papers replace; where a section names one, it names the result's first statement.
+**How to read this.** There is one argument here, set out by topic. The Parts are ordered so that, as far as the topics allow, a result comes after what it uses; a mention of a later section points to where a result is extended or applied. Standard theorems are stated with their hypotheses, and the hypotheses are then verified to hold in the case at hand rather than assumed. A reader should be able to begin at §1 and reach the end without taking anything on trust. Where a proof is long and its home is one of the mathematics papers, MA, MB or M1–M10, the result is stated here with its hypotheses and the theorem cited; those papers are part of the record, with their scripts. The physics papers are cited by key: R1–R3, G1, S1, S2, S4, S5, Q1 and W1–W8, each deposited at Zenodo with its DOI in `README_sep26.md`. Papers I–VIII and mathematics papers 1–5 are the earlier deposits that MA, MB and these papers replace; where a section names one, it names the result's first statement.
 
 **Section numbers.** Each section keeps the number every paper, test and document cites, so the numbers follow the order in which the results were first written down, not the order of the Parts. Each Part opens with the rows of `STATUS_LEDGER.md` it carries, with every route the ledger records; the ledger decides their status.
 
 **Labels.** **[E4]**: a statement in $E^4$. **[OS]**: read through the reconstruction, on the Minkowski side. **[M]**: mathematics, true whatever the physics. An arrow, as in [E4 → OS], marks a result carried across the reconstruction.
 
-**What this document is not.** It is not a summary, not a survey, and not a companion to be dipped into. The physics papers state results; this states proofs, and MA and MB carry the longest of them in full.
+**What this document is not.** It is not a summary, not a survey, and not a companion to be dipped into. The physics papers state results; this states proofs, and MA, MB and M1–M10 carry the longest of them in full.
 
 
 ---
