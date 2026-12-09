@@ -629,3 +629,34 @@ the eternal Schwarzschild geometry has a simple form.
   disconnect: splitting would need a jump to $4\pi^2$. So nothing is lost to a baby universe while $M > 0$, and the arguments that make a closed universe's
   Hilbert space one-dimensional do not apply.
 
+## W8: Collapse without spontaneous radiation: the conditional wavefunction on one leaf, the Diósi–Penrose energy as two lifts, and the quantum Jeans scale on a closed universe
+
+Folder: `papers/physics papers/W8_bundle/`. Paper: `papers/physics papers/W8_bundle/paper/W8.md`. Concept DOI: 10.5281/zenodo.25023874 (https://doi.org/10.5281/zenodo.25023874).
+
+Gravity-related collapse models assign the Diósi–Penrose energy $E_G = \frac1{8\pi G}\int|\nabla(\Phi_A - \Phi_B)|^2\,dV$
+a dynamical role: it sets the decay rate of a superposition of distinct mass distributions. In their spontaneous form,
+localising noise acts on all matter at all times, heating charged particles and producing spontaneous X-ray radiation;
+underground germanium experiments bound the required smearing length at $R_{\rm DP} > 2.54$ Å, excluding nuclear-scale
+smearing.
+
+In a base where space is flat Euclidean four-space and matter occupies one advancing hypersurface (a leaf), with
+gravity induced by one field's fluctuations and Lorentzian physics only through Osterwalder–Schrader reconstruction,
+collapse takes a definite form. One leaf carries one configuration of nodes and cannot split, because the degree of its
+Gauss map is topological ($W_3 = 2\pi^2\deg\nu$). We show that no-signalling forces the node reading: if the wavefunction's density
+$|\psi|^2$ gravitated and collapsed, a distant observer's field variance would depend on the remote measurement basis by
+$\tfrac14(F_L - F_R)^2$. The particle is therefore the node, moving deterministically along the phase-guided worldline
+bundle with equivariant crossing density $|\psi|^2$, and sourcing the leaf's gravitational lift configuration by
+configuration. A measurement outcome is the conditional wavefunction $\psi_Y(x) = \Psi(x, Y)$ given the actual
+configuration $Y$ of the rest of the leaf. The branch-separation time $t_c = (w/\lambda)\sqrt{\ln(|c_-/c_+|/\epsilon)}$
+is set solely by the measuring interaction and contains no $G$, no mass and no $E_G$. There is no fundamental collapse
+rate, no localising noise, no spontaneous radiation and no smearing length needed: the framework predicts a null result
+in underground collapse-radiation searches at every sensitivity. The Diósi–Penrose energy $E_G$ is the Dirichlet cost of
+the difference of two lifts — on the closed leaf, half the Alexandrov–Fenchel Smarr deficit — and governs branch-dependent
+Newtonian entanglement phases rather than a decay rate, so the base predicts positive gravitationally induced
+entanglement.
+
+On the closed leaf the dipole ($\ell = 1$) is a diffeomorphism (Obata), not a density mode. With the quantum pressure
+from the node-to-density Jacobian and local gravity, a self-gravitating quantum fluid has
+$\omega_\ell^2 = \hbar^2\lambda_\ell^2/4m^2a^4 - 4\pi G\rho_0$, and the lowest physical mode, $\ell = 2$, is stable if
+and only if $\rho_0 < 4\hbar^2/\pi Gm^2a^4$.
+

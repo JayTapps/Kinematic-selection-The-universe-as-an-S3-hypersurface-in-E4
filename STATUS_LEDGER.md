@@ -279,7 +279,7 @@ Files that pass the lint. `--gate` fails the commit if any of them picks up a hi
 - `papers/physics papers/W5_bundle/paper/W5.md`
 - `papers/physics papers/W6_bundle/paper/W6.md`
 - `papers/physics papers/W7_bundle/paper/W7.md`
-- `working docs/current/intake_physics_drafts_nov26/W8/draft_w8.md`
+- `papers/physics papers/W8_bundle/paper/W8.md`
 - `working docs/current/maths_rewrite/MA_draft.md`
 - `working docs/current/maths_rewrite/MB_draft.md`
 - `derivation/KS_complete_mathematical_derivation_v4.md`

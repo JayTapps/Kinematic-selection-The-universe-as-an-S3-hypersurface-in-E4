@@ -64,6 +64,7 @@ Each folder holds the paper (`paper/<ID>.md` and its PDF), its verification scri
 | [W5](papers/physics%20papers/W5_bundle) | A closed universe with a tension: what a flat four-space base excludes in cosmology, and where the data stand in November 2026 | [10.5281/zenodo.24322835](https://doi.org/10.5281/zenodo.24322835) |
 | [W6](papers/physics%20papers/W6_bundle) | Censorship from a causal ceiling: no singularity forms, and the maximal density is visible only below one cutoff length | [10.5281/zenodo.24322839](https://doi.org/10.5281/zenodo.24322839) |
 | [W7](papers/physics%20papers/W7_bundle) | The Einstein–Rosen bridge as one smooth leaf: one entropy, two saddles, and no pinch-off in a flat four-space base | [10.5281/zenodo.24322837](https://doi.org/10.5281/zenodo.24322837) |
+| [W8](papers/physics%20papers/W8_bundle) | Collapse without spontaneous radiation: the conditional wavefunction on one leaf, the Diósi–Penrose energy as two lifts, and the quantum Jeans scale on a closed universe | [10.5281/zenodo.25023874](https://doi.org/10.5281/zenodo.25023874) |
 
 Earlier papers (2026, Papers I–XI and the first maths papers), superseded by these, remain in the Zenodo archive; `KS_supersession_manifest_sep26.md` maps them.
 
