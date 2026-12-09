@@ -144,9 +144,8 @@ requirements file is in the repository.
 | `per paper/` | 16 zip bundles: Papers I–VI (`ks_paperN_tests_images.zip`, scripts and figures), Paper VII (`paper7_scripts.zip`), Paper VIII (`paper8_scripts.zip`), mathematics papers 1–3 (`mathspaperN_scripts.zip`), and mathematics papers 4–5 and Papers 9–11 (`KS_*_bundle.zip`, with their drafts) |
 | `pre sep 2026 scripts_superseded/` | 117 scripts written before September 2026: tests 1–5 under their `testN_` names, earlier copies of tests 15–84 and of the legacy and scope tests, `rederive_m_rho.py`, and `retired/` — the retired tests 18–20, `historical/` (tests 6–14 and the KO-era tests 16, 17, 23, 24, 27, 30–32) and the June `session scripts/` |
 
-MA's and MB's tests are also in their bundles; each deposited physics paper's tests (600–617, 619–621) are in its
-bundle, `papers/physics papers/<ID>_bundle/scripts/`, and W8's tests in
-`working docs/current/intake_physics_drafts_nov26/W8/scripts/`.
+MA's and MB's tests are also in their bundles; each physics paper's tests (600–621) are in its bundle,
+`papers/physics papers/<ID>_bundle/scripts/`.
 
 **Not every script gates.** Every script in the main suite loads its libraries under `python3 -I` from any folder.
 The older scripts carry an exit-code wrapper that turns printed verdicts into an exit code and exits 1 on a crash or a
@@ -191,7 +190,7 @@ Not papers: the dated working record. `KS_supersession_manifest_sep26.md` lists 
 | `KS_openai_math_repo_review_07oct2026.md` | OpenAI's mathematics release, read against KS |
 | `KS_outreach_list_22oct26.md`, `KS_outreach_contacts_08nov26.md` | outreach |
 | `maths_rewrite/` | MA's and MB's sources and drafting notes |
-| `intake_physics_drafts_nov26/` | W8 (held) with its test and run log; the drafting record of all seventeen: the brief, the findings, the notes |
+| `intake_physics_drafts_nov26/` | the drafting record of all seventeen physics papers: the brief, the findings, the notes, W8's draft |
 | `intake_15oct26/`, `intake_17oct26/`, `intake_24oct26/`, `intake_25oct26/`, `intake_gemini_carbon_12nov26/` | intake folders, as received |
 | `graph_08dec26/`, `refit_24oct26/`, `scratch_26oct26/`, `scripts_15oct26/` | working folders; `graph_08dec26/` holds the rebuilt octality graph, and `scripts_15oct26/` holds the run log of tests 273–355 |
 

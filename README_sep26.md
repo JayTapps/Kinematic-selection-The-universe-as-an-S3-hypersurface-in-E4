@@ -279,7 +279,8 @@ $\mathrm{adj}\,\mathbb M$. What is new is the analysis of the operator (MA) and 
 All at Zenodo. A concept DOI resolves to the current version. The sixteen physics papers of November 2026 (R1–W7)
 are at their versions of 9 December (1.3 for R3, G1, S1, S2, S4, W1 and W2; 1.4 for W4–W7, S5 and W3; 1.2 for R1, R2 and Q1): each leads with its own DOI, cites its
 companions by key and DOI, and carries in its own bundle every test it cites; W4 adds reflection positivity for
-every mass (Proposition 3.5, `test_652`). Each has its verification scripts and run log; W8 is held.
+every mass (Proposition 3.5, `test_652`). Each has its verification scripts and run log. W8 (9 December, version 1.0)
+completes the series: collapse as the conditional wavefunction on one leaf, with tests 618, 655 and 3023.
 All sixteen are also on aiXiv (aixiv.online), R2 as 2611.01891 and the other fifteen as 2611.01894–2611.01908
 (each paper's ID is in `aixiv/published.json` and the paper plan). The ten maths papers M1–M10 (9 December, version 1.0)
 extend MA and MB; their bundles are in `papers/maths papers/M1_bundle/` to `M10_bundle/`.
@@ -315,6 +316,7 @@ extend MA and MB; their bundles are in `papers/maths papers/M1_bundle/` to `M10_
 | **W5** — A closed universe with a tension: what a flat four-space base excludes in cosmology, and where the data stand in November 2026 | [10.5281/zenodo.24322835](https://doi.org/10.5281/zenodo.24322835) |
 | **W6** — Censorship from a causal ceiling: no singularity forms, and the maximal density is visible only below one cutoff length | [10.5281/zenodo.24322839](https://doi.org/10.5281/zenodo.24322839) |
 | **W7** — The Einstein–Rosen bridge as one smooth leaf: one entropy, two saddles, and no pinch-off in a flat four-space base | [10.5281/zenodo.24322837](https://doi.org/10.5281/zenodo.24322837) |
+| **W8** — Collapse without spontaneous radiation: the conditional wavefunction on one leaf, the Diósi–Penrose energy as two lifts, and the quantum Jeans scale on a closed universe | [10.5281/zenodo.25023874](https://doi.org/10.5281/zenodo.25023874) |
 | Paper I — the postulate and its forced consequences | [10.5281/zenodo.20946486](https://doi.org/10.5281/zenodo.20946486) |
 | Paper II — what can be a leaf (with the mathematical appendix) | [10.5281/zenodo.20946777](https://doi.org/10.5281/zenodo.20946777) |
 | Paper III — horizons and boundaries | [10.5281/zenodo.20947189](https://doi.org/10.5281/zenodo.20947189) |
@@ -344,9 +346,9 @@ mathematics papers 1–5 in `papers/maths papers/`, each as `.md` with a `.pdf` 
 with their verification scripts and run logs (`papers/maths papers/MA_bundle/`, `MB_bundle/`): MA with tests 325–327,
 329–344, 354, 625–627 and 629 and the library `ratjets.py`; MB with tests 345–353, 355, 624 and 628. Their sources are
 `working docs/current/maths_rewrite/MA_draft.md` and `MB_draft.md`. The master derivation and the synthesis are in
-`derivation/`; the repository's derivation is ahead of its deposit. The sixteen physics papers of November 2026 are
-in `papers/physics papers/<ID>_bundle/`, each with its paper (`.md` and `.pdf`), its tests (600–617, 619–621), its run
-log and a README, as deposited. W8, held, and the drafting record are in
+`derivation/`; the repository's derivation is ahead of its deposit. The seventeen physics papers (R1–W8) are in
+`papers/physics papers/<ID>_bundle/`, each with its paper (`.md` and `.pdf`), its tests, its run log and a README, as
+deposited. The drafting record is in
 `working docs/current/intake_physics_drafts_nov26/`, which is in the repository and not in the deposit; the plan is
 `working docs/current/KS_physics_paper_plan_01nov26.md`.
 
@@ -371,8 +373,8 @@ kinematic-selection-archive/
 ├── AI_DISCLOSURE.txt                     AI-assistance disclosure
 ├── derivation/                           the master derivation, the synthesis, and the derivation's changelog
 ├── papers/
-│   ├── physics papers/                   Papers I–VIII (with the Paper II appendix), 9–11, and the sixteen
-│   │                                     November papers as <ID>_bundle/
+│   ├── physics papers/                   Papers I–VIII (with the Paper II appendix), 9–11, and the seventeen
+│   │                                     papers R1–W8 as <ID>_bundle/
 │   └── maths papers/                     MA and MB with their bundles, and mathematics papers 1–5
 ├── scripts/
 │   ├── main suite/                       tests 15–355 and 622–670, legacy and scope tests, helpers, _SILENT_SCRIPTS.txt

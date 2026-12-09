@@ -455,8 +455,8 @@ realizable set near every convex leaf and $J$'s local maximum there, floors on $
 Codazzi equation on the whole sphere, the birth of folds, the operator at every round odd sphere, the Steiner chain,
 the Fisher ladder, Kubota's formulas, the quermassintegral floors off convexity, and the four-dimensional space forms.
 
-**The physics papers.** Sixteen papers cut from the derivation by audience, deposited at Zenodo, each with its own
-tests and run log (`papers/physics papers/<ID>_bundle/`; DOIs in `README_sep26.md`); W8 is held. The plan is
+**The physics papers.** Seventeen papers cut from the derivation by audience, deposited at Zenodo, each with its own
+tests and run log (`papers/physics papers/<ID>_bundle/`; DOIs in `README_sep26.md`). The plan is
 `working docs/current/KS_physics_paper_plan_01nov26.md`.
 
 ## 14. Prior art and positioning
@@ -495,7 +495,8 @@ suite, and `KS_supersession_manifest_sep26.md` names the live file for every rol
 All at Zenodo. A concept DOI resolves to the current version. The sixteen physics papers of November 2026 (R1–W7)
 are at their versions of 9 December (1.3 for R3, G1, S1, S2, S4, W1 and W2; 1.4 for W4–W7, S5 and W3; 1.2 for R1, R2 and Q1): each leads with its own DOI, cites its
 companions by key and DOI, and carries in its own bundle every test it cites; W4 adds reflection positivity for
-every mass (Proposition 3.5, `test_652`). Each has its verification scripts and run log; W8 is held.
+every mass (Proposition 3.5, `test_652`). Each has its verification scripts and run log. W8 (9 December, version 1.0)
+completes the series: collapse as the conditional wavefunction on one leaf, with tests 618, 655 and 3023.
 All sixteen are also on aiXiv (aixiv.online), R2 as 2611.01891 and the other fifteen as 2611.01894–2611.01908
 (each paper's ID is in `aixiv/published.json` and the paper plan). The ten maths papers M1–M10 (9 December, version 1.0)
 extend MA and MB; their bundles are in `papers/maths papers/M1_bundle/` to `M10_bundle/`.
@@ -531,6 +532,7 @@ extend MA and MB; their bundles are in `papers/maths papers/M1_bundle/` to `M10_
 | **W5** — A closed universe with a tension: what a flat four-space base excludes in cosmology, and where the data stand in November 2026 | [10.5281/zenodo.24322835](https://doi.org/10.5281/zenodo.24322835) |
 | **W6** — Censorship from a causal ceiling: no singularity forms, and the maximal density is visible only below one cutoff length | [10.5281/zenodo.24322839](https://doi.org/10.5281/zenodo.24322839) |
 | **W7** — The Einstein–Rosen bridge as one smooth leaf: one entropy, two saddles, and no pinch-off in a flat four-space base | [10.5281/zenodo.24322837](https://doi.org/10.5281/zenodo.24322837) |
+| **W8** — Collapse without spontaneous radiation: the conditional wavefunction on one leaf, the Diósi–Penrose energy as two lifts, and the quantum Jeans scale on a closed universe | [10.5281/zenodo.25023874](https://doi.org/10.5281/zenodo.25023874) |
 | Paper I — the postulate and its forced consequences | [10.5281/zenodo.20946486](https://doi.org/10.5281/zenodo.20946486) |
 | Paper II — what can be a leaf (with the mathematical appendix) | [10.5281/zenodo.20946777](https://doi.org/10.5281/zenodo.20946777) |
 | Paper III — horizons and boundaries | [10.5281/zenodo.20947189](https://doi.org/10.5281/zenodo.20947189) |

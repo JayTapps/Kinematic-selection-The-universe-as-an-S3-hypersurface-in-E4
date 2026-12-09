@@ -7,9 +7,8 @@ explicit pass criteria outranks any prose statement of its result. The status of
 **Where the scripts are.** `scripts/main suite/` holds tests 15–355 and 622–672 with the libraries they import; `scripts/gemini/` holds
 Gemini's tests, numbered from 3001, with their `RUN_LOG.txt`;
 `scripts/referee_tests/` holds 180–190; the MA and MB bundles (`papers/maths papers/MA_bundle/scripts/`,
-`MB_bundle/scripts/`) hold their papers' tests; each deposited physics paper holds its own (600–617, 619–621) in
-`papers/physics papers/<ID>_bundle/scripts/`, and W8's 618 is in
-`working docs/current/intake_physics_drafts_nov26/W8/scripts/`; the scripts written before September 2026 are in
+`MB_bundle/scripts/`) hold their papers' tests; each physics paper holds its own (600–621) in
+`papers/physics papers/<ID>_bundle/scripts/`; the scripts written before September 2026 are in
 `scripts/pre sep 2026 scripts_superseded/`, the retired ones in its `retired/`.
 
 **How to read an entry.** Most scripts print PASS or FAIL against criteria stated before the check and exit 1 on a

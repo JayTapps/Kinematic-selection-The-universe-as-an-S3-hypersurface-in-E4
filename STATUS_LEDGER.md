@@ -21,8 +21,7 @@ plan is `working docs/current/KS_archive_repair_plan_12nov26.md`.
 Rows 1–45 are the results of the November drafts and the batches that followed them; rows 46–81 are the open
 problems and leads; rows 82–142 are the derivation's main results, rows 143–147 the results of 17 November, rows 148–164 those of Gemini's extensions (25 November), rows 165–174 the physics of `rh/fable_nov26` and `rh/gemini_nov26` (3 December); row 175 the induced action varied to Einstein's equations (3 December, from Gemini's action of 2 December); rows 176–178 results of `test_3016` and `test_3020` written in (3 December); rows 179–182 those of `test_3021`, `test_3026` and `test_3033` (5 December); row 183 Bunch–Davies as the measure's only vacuum and row 184 the tripod bridge (7 December); rows 185–198 the results of the ten maths papers M1–M10 (9 December); the derivation opens each Part with its rows and their routes. A result's row is the place its
 status is decided. The paper IDs under "stated in" (R1–R3, G1, S1, S2, S4, S5, Q1, W1–W8) are the physics papers:
-sixteen deposited, their DOIs in `README_sep26.md`, and W8 held. MA, MB and M1–M10 are the maths papers, all
-deposited.
+all seventeen deposited, their DOIs in `README_sep26.md`. MA, MB and M1–M10 are the maths papers, all deposited.
 
 | # | result | status | routes | proved | stated in | work |
 |---|---|---|---|---|---|---|
