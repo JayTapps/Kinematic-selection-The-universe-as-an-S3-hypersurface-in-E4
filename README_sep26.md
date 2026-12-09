@@ -281,7 +281,8 @@ are at their versions of 9 December (1.3 for R3, G1, S1, S2, S4, W1 and W2; 1.4 
 companions by key and DOI, and carries in its own bundle every test it cites; W4 adds reflection positivity for
 every mass (Proposition 3.5, `test_652`). Each has its verification scripts and run log. W8 (9 December, version 1.0)
 completes the series: collapse as the conditional wavefunction on one leaf, with tests 618, 655 and 3023.
-All sixteen are also on aiXiv (aixiv.online), R2 as 2611.01891 and the other fifteen as 2611.01894–2611.01908
+All seventeen are also on aiXiv (aixiv.online), R2 as 2611.01891, the next fifteen as 2611.01894–2611.01908 and W8 as
+2612.03222
 (each paper's ID is in `aixiv/published.json` and the paper plan). The ten maths papers M1–M10 (9 December, version 1.0)
 extend MA and MB; their bundles are in `papers/maths papers/M1_bundle/` to `M10_bundle/`.
 
