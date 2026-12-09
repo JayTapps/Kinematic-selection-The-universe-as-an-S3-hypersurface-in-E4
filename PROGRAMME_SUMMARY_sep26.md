@@ -337,7 +337,8 @@ hypothesis is to show that Weil's functional is one of the measure's own positiv
   $\tfrac32 ABC\lVert\mathbb M^{\rm tf}\rVert^2$ [149] (`test_3003`, `test_3020` P8), and no non-round one in $\mathcal U$
   is conformally immersible in $E^4$ because its normalized Chern–Simons invariant lies strictly between $-2$ and $-1$
   [150] (`test_3025`). $\int|A|^3 \ge 6\sqrt3\,\pi^2$ on every closed hypersurface, and
-  $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ on convex leaves, equality only round [118]. Embedded indefinite realizable
+  $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ on convex leaves and on every star-shaped leaf with $R \ge 0$, equality only
+  round [118]; without $R \ge 0$ it fails, even on star-shaped mean-convex hypersurfaces [197] (`test_3049`). Embedded indefinite realizable
   leaves exist [106]. The degenerate locus has its rank duality and Codazzi block system [117] and its polynomial forms
   [141]; every isolated lump carries a rank-two seam near its edge [119].
 - **Corrugation** [96]. The tensor dressing rides as a $C^{1,\alpha}$ corrugation in codimension one (Nash–Kuiper); the
@@ -356,7 +357,17 @@ hypothesis is to show that Weil's functional is one of the measure's own positiv
   $L_f$ has a double eigenvalue $\psi$ iff $S_f = \psi L_f - \tfrac12\psi^2\gamma$, quadratic $f$ and the four-axis
   cubic give Family 1 only, and where $L_f$ has three distinct eigenvalues the system is involutive with solutions
   depending on six functions of one variable, so the rank-one families are not all the local solutions [151]
-  (`test_3004`–`test_3008`); global completeness on $S^3$ is unsolved [22, 36].
+  (`test_3004`–`test_3008`). Globally no solution is triaxial everywhere, and none comes from a cubic, a first-order
+  bifurcation or an $O(2)\times O(2)$ metric [192]; what remains is a solution with a proper triaxial region [22, 36].
+- **The ten maths papers** [185–198]. Near the round metric and every strictly convex realizable metric the realizable set is a smooth Banach
+  submanifold, with Ebin's slice a chart modulo diffeomorphisms [185, 69]; there $J \le 2\pi^2$ with quantitative $H^2$
+  stability [186], and $DF$ is coercive off umbilics [188]. On every closed hypersurface $J \ge 2\pi^2(1 + g)$ in the
+  Heegaard genus, with $J < 4\pi^2$ only for $S^3$ [193]; folds are born generically at $\delta^{5/2}$ [189]; no global
+  solution of $(df\otimes df)^{TT} = 0$ is triaxial everywhere [192]; on every round odd sphere the linearised operator
+  is the linearised Cotton operator $DC_\gamma$, with $\zeta_{TT}(0) = \dim SO(n+1,1)$ [191]; with $R \ge 0$ the floor
+  $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ holds on every star-shaped leaf, and without it fails [118, 197]; and among the
+  four-dimensional space forms only flat $E^4$ makes $J$ stationary on its leaves [198].
+  (derivation §111; bundles in `papers/maths papers/M1_bundle/` to `M10_bundle/`)
 - **The octality matrix** [131] sets thirty-seven objects in eight fields; every cell of rows 1–30 is read, and only
   four cells of rows 31–37 have no reading in KS.
 
@@ -390,7 +401,8 @@ $O((E/\Lambda)^4)$ [163], and a Bunch–Davies primordial state [183] — are li
 
 ## 12. Unsolved
 
-The positivity step for the Riemann hypothesis [53, 54]; what sets the cutoff length $\ell$ [24]; the number of
+Weil's positivity as one of the measure's own positive forms, KS's route to the Riemann hypothesis (proved by
+Alpöge, November 2026) [53, 54]; what sets the cutoff length $\ell$ [24]; the number of
 generations [20]; a reflection-positive fermion action on the Hurwitz lattice [163]; and the Yang–Mills gap at
 $\Lambda_{\rm QCD}$ on a large leaf [60]. `OPEN_PROBLEMS.md` lists all of them with the leads.
 
@@ -438,7 +450,10 @@ $\xi^{\mathsf T}(\sigma_1g - K)\xi \neq 0$, and its linearisation at the round s
 intertwiner. MB treats the global questions: a closed realization has $\det\mathbb M \ge R^{-6}$ at a farthest point; a
 closed connected metric with $\det\mathbb M > 0$ is realizable iff it is simply connected and $F(g) = 0$; constant
 scalar curvature and local homogeneity force the round metric; and $J(g) = \int\sqrt{\det\mathbb M}\,dV = 2\pi^2$ on every
-closed realizable metric with $\det\mathbb M > 0$.
+closed realizable metric with $\det\mathbb M > 0$. The ten maths papers M1–M10 (December 2026) extend them: the
+realizable set near every convex leaf and $J$'s local maximum there, floors on $J$ by Heegaard genus, the conformal
+Codazzi equation on the whole sphere, the birth of folds, the operator at every round odd sphere, the Steiner chain,
+the Fisher ladder, Kubota's formulas, the quermassintegral floors off convexity, and the four-dimensional space forms.
 
 **The physics papers.** Sixteen papers cut from the derivation by audience, deposited at Zenodo, each with its own
 tests and run log (`papers/physics papers/<ID>_bundle/`; DOIs in `README_sep26.md`); W8 is held. The plan is
@@ -478,17 +493,28 @@ suite, and `KS_supersession_manifest_sep26.md` names the live file for every rol
 ## Deposits
 
 All at Zenodo. A concept DOI resolves to the current version. The sixteen physics papers of November 2026 (R1–W7)
-are at their versions of 30 November and 1 December (1.2; 1.3 for W4–W7; 1.4 for S5 and W3): each leads with its own DOI, cites its
+are at their versions of 9 December (1.3 for R3, G1, S1, S2, S4, W1 and W2; 1.4 for W4–W7, S5 and W3; 1.2 for R1, R2 and Q1): each leads with its own DOI, cites its
 companions by key and DOI, and carries in its own bundle every test it cites; W4 adds reflection positivity for
 every mass (Proposition 3.5, `test_652`). Each has its verification scripts and run log; W8 is held.
 All sixteen are also on aiXiv (aixiv.online), R2 as 2611.01891 and the other fifteen as 2611.01894–2611.01908
-(each paper's ID is in `aixiv/published.json` and the paper plan).
+(each paper's ID is in `aixiv/published.json` and the paper plan). The ten maths papers M1–M10 (9 December, version 1.0)
+extend MA and MB; their bundles are in `papers/maths papers/M1_bundle/` to `M10_bundle/`.
 
 | item | DOI |
 |---|---|
 | **Archive** (concept) | [10.5281/zenodo.21264118](https://doi.org/10.5281/zenodo.21264118) |
-| **MA** — Riemannian three-manifolds as hypersurfaces of Euclidean four-space: the realizability operator, its symbol, and its linearisation at the round sphere (concept; current version 6.1, [10.5281/zenodo.24723795](https://doi.org/10.5281/zenodo.24723795)) | [10.5281/zenodo.23765514](https://doi.org/10.5281/zenodo.23765514) |
-| **MB** — Closed three-manifolds as hypersurfaces of Euclidean four-space: compactness, the homogeneous geometries, and total absolute curvature (concept; current version 5.1, [10.5281/zenodo.24723797](https://doi.org/10.5281/zenodo.24723797)) | [10.5281/zenodo.23805266](https://doi.org/10.5281/zenodo.23805266) |
+| **MA** — Riemannian three-manifolds as hypersurfaces of Euclidean four-space: the realizability operator, its symbol, and its linearisation at the round sphere (concept; current version 6.2, [10.5281/zenodo.25019708](https://doi.org/10.5281/zenodo.25019708)) | [10.5281/zenodo.23765514](https://doi.org/10.5281/zenodo.23765514) |
+| **MB** — Closed three-manifolds as hypersurfaces of Euclidean four-space: compactness, the homogeneous geometries, and total absolute curvature (concept; current version 5.2, [10.5281/zenodo.25019711](https://doi.org/10.5281/zenodo.25019711)) | [10.5281/zenodo.23805266](https://doi.org/10.5281/zenodo.23805266) |
+| **M1** — The Einstein volume of three-manifolds: topological floors, global variational bounds, chiral helicity, and the Gauss-map Skyrme bound | [10.5281/zenodo.25017108](https://doi.org/10.5281/zenodo.25017108) |
+| **M2** — The conformal Codazzi equation on three-dimensional space forms: Ferus potentials, triply orthogonal systems, and global rigidity | [10.5281/zenodo.25017110](https://doi.org/10.5281/zenodo.25017110) |
+| **M3** — The quermassintegral ladder of convex hypersurfaces in Euclidean four-space: exact Alexandrov–Fenchel deficits, the depressed Steiner cubic, and Noether conservation laws | [10.5281/zenodo.25017112](https://doi.org/10.5281/zenodo.25017112) |
+| **M4** — The linearised realizability operator at the round odd sphere is Branson's intertwiner: Cotton–York duality, $\zeta_{TT}^{(n)}(0) = \dim SO(n+1, 1)$, exact functional determinants, and spin-2/spin-0 trace duality | [10.5281/zenodo.25017114](https://doi.org/10.5281/zenodo.25017114) |
+| **M5** — The conformal Fisher ladder $d^2/(d+1)$: spherical Cauchy families, $d$-leg tripod extrema, spectral bathtub inequalities, and characterisations of dimension three | [10.5281/zenodo.25017116](https://doi.org/10.5281/zenodo.25017116) |
+| **M6** — Kubota's integral-geometric formulas on hypersurfaces of Euclidean four-space: exact projection constants, the signed non-convex extension, fold excesses, and intrinsic branch signs | [10.5281/zenodo.25017118](https://doi.org/10.5281/zenodo.25017118) |
+| **M7** — The total scalar curvature quermassintegral inequalities on non-convex hypersurfaces of Euclidean four-space | [10.5281/zenodo.25017120](https://doi.org/10.5281/zenodo.25017120) |
+| **M8** — Local geometry of the realizable set, variational stability of the Einstein volume, and the DeWitt cone on three-manifolds | [10.5281/zenodo.25017122](https://doi.org/10.5281/zenodo.25017122) |
+| **M9** — Three-manifolds as hypersurfaces of four-dimensional space forms: the shifted Einstein adjugate, unimodular Lie groups, and the eight Thurston geometries | [10.5281/zenodo.25017124](https://doi.org/10.5281/zenodo.25017124) |
+| **M10** — Degenerate and folded realizations in Euclidean four-space: nonnegative scalar curvature and 2-convexity, the chiral spinor Weitzenböck identity, 1-jet fold-seam recovery, and the $A_{2m-1}$ fold-birth hierarchy | [10.5281/zenodo.25017126](https://doi.org/10.5281/zenodo.25017126) |
 | **R1** — Szekeres's dipole function is a Doppler factor: the shells of a quasi-spherical Szekeres slice as observers in velocity space | [10.5281/zenodo.24322815](https://doi.org/10.5281/zenodo.24322815) |
 | **R2** — Clocks inside a star: the tilt of the Flamm embedding times the focusing of radial light | [10.5281/zenodo.24322811](https://doi.org/10.5281/zenodo.24322811) |
 | **R3** — Free fall around a slowly rotating star: the meridional drift at second order measures the departure from Kerr, and the frame-dragging weight is the inverse focusing of radial light | [10.5281/zenodo.24322819](https://doi.org/10.5281/zenodo.24322819) |

@@ -134,7 +134,8 @@ The programme summary (`PROGRAMME_SUMMARY_sep26.md`) gives them by topic with th
   (row 26), Markov screening along the advance (row 167), multi-node superadditivity, no signalling, closed-leaf
   Diósi–Penrose energy and positive BMV entanglement from the leaf's history; Weil's explicit formula, trivial zeros as
   the curvature shift (row 170), Pólya's kernel $\Phi$ as the one positive direction (row 171), and the self-dual
-  $\pi/1440$ / completed-zeta identity, with positivity the step that remains for the Riemann hypothesis.
+  $\pi/1440$ / completed-zeta identity. The Riemann hypothesis is proved (Alpöge, November 2026, through GRH); KS's
+  step is Weil's positivity from the measure (row 53).
 - **Mathematics.** Realizability as one operator on metrics, $F(g) = \mathrm{Cod}(\tilde K(g))$, analysed locally (MA)
   and globally (MB): $R \ge 0$ forces TT-ellipticity wherever $\det\mathbb M > 0$ (row 172); $J$'s integrand is
   $\sqrt{\det(-G_{ab})}\,d^3x$ and $J$ is stationary at every realizable metric on every closed orientable 3-manifold;
@@ -142,7 +143,10 @@ The programme summary (`PROGRAMME_SUMMARY_sep26.md`) gives them by topic with th
   the unique critical point and no non-round conformal immersion in $E^4$; $(df\otimes df)^{TT} = 0$ is
   $\mathrm{Cod}_\gamma S_f = 0$ (locally admitting six functions of one variable outside rank-one Hessians);
   intrinsically round shells fail extrinsic roundness in general ($X_\omega$) and pass in the drifting Möbius chart iff
-  swept spheres.
+  swept spheres. M1–M10 (rows 185–198): the realizable set is a Banach submanifold near every convex realizable metric,
+  with Ebin's chart modulo diffeomorphisms at the round one, and $J \le 2\pi^2$ there with $H^2$ stability; $J \ge
+  2\pi^2(1 + g)$ by Heegaard genus; no global triaxial solution of $(df\otimes df)^{TT} = 0$; folds born generically at
+  $\delta^{5/2}$; the linearised Cotton operator $DC_\gamma$ at every round odd sphere.
 
 ## 4. What KS does not claim
 
@@ -166,8 +170,9 @@ Each of these failed and is in `RETRACTIONS_sep26.md`; none is carried anywhere.
   Cao–Hirsch–Inauen ($1/7$ at $n = 3$).
 - The selection result does not solve the general problem of isometrically embedding three-manifolds in $\mathbb R^4$.
   What MA and MB prove about the operator, and what the derivation proves about which physical leaves pass, is
-  stated at exactly the scope proved; the manifold chart modulo diffeomorphisms near the round metric (ledger row 69)
-  and quantitative almost-rigidity (row 78) are among the unsolved problems.
+  stated at exactly the scope proved; the global bound $J \le 2\pi^2$ on $\mathcal U(S^3)$ (ledger row 187) and
+  quantitative almost-rigidity (row 78) are among the unsolved problems, and the manifold chart modulo
+  diffeomorphisms near the round metric is proved (rows 69, 185).
 - The referee burden left is mostly physics: whether the physical leaf is what the postulate says it is, and what
   sets the cutoff length.
 

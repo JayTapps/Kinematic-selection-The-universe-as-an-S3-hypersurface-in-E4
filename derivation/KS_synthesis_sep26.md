@@ -781,13 +781,13 @@ The full list, each item a ledger row, is `OPEN_PROBLEMS.md`. The major ones:
 
 | | |
 |---|---|
-| **the Riemann hypothesis** | the explicit formula is on the stack (§44, §54); the remaining step is to show that Weil's functional is one of the measure's own positive forms, with Alexandrov–Fenchel the candidate (rows 53, 54) |
+| **the Riemann hypothesis** | proved (Alpöge, November 2026, through GRH); the explicit formula is on the stack (§44, §54), and KS's step is to show that Weil's functional is one of the measure's own positive forms, with Alexandrov–Fenchel the candidate (rows 53, 54) |
 | **what sets the cutoff length $\ell$** | the tension does not gravitate (row 59), and the observed term reduces to $\ell$, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ (§70.1, row 24; shared with standard physics) |
 | **the number of generations** | five gates any route must pass (§48, row 20); triality closed (§98) |
 | **the Hurwitz fermion action** | a reflection-positive fermion action on the Hurwitz lattice, the wall for interacting fields (row 163, `test_657`; Kähler–Dirac on Hurwitz cells is the lead) |
 | **the Yang–Mills gap on a large leaf** | the interacting measure is built — finite, reflection positive, unique vacuum and a gap — on every walled leaf (§74); whether the gap stays at $\Lambda_{\rm QCD}$ as the leaf grows is shared with standard physics (row 60) |
 | **the inflaton** | its potential from the geometry (row 46), the OS step to first order in the drift of $\ell$ (row 47), and $f_{\rm NL}$ (row 73) |
-| **the realizable set** | whether every indefinite realizable leaf connects to the convex branch (row 67); quantitative almost-rigidity (row 78); a manifold chart modulo diffeomorphisms near the round metric (row 69); global completeness of $(df\otimes df)^{TT} = 0$ on $S^3$ (rows 22, 36) |
+| **the realizable set** | whether every indefinite realizable leaf connects to the convex branch (row 67); quantitative almost-rigidity (row 78); $J \le 2\pi^2$ on all of $\mathcal U(S^3)$, derived near every convex realizable metric (rows 186, 187); a solution of $(df\otimes df)^{TT} = 0$ on $S^3$ with a proper triaxial region, none being triaxial everywhere (rows 22, 36, 192) |
 
 # XI. Terminology, and two things routinely confused
 

@@ -188,7 +188,8 @@ Berger–Bryant–Griffiths; Bryan–Ivaki–Scheuer arXiv:1906.02381; Lawn–Ro
 **Complementary:** Han–Khuri and BGY work at the determined codimension $n(n+1)/2$ and prove existence; KS is at
 codimension one and proves generic non-existence (`test_230`).
 
-⬜ The manifold chart modulo diffeomorphisms near $\gamma$, the Ebin–Marsden half [69]; the $C^{1,1/2}$ estimate [58].
+✅ The manifold chart modulo diffeomorphisms near $\gamma$, and the Banach submanifold near every convex realizable metric [69, 185].
+⬜ The $C^{1,1/2}$ estimate [58]; $J \le 2\pi^2$ on all of $\mathcal U(S^3)$ [187].
 
 ---
 

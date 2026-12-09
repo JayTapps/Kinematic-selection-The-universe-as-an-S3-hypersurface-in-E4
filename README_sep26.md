@@ -111,7 +111,7 @@ Gravity in KS is one Euclidean action, one wall and the reconstruction, with no 
 
 | file | what it holds |
 |---|---|
-| `STATUS_LEDGER.md` | the status of every result (184 rows: 144 derived, forced or forbidden; 29 unsolved and 6 leads), with its routes, its checks and every place it is stated; every other document is written from it |
+| `STATUS_LEDGER.md` | the status of every result (198 rows: 158 derived, forced or forbidden; 29 unsolved and 6 leads), with its routes, its checks and every place it is stated; every other document is written from it |
 | `OPEN_PROBLEMS.md` | the problems the programme has not solved and its leads, each a ledger row, and the work the archive carries |
 | `RETRACTIONS_sep26.md` | the ideas that failed, why they fail, and what stands in their place; the deposits that carry one |
 | `derivation/KS_complete_mathematical_derivation_v4.md` | the master derivation: every result with its proof |
@@ -223,8 +223,9 @@ closed form as a Bose or Fermi integral [146, 166].
 from the ignition steps, the trivial zeros are the leaf's curvature shift [170], Pólya's kernel $\Phi$ is the one
 positive direction of the pairs-and-ignitions form [171], and every part of Weil's explicit formula has a home on the
 stack [125]. The self-dual invariant between two positions of the leaf gives Ramanujan's $\pi/1440$ identity and the
-completed-zeta Mellin image [164], with $\sigma_3$ pairing harmonic and winding [166]. The step that remains for the
-Riemann hypothesis is positivity [53].
+completed-zeta Mellin image [164], with $\sigma_3$ pairing harmonic and winding [166]. The Riemann hypothesis is
+proved (Alpöge, November 2026, through GRH); KS's step is Weil's positivity as one of the measure's own positive
+forms [53].
 
 **Mathematics.** Gauss's equation is solved, $K = \mathrm{cof}(\mathbb M)/\sqrt{\det\mathbb M}$, and realizability is
 Codazzi on $\tilde K$ [91]; Gauss and Codazzi are the flatness of two chiral connections [116], and one parallel spinor
@@ -241,8 +242,16 @@ metrics on $S^3$ have no indefinite branch, satisfy $J \le 2\pi^2$ with the roun
 [106]. Conformal factors with $(df\otimes df)^{TT} = 0$ satisfy the Codazzi system $\mathrm{Cod}_\gamma S_f = 0$ [147],
 solved in the $O(2)$ sector by developable graphs [36], with ambient rank-one Hessian solutions not all the local
 solutions [22, 151]. Intrinsically round shells fail extrinsic roundness in general ($X_\omega$) and pass in the
-drifting Möbius chart iff they are MA's swept spheres [152]. The tensor dressing rides as a $C^{1,\alpha}$ corrugation
-[96]. The octality matrix sets thirty-seven objects in eight fields [131].
+drifting Möbius chart iff they are MA's swept spheres [152]. The ten maths papers M1–M10 carry this further:
+near the round metric and every strictly convex realizable metric the realizable set is a smooth Banach
+submanifold, with Ebin's slice a chart modulo diffeomorphisms [185, 69]; there $J \le 2\pi^2$ with quantitative $H^2$
+stability [186], and $DF$ is coercive off umbilics [188]. On every closed hypersurface $J \ge 2\pi^2(1 + g)$ in the
+Heegaard genus, with $J < 4\pi^2$ only for $S^3$ [193]; folds are born generically at $\delta^{5/2}$ [189]; no global
+solution of $(df\otimes df)^{TT} = 0$ is triaxial everywhere [192]; on every round odd sphere the linearised operator
+is the linearised Cotton operator $DC_\gamma$, with $\zeta_{TT}(0) = \dim SO(n+1,1)$ [191]; with $R \ge 0$ the floor
+$(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ holds on every star-shaped leaf, and without it fails [118, 197]; and among the
+four-dimensional space forms only flat $E^4$ makes $J$ stationary on its leaves [198]. The tensor dressing rides as a $C^{1,\alpha}$
+corrugation [96]. The octality matrix sets thirty-seven objects in eight fields [131].
 
 **What would kill it.** Each of these is excluded by a theorem (derivation §37): a confirmed open universe
 ($\Omega_k > 0$ in Planck's sign convention) [6], order-one homogeneous shear [94], detected non-trivial topology [95],
@@ -254,7 +263,8 @@ $\bar\theta \ne 0$ (a neutron EDM from strong CP) [7], spontaneous collapse radi
 and a species-dependent speed of light or any Lorentz violation before $O((E/\Lambda)^4)$ [163]. The predictions under
 test are listed in `OPEN_PROBLEMS.md`.
 
-**Unsolved.** The positivity step for the Riemann hypothesis [53, 54]; what sets the cutoff length $\ell$ [24]; the
+**Unsolved.** Weil's positivity as one of the measure's own positive forms, KS's route to the Riemann hypothesis
+(proved by Alpöge, November 2026) [53, 54]; what sets the cutoff length $\ell$ [24]; the
 number of generations [20]; a reflection-positive fermion action on the Hurwitz lattice [163]; and the Yang–Mills gap
 at $\Lambda_{\rm QCD}$ on a large leaf [60]. The full list, with the leads, is `OPEN_PROBLEMS.md`.
 

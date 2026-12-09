@@ -57,7 +57,7 @@
 §37 What would falsify the framework
 
 **Part 14 — The realizability operator**
-§38 Realizability is chiral flatness · §39 The realizability operator: further results · §88 The realizability operator's symbol at every nondegenerate point: where $F$ is elliptic, five conditions, and Cartan's test · §89 The round sphere with the full nonlinear operator: the straight conformal path leaves the realizable set at second order · §91 The polynomial form of realizability at the degenerate locus: silent on realizable metrics, a genuine condition where rank $\mathbb M = 2$ · §92 The symbol's kernel is the immersions', five conditions at every $K$, Cartan's test in exact arithmetic, and a polynomial form of Rivertz's bidegree · §93 The paper's verification bundle: realizability as one parallel spinor, the drift's double root on every base, and the symbol near the degenerate locus · §100 $(df\otimes df)^{TT} = 0$ as a Codazzi condition · §101 Rivertz's six equalities span $W$ · §102 $J$ on every closed orientable 3-manifold and on left-invariant metrics, and $(df\otimes df)^{TT} = 0$ locally
+§38 Realizability is chiral flatness · §39 The realizability operator: further results · §88 The realizability operator's symbol at every nondegenerate point: where $F$ is elliptic, five conditions, and Cartan's test · §89 The round sphere with the full nonlinear operator: the straight conformal path leaves the realizable set at second order · §91 The polynomial form of realizability at the degenerate locus: silent on realizable metrics, a genuine condition where rank $\mathbb M = 2$ · §92 The symbol's kernel is the immersions', five conditions at every $K$, Cartan's test in exact arithmetic, and a polynomial form of Rivertz's bidegree · §93 The paper's verification bundle: realizability as one parallel spinor, the drift's double root on every base, and the symbol near the degenerate locus · §100 $(df\otimes df)^{TT} = 0$ as a Codazzi condition · §101 Rivertz's six equalities span $W$ · §102 $J$ on every closed orientable 3-manifold and on left-invariant metrics, and $(df\otimes df)^{TT} = 0$ locally · §111 The ten maths papers: the realizable set near every convex leaf, floors on $J$, the global Codazzi equation, folds, the round odd spheres and the space forms
 
 **Part 15 — Gauge fields and matter**
 §40 Gauge fields on the leaf · §40a Maxwell and gravitoelectromagnetism on the advancing leaf · §49 The gauge bosons leave $G$ alone · §50 A minimally coupled scalar on the de Sitter stack · §48 The $\Gamma/K$ split and the electroweak coset; five gates for generations · §53 Vorticity, parity, one spin structure, baryogenesis, holography and running · §74 Yang–Mills on the walled leaf: finite, reflection positive and gapped on every leaf · §95 The charge sum from neutrality · §97 The Higgs quartic at the wall and the wall's vacuum energy · §98 Triality relates one generation, its mirror and the Higgs-like vector · §109 Neutrino oscillations from the four-speed budget, and QED on the walled leaf; the wall for interacting fields is the Hurwitz lattice
@@ -4002,13 +4002,14 @@ None of these is exotic; each is an actively searched possibility. That the excl
 | row | result | status | routes |
 |---|------------------------------|------------|--------------------------|
 | 16 | the symbol module is the immersions' module at every nondegenerate $K$ | derived | MA Thm C(3) |
-| 22 | conformal factors with $(df\otimes df)^{TT} = 0$ beyond the zonal ones (see row 36) | derived: every restriction of a function with Hessian of rank $\le 1$ near $S^3$ ($g(a\cdot x) + b\cdot x$, e.g. $x_0^2 + x_1$; $v\psi(a\cdot x/v)$, e.g. $x_0^2/(1 + bx_1)$); they are not all the local solutions (row 151); whether they are all the solutions on $S^3$ is open; the condition is the Codazzi system of row 147 | Saint-Venant; MB's quartic coefficient (Corollary 5.11) |
+| 22 | conformal factors with $(df\otimes df)^{TT} = 0$ beyond the zonal ones (see row 36) | derived: every restriction of a function with Hessian of rank $\le 1$ near $S^3$ ($g(a\cdot x) + b\cdot x$, e.g. $x_0^2 + x_1$; $v\psi(a\cdot x/v)$, e.g. $x_0^2/(1 + bx_1)$); they are not all the local solutions (row 151); whether they are all the solutions on $S^3$ is open, with no global solution triaxial everywhere and none among the cubics, the first-order bifurcations from rank one or the $O(2)\times O(2)$ metrics (row 192), so what remains is a proper triaxial region; the condition is the Codazzi system of row 147 | Saint-Venant; MB's quartic coefficient (Corollary 5.11) |
 | 34 | the Rivertz dualisation: $W^{cd} = \tfrac12\epsilon^{cab}\mathcal R_{ab}{}^d$ is symmetric (the trace identities), the cyclic identity is $\mathrm{tr}(W\mathbb P) = 0$; Rivertz's six equalities span $W$, up to an invertible constant linear change | derived | $\epsilon$-dualisation; the finite span check on the generic 3-jet; Agaoka–Hashinaga Props 4.9, 4.11 (not Schur's lemma alone) |
 | 36 | $(df\otimes df)^{TT} = 0$ in the $O(2)$-invariant sector (MB open problem 7): $(df\otimes df)^{TT} = 0$ iff $\det D^2F = 0$ (developable graphs: cylinders, cones, tangent developables); the Möbius images of zonal functions are not solutions; outside the sector open on $S^3$ (locally they are not all, row 151), the Codazzi system of row 147 | derived in the sector; open outside | averaging + 2-d Saint-Venant; locality of $DF_\gamma$; MA Thm E(1) |
 | 38 | the round leaf's chiral pair is $(A^+, A^-) = (g^{-1}dg, 0)$, $\deg\nu = 1 - 0$ | derived | left-invariant frame; Gauss and Codazzi |
+| 69 | a manifold chart for the realizable set modulo diffeomorphisms near $\gamma$ (the Ebin–Marsden half) | derived (row 185; M8 Theorem 2.2) | the implicit function theorem on the TT complement, $DF_\gamma\vert_{TT}$ invertible (MA Thm E); Ebin's divergence-free slice |
 | 116 | Gauss and Codazzi are the flatness of two chiral connections; the realizability operator is the chiral curvature; reversing the normal swaps them | derived | — |
 | 117 | the degenerate locus: rank duality, the Codazzi block system, realizability there | derived | — |
-| 118 | $\int\lvert K\rvert^3 \ge 6\sqrt3\,\pi^2$ on every closed hypersurface, and $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ on convex leaves, equality only round | derived | AM–GM with Chern–Lashof; Alexandrov–Fenchel |
+| 118 | $\int\lvert K\rvert^3 \ge 6\sqrt3\,\pi^2$ on every closed hypersurface, and $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ on convex leaves and on every star-shaped leaf with $R \ge 0$ (every time-symmetric star-shaped leaf with $\rho \ge 0$), equality only round where $R > 0$; without $R \ge 0$ it fails, even for star-shaped mean-convex hypersurfaces (row 197) | derived | AM–GM with Chern–Lashof; Alexandrov–Fenchel; for $R \ge 0$, $\sigma_2 > 0$ forces $\sigma_1 > 0$ (2-convexity), with Huang–Wu and mean curvature flow at $R \ge 0$, then Guan–Li's quermassintegral inequalities on star-shaped 2-convex hypersurfaces |
 | 119 | every isolated lump carries a rank-two seam near its edge | derived | — |
 | 138 | the realizability operator's symbol: injective modulo the immersions on $\{\det\mathbb M > 0\}$; five conditions; Cartan's test $78 = 55 + 19 + 4$; TT a complement iff $\xi^{\mathsf T}T_1\xi \ne 0$ | derived | — |
 | 140 | realizability as one parallel spinor (one chirality suffices on $\det\mathbb M > 0$) | derived | Lawn–Roth |
@@ -4020,6 +4021,20 @@ None of these is exotic; each is an actively searched possibility. That the excl
 | 151 | $(df\otimes df)^{TT} = 0$ locally (MB open problem 7): $L_f$ has a double eigenvalue $\psi$ iff $S_f = \psi L_f - \tfrac12\psi^2\gamma$, and then $\mathrm{Cod}_\gamma S_f = d\psi\wedge(L_f - \psi\gamma)$; quadratic $f$ and the four-axis cubic give Family 1 only; where $L_f$ has three distinct eigenvalues the system is involutive, with local solutions depending on six functions of one variable, so the rank-one families are not all the local solutions | derived | eigenvalue algebra; the top Clebsch–Gordan shell; the symbol $\xi\wedge(P_\xi L_fP_\xi)^{\rm tf}$, six characteristic covectors, Cartan's test with $s_1 = 6$ |
 | 172 | on $\{\det\mathbb M > 0\}$, $R \ge 0$ makes the first Newton tensor definite: every time-symmetric leaf with $\rho \ge 0$ is TT-elliptic there, funnels included | derived | Gauss ($R = 2\sigma_2$); §88.2's criterion |
 | 173 | the rotation curve reads the static leaf: $Q = 2v^2/c^2r^2$, $P = (v^2)'/c^2r$; rising convex, falling a funnel, every seam a peak | derived | Proposition 39.6; $v^2 = Gm/r$ |
+| 185 | the realizable set near the round metric and near every strictly convex realizable metric on $S^3$ is a smooth Banach submanifold of $\mathrm{Met}^{k,\alpha}$ with tangent space $\ker DF$; at $\gamma$, Ebin's divergence-free slice meets it transversely, a chart for $\mathcal Z/\mathrm{Diff}(S^3)$ near $[\gamma]$ modulo $O(4)$ (MA open problem 1; MB open problem 5) | derived | the implicit function theorem on the TT complement, $DF_\gamma\vert_{TT}$ invertible (MA Thm E); at a convex realizable $g_0$, the coercive estimate on the slice $\mathcal S(g_0)$ (row 188) |
+| 186 | $J \le 2\pi^2$ near the round metric and near every strictly convex realizable metric, with $J(g) \le 2\pi^2 - c\lVert w - \Psi(v)\rVert_{H^2}^2$ and equality exactly at the realizable metrics (MB open problem 2, locally); on $\mathcal U_+$, $J'(\varphi\tilde K) = -\tfrac14\int\varphi\lvert\tilde K^{1/2}Y\tilde K^{-1/2}\rvert^2$, so $\nabla J = 0$ there iff $F = 0$ | derived | the chart of row 185; $J''$ strictly $H^2$-coercive on the slice (MB Thm 5.5 at $\gamma$; on the convex cone by homotopy, M8 Thm 4.2); the normal-variation identity |
+| 187 | $J \le 2\pi^2$ on all of $\mathcal U(S^3)$, with equality only at the realizable metrics (MB open problem 2) | open; derived on the left-invariant metrics (row 149), the $O(2)\times O(2)$-invariant metrics (row 193) and near every convex realizable metric (row 186) | the variational characterisation of the convex leaves |
+| 188 | coercive estimates for $DF$ off umbilics (MA open problem 4): on the slice $\mathcal S(g_0)$ at every strictly convex realizable metric, in $C^{k,\alpha}$ and $H^s$; and at every metric of $\mathcal U_+ \cup \mathcal U_-$ for the augmented operator in the $K$-adapted gauge, whose symbol norm is an exact four-term sum of squares, positive past the TT-characteristic wall and on the $\mathbb M$-null cone | derived | Agmon–Douglis–Nirenberg; the exact symbol norm |
+| 189 | the generic birth of folds (MB open problem 4): for an open dense set of one-parameter families leaving the convex cone, the first exit is a simple zero $\kappa_1 = 0 < \kappa_2 \le \kappa_3$ at an isolated point (a double zero is ten Codazzi-constrained jet equations in four variables, codimension 6), so MB's $\delta^{5/2}$ law is generic; at an $A_{2m-1}$ onset, $J - 2\pi^2 \propto \delta^{2 + 1/(2m)}$ with an exact coefficient | derived | Thom transversality; the $A_{2m-1}$ normal forms of Arnold, Gusein-Zade and Varchenko; MB Prop 6.6 |
+| 190 | off the realizable set: the chiral spinor Weitzenböck identity on every $g \in \mathcal U$, in which $R$ cancels by Gauss and the Clifford term is the contracted Codazzi obstruction; a fold seam's 1-jet recovered intrinsically, with the tight embedded $S^2\times S^1$ tube ($J = 4\pi^2$); the complete two-ended Flamm paraboloid has $J = 2\pi^2$ at every mass | derived | Lichnerowicz with the chiral connection; the seam's frame-independent 1-jet |
+| 191 | the round odd spheres $S^{2m+1}$: $\delta\mathbb M^{(n)} = \tfrac{1}{n-2}\,\delta(-G)$, so $DF^{(n)}_\gamma = DC_\gamma$ on all of $\mathrm{Sym}^2$, factorising as MA Theorem E (MA open problem 5 at the round sphere), and $\zeta_{TT}^{(n)}(0) = \dim SO(n+1,1)$; at $n = 3$, $2{\star}DF_\gamma = \mathrm{curl}\circ(-\Delta + 2)$ is Branson's intertwiner in the conformal BGG sequence, the TT determinants are elementary closed forms, the Kontsevich–Vishik anomaly vanishes, and the spin-2 and spin-0 traces balance level by level | derived | the Lovelock adjugate's first variation; Rubin–Ordóñez's TT multiplicities with Hurwitz zeta; Gilkey's odd-dimensional heat coefficients |
+| 192 | $(df\otimes df)^{TT} = 0$ globally on $S^3$ (MB open problem 7): the closed Lamé forms $H_i\theta^i$ of a Codazzi pair, so no global solution has three distinct eigenvalues everywhere; no non-zonal cubic solves it; no rank-one solution bifurcates at first order; every $O(2)\times O(2)$ solution is constant; the global conformal-potential lock $w = \tfrac12f^2 - \varphi$; on $H^3$ a global two-parameter family | derived | Ferus potentials; the triply orthogonal system; the flat Lorentzian metric $P(L)$ |
+| 193 | $J$ on closed hypersurfaces and metrics: $J \ge 2\pi^2(1 + g)$ with $g$ the Heegaard genus, and $J < 4\pi^2$ only for $S^3$; tubes saturate the floors; on $O(2)\times O(2)$-invariant metrics of $\mathcal U(S^3)$, $2\pi^2 - J = 2\pi^2\int(\sqrt{A'A''} - \sqrt{-B'B''})^2$, zero exactly on the convex realizable ones; no conformally round or $SO(3)$-symmetric metric of $\mathcal U(S^3)$ is on the indefinite branch; the chiral Chern–Simons sum and the Berger helicity $H(g_r) = -64\pi^2r^2(r^2 - 1)^2/(4 - 3r^2)$ | derived | Chern–Lashof with Morse theory and Heegaard splittings; the warped-product square; Obata-type signature argument |
+| 194 | the Steiner chain's invariants: the depressed Steiner cubic's complete invariant pair $(I_2, \mathcal C_3)$; Noether's sixteen translation laws and three Minkowski–Hsiung scaling laws; flat $E^4$ the only base whose Steiner chain is scale-invariant; the scale-invariant isoperimetric bound from Costa–Stam concavity | derived | Steiner's formula; Noether's first theorem; Minkowski–Hsiung |
+| 195 | the conformal Fisher ladder $d^2/(d+1)$ characterises $d = 3$ three ways; the spectral cutoff's bathtub minimum is $\tfrac94$ at $d = 3$, rational only there for $2 \le d \le 25$; the cylinder Weyl count matches Euler–Legendre scaling only at $d = 3$; the $d$-leg tripod extremum is $d^2/(d+1)$ at equal arms | derived | the spherical Cauchy family's Fisher metric; the bathtub principle; Hurwitz zeta |
+| 196 | Kubota's formulas in $E^4$: the exact projection constants for $q = 3, 2, 1$; a signed Kubota theorem on non-convex hypersurfaces, its fold excesses and convexity rigidity; the Kubota Newton-flux integrands separate the branches of $\mathcal U$ by sign | derived | the Reilly–Newton Stokes identity on lit regions; the Gauss map's degree |
+| 197 | the quermassintegral floors off convexity in $E^4$: $SO(3)$-symmetric hypersurfaces satisfy both; without $R \ge 0$ both $W_2^3/W_0 \ge 108\pi^4$ and $W_2^4/V \ge 2592\pi^6$ fail (the Clifford plateau with $W_2 < 0$; a star-shaped mean-convex hyperboloid for the first; a non-star-shaped mean-convex one for both); with $R \ge 0$ both hold on star-shaped hypersurfaces, and $W_2^2 \ge 6\pi^2W_1$ on every $S^3$ (row 118) | derived | exact Sturm certificates on rational hyperboloids; 2-convexity from $R \ge 0$ |
+| 198 | three-manifolds in the four-dimensional space forms $M^4(\kappa)$: the shifted Einstein adjugate; $J_\kappa$ not stationary for $\kappa \ne 0$; every left-invariant metric on $SU(2)$ and every unimodular Lie group classified; the eight Thurston geometries' atlas (row 105 at $\kappa = 0$); Sol as an explicit complete hypersurface of $H^4(-1)$, unique and extrinsically non-homogeneous; no compact quotient of Sol immerses in any $M^4(\kappa)$; Cartan's isoparametric family has Chern–Simons invariant $-20$ | derived | Gauss–Codazzi in $M^4(\kappa)$; Milnor frames; Bryant–Florit–Ziller's curvature-homogeneous classification, reproved and identified |
 
 ## §38. Realizability is chiral flatness
 
@@ -4166,6 +4181,11 @@ Alexandrov–Fenchel in Schneider's normalisation gives $W_2^2 \ge 3W_1W_3$ and
 $W_1^2 \ge 3W_0W_2$, hence $W_2^3/W_0 \ge 27W_3^2 = 108\pi^4$; and $W_2 = \tfrac12\int R$.
 $\square$ Over all metrics this scale-free Einstein–Hilbert functional has no floor. Realizability
 supplies one, at the round value: a further route to the round ground state. `test_280` P1.
+The floor holds on every star-shaped leaf with $R \ge 0$, so on every time-symmetric star-shaped leaf with
+$\rho \ge 0$ (M7 Theorem 5.1, `test_3049` P5): $R = 2\sigma_2 \ge 0$ forces 2-convexity (Huang–Wu, with mean curvature
+flow at $R \ge 0$), and Guan–Li's quermassintegral inequalities hold on star-shaped 2-convex hypersurfaces, with
+equality only round when $R > 0$. Without $R \ge 0$ it fails, even on star-shaped mean-convex hypersurfaces (§111.7,
+ledger row 197).
 
 ### §39.3 Why $n = 3$: one more reason
 
@@ -4596,7 +4616,7 @@ rational points, in stereographic coordinates. Theorem 100.1 and §100.2 are MB 
 - **What the Codazzi form gives.** The classification of solutions is a question about this Codazzi system. Locally
   it is answered: the system is involutive, with solutions depending on six functions of one variable, more than the
   rank-one families (§102.3, row 151). In the $O(2)$-invariant sector it reduces to $\det D^2F = 0$ (§89.2; MB
-  Proposition 5.13). On the whole $S^3$ it is rows 22 and 36.
+  Proposition 5.13). On the whole $S^3$ it is rows 22 and 36, and no solution is triaxial everywhere (§111.3, row 192).
 
 ---
 
@@ -4699,8 +4719,104 @@ realizable up to a conformal factor either (MB Proposition 5.21).
   involutive (characters $s_1 = 6$, $s_2 = s_3 = 0$; kernel dimension 6 at jet orders 3 to 6, with no compatibility
   condition), so by Cartan–Kähler it has local real-analytic solutions with three distinct eigenvalues of $L_f$,
   depending on six functions of one variable.* (`test_3007`) The local solutions are more than the rank-one families;
-  the classification on $S^3$ is rows 22 and 36. On flat $\mathbb R^3$ the triaxial
+  the classification on $S^3$ is rows 22 and 36, with no global solution triaxial everywhere (§111.3). On flat $\mathbb R^3$ the triaxial
   quadratic already has $(df\otimes df)^{TT} = 0$ at full rank three. (MB Propositions 5.15–5.16, Theorem 5.17.)
+
+---
+
+## §111. The ten maths papers: the realizable set near every convex leaf, floors on $J$, the global Codazzi equation, folds, the round odd spheres and the space forms — Holds (`test_3034`–`test_3049`)
+*M1–M10 (December 2026) extend MA and MB, assuming nothing about the framework. Each carries its scripts and run log in
+`papers/maths papers/M<n>_bundle/`; the DOIs are in `README_sep26.md`. Their results are ledger rows 185–198, and
+rows 22, 69 and 118 move with them.*
+
+### §111.1 The realizable set near every convex leaf (M8; rows 69, 185, 186, 188)
+- **Theorem 111.1 (the chart; M8 Theorems 2.2, 5.2).** *Near $\gamma$, and near every strictly convex realizable
+  metric on $S^3$, $\mathcal Z = \{g \in \mathcal U : F(g) = 0\}$ is a smooth Banach submanifold of $\mathrm{Met}^{k,\alpha}$
+  with tangent space $\ker DF$. At $\gamma$, Ebin's divergence-free slice meets it transversely: a chart for
+  $\mathcal Z/\mathrm{Diff}(S^3)$ near $[\gamma]$, modulo $O(4)$.* The implicit function theorem runs on the TT
+  complement, where $DF_\gamma\vert_{TT}$ is invertible (MA Theorem E); at a convex $g_0$ it runs on the slice
+  $\mathcal S(g_0)$ with the coercive estimate below. MA open problem 1 and MB open problem 5 (`test_3042` P4b,
+  `test_3034` P5).
+- **Theorem 111.2 ($J$ near every convex leaf; M8 Theorems 2.3, 4.2, 5.1, 5.3).** *There
+  $J(g) \le 2\pi^2 - c\lVert w - \Psi(v)\rVert_{H^2}^2$, with equality exactly on $\mathcal Z$. On $\mathcal U_+$,
+  $J'(\varphi\tilde K) = -\tfrac14\int\varphi\lvert\tilde K^{1/2}Y\tilde K^{-1/2}\rvert^2$, so $\nabla J = 0$ there iff
+  $F = 0$.* $J''$ is strictly $H^2$-coercive on the slice, at $\gamma$ by MB Theorem 5.5 and across the convex cone by
+  homotopy (`test_3034` P2c, P3). The bound on all of $\mathcal U(S^3)$ is row 187.
+- **Coercivity off umbilics (M8 Theorems 5.2(1), 6.1; MA open problem 4).** On the slice at every strictly convex
+  realizable metric, $DF$ satisfies Douglis–Nirenberg estimates in $C^{k,\alpha}$ and $H^s$. At every metric of
+  $\mathcal U_+ \cup \mathcal U_-$ the augmented operator in the $K$-adapted gauge is elliptic: its symbol norm is an
+  exact four-term sum of squares, positive past the TT-characteristic wall and on the $\mathbb M$-null cone
+  (`test_3034` P6a–P6c, `test_3042` P5).
+
+### §111.2 Floors on $J$ (M1; rows 149, 174, 193)
+- **Theorem 111.3 (M1 Theorems 3.1–3.4).** *On every closed hypersurface of $E^4$, $J \ge 2\pi^2(1 + g)$ with $g$ the
+  Heegaard genus, and $J < 4\pi^2$ only for $S^3$; tubes saturate the floors.* Chern–Lashof with Morse theory and
+  Heegaard splittings (`test_3044`).
+- **Theorem 111.4 (M1 Theorem 4.1).** *On the $O(2)\times O(2)$-invariant metrics of $\mathcal U(S^3)$,
+  $2\pi^2 - J = 2\pi^2\int(\sqrt{A'A''} - \sqrt{-B'B''})^2$, zero exactly on the convex realizable ones.* MB open
+  problem 2 on a second family after the left-invariant metrics (row 149; `test_3037` P1–P2a).
+- No conformally round or $SO(3)$-symmetric metric of $\mathcal U(S^3)$ lies on the indefinite branch (M1 Theorem 4.2);
+  the chiral Chern–Simons sum gives the Berger helicity $H(g_r) = -64\pi^2r^2(r^2 - 1)^2/(4 - 3r^2)$ (M1 Theorem 5.1,
+  `test_3040` P2, `test_3025`); the Gauss map's Skyrme bound is row 174 (M1 Theorem 6.1).
+
+### §111.3 The conformal Codazzi equation on the whole sphere (M2; rows 22, 36, 147, 151, 192)
+- **Theorem 111.5 (M2 Theorem 4.2).** *A Codazzi pair on $S^3$ has closed Lamé forms $H_i\theta^i$, so no global
+  solution of $(df\otimes df)^{TT} = 0$ has three distinct eigenvalues everywhere.*
+- No non-zonal homogeneous cubic solves it (M2 Theorem 3.2); no rank-one solution bifurcates at first order (Theorem
+  3.3); every $O(2)\times O(2)$ solution is constant (Theorem 5.1, through the flat Lorentzian metric $P(L)$); a global
+  solution satisfies the conformal-potential lock $w = \tfrac12f^2 - \varphi$ (Theorem 7.1); on $H^3$ there is a global
+  two-parameter family (Theorem 6.2). `test_3006`–`test_3008`, `test_3035`, `test_3036`, `test_3043`. What remains of
+  row 22 is a solution with a proper triaxial region.
+
+### §111.4 Folds, and the metrics off the realizable set (M10; rows 172, 189, 190)
+- **Theorem 111.6 (M10 Theorem 5.1; MB open problem 4).** *For an open dense set of one-parameter families leaving the
+  convex cone, the first exit is a simple zero $\kappa_1 = 0 < \kappa_2 \le \kappa_3$ at an isolated point, so MB's
+  $\delta^{5/2}$ law is generic; at an $A_{2m-1}$ onset $J - 2\pi^2 \propto \delta^{2 + 1/(2m)}$, with an exact
+  coefficient.* A double zero is ten Codazzi-constrained jet equations in four variables, codimension 6 (Thom
+  transversality; `test_3039` P4a–P4c, `test_355` P3).
+- On every $g \in \mathcal U$, realizable or not, the chiral spinor Weitzenböck identity holds: $R$ cancels by Gauss and
+  the Clifford term is the contracted Codazzi obstruction (M10 Theorem 3.1). A fold seam's 1-jet is recovered
+  intrinsically, with the tight embedded $S^2\times S^1$ tube at $J = 4\pi^2$ (Theorem 4.1); the complete two-ended
+  Flamm paraboloid has $J = 2\pi^2$ at every mass (Proposition 2.2); $R \ge 0$ gives 2-convexity and TT-ellipticity on
+  both branches (Theorem 2.1, row 172).
+
+### §111.5 The operator at the round odd spheres (M4; rows 40, 191)
+- **Theorem 111.7 (M4).** *On $S^{2m+1}$, $\delta\mathbb M^{(n)} = \tfrac{1}{n-2}\,\delta(-G)$, so $DF^{(n)}_\gamma = DC_\gamma$
+  on all of $\mathrm{Sym}^2$, factorising as MA Theorem E, and $\zeta_{TT}^{(n)}(0) = \dim SO(n+1,1)$.* At $n = 3$,
+  $2{\star}DF_\gamma = \mathrm{curl}\circ(-\Delta + 2)$ is Branson's intertwiner in the conformal BGG sequence; the TT
+  determinants are elementary closed forms, the Kontsevich–Vishik anomaly vanishes, and the spin-2 and spin-0 traces
+  balance level by level (row 40). `test_3040`, `test_672`, `test_3045`. MA open problem 5 holds at the round sphere;
+  the operator off it for odd $n \ge 5$ is the part that remains.
+
+### §111.6 The Steiner chain, the Fisher ladder and Kubota (M3, M5, M6; rows 130, 153, 184, 194–196)
+- The depressed Steiner cubic has the complete invariant pair $(I_2, \mathcal C_3)$; Noether gives sixteen translation
+  laws and three Minkowski–Hsiung scaling laws; flat $E^4$ is the only base whose Steiner chain is scale-invariant
+  (M3 Theorems 3.1, 4.1, 4.3; `test_623`, `test_633`, `test_661`, `test_662`).
+- The conformal Fisher ladder $d^2/(d+1)$ characterises $d = 3$ three ways; the spectral cutoff's bathtub minimum is
+  $\tfrac94$ at $d = 3$, rational only there for $2 \le d \le 25$; the $d$-leg tripod extremum is $d^2/(d+1)$ at equal
+  arms (M5 Theorems 2.1, 3.1, 3.2, 4.1, 4.2; `test_606`, `test_651`, `test_312`, `test_659`, `test_3046`). The bridge
+  to the leaf's energy is row 184.
+- Kubota's projection constants in $E^4$ are exact for $q = 3, 2, 1$; a signed Kubota theorem holds on non-convex
+  hypersurfaces, with its fold excesses and convexity rigidity, and the Newton-flux integrands separate the branches of
+  $\mathcal U$ by sign (M6; `test_3047`).
+
+### §111.7 The quermassintegral floors off convexity (M7; rows 118, 197)
+- **Theorem 111.8 (M7 Theorem 5.1).** *With $R \ge 0$, both $W_2^3/W_0 \ge 108\pi^4$ and $W_2^4/V \ge 2592\pi^6$ hold on
+  every star-shaped hypersurface of $E^4$, and $W_2^2 \ge 6\pi^2W_1$ on every embedded $S^3$.* Proposition 39.5 thus holds on
+  every time-symmetric star-shaped leaf with $\rho \ge 0$.
+- $SO(3)$-symmetric hypersurfaces satisfy both (M7 Theorem 2.1). Without $R \ge 0$ both fail: the Clifford plateau
+  with $W_2 < 0$, a star-shaped mean-convex hyperboloid for the first, a non-star-shaped mean-convex one for both
+  (Theorems 3.2, 4.1, 4.3), certified by exact Sturm sequences on rational hyperboloids (`test_3048`, `test_3049`).
+
+### §111.8 The four-dimensional space forms (M9; rows 105, 198)
+- **Theorem 111.9 (M9 Theorem 3.1).** *In $M^4(\kappa)$ with $\kappa \ne 0$, $J_\kappa$ is not stationary at the
+  realizable metrics, and for $\kappa > 0$ it has no critical point anywhere on the definite branch.* Among the space
+  forms, flat $E^4$ alone makes the Einstein volume stationary on its leaves (row 148).
+- Every left-invariant metric on $SU(2)$ and every unimodular Lie group is classified in $M^4(\kappa)$ (Theorems 4.1,
+  5.1); the eight Thurston geometries' atlas extends row 105 (Theorem 6.1); Sol is an explicit complete hypersurface of
+  $H^4(-1)$, unique and extrinsically non-homogeneous, and no compact quotient of Sol immerses in any $M^4(\kappa)$
+  (Theorem 6.2, Corollary 6.3); Cartan's isoparametric family has Chern–Simons invariant $-20$ (Proposition 4.4).
+  `test_3038`, `test_3041`, `test_671`.
 
 ---
 
@@ -5983,8 +6099,8 @@ at any sensitivity (§43.3; Donadi et al.; the Majorana Demonstrator).
 
 | row | result | status | routes |
 |---|------------------------------|------------|--------------------------|
-| 53 | RH: the explicit-formula functional $W$ is one of the KS measure's own positive forms | open (the remaining step; Alexandrov–Fenchel the candidate) | Weil's criterion in OS form |
-| 54 | the zeros' heights as free-fermion nodes | open | — |
+| 53 | RH: the explicit-formula functional $W$ is one of the KS measure's own positive forms. $W$ is positive: GRH, and with it RH, is proved (Alpöge, November 2026, formalized in Lean and checked against Mathlib), and Weil's criterion makes $W \ge 0$ equivalent to RH. The open step is KS's own: $W$ as a positive form of the measure | open (the identification; Alexandrov–Fenchel the candidate) | Weil's criterion in OS form; RH itself from Alpöge's GRH |
+| 54 | the zeros' heights as free-fermion nodes (the zeros on the critical line by GRH, Alpöge 2026) | open | — |
 | 55 | the step's half in $M_{\rm end}/T_{\rm end} = -\zeta(-1)$ is Euler–Maclaurin's half (the ratio from $\sum n$ directly) | lead | — |
 | 125 | RH's structure on the stack: OS reflection is $s \leftrightarrow 1 - s$; $\zeta$ in the leaf's spectrum; primes from the ignition steps; the counterterm carries the zeros; every part of Weil's explicit formula has a home | derived | Connes; Berry–Keating |
 | 128 | the wall is the step: maximum entropy under the hard bound; the endpoint ratios $1/12 = -\zeta(-1)$ and $1/24$ | derived | Shannon |
@@ -6033,8 +6149,9 @@ finite at the first zero while $\mathrm{Re}\,P \to -\infty$.
 
 **RH in KS** is therefore the statement that *the lift's response has no singularity for
 $\mathrm{Re}\,w > \tfrac12$*: the dent built up by the ignitions up to $x$ stays within about
-$\sqrt x$ of its smooth part. The prime sum converges only to the right of the strip and exists
-inside it only by extension, which is where any KS proof has to land.
+$\sqrt x$ of its smooth part. RH is proved (Alpöge, November 2026, through GRH, formalized in Lean), so this holds: the lift's response is
+regular on the whole half-plane. The prime sum converges only to the right of the strip and exists inside it only by
+extension, which is where KS's own route to the same positivity has to land (row 53).
 
 **§44.5 The remaining ingredients.**
 - [OS] Reflection positivity gives a positive self-adjoint Hamiltonian, so its spectrum is real:
@@ -6045,7 +6162,8 @@ inside it only by extension, which is where any KS proof has to land.
   are evenly spaced, which the zeros are not. The operator needed is the dressed one, with the
   ignitions and the lift.
 
-**The remaining step (ledger row 53): positivity on the right object.** Alexandrov–Fenchel is the convex-geometry form
+**KS's step (ledger row 53): positivity on the right object.** RH is proved (Alpöge, November 2026, through GRH, formalized in Lean); the step is to
+obtain its positivity from the measure. Alexandrov–Fenchel is the convex-geometry form
 of the Hodge index theorem (Khovanskii–Teissier), and the Hodge index theorem is what puts the
 zeros on the line in Weil's proof for curves over finite fields, applied to the graph of the
 Frobenius map on the curve paired with itself. In KS, Frobenius corresponds to the advance step by
@@ -6061,7 +6179,7 @@ about time reversal (§58.6); the zeros' heights as those nodes is ledger row 54
 
 ---
 
-## §54. The explicit formula on the stack — Holds (`test_304`); RH's remaining step named exactly
+## §54. The explicit formula on the stack — Holds (`test_304`); KS's step to Weil's positivity named exactly
 
 *This is §44's Hilbert–Pólya route, with Connes' absorption spectrum and Berry–Keating's dilation, which is the
 advance, plus a new link: every part of Weil's explicit formula has a home on the stack.*
@@ -6185,11 +6303,11 @@ is the theta group's cusp scattering (ledger row 52).
   the positivity of a state, on the Lorentzian side of the turn; reflection positivity has a sum kernel,
   $S(u + u')$. The OS theorem takes the second to the first, and the Euclidean partner of Weil's form is
   Lagarias's, $\sum_\gamma 1/(k^2 + \gamma^2)$.
-- **The target.** Show that $W$ is one of the KS measure's own positive forms: a Lee–Yang-type
-  positivity of the one-sided heat-trace sum that survives the continuum subtraction, with
-  Alexandrov–Fenchel (§34g, the Hodge index theorem) as the candidate. Then the framework's forced
-  positivity (Remark 34j.7: no positivity, no reconstruction, no physics) puts every zero on the
-  line.
+- **The target.** RH is proved (Alpöge, November 2026, through GRH, formalized in Lean), so $W \ge 0$. KS's step is to show that $W$ is one of
+  the KS measure's own positive forms: a Lee–Yang-type positivity of the one-sided heat-trace sum that survives the
+  continuum subtraction, with Alexandrov–Fenchel (§34g, the Hodge index theorem) as the candidate. Then the
+  framework's forced positivity (Remark 34j.7: no positivity, no reconstruction, no physics) is the reason every zero
+  is on the line.
 
 ### §54.9 What the known routes assume, and what KS supplies
 - **Assumed elsewhere.** Hilbert–Pólya assumes a self-adjoint operator. Berry–Keating assumes
@@ -6326,7 +6444,7 @@ That is the microscopic form of the Das–Jevicki $\rho^3$ term in Theorem 42.2.
 
 ### §58.7 Dyson's quasicrystal meets Lee–Yang — Holds (`test_304` P1; P7)
 Dyson (2009, *Birds and Frogs*): if RH holds, the zeros form a one-dimensional quasicrystal, a
-point set whose Fourier transform is also discrete. **`test_304`'s scan is that quasicrystal's
+point set whose Fourier transform is also discrete. RH is proved (Alpöge, November 2026), so they do. **`test_304`'s scan is that quasicrystal's
 diffraction pattern**: summing over the zeros along the advance gives Bragg peaks at the ignition
 steps $\ln p^m$, with von Mangoldt weights (§54.3).
 
@@ -8312,7 +8430,8 @@ picks the Landau level is the leaf's own $SU(2)_\pm$ split.** `test_310` P4.
 ### §67.8 What the matrix is
 - Every cell of rows 1–30 carries a result, a definite resolution, or a cross-reference.
 - **RH targets:** four cells stand as the programme's targets, marked (target, RH): 5.8, 7.8, 9.8 and 23.8, the
-  zeros as nodes and Weil's positivity (ledger rows 53, 54).
+  zeros as nodes and Weil's positivity from the measure (ledger rows 53, 54); RH itself is proved (Alpöge, November
+  2026).
 - **An RH lead (ledger row 52):** $\theta(\tau) = \sum e^{i\pi n^2\tau}$ is the stage operator's trace on
   §46's plane, with Euclidean $y$ and Lorentzian $x$. It is modular for the theta group:
   - $S$ is the OS inversion through $a = 1/\Lambda$ (§54.4, §62);
@@ -8565,7 +8684,7 @@ of eight fields that are kept separate outside KS. Every reading in a cell is an
 
 **How to read it.** A filled cell cites a canon or tested result. **(lead)** marks a reading not yet tested. **→**
 marks a cross-reference: the reading lives in the rows named and is not counted twice. **(target, RH)** marks the
-four cells whose reading is RH's remaining step (§54.8). **—** marks a cell with no reading. Each blank is a place
+four cells whose reading is KS's route to Weil's positivity (§54.8). **—** marks a cell with no reading. Each blank is a place
 where the object ought to have a reading in that field. Rows 1–30 carry a reading in every cell; the cells of rows
 31–37 without one are listed in §87.6.
 
@@ -8895,7 +9014,6 @@ A mass on one leaf and a separation between two leaves are one variable, $\nu u 
 |---|------------------------------|------------|--------------------------|
 | 66 | how a flow approaches the kernel's density cap (Navier–Stokes near the cap) | open | — |
 | 68 | §26a carried across the degenerate locus with Theorem 39.2 | open | — |
-| 69 | a manifold chart for the realizable set modulo diffeomorphisms near $\gamma$ (the Ebin–Marsden half) | open | — |
 | 24 | what sets the cutoff length $\ell$ | open | — |
 | 25 | the hoop conjecture in the base's form | open | — |
 | 70 | gravitational-wave energy as the weak-limit defect of $K\wedge K$ under corrugations rougher than $C^{1,1/2}$ (Isaacson's stress; Burnett; Green–Wald) | open | the fluid parallel: Reynolds stress, Onsager's 1/3 (Isett) |
@@ -8940,9 +9058,10 @@ These are definite; the data decide them.
 ### §72.3 Open
 
 **Major.**
-1. **RH:** Weil's functional $W$ as one of the measure's own positive forms (§54.8; ledger row 53), with
-   Alexandrov–Fenchel the candidate, the matrix's RH cells 5.8, 7.8, 9.8 and 23.8, and the zeros' heights as
-   free-fermion nodes (§58.6; ledger row 54).
+1. **RH through the measure:** RH is proved (Alpöge, November 2026, through GRH, formalized in Lean), so Weil's functional $W$ is positive; KS's
+   step is $W$ as one of the measure's own positive forms (§54.8; ledger row 53), with Alexandrov–Fenchel the
+   candidate, the matrix's RH cells 5.8, 7.8, 9.8 and 23.8, and the zeros' heights as free-fermion nodes (§58.6;
+   ledger row 54).
 2. **What sets $\ell$** (ledger row 24).
 3. **Generations** (§48; ledger row 20; the triality route closed, §98).
 
@@ -8975,11 +9094,13 @@ These are definite; the data decide them.
   ledger row 58);
 - the conformal factors with $(df\otimes df)^{TT} = 0$ outside the $O(2)$-invariant sector on $S^3$, the Codazzi
   system of §100 (§89.2; ledger rows 22, 36); locally the rank-one families are not all the solutions (§102.3, ledger
-  row 151);
+  row 151); globally none is triaxial everywhere (§111.3, row 192), so what remains is a solution with a proper
+  triaxial region;
 - whether every indefinite realizable leaf connects to the convex branch (§26c; ledger row 67), the revolution class
   connected (MB Proposition 7.4), and §26a carried across the degenerate locus with Theorem 39.2 (ledger row 68);
-- a manifold chart for the realizable set modulo diffeomorphisms near $\gamma$, the Ebin–Marsden half of the
-  equivariant implicit-function construction (MA open problem 1; ledger row 69);
+- $J \le 2\pi^2$ on all of $\mathcal U(S^3)$ (MB open problem 2; ledger row 187), derived on the left-invariant metrics
+  (row 149), the $O(2)\times O(2)$-invariant metrics and near every convex realizable metric (§111.1–§111.2, rows 186,
+  193);
 - quantitative almost-rigidity (ledger row 78), and the four Sbrana–Cartan classes through the operator (§26b; ledger
   row 79).
 
@@ -9052,4 +9173,5 @@ one mechanism (§69.3; ledger row 184).
 | §93 | L46 | The paper's verification bundle: realizability as one parallel spinor, the drift's double root on every base, and the symbol near the degenerate locus |
 | §94–§99 | — | Fable's November exploration (`rh/`): the flat ambient forced, the charge sum, the lift kernel's spectral dimension, the Higgs quartic at the wall, triality closed, the leaf's free energy and its prior art |
 | §100–§101 | — | Gemini's independent-route draft (17 November; `rh/gemini_nov26`), its two pure-mathematics results, checked: the closed form for $DF_\gamma(df\otimes df)$, and Rivertz's six span $W$ |
+| §111 | — | The ten maths papers M1–M10 (9 December; `test_3034`–`test_3049` and the bundles' scripts): the realizable set near every convex leaf, floors on $J$, the global Codazzi equation, folds, the round odd spheres, the Steiner chain, the Fisher ladder, Kubota, the quermassintegral floors off convexity, the space forms |
 | §102–§110 | — | Gemini's extensions (19 November; tests 3001–3033 in `scripts/gemini`): $J$ on closed three-manifolds, MA problem 2, the Steiner ladder at every amplitude, Penrose on the closed leaf, Wald and Komar, the freeze-out, no echoes, memory and ringdown, CPT, several nodes, the neutrino phase, QED and the Hurwitz lattice, $\sum m_\nu$ |

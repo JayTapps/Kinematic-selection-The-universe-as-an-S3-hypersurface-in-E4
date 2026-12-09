@@ -36,8 +36,10 @@ These are definite; the data decide them (derivation §72.2).
 
 ### Major
 
-1. **RH.** Weil's functional $W$ as one of the measure's own positive forms (row 53), with Alexandrov–Fenchel the
-   candidate; the zeros' heights as free-fermion nodes (row 54). The matrix's RH cells are 5.8, 7.8, 9.8 and 23.8.
+1. **RH through the measure.** RH is proved (Alpöge, November 2026, through GRH, formalized in Lean), so Weil's
+   functional $W$ is positive. KS's step is $W$ as one of the measure's own positive forms (row 53), with
+   Alexandrov–Fenchel the candidate, and the zeros' heights as free-fermion nodes (row 54). The matrix's RH cells are
+   5.8, 7.8, 9.8 and 23.8.
 2. **What sets $\ell$** (row 24).
 3. **Generations** (row 20; the triality route closed, RETRACTIONS F33).
 
@@ -73,10 +75,13 @@ These are definite; the data decide them (derivation §72.2).
 
 - the $C^{1,1/2}$ estimate for the chiral realizability equations, ½ being the only possible threshold (row 58);
 - conformal factors with $(df\otimes df)^{TT} = 0$ outside the $O(2)$-invariant sector on $S^3$: the Codazzi system of row 147
-  (rows 22, 36); locally the rank-one families are not all the solutions (row 151);
+  (rows 22, 36); locally the rank-one families are not all the solutions (row 151); globally none is triaxial
+  everywhere, and none comes from a cubic, a first-order bifurcation or an $O(2)\times O(2)$ metric (row 192), so what
+  remains is a solution with a proper triaxial region;
 - whether every indefinite realizable leaf connects to the convex branch (row 67; the revolution class connected, MB Proposition 7.4);
 - §26a carried across the degenerate locus with Theorem 39.2 (row 68);
-- a manifold chart for the realizable set modulo diffeomorphisms, the Ebin–Marsden half (row 69);
+- $J \le 2\pi^2$ on all of $\mathcal U(S^3)$ (row 187), derived on the left-invariant metrics (row 149), the
+  $O(2)\times O(2)$-invariant metrics (row 193) and near every convex realizable metric (row 186);
 - quantitative almost-rigidity (row 78);
 - the four Sbrana–Cartan classes through the operator (row 79).
 
