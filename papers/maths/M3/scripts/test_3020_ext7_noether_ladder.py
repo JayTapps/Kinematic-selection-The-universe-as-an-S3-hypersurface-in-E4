@@ -1,28 +1,27 @@
 #!/usr/bin/env python3
-r"""test_3020_ext7_noether_ladder — Noether I & II across the quermassintegral ladder, nabla W_1, TT AF positivity, and Wald/Komar.
+r"""test_3020_ext7_noether_ladder — Noether I & II across the quermassintegral ladder, nabla W_1, TT AF positivity.
 
-Serves: derivation §104 (row 153), derivation §105.3 (row 155), G1, R2 Thm. 3.2, R3 §5 Prop. 5.1.
+Serves: M3 (see its Appendix V). This bundle copy keeps the checks M3 uses: P1-P8 and C1-C3.
   Imports exact polynomial helpers from test_3019_ext6_cubic_AF_and_mellin and degree-4 jet helpers
   from test_3001_item1_J_gradient.
 
 Conventions:
-  - 3-metric signature (+, +, +), units G = c = 1; negative Einstein endomorphism M^a_b = -G^a_b = (1/2) R delta^a_b - Ric^a_b.
+  - 3-metric signature (+, +, +); negative Einstein endomorphism M^a_b = -G^a_b = (1/2) R delta^a_b - Ric^a_b.
   - Unit S^3 subset R^4 with left-invariant orthonormal quaternion frame {e_0, e_1, e_2} ([e_a, e_b] = 2 eps_{abc} e_c),
     L_h = nabla^2 h + h gamma, normalized quermassintegrals w_k = W_k / (2 pi^2).
-  - Exact rational arithmetic (Fractions, Jet4, Jet5) for Parts 1-3 and Flamm horizon; float64 (tol 1e-14)
-    for relativistic star profiles in Part 4.
+  - Exact rational arithmetic (Fractions, Jet4, Jet5) throughout.
 
 Pre-registered claims:
-  P1 [exact] Noether I on generic finite-amplitude non-zonal convex leaf h_0 (with l=1 shift) across
-     parallel-advance shifts delta in {0, 1/2, 3, -1/3}: all 16 E^4 translation laws vanish, all 3
-     Minkowski-Hsiung scaling laws hold, both advance charges I_2 = w_2^2 - 3 w_1 w_3 and
+  P1 [exact] Noether I on generic finite-amplitude non-zonal convex hypersurface h_0 (with l=1 shift) across
+     parallel shifts delta in {0, 1/2, 3, -1/3}: all 16 E^4 translation laws vanish, all 3
+     Minkowski-Hsiung scaling laws hold, both shift invariants I_2 = w_2^2 - 3 w_1 w_3 and
      I_3 = 27 w_0 w_3^2 - 9 w_1 w_2 w_3 + 2 w_2^3 == 27 avg(det L_{f~}) are invariant across delta,
      the depressed Steiner cubic holds identically, and u_crit^2 = I_2/9 > 0.
   P2 [exact + numeric] Skewness sign flip on zonal quadrupole +/- (x0^2 - 1/4): C_3/(2 pi^2) = +/- 5/64,
      I_2 = 15/16, and at the W_1 = 0 radius u_crit = sqrt(5/48), w_0(u_crit) > 0 for (+) and < 0 for (-).
   P3 [exact] Noether II 4th-order entropy gradient nabla W_1(g) on generic anisotropic non-realizable
      metric in U (Jet4): Euler-Lagrange variation identity and scaling trace law hold identically.
-  P4 [exact] Triaxial realizable leaf z = (y0^2 + 2 y1^2 + 4 y2^2)/2 + y0 y1 y2/3 (Jet4): Euler-Lagrange
+  P4 [exact] Triaxial realizable hypersurface z = (y0^2 + 2 y1^2 + 4 y2^2)/2 + y0 y1 y2/3 (Jet4): Euler-Lagrange
      identity, scaling trace law, K-orthogonality D_B . K == 0, and (nabla W_1) . K == R/2 hold identically.
   P5 [exact] Degree-5 jet (Jet5) Noether II Bianchi law on generic anisotropic non-realizable 5-jet
      (seed 2027): max |nabla W_1(0)| > 0 and exact covariant divergence div_g(nabla W_1(g)) == [0, 0, 0].
@@ -32,26 +31,16 @@ Pre-registered claims:
   P7 [exact] Zeta-regularized TT traces computed directly from exact even polynomials 2(n^2 - 4) lam_k(n)
      via zeta(0) = -1/2, zeta(-2j) = 0 (j >= 1) with n = 1, 2 subtracted: Tr_zeta(lam_0..3) = [-5, -9, -4, 0]
      and both AF combinations equal Tr_zeta((3/4)(n^2 - 1)^2) == +3.
-  P8 [exact] Global nonlinear Milnor Smarr/AF identity on U_Milnor: computing M = -G directly from the
+  P8 [exact] Global nonlinear Milnor AF identity on U_Milnor: computing M = -G directly from the
      Koszul Levi-Civita connection of left-invariant g = diag(A, B, C) on SU(2) at 4 points gives
      M_i = P_i/(A B C) > 0 and w_2^2 - 3 w_1 w_3 == (3/2)(A B C)||M^{tf}||_F^2 >= 0 (0 iff A = B = C).
-  P9 [numeric, tol 1e-14] Komar charge and Tolman integral in relativistic static stars:
-     (a) uniform-density Schwarzschild interior star (2M/R = 0.4): Q_Komar(r) == F(r)(m + 4 pi r^3 p) == m(r)
-         and dQ/dr == 4 pi r^2 F(rho + 3 p) across 0 < r <= R, with F(R) = 1, Q_Komar(R) = M;
-     (b) non-uniform anisotropic star: Q_Komar(r) != m(r) for r < R, yet Q_Komar == F(m + 4 pi r^3 p_r) and
-         dQ/dr == 4 pi r^2 F(rho + p_r + 2 p_t) hold within relative error 1e-14.
-  P10 [exact] E^4 Flamm horizon Wald Noether charge (M = 5): vertex curvature kappa = 1/(4 M) derived from
-      r(Z) = 2 M + Z^2/(8 M) matches surface gravity (1/2) f'(2 M), and Q_Wald[xi_E] = kappa A_H/(8 pi)
-      == T_H S_H == M/2 == Q_Komar(r_+)/2.
-  C1 [control] Perturbed combination w_2^2 - 2 w_1 w_3 (wrong coefficient 2 vs 3) fails parallel-advance
+  C1 [control] Perturbed combination w_2^2 - 2 w_1 w_3 (wrong coefficient 2 vs 3) fails parallel-shift
      invariance across delta in {0, 1/2, 3, -1/3}.
   C2 [control] Omitting the 4th-order double-curl term D_B from nabla W_1(g) (keeping only the ADM term)
      breaks both the off-shell Euler-Lagrange identity (Jet4) and the Bianchi law div_g(adm_part) != 0 (Jet5).
   C3 [control] Outside U_Milnor at (A, B, C) = (1, 1, 5), the Koszul Einstein endomorphism M has a negative
      eigenvalue; and perturbing af1_eig from 6 lam_2 - 3 lam_1 - 9 lam_3 to 6 lam_2 - 2 lam_1 - 9 lam_3
      breaks af1_eig == af2_eig at n = 3, 4, 5.
-  C4 [control] Omitting the focusing factor F(r) from F(r)(m + 4 pi r^3 p_r) fails the Komar identity
-     inside both the uniform and non-uniform stars (relative error > 0.05 at r = 0.4 R_s).
 """
 from fractions import Fraction as Fr
 import itertools
@@ -261,7 +250,7 @@ def poly_mul_1d(p, q):
     return out
 
 
-def verify_part1_noether1_and_advance_charges():
+def verify_part1_noether1_and_shift_invariants():
     h0 = poly_add(
         poly_add({(0, 0, 0, 0): Fr(2)}, poly_add({(2, 0, 0, 0): Fr(1, 3)}, {(0, 0, 0, 0): Fr(-1, 12)})),
         poly_add(poly_add({(1, 1, 0, 0): Fr(1, 4)}, {(1, 1, 1, 0): Fr(1, 5)}), {(0, 0, 1, 0): Fr(1, 6)}),
@@ -335,7 +324,7 @@ def verify_part1_noether1_and_advance_charges():
         f"c3=+/-{c3_plus}, i2={i2_z}, w0(u_crit)=({w0_at_uc_plus:+.6f}, {w0_at_uc_minus:+.6f})",
     )
 
-    # C1 [control]: Perturbed functional w_2^2 - 2 w_1 w_3 is NOT invariant under parallel advance
+    # C1 [control]: Perturbed functional w_2^2 - 2 w_1 w_3 is NOT invariant under a parallel shift
     c1_ok = len(set(bad_I2_vals)) == len(bad_I2_vals)
     check(
         "C1 [control] Perturbed combination w_2^2 - 2 w_1 w_3 is not invariant across delta in {0, 1/2, 3, -1/3}",
@@ -490,7 +479,7 @@ def verify_part2_noether2_entropy_gradient():
     g_real = [[(Jet4.const(1) if i == j else Jet4()) + dz[i] * dz[j] for j in range(3)] for i in range(3)]
     r_real = eval_W1_EL_and_trace(g_real, fx["h_arb"], is_realizable=True)
     check(
-        "P4 Realizable triaxial leaf K(0)=diag(1,2,4)+cubic: EL=0, trace=0, D_B.K=0, (nabla W_1).K=R/2",
+        "P4 Realizable triaxial hypersurface K(0)=diag(1,2,4)+cubic: EL=0, trace=0, D_B.K=0, (nabla W_1).K=R/2",
         r_real["el_res"] == 0
         and r_real["tr_res"] == 0
         and r_real["dot_dc_K"] == 0
@@ -633,7 +622,7 @@ def verify_part2_noether2_entropy_gradient():
     )
 
 
-def verify_part3_tt_hessians_and_milnor_smarr():
+def verify_part3_tt_hessians_and_milnor_af():
     def t_add(a, b, s=Fr(1)):
         return (poly_add(a[0], b[0], s), poly_add(a[1], b[1], s), poly_add(a[2], b[2], s))
 
@@ -825,7 +814,7 @@ def verify_part3_tt_hessians_and_milnor_smarr():
         f"Tr_zeta(lam_0..3)={tr_z}, Tr_zeta(AF1)={tr_z_af1}, Tr_zeta(AF2)={tr_z_af2}, direct={tr_z_af_direct}",
     )
 
-    # P8: Global nonlinear Milnor Smarr/AF identity computed directly from Koszul connection of g = diag(A,B,C)
+    # P8: Global nonlinear Milnor AF identity computed directly from Koszul connection of g = diag(A,B,C)
     p8_ok = True
     for A, B, C in [(Fr(1), Fr(1), Fr(1)), (Fr(10), Fr(11), Fr(12)), (Fr(11), Fr(12), Fr(13)), (Fr(12), Fr(13), Fr(14))]:
         M_mat = koszul_milnor_M(A, B, C)
@@ -853,7 +842,7 @@ def verify_part3_tt_hessians_and_milnor_smarr():
         if (A == B == C) != (lhs_mil == 0):
             p8_ok = False
     check(
-        "P8 Global Milnor Smarr/AF identity from Koszul connection: w_2^2-3w_1w_3 == (3/2) Vol^2 ||M^{tf}||_F^2 >= 0",
+        "P8 Global Milnor AF identity from Koszul connection: w_2^2-3w_1w_3 == (3/2) Vol^2 ||M^{tf}||_F^2 >= 0",
         p8_ok,
         "verified across 4 Milnor points (round S^3 gives 0, anisotropic points > 0)",
     )
@@ -868,120 +857,9 @@ def verify_part3_tt_hessians_and_milnor_smarr():
     )
 
 
-def verify_part4_wald_komar_star_and_horizon():
-    R_s = 10.0
-    M = 2.0
-    C_comp = 2.0 * M / R_s
-    cos_R = math.sqrt(1.0 - C_comp)
-    max_rel_err = 0.0
-    max_tolman_err = 0.0
-    max_unif_m_err = 0.0
-    surf_ok = True
-    unif_noF_err = 0.0
-    for frac in [0.1, 0.3, 0.4, 0.5, 0.75, 0.95, 1.0]:
-        r = frac * R_s
-        m_r = M * (frac**3)
-        cos_a = math.sqrt(1.0 - C_comp * frac * frac)
-        N_r = 1.5 * cos_R - 0.5 * cos_a
-        dcos_dr = -(2.0 * M * r / (R_s**3)) / cos_a
-        dN_dr = -0.5 * dcos_dr
-        Q_komar = (r * r) * dN_dr * cos_a
-        F_r = N_r / cos_a
-        four_pi_r3_p = 3.0 * m_r * (cos_a - cos_R) / (3.0 * cos_R - cos_a)
-        rhs = F_r * (m_r + four_pi_r3_p)
-        max_rel_err = max(max_rel_err, abs(Q_komar - rhs) / rhs)
-        max_unif_m_err = max(max_unif_m_err, abs(Q_komar - m_r) / m_r)
-        dQ_dr = 3.0 * M * r * r / (R_s**3)
-        tolman_rhs = F_r * ((3.0 * m_r / r) + 3.0 * (four_pi_r3_p / r))
-        max_tolman_err = max(max_tolman_err, abs(dQ_dr - tolman_rhs) / tolman_rhs)
-        if frac == 0.4:
-            unif_noF_err = abs(Q_komar - (m_r + four_pi_r3_p)) / abs(Q_komar)
-        if frac == 1.0:
-            surf_ok = abs(Q_komar - M) < 1e-14 and abs(F_r - 1.0) < 1e-14
-
-    max_nu_err = 0.0
-    max_nu_tol_err = 0.0
-    min_nu_qm_diff = float("inf")
-    nu_noF_err = 0.0
-    for frac in [0.2, 0.4, 0.6, 0.8, 1.0]:
-        r = frac * R_s
-        x = frac
-        m_r = M * (x**3) * (5.0 - 2.0 * x * x) / 3.0
-        dm_dr = (M / R_s) * (5.0 * x * x - (10.0 / 3.0) * (x**4))
-        d2m_dr2 = (M / (R_s**2)) * (10.0 * x - (40.0 / 3.0) * (x**3))
-        cos2 = 1.0 - 2.0 * m_r / r
-        cos_a = math.sqrt(cos2)
-        dcos2_dr = -2.0 * (dm_dr * r - m_r) / (r * r)
-        d2cos2_dr2 = -2.0 * (d2m_dr2 * r * r - 2.0 * dm_dr * r + 2.0 * m_r) / (r**3)
-        F_r = math.exp(-0.25 * (1.0 - x * x) ** 2)
-        dlnF_dr = (1.0 - x * x) * x / R_s
-        d2lnF_dr2 = (1.0 - 3.0 * x * x) / (R_s**2)
-        N_r = cos_a * F_r
-        dlnN_dr = 0.5 * dcos2_dr / cos2 + dlnF_dr
-        d2lnN_dr2 = 0.5 * (d2cos2_dr2 * cos2 - dcos2_dr**2) / (cos2**2) + d2lnF_dr2
-        dN_dr = N_r * dlnN_dr
-        four_pi_rho = dm_dr / (r * r)
-        four_pi_pr = (cos2 / r) * dlnN_dr - m_r / (r**3)
-        d2N_over_N = d2lnN_dr2 + dlnN_dr**2
-        four_pi_pt = 0.5 * (cos2 * (d2N_over_N + dlnN_dr / r) + 0.5 * dcos2_dr * (dlnN_dr + 1.0 / r))
-        Q_komar = (r * r) * dN_dr * cos_a
-        if frac < 1.0:
-            min_nu_qm_diff = min(min_nu_qm_diff, abs(Q_komar - m_r))
-        rhs = F_r * (m_r + (r**3) * four_pi_pr)
-        max_nu_err = max(max_nu_err, abs(Q_komar - rhs) / abs(rhs))
-        if frac == 0.4:
-            nu_noF_err = abs(Q_komar - (m_r + (r**3) * four_pi_pr)) / abs(Q_komar)
-        dQ_dr = r * r * cos_a * N_r * (d2N_over_N + 2.0 * dlnN_dr / r + 0.5 * dlnN_dr * dcos2_dr / cos2)
-        tol_rhs = r * r * F_r * (four_pi_rho + four_pi_pr + 2.0 * four_pi_pt)
-        max_nu_tol_err = max(max_nu_tol_err, abs(dQ_dr - tol_rhs) / abs(tol_rhs))
-
-    p9_ok = (
-        max_rel_err < 1e-15
-        and max_tolman_err < 1e-15
-        and max_unif_m_err < 1e-15
-        and surf_ok
-        and min_nu_qm_diff > 1e-3
-        and max_nu_err < 1e-14
-        and max_nu_tol_err < 1e-14
-    )
-    check(
-        "P9 Relativistic uniform and non-uniform anisotropic stars: Q_Komar=F(m+4pi r^3 p_r) and Tolman dQ/dr",
-        p9_ok,
-        f"unif_err={max_rel_err:.2e}, unif_m_err={max_unif_m_err:.2e}, nu_err={max_nu_err:.2e}, nu_tol={max_nu_tol_err:.2e}",
-    )
-
-    # P10: E^4 Flamm horizon Wald Noether charge derived from r(Z) = 2 M + Z^2/(8 M)
-    M_bh = Fr(5)
-    # Flamm profile r(Z) = c0 + c1 Z + c2 Z^2 with c0 = 2 M, c1 = 0, c2 = 1/(8 M)
-    r_at_0 = 2 * M_bh
-    dr_dZ_0 = Fr(0)
-    d2r_dZ2_0 = 2 * Fr(1, 8) / M_bh
-    # Vertex curvature kappa = r''(0) / (1 + r'(0)^2)^{3/2} (exact rational since r'(0) = 0)
-    kappa_flamm = d2r_dZ2_0
-    # Cross-check against Schwarzschild surface gravity (1/2) f'(r_+) for f(r) = 1 - 2 M / r => f'(r) = 2 M / r^2
-    kappa_sg = Fr(1, 2) * (2 * M_bh / (r_at_0 * r_at_0))
-    A_H_div_pi = 4 * r_at_0 * r_at_0
-    T_H_times_pi = kappa_flamm / 2
-    S_H_div_pi = A_H_div_pi / 4
-    Q_wald = kappa_flamm * A_H_div_pi / 8
-    check(
-        "P10 E^4 Flamm horizon (M=5): vertex curvature kappa == (1/2)f'(2M) == 1/(4M) and Q_Wald == T_H S_H == M/2",
-        kappa_flamm == kappa_sg == Fr(1, 4) / M_bh and Q_wald == T_H_times_pi * S_H_div_pi and 2 * Q_wald == M_bh,
-        f"kappa={kappa_flamm}, A_H/pi={A_H_div_pi}, Q_Wald={Q_wald}, M/2={M_bh / 2}",
-    )
-
-    # C4 [control]: Omitting focusing factor F(r) fails Komar identity inside both stars
-    check(
-        "C4 [control] Omitting focusing factor F(r) breaks Q_Komar identity inside both stars at r=0.4 R_s",
-        unif_noF_err > 0.05 and nu_noF_err > 0.05,
-        f"unif_rel_err_noF={unif_noF_err:.3f}, nu_rel_err_noF={nu_noF_err:.3f}",
-    )
-
-
 if __name__ == "__main__":
-    verify_part1_noether1_and_advance_charges()
+    verify_part1_noether1_and_shift_invariants()
     verify_part2_noether2_entropy_gradient()
-    verify_part3_tt_hessians_and_milnor_smarr()
-    verify_part4_wald_komar_star_and_horizon()
+    verify_part3_tt_hessians_and_milnor_af()
     print("\nALL PASS" if not FAIL else f"\nFAILURES: {FAIL}")
     _sys.exit(1 if FAIL else 0)

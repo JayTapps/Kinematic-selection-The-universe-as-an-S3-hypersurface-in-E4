@@ -1,8 +1,7 @@
 """test_3037 -- Extension D Part 1 (Vol. 2 Thms 26, 27, 28, 32): Global J <= 2pi^2, monotone flow, & Yang-Mills equivalence.
 
 Serves:
-  - working docs/current/gemini_extended_maths_07dec26/Vol2_Extensions_ADE.md
-    (Theorems 26, 27, 28, 32)
+  - M1 and M8 (see their Appendix V).
 
 Conventions:
   - O(2) x O(2) metric on S^3: g = dth^2 + A(th)^2 dph^2 + B(th)^2 dps^2 on [0, L],

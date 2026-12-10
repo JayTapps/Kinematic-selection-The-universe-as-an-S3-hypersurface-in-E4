@@ -1,8 +1,7 @@
 """test_3038 -- Extension D Part 2 (Vol. 2 Thms 29, 30, 31): Space forms S^4/H^4, Bianchi IX, & all 8 Thurston geometries.
 
 Serves:
-  - working docs/current/gemini_extended_maths_07dec26/Vol2_Extensions_ADE.md
-    (Theorems 29, 30, 31)
+  - M9 (see its Appendix V).
 
 Conventions:
   - Unimodular 3D Lie group in Milnor orthonormal frame (e_1, e_2, e_3):

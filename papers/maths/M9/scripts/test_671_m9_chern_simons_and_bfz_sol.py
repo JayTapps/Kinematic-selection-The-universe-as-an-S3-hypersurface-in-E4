@@ -1,6 +1,6 @@
 """test_671: M9's two independent checks: Chern-Simons along Cartan's family, and Bryant-Florit-Ziller's f_{-1} is Sol.
 
-Serves: M9 (working draft, `working docs/current/maths_drafts_dec26/M9_bundle/`), Theorem 4.1(2), Proposition 4.3,
+Serves: M9, Theorem 4.1(2), Proposition 4.3,
 Proposition 4.4, Theorem 6.2 and Remark 6.4. Written 8 December 2026 in the review of Gemini's M9 draft, by routes
 the draft does not use.
 

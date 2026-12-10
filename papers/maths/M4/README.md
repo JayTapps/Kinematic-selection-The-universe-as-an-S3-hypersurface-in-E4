@@ -22,7 +22,7 @@
 | `scripts/test_3018_smarr_measure_bridge.py` | four-way shell trace identity ($n(n^2 - 4)$ for $3 \le n \le 19$), closed-form walled quartic sum, and failing multiplicity/factor controls (7 checks total; P3–P4, C3 serve M4) |
 | `scripts/test_3040_ext_f_odd_dims_helicity_regge.py` | odd-sphere Lovelock variation $\delta\mathbb M^{(n)} = \tfrac{1}{n-2}\delta(-G)$, $DF^{(n)}_\gamma = DC_\gamma$, gaps $288, 120, \tfrac{2688}{25}$, $SO(n+1)$ Weyl dimensions & $\zeta_{TT}^{(n)}(0) = 10, 21, 36, 55, 78$ ($n=3,5,7,9,11$), controls (12 checks total; P1a–P1c, C1a serve M4) |
 | `scripts/test_3045_m4_exact_determinants_and_duality.py` | exact symbolic + 50-digit closed forms for $\ln\det_\zeta$ of $P_1, P_3, \tfrac{1}{2}P_3^2, \tfrac{1}{16}P_1P_3$ on $TT(S^3)$, $(B^2-4)$ on scalar shape modes, and $DF^{(5)*}_\gamma DF^{(5)}_\gamma|_{TT}$ on $S^5$; universal odd-power cancellation & zero multiplicative anomaly + controls (5 checks) |
-| `RUN_LOG.txt` | verbatim output of all twelve scripts under `python3 -I` (70 checks, all pass) |
+| `RUN_LOG.txt` | verbatim output of all twelve scripts under `python3 -I` (64 checks, all pass) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check (`P1`, `P2`, …) that reproduce it.

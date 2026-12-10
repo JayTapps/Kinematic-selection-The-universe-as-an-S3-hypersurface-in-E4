@@ -28,7 +28,7 @@ binom(-s, k) = (-1)^k (s)_k / k!, which is exact at small s, and K = 400. SECOND
 still agreed only to ~1e-11, because at 40 digits the pole term zeta_H(1 + p s0, 3) ~ 1/(p s0) ~ 3e29 carries only
 ~11 digits after the point. Re-run at 70 digits.
 
-BUNDLE EDIT (29 October): the archive's [M] labels were removed from the claims; nothing else changed.
+Bundle edit (29 October 2026): labels removed from the claims; nothing else changed.
 """
 import sys
 import mpmath as mp

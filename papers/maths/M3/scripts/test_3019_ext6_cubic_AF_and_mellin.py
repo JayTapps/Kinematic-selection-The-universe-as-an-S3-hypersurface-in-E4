@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 r"""test_3019_ext6_cubic_AF_and_mellin — All-orders cubic/quartic AF deficit, Ferus pairing, and Mellin identity.
 
-Serves: derivation §104 (row 153), derivation §86.5 (row 164), G1 Cor. 4.4, MA Lemma 4.6(2),
-  MB Prop. 5.14, and Cell 35.8. Note: polynomial helpers in this module are imported by
+Serves: M3 (see its Appendix V), MA Lemma 4.6(2) and MB Prop. 5.14. Note: polynomial helpers in this module are imported by
   test_3020_ext7_noether_ladder.py; all test execution stays inside if __name__ == "__main__".
 
 Conventions:
@@ -16,7 +15,7 @@ Conventions:
   - Parts 1-2 use exact rational arithmetic (fractions.Fraction); Part 3 uses float64 with explicit tolerances.
 
 Pre-registered claims:
-  P1 [exact] Reilly / MA Lemma 4.6(2) skewness pairing on non-zonal zero-mean finite dent
+  P1 [exact] Reilly / MA Lemma 4.6(2) skewness pairing on non-zonal zero-mean finite perturbation
      zeta = (1/3)(x0^2 - 1/4) + (1/4) x0 x1 + (1/5) x0 x1 x2: avg(zeta) == 0, avg(det L_zeta) != 0,
      and avg(det L_zeta) == (1/3) avg(zeta sigma_2(L_zeta)).
   P2 [exact] All-orders volume-entropy deficit identity at finite amplitude (h = a(1 + zeta), a = 3/2):
@@ -190,7 +189,7 @@ if __name__ == "__main__":
     avg_z_s2 = sphere_avg(poly_mul(zeta, s2_Lz))
 
     check(
-        "P1 Reilly / MA Lemma 4.6(2) pairing on non-zonal finite dent: avg(det L_zeta) == (1/3) avg(zeta sigma_2(L_zeta))",
+        "P1 Reilly / MA Lemma 4.6(2) pairing on non-zonal finite perturbation: avg(det L_zeta) == (1/3) avg(zeta sigma_2(L_zeta))",
         avg_zeta == 0 and avg_det_Lz != 0 and avg_det_Lz == avg_z_s2 / 3,
         f"avg(zeta)={avg_zeta}, avg(det L_zeta)={avg_det_Lz}, (1/3) avg(zeta s2)={avg_z_s2 / 3}",
     )

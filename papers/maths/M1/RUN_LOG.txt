@@ -1,13 +1,22 @@
-RUN LOG -- verification scripts for J. Thrussell, 'The Einstein volume of three-manifolds: topological
-floors, global variational bounds, chiral helicity, and the Gauss-map Skyrme bound' (December 2026).
+# M1 run log — final run, 2026-12-10
 
-Final runs of every script in its bundled form on 9 December 2026 under python3 -I. No script was edited
-after its run.
-Python 3.13.18; sympy 1.14.0; numpy 2.5.3; scipy 1.18.1; mpmath 1.3.0.
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
-==================================================================================================
-test_3001_item1_J_gradient.py   (exit 0, 1.4 s, 7 PASS, 0 FAIL)
-==================================================================================================
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_3001_item1_J_gradient | 7 | 7 | 0 | 0 | 2 s |
+| test_3002_check_delta_G | 6 | 6 | 0 | 0 | 2 s |
+| test_3003_ext1_milnor_J | 8 | 8 | 0 | 0 | 1 s |
+| test_3025_ext12_aps_eta_chern_simons | 12 | 12 | 0 | 0 | 1 s |
+| test_3037_ext_d1_global_j_flow_ym | 13 | 13 | 0 | 0 | 3 s |
+| test_3040_ext_f_odd_dims_helicity_regge | 12 | 12 | 0 | 0 | 3 s |
+| test_3044_m1_topological_floors_and_tubes | 12 | 12 | 0 | 0 | 8 s |
+| test_668_skyrme_gauss_map | 4 | 4 | 0 | 0 | 28 s |
+
+Total: 74 checks, 0 failures.
+
+```
+################ test_3001_item1_J_gradient.py   (exit 0, 2 s)
 [PASS] P1 [exact]: det(M) * det(g) == det(-G_{ab}) to jet degree D-2 on generic curved g_arb   (det(-G)(0)=116978915323/859963392000, diff(0)=0)
 [PASS] P2 [exact]: anisotropic metric g_aniso has M(0)=diag(1,4,9), det M(0)=36, and nabla J(0) != 0   (M_diag=[Fraction(1, 1), Fraction(4, 1), Fraction(9, 1)], detM(0)=36, gradJ_00=-42297247/12441600)
 [PASS] P3 [exact]: d/dtau(sqrt(det M) sqrt(det g)) == -(1/2) K~^{ab} delta G_{ab}(h) sqrt(det g) at y=0   (lhs=93/40, rhs=93/40, diff=0)
@@ -18,9 +27,7 @@ test_3001_item1_J_gradient.py   (exit 0, 1.4 s, 7 PASS, 0 FAIL)
 
 ALL PASS
 
-==================================================================================================
-test_3002_check_delta_G.py   (exit 0, 1.4 s, 6 PASS, 0 FAIL)
-==================================================================================================
+################ test_3002_check_delta_G.py   (exit 0, 2 s)
 [PASS] P1 [exact]: 3D curved double-curl + bilinear curvature remainder holds to jet degree D-2 on g_arb   (all 9 components zero to deg 2)
 [PASS] C1 [control]: perturbing (1/2)(tr_g h) M^{cd} coefficient to 1 breaks bilinear identity   (err_00(0)=72539/4976640)
 [PASS] P2 [exact]: K~_{cd} Delta^{cd}(M, h) == 0 to jet degree D-2 on g_aniso   (val(0)=0)
@@ -30,9 +37,7 @@ test_3002_check_delta_G.py   (exit 0, 1.4 s, 6 PASS, 0 FAIL)
 
 ALL PASS
 
-==================================================================================================
-test_3003_ext1_milnor_J.py   (exit 0, 0.3 s, 8 PASS, 0 FAIL)
-==================================================================================================
+################ test_3003_ext1_milnor_J.py   (exit 0, 1 s)
 === 1. Milnor Metrics on S^3 = SU(2): Empty Indefinite Branch, Global J <= 2 pi^2, Critical Points ===
 [PASS] P1 [exact]: P_2 > 0 and P_3 > 0 for all 500 random ordered Milnor triples A >= B >= C > 0   (500 triples tested, 57 in U_Milnor)
 [PASS] P2 [exact]: rational identity F_J == 512 P1 P2 P3 (P1+P2)(P2+P3)(P3+P1)/prod(S+Pi)^2 <= 1 (< 1 if non-round)   (57 triples in U_Milnor)
@@ -49,16 +54,14 @@ test_3003_ext1_milnor_J.py   (exit 0, 0.3 s, 8 PASS, 0 FAIL)
 
 ALL PASS
 
-==================================================================================================
-test_3025_ext12_aps_eta_chern_simons.py   (exit 0, 0.6 s, 12 PASS, 0 FAIL)
-==================================================================================================
+################ test_3025_ext12_aps_eta_chern_simons.py   (exit 0, 1 s)
 === Part 1: Exact Rational Chiral Chern-Simons Sum/Difference Identity ===
 [PASS] P1 Round S^3 chiral split: F(A^+/-)=0, CS_SU2(A^+)-CS_SU2(A^-)=1, avg=CS(omega)   (CS_Pont(A^+)=0, CS_Pont(A^-)=-4, CS_Pont(omega)=-2, diff_SU2=1)
 [PASS] P2 Generic anisotropic chiral sum identity with off-shell Codazzi defect   (tr(b ^ d_omega b)=1171/1764, residual=0)
 [PASS] C1 [control] Off-shell Codazzi breaks sum equality; A^+_bad = omega + 2 b is non-flat   (off-shell sum_discrep=1171/1764 != 0, is_flat(omega+2b)=False)
 
 === Part 2: Exact 3-Parameter Milnor SU(2) Gravitational Chern-Simons & Schur Obstruction ===
-[PASS] P3 Milnor 3-parameter CS_Pont, Schur S_3 >= 0, U_Milnor -2 < CS_tilde < -1, & KS seam   (6/6 exact triples matched, U_Milnor non-round tested=3, seam Delta CS_Pont=-2/9, eta_sig=-2/27, eta_D=-1/54, float_err=5.55e-16)
+[PASS] P3 Milnor 3-parameter CS_Pont, Schur S_3 >= 0, U_Milnor -2 < CS_tilde < -1, & the degenerate seam   (6/6 exact triples matched, U_Milnor non-round tested=3, seam Delta CS_Pont=-2/9, eta_sig=-2/27, eta_D=-1/54, float_err=5.55e-16)
 [PASS] C2 [control] Orientation flip reverses CS_Pont; outside-U_Milnor (1,1,2) exits (-2, -1)   (CS_flip=2960042821/1458000000 = -CS_std (-2960042821/1458000000); (1,1,2): M_33=-8 < 0, CS_tilde=-10 <= -2)
 
 === Part 3: Direct SU(2) Spectral Verification of APS eta_sig & Hitchin eta_D on Berger S^3_lam ===
@@ -70,15 +73,13 @@ test_3025_ext12_aps_eta_chern_simons.py   (exit 0, 0.6 s, 12 PASS, 0 FAIL)
 [PASS] P6 Exact O(eps^2) n=3 chiral TT variation: Delta CS_Pont = -3||h||^2, Delta J = -9pi^2||h||^2   (dCS/||h||^2=-3, dJ/(pi^2 ||h||^2)=-9, ratio/pi^2=3)
 [PASS] C4 [control] Pure conformal trace mode h=(1/2,1/2,1/2) gives Delta CS_Pont=0, Delta J=0 (not TT law)   (dCS_trace=0 (TT law would give -9/4), dJ_trace/pi^2=0)
 
-=== Part 5: Slip Helicity (Row 72) & Hopf Beltrami -> §40a.6 Threading Berger Squashing ===
+=== Part 5: Slip Helicity & Hopf Beltrami -> Threading Berger Squashing ===
 [PASS] P7 Hopf Beltrami (*d alpha = 2 alpha, k_CS = +1) & threading Berger CS/curvature up to Omega^2 = 1/3   (*d alpha=(Fraction(2, 1), Fraction(0, 1), Fraction(0, 1)), 2*alpha=(Fraction(2, 1), Fraction(0, 1), Fraction(0, 1)), k_CS=1, float_err=2.50e-16, seam(Omega^2=1/3): dCS=-2/9, eta_sig=-2/27, eta_D=-1/54)
 [PASS] C5 [control] Supercritical slip Omega^2=9/16 > 1/3 gives M_33 < 0; gradient 1-form has 0 helicity   (Omega=3/4: M_33=-11/16 < 0; ambient dA!=0 (True), pullback helicity=0)
 
 ALL PASS
 
-==================================================================================================
-test_3037_ext_d1_global_j_flow_ym.py   (exit 0, 1.9 s, 13 PASS, 0 FAIL)
-==================================================================================================
+################ test_3037_ext_d1_global_j_flow_ym.py   (exit 0, 3 s)
 === test_3037: Extension D Part 1 (Global J <= 2pi^2, Monotone Flow, Yang-Mills) ===
 [PASS] P1a [symbolic]: Thm 26 A^2 B^2 det M = (A'A'')(-B'B'') and endpoint integral = 1   (boundary_int=1)
 [PASS] P1b [numeric, tol 1e-13]: Thm 26 non-realizable toral metric lies in U_+, J/(2pi^2)=0.9649121315, deficit exact   (J/(2pi^2)=0.9649121315, deficit_err=1.11e-14)
@@ -95,9 +96,7 @@ test_3037_ext_d1_global_j_flow_ym.py   (exit 0, 1.9 s, 13 PASS, 0 FAIL)
 [PASS] P4b [numeric]: Thm 32 integrated Yang-Mills bound (1/8) inf(2k/(1+k^2)) E <= dJ/dt <= (1/8) E on O(2)xO(2) metric   (lo=4.043334 <= dJ/dt=4.798142 <= hi=5.054168, max_cond=2.0000)
 === SUMMARY: 0 failure(s) ===
 
-==================================================================================================
-test_3040_ext_f_odd_dims_helicity_regge.py   (exit 0, 2.3 s, 12 PASS, 0 FAIL)
-==================================================================================================
+################ test_3040_ext_f_odd_dims_helicity_regge.py   (exit 0, 3 s)
 === test_3040: Extension F / Track 4 (Odd Dims S^{2m+1}, Chiral Helicity, Regge 4-Polytopes) ===
 [PASS] P1a [symbolic]: Thm 38(1) Lovelock M^{(n)} direct delta-contraction: M^{(n)}|_{S^n}=Id & delta M^{(n)} = (1/(n-2)) delta(-G)   (diag(n=3,5,7)={3: True, 5: True, 7: True}, offdiag(n=3,5)={3: True, 5: True})
 [PASS] P1b [symbolic]: Thm 38(2) DF^{(n)}|_{TT} == DC|_{TT} = (1/(2(n-2))) Cod(-Delta+2) & exact gaps 288, 120, 2688/25   (gaps(n=3,5,7)=(288, 120, 2688/25))
@@ -113,9 +112,7 @@ test_3040_ext_f_odd_dims_helicity_regge.py   (exit 0, 2.3 s, 12 PASS, 0 FAIL)
 [PASS] P3c [numeric, tol 1e-12]: Prop 40(2) vertex normal-cone volume sum = 2 pi^2 on regular & deformed (1,1.5,1.5,0.7) 16-cells   (err_reg=7.11e-15, err_def=1.07e-14, def_cone_vols=[1.7408, 3.68997, 3.68997, 0.74887] (spread=4.93x))
 === SUMMARY: 0 failure(s) ===
 
-==================================================================================================
-test_3044_m1_topological_floors_and_tubes.py   (exit 0, 5.6 s, 12 PASS, 0 FAIL)
-==================================================================================================
+################ test_3044_m1_topological_floors_and_tubes.py   (exit 0, 8 s)
 [PASS] P1a Tube around S^2(R) (B = S^2 x D^2, chi=2): det K dV = cos^2(psi) sin(theta) >= 0, (P, N_-, J) = (4pi^2, 0, 4pi^2)   (gk=sin(th)*cos(ps)**2, P=4*pi**2, N_-=0, J=4*pi**2)
 [PASS] P1b Tube around S^1(R) (B = S^1 x D^3, chi=0): det K dV = cos(al) sin(al), (P, N_-, J) = (2pi^2, 2pi^2, 4pi^2)   (gk=sin(2*al)/2, P=2*pi**2, N_-=2*pi**2, J=4*pi**2)
 [PASS] P1c Tube around T^2 (B = T^2 x D^2, chi=0): det K dV = cos(phi) cos^2(psi), (P, N_-, J) = (4pi^2, 4pi^2, 8pi^2)   (gk=cos(ph)*cos(ps)**2, P=4*pi**2, N_-=4*pi**2, J=8*pi**2)
@@ -132,20 +129,13 @@ test_3044_m1_topological_floors_and_tubes.py   (exit 0, 5.6 s, 12 PASS, 0 FAIL)
 SUMMARY: 12/12 checks passed.
 ALL PASS
 
-==================================================================================================
-test_668_skyrme_gauss_map.py   (exit 0, 19.3 s, 5 PASS, 0 FAIL)
-==================================================================================================
+################ test_668_skyrme_gauss_map.py   (exit 0, 28 s)
 PASS  P1 sigma_1(K^2) = |K|^2, sigma_2(K^2) = |adj K|^2 = tr M^2, sigma_3(K^2) = det M
       ellipsoid: int det K dV / 2 pi^2 = 1.0000000000
 PASS  P2 the Gauss map's strain is K^2 (finite differences on an ellipsoid of E^4); its degree is 1
 PASS  P3 the completed square: E >= 3 sqrt(kappa2 kappa4) J >= 6 pi^2 sqrt(kappa2 kappa4)
       ellipsoid's Skyrme energy (kappa2 = kappa4 = 1): 89.174278, bound 6 pi^2 = 59.217626
-PASS  P4 equality only on the round leaf of radius sqrt(kappa4/kappa2); the ellipsoid lies above
-      kappa2 = 1/(2*pi*G), kappa4 = 31/(720*pi**2), l^2 = 31*G/(360*pi), Lambda l = sqrt(465)/30 = 0.7188
-PASS  P5 canon's round-leaf coefficients: l^2 = 31 G/360 pi, Lambda l = sqrt(31/60) < 1
+PASS  P4 equality only on the round hypersurface of radius sqrt(kappa4/kappa2); the ellipsoid lies above
 
 ALL PASS
-
-==================================================================================================
-TOTAL: 8 scripts, 75 PASS, 0 FAIL, exit 0 for every script (32.7 s)
-==================================================================================================
+```

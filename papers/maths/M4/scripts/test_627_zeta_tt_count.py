@@ -1,6 +1,6 @@
 """test_627 -- zeta_TT(0) = +10 as a theorem: the regularised counts of the trace-free sector of the unit S^3.
 
-The proof (derivation §89.3 and MA Remark 6.1): on a closed odd-dimensional manifold a self-adjoint elliptic
+The proof (MA Remark 6.1): on a closed odd-dimensional manifold a self-adjoint elliptic
 differential operator has no constant term in its heat expansion (Gilkey), so the regularised count of all its modes
 is zero and zeta(0) = -dim ker. L_2 = -Delta + 2 on trace-free symmetric tensors has no kernel; the split
 Sym^2_0 = TT + im K (K the conformal Killing operator) is preserved by every SO(4)-equivariant operator, since the two

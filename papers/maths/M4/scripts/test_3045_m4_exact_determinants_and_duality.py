@@ -3,13 +3,13 @@
 and TT(S^5), odd-power cancellation (zero Glaisher-Kinkelin constants), and zero multiplicative anomaly.
 
 Serves:
-  - working docs/current/maths_drafts_dec26/M4_bundle/paper/M4.md
+  - M4
     (Theorems 4.1, 4.2, and 5.1(4)).
 
 Conventions:
   - On unit S^3: TT harmonic shell n >= 3 has multiplicity d_{TT}^{(3)}(n) = 2(n^2 - 4);
     Branson operators P_1 = n, P_3 = n(n^2 - 1), DF_gamma^* DF_gamma|_{TT} = (1/2) P_3^2,
-    J's TT Hessian Q|_{TT} = -(1/16) P_1 P_3; scalar dent operator B^2 - 4 = n^2 - 4 on n >= 3
+    J's TT Hessian Q|_{TT} = -(1/16) P_1 P_3; scalar perturbation operator B^2 - 4 = n^2 - 4 on n >= 3
     (multiplicity n^2).
   - On unit S^5: TT harmonic level l >= 2, N = l + 2 >= 4, multiplicity d_{TT}^{(5)}(N) = (3/4) N^2(N^2 - 9),
     DF^{(5)*}_gamma DF^{(5)}_gamma|_{TT} has eigenvalue lambda_N^2 = (1/18)(N^2 - 1)(N^2 - 4)^2,
@@ -26,7 +26,7 @@ Claims registered before the run:
      (b) ln det_zeta(P_3|_{TT}) = 3 zeta(3)/(2 pi^2) - 4 ln 2 - 10 ln pi = -14.037196838383423...;
      (c) ln det_zeta((1/2) P_3^2|_{TT}) = 3 zeta(3)/pi^2 - 18 ln 2 - 20 ln pi;
      (d) ln det_zeta((1/16) P_1 P_3|_{TT}) = 2 zeta(3)/pi^2 - 48 ln 2 - 14 ln pi = -49.053695412301831...;
-     (e) scalar dent operator ln det_zeta((B^2 - 4)|_{scal, n>=3})
+     (e) scalar perturbation operator ln det_zeta((B^2 - 4)|_{scal, n>=3})
          = zeta(3)/(2 pi^2) - 4 ln 2 - ln 3 + 4 ln pi = 0.7686154466064963...
   P2 [exact symbolic + 50-digit mpmath, tol 1e-40] Exact closed-form TT determinant on S^5:
      for DF^{(5)*}_gamma DF^{(5)}_gamma|_{TT} (eigenvalues (1/18)(N^2 - 1)(N^2 - 4)^2, N >= 4),
@@ -162,9 +162,9 @@ def run_p1():
     ]
     max_err = max(errs)
     check(
-        "P1 Exact closed-form S^3 determinants (P_1, P_3, P_3^2/2, P_1P_3/16 on TT, and scalar dent B^2-4)",
+        "P1 Exact closed-form S^3 determinants (P_1, P_3, P_3^2/2, P_1P_3/16 on TT, and scalar perturbation B^2-4)",
         sym_ok and max_err < mp.mpf("1e-40"),
-        f"max_err={mp.nstr(max_err, 4)}, P3={mp.nstr(ld_P3_ex, 16)}, P1P3/16={mp.nstr(ld_P1P3_ex, 16)}, dent={mp.nstr(ld_dent_ex, 16)}",
+        f"max_err={mp.nstr(max_err, 4)}, P3={mp.nstr(ld_P3_ex, 16)}, P1P3/16={mp.nstr(ld_P1P3_ex, 16)}, perturbation={mp.nstr(ld_dent_ex, 16)}",
     )
     return ld_P1_num, ld_P3_num, ld_P3sq_num, ld_P1P3_num, ld_P3_ex
 

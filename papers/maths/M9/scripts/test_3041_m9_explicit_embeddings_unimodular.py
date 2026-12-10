@@ -1,7 +1,7 @@
 """test_3041 -- M9 Companion Suite: Explicit Sol -> H^4(-1), Cartan SO(3)-orbits -> S^4(1), all unimodular Lie groups, & Thurston products.
 
 Serves:
-  - working docs/current/maths_drafts_dec26/M9_bundle/paper/M9.md
+  - M9
     (Propositions 4.3, Theorems 5.1, 6.1, 6.2, Corollary 6.3, Remark 6.4)
 
 Conventions:

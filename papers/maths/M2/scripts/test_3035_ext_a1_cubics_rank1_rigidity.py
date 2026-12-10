@@ -1,10 +1,7 @@
 """test_3035 -- Extension A Part 1 (Vol. 1 Prop 10, Thm 11, Prop 15; Vol. 2 Thm 16 Rev., Thm 18): cubics and rank-1 rigidity.
 
 Serves:
-  - working docs/current/gemini_extended_maths_07dec26/Vol1_Extensions_BC_A.md
-    (Proposition 10, Theorem 11, Proposition 15(2)-(4))
-  - working docs/current/gemini_extended_maths_07dec26/Vol2_Extensions_ADE.md
-    (Theorem 16 (Revised), Theorem 18)
+  - M2 (see its Appendix V).
 
 Conventions:
   - On unit round S^3 subset R^4, L_f = nabla^2 f + f gamma, S_f = -adj_gamma(L_f) + (1/2) sigma_2(L_f) gamma,

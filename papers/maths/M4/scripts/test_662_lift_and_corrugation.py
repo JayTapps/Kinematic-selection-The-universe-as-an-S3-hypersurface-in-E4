@@ -1,18 +1,18 @@
-"""test_662 -- the leaf's one normal field at two orders: the lift first, the corrugation second.
+"""test_662 -- the hypersurface's one normal field at two orders: the lift first, the normal variation second.
 
-Derivation §34ca; ledger row 169. From Fable's x23 C (rh/fable_nov26, 15 November), rewritten.
+Serves: M3 and M4 (see their Appendix V). Written 15 November 2026.
 
-The leaf has one normal, so its displacement is one function h. Claims registered before the run:
- P1. For the radial graph r = a(1 + h) over the unit leaf, the induced metric is a^2[(1 + h)^2 gamma + dh x dh]
+The hypersurface has one normal, so its displacement is one function h. Claims registered before the run:
+ P1. For the radial graph r = a(1 + h) over the unit hypersurface, the induced metric is a^2[(1 + h)^2 gamma + dh x dh]
      (in an orthonormal frame of gamma: (1 + h)^2 delta + grad h grad h), with volume element
      (1 + h)^2 sqrt((1 + h)^2 + |grad h|^2) = 1 + 3h + 3h^2 + |grad h|^2/2 + O(3).
-     First order: the lift, a conformal factor. Second order: dh x dh, the stretch (the corrugation, §34ca).
+     First order: the lift, a conformal factor. Second order: dh x dh, the stretch.
  P2. At fixed enclosed four-volume (density (1 + h)^4/4) the first variation of area - 3 x volume vanishes and the
-     second is (|grad h|^2 - 3 h^2)/2: the dent operator -Delta - 3 (eigenvalue n^2 - 4 on level n).
- P3. Helicity-s modes on the leaf: level n carries the SU(2) x SU(2) representation ((n-1+s)/2, (n-1-s)/2) and its
+     second is (|grad h|^2 - 3 h^2)/2: the perturbation operator -Delta - 3 (eigenvalue n^2 - 4 on level n).
+ P3. Helicity-s modes on the hypersurface: level n carries the SU(2) x SU(2) representation ((n-1+s)/2, (n-1-s)/2) and its
      mirror, dimension n^2 - s^2 each: s = 0 gives the scalar's n^2, s = 1 the transverse vector's 2(n^2 - 1),
      s = 2 the transverse-traceless tensor's 2(n^2 - 4) (the standard S^3 degeneracies). Each equals the eigenvalue of
-     D_0 - s^2 on level n: D_0 = n^2, -Delta = n^2 - 1, the dent operator n^2 - 4.
+     D_0 - s^2 on level n: D_0 = n^2, -Delta = n^2 - 1, the perturbation operator n^2 - 4.
  P4. Only the scalar ladder's count is multiplicative (n^2 - 1 fails at 2 x 3, n^2 - 4 at 3 x 4), so only its spectral
      zeta has an Euler product: sum n^2 n^-w = zeta(w - 2) (Proposition 44.2), while the vector and tensor ladders give
      zeta(w - 2) - s^2 zeta(w).
@@ -50,7 +50,7 @@ gate("P1 det = (1+h)^4 ((1+h)^2 + |grad h|^2); volume element 1 + 3h + 3h^2 + |g
      sp.simplify(gmat.det() - closed**2) == 0 and sp.expand(ser - target) == 0)
 four = sp.series((1 + eps*h)**4/4, eps, 0, 3).removeO()
 jac = sp.expand(ser - 3*four)
-gate("P2 at fixed four-volume: no first variation; the second is (|grad h|^2 - 3h^2)/2, the dent operator",
+gate("P2 at fixed four-volume: no first variation; the second is (|grad h|^2 - 3h^2)/2, the perturbation operator",
      jac.coeff(eps, 1) == 0
      and sp.expand(jac.coeff(eps, 2) - ((p1**2 + p2**2 + p3**2)/2 - sp.Rational(3, 2)*h**2)) == 0)
 

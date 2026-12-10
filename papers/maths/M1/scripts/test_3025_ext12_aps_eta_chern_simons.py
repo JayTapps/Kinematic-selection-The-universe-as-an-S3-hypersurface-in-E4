@@ -2,10 +2,7 @@
 r"""test_3025_ext12_aps_eta_chern_simons — APS eta-invariants, gravitational Chern-Simons on Milnor and Berger metrics, and slip helicity.
 
 Serves:
-  - Canon §102.2 (STATUS_LEDGER row 150)
-  - Cross-checks: Theorem 38.1, §67.4 Cell 21.3, §1.1(E), Prop. 40.1, §49,
-    MB Theorem 5.5 (§3.1), §40a.6, STATUS_LEDGER rows 10 & 72
-  - Gemini notes Extension 12.
+  - M1 (see its Appendix V) and MB Theorem 5.5.
 
 Conventions:
   - Oriented Riemannian 3-spheres (S^3, g) with left-invariant coframe
@@ -31,7 +28,7 @@ Pre-registered claims:
      (A, B, C) = (a^2, b^2, c^2), direct connection-form CS_Pont equals
      -4 + 2 X Y Z / (A B C) and -2 - 2 S_3(A, B, C) / (A B C) (diff 0);
      S_3 = 0 iff round, S_3 > 0 otherwise; on all tested points in U_Milnor \ {round}
-     (P_1, P_2, P_3 > 0), -2 < CS_tilde < -1; at KS degenerate seam
+     (P_1, P_2, P_3 > 0), -2 < CS_tilde < -1; at the degenerate seam
      (A, B, C) = (1, 1, 4/3), Delta CS_Pont = -2/9, eta_sig = -2/27, eta_D = -1/54
      (matched by direct float connection-form evaluation at lam = 2/sqrt(3), tol 1e-13).
   P4 [numeric, tol 1e-5] Direct SU(2) spectral verification of APS eta_sig and
@@ -47,8 +44,8 @@ Pre-registered claims:
      h_1 + h_2 + h_3 = 0): exact rational truncated polynomial O(eps^2) extraction
      gives Delta CS_Pont = -3 ||h||^2 eps^2 and Delta J = -9 pi^2 ||h||^2 eps^2,
      with duality ratio (Delta J / pi^2) / Delta CS_Pont = +3 = +n.
-  P7 [exact + numeric, tol 1e-13] Hopf Beltrami slip 1-form & §40a.6 threading
-     Berger metric (Row 72): in exact rational 4D exterior algebra at
+  P7 [exact + numeric, tol 1e-13] Hopf Beltrami slip 1-form & threading
+     Berger metric: in exact rational 4D exterior algebra at
      x = (1/5, 2/5, 2/5, 4/5) on unit S^3 subset R^4, unit Hopf 1-form
      alpha = x_1 dx_2 - x_2 dx_1 + x_3 dx_4 - x_4 dx_3 satisfies *d alpha = +2 alpha
      and alpha ^ d alpha = 2 vol_{S^3} (so H_slip(alpha)/(4 pi^2) = +1); the
@@ -73,7 +70,7 @@ Controls (must violate the claimed identity/bound):
      (h_1 + h_2 + h_3 != 0) gives Delta CS_Pont = 0 and Delta J = 0, violating
      the traceless TT quadratic laws -3 ||h||^2 and -9 pi^2 ||h||^2.
   C5 [control] Supercritical slip Omega^2 = 9/16 > 1/3 drives M_{33} < 0 across
-     KS's degenerate seam det(M) = 0, and exact tangent gradient 1-form
+     the degenerate seam det(M) = 0, and exact tangent gradient 1-form
      A = d(x_1 x_2 + x_3^2)|_{S^3} has nonzero ambient dA in R^4 but zero
      pullback helicity A ^ dA = 0 on T_x S^3.
 """
@@ -332,7 +329,7 @@ def part2_milnor_CS_schur_obstruction():
                 cs_tilde = cs_dir / Fr(2)
                 u_milnor_obstructed = u_milnor_obstructed and (Fr(-2) < cs_tilde < Fr(-1))
 
-    # KS degenerate seam C = lam^2 = 4/3 (A = B = 1): exact rational + float direct connection cross-check
+    # the degenerate seam C = lam^2 = 4/3 (A = B = 1): exact rational + float direct connection cross-check
     A_s, B_s, C_s = Fr(1), Fr(1), Fr(4, 3)
     X_s, Y_s, Z_s = B_s + C_s - A_s, C_s + A_s - B_s, A_s + B_s - C_s
     dCS_seam = (Fr(-4) + Fr(2) * X_s * Y_s * Z_s / (A_s * B_s * C_s)) - Fr(-2)
@@ -348,7 +345,7 @@ def part2_milnor_CS_schur_obstruction():
         and seam_float_err < 1e-13
     )
     check(
-        "P3 Milnor 3-parameter CS_Pont, Schur S_3 >= 0, U_Milnor -2 < CS_tilde < -1, & KS seam",
+        "P3 Milnor 3-parameter CS_Pont, Schur S_3 >= 0, U_Milnor -2 < CS_tilde < -1, & the degenerate seam",
         p3_ok,
         f"6/6 exact triples matched, U_Milnor non-round tested={u_milnor_count}, "
         f"seam Delta CS_Pont={dCS_seam}, eta_sig={dCS_seam / 3}, eta_D={dCS_seam / 12}, float_err={seam_float_err:.2e}",
@@ -577,7 +574,7 @@ def part4_quadratic_TT_duality_and_row10():
 
 
 def part5_row72_slip_helicity_hopf_berger():
-    print("\n=== Part 5: Slip Helicity (Row 72) & Hopf Beltrami -> §40a.6 Threading Berger Squashing ===")
+    print("\n=== Part 5: Slip Helicity & Hopf Beltrami -> Threading Berger Squashing ===")
     # P7a: Exact rational 4D exterior algebra at rational point x = (1/5, 2/5, 2/5, 4/5) on unit S^3 subset R^4
     x = (Fr(1, 5), Fr(2, 5), Fr(2, 5), Fr(4, 5))
     norm2_x = sum(xi * xi for xi in x)
@@ -633,7 +630,7 @@ def part5_row72_slip_helicity_hopf_berger():
     # Normalized Abelian CS / Hopf linking number k_CS(alpha) = (1/(4 pi^2)) * (helicity_density * 2 pi^2) = helicity_density / 2:
     k_cs_hopf = helicity_density / Fr(2)
 
-    # P7b: §40a.6 threading metric ds^2 = (d sigma + Omega alpha)^2 + gamma_{S^3} => constant-sigma slice
+    # P7b: threading metric ds^2 = (d sigma + Omega alpha)^2 + gamma_{S^3} => constant-sigma slice
     # g_slip = diag(1, 1, 1 + Omega^2) = Berger g_lam with lam^2 = 1 + Omega^2.
     # Compute curvature M = -G and CS_Pont directly from Milnor connection on exact Pythagorean rationals
     # (Omega = 0 -> lam = 1; Omega = 3/4 -> lam = 5/4; Omega = 5/12 -> lam = 13/12) + float at seam Omega^2 = 1/3:
@@ -655,7 +652,7 @@ def part5_row72_slip_helicity_hopf_berger():
             and (P3_from_M == (Fr(1) + Omega2) * (Fr(1) - Fr(3) * Omega2))
         )
 
-    # Direct float connection check at Omega^2 in {1/12, 1/6, 1/3} (including KS seam det(M) = 0 at Omega^2 = 1/3):
+    # Direct float connection check at Omega^2 in {1/12, 1/6, 1/3} (including the degenerate seam det(M) = 0 at Omega^2 = 1/3):
     max_float_err = 0.0
     seam_ok = True
     for Omega2 in [Fr(1, 12), Fr(1, 6), Fr(1, 3)]:

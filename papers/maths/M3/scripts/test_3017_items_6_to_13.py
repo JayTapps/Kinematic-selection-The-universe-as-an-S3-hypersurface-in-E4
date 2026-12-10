@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-r"""test_3017_items_6_to_13 — Cross-paper identities (Items 6 through 13).
+r"""test_3017_items_6_to_13 — Six identities on S^3, H^3 and radial graphs in E^4.
 
-Serves: derivation §104 (row 153) and cross-checks for Items 6-13:
-  - Item 6 (§3.3): hyperboloid chord identity & differential inversive distance.
-  - Items 7 & 8 (§3.4, §4.4): static star principal-curvature split & stellar seam det M = 0 <=> rho = bar_rho/3.
-  - Item 9 (§4.3, Remark 34j.10): Ceiling-Flamm length coincidence 2 G M / R = (2 M_1 / M_0)(Lambda R)^2 = 1 at R = 1/Lambda.
-  - Items 10 & 12 (§3.1, §5.1, §5.3, Cell 36.8, Row 40): shared cubic T(T^2 - 1) and shell-by-shell trace duality.
-  - Item 11 (§4.1, §5.2, §104, Row 153): quadratic Alexandrov-Fenchel / Smarr deficits & universal a^2 ratio.
-  - Item 13 (§5.4, Cell 35.8, §86.4): self-dual inversion E(u) = E(pi^2/u), lemniscatic Gamma(1/4)^8 closed forms,
+Serves: M3, M4 and M5 (see their Appendix V). The checks:
+  - hyperboloid chord identity & differential inversive distance.
+  - radial graph principal-curvature split & seam det M = 0 <=> rho = bar_rho/3.
+  - step-weight moments: (9/2) M_1 / M_0^2 = 9/4 and (2 M_1 / M_0)(Lambda R)^2 = 1 at R = 1/Lambda.
+  - shared cubic T(T^2 - 1) and shell-by-shell trace duality.
+  - quadratic Alexandrov-Fenchel deficits & universal a^2 ratio.
+  - self-dual inversion E(u) = E(pi^2/u), lemniscatic Gamma(1/4)^8 closed forms,
     and exact pi/1440 sum rule at u = pi.
 
 Conventions:
   - Hyperboloid H^3 in R^{1,3} with Q(Y) = Y_0^2 - Y_1^2 - Y_2^2 - Y_3^2 (Q(V) = +1 on H^3).
-  - Static star in E^4 with G = c = 1, graph z(r), induced 3-metric h = (1 + z'^2) dr^2 + r^2 dOmega^2,
+  - Radial graph z(r) in E^4 (G = 1), induced 3-metric h = (1 + z'^2) dr^2 + r^2 dOmega^2,
     negative Einstein endomorphism M^i_j = -G^i_j.
   - Unit S^3 subset R^4 with left-invariant orthonormal quaternion frame {e_0, e_1, e_2} ([e_a, e_b] = 2 eps_{abc} e_c),
     L_h = nabla^2 h + h gamma, B^2 = -Delta + 1, surface quermassintegrals
@@ -20,34 +20,34 @@ Conventions:
   - Exact rational polynomial arithmetic on S^3 (Fractions) where claims are exact; floating-point tolerances stated below.
 
 Pre-registered claims:
-  P1 [numeric, tol 1e-12] Item 6: Q(Y_2 - Y_1) == Phi_1^2 + Phi_2^2 - 2 Phi_1 Phi_2 cosh d_{H^3}(V_1, V_2)
+  P1 [numeric, tol 1e-12] Q(Y_2 - Y_1) == Phi_1^2 + Phi_2^2 - 2 Phi_1 Phi_2 cosh d_{H^3}(V_1, V_2)
      on 3 non-collinear pairs in R^{1,3}, and differential inversive distance
      sqrt(Q(dY))/(Phi dt) == sqrt(1 - (d eta / d ln Phi)^2) (d ln Phi / dt) via central difference.
-  P2 [numeric, tol 1e-11] Items 7 & 8: on a smooth non-uniform static star m(r) = M x^3 (5 - 3 x^2)/2 (x = r/R,
-     M = 2, R = 10) and its Schwarzschild exterior m(r) = M (r > R), computed from z(r) and the induced 3-metric h:
+  P2 [numeric, tol 1e-11] on a smooth non-uniform radial graph m(r) = M x^3 (5 - 3 x^2)/2 (x = r/R,
+     M = 2, R = 10) continued by m(r) = M (r > R), computed from z(r) and the induced 3-metric h:
      -(1/2)|nabla_g z|^2 == -m/r, 4 pi rho == kappa_sph (kappa_mer + kappa_sph/2) == (1/(2 r^2)) d/dr(r |nabla_g z|^2),
      C_{trtr} == (2/3) kappa_sph (kappa_mer - kappa_sph) == (1/3) r d/dr(|nabla_g z|^2/r^2) == 8 pi rho/3 - 2 m/r^3,
      M^r_r == kappa_sph^2, M^th_th == kappa_mer kappa_sph, with det M = 0 and M^th_th sign flip at x_* = sqrt(5/6)
      where rho(x_*) == bar_rho(x_*)/3.
-  P3 [exact] Item 9: for the hard step wall varphi(u) = 1_{[0,1]}(u), exact moments M_0 = 1 and M_1 = 1/2 give
-     sigma G^2 = (9/2) M_1 / M_0^2 = 9/4 and 2 G M / R = (2 M_1 / M_0)(Lambda R)^2 = 1 at R = 1/Lambda.
-  P4 [exact] Items 10 & 12: on unit S^3, explicit scalar harmonics Y_n (n = 1..4) satisfy -Delta Y_n = (n^2 - 1) Y_n
+  P3 [exact] for the step weight varphi(u) = 1_{[0,1]}(u), exact moments M_0 = 1 and M_1 = 1/2 give
+     (9/2) M_1 / M_0^2 = 9/4 and (2 M_1 / M_0)(Lambda R)^2 = 1 at R = 1/Lambda.
+  P4 [exact] on unit S^3, explicit scalar harmonics Y_n (n = 1..4) satisfy -Delta Y_n = (n^2 - 1) Y_n
      and explicit TT modes h^{(k)} (n = k + 3 = 3, 4, 5) are traceless, divergence-free, and satisfy
      curl(h^{(k)}) = -n h^{(k)}, giving the shared cubic spectrum |T(T^2 - 1)| = n(n^2 - 1); shell-by-shell
      trace duality Tr_{TT,n}(delta^2 J|_{TT}) == -(1/8) Tr_{scal,n}((B^2 - 1)(B^2 - 4)) holds for all n = 1..24.
-  P5 [exact] Item 11: exact polynomial integration on S^3 for h = a + eps f (multi-mode f = f_0 + f_1 + f_2 + f_3)
+  P5 [exact] exact polynomial integration on S^3 for h = a + eps f (multi-mode f = f_0 + f_1 + f_2 + f_3)
      verifies W_2^2 - 3 W_1 W_3 == 6 pi^2 eps^2 int_{S^3} f_perp (B^2 - 4) f_perp dnu (vanishing on n = 1, 2 and
      exact to all orders in eps) and O(eps^2) coefficient of W_1^2 - 3 W_0 W_2 equals a^2 times W_2^2 - 3 W_1 W_3
      for a in {3/2, 5/3}.
-  P6 [numeric, tol 1e-15] Item 13: modular inversion E(u) = u^2 (1/240 - I'(u)) == E(pi^2/u) for u in {1.5, 2.0, 2.5},
+  P6 [numeric, tol 1e-15] modular inversion E(u) = u^2 (1/240 - I'(u)) == E(pi^2/u) for u in {1.5, 2.0, 2.5},
      stationary relation pi I''(pi) + 2(I'(pi) - 1/240) == 0, lemniscatic closed forms
      I'(pi) = 1/240 - Gamma(1/4)^8 / (5120 pi^6) and I''(pi) = Gamma(1/4)^8 / (2560 pi^7), and exact self-dual
      sum rule 2 I(pi) + (1/(2 pi)) sum_{m>=1} (sigma_3(m)/m^2) e^{-2 pi m} == pi / 1440.
-  C1 [control] Item 9: smooth cutoff weights (1 - u)^alpha (alpha = 1, 2) and e^{-u} give 2 M_1 / M_0 != 1
-     (2/3, 1/2, and 2), breaking the Ceiling-Flamm coincidence 2 G M / R = 1 at R = 1/Lambda.
-  C2 [control] Item 11: replacing (B^2 - 4) = -Delta - 3 by -Delta fails to annihilate the n = 2 translation mode f_1
+  C1 [control] smooth weights (1 - u)^alpha (alpha = 1, 2) and e^{-u} give 2 M_1 / M_0 != 1
+     (2/3, 1/2, and 2), breaking 2 M_1 / M_0 = 1.
+  C2 [control] replacing (B^2 - 4) = -Delta - 3 by -Delta fails to annihilate the n = 2 translation mode f_1
      and breaks the exact W_2^2 - 3 W_1 W_3 quadratic identity.
-  C3 [control] Item 13: evaluating u I''(u) + 2(I'(u) - 1/240) at u = 2.0 != pi fails with residual > 1e-2,
+  C3 [control] evaluating u I''(u) + 2(I'(u) - 1/240) at u = 2.0 != pi fails with residual > 1e-2,
      and substituting sigma_2(m) for sigma_3(m) in the self-dual sum rule fails with residual > 1e-6
      (first differing at m = 2 where e^{-4 pi} ~ 3.5e-6, 12 orders above P6's 1e-18 residual).
 """
@@ -195,7 +195,7 @@ def eval_I_derivs(u, nmax=35):
 
 if __name__ == "__main__":
     # ==========================================================================
-    # P1: Item 6 — Hyperboloid chord identity & differential inversive distance
+    # P1: Hyperboloid chord identity & differential inversive distance
     # ==========================================================================
     def Q_form(Y):
         return Y[0] * Y[0] - Y[1] * Y[1] - Y[2] * Y[2] - Y[3] * Y[3]
@@ -243,40 +243,40 @@ if __name__ == "__main__":
         max_diff_err = max(max_diff_err, abs(lhs_tau - rhs_tau))
 
     check(
-        "P1 Item 6: hyperboloid chord identity and differential inversive distance",
+        "P1 hyperboloid chord identity and differential inversive distance",
         max_chord_err < 1e-13 and max_diff_err < 1e-12,
         f"max chord err={max_chord_err:.2e}, max diff err={max_diff_err:.2e}",
     )
 
     # ==========================================================================
-    # P2: Items 7 & 8 — Static star principal-curvature split & stellar seam
+    # P2: Radial graph principal-curvature split & seam
     # ==========================================================================
-    R_star, M_star = 10.0, 2.0
+    R_graph, M_graph = 10.0, 2.0
 
-    def star_mass(r):
-        if r <= R_star:
-            x = r / R_star
-            return M_star * (x**3) * (5.0 - 3.0 * x * x) / 2.0
-        return M_star
+    def graph_mass(r):
+        if r <= R_graph:
+            x = r / R_graph
+            return M_graph * (x**3) * (5.0 - 3.0 * x * x) / 2.0
+        return M_graph
 
-    def star_rho(r):
-        if r < R_star:
-            x = r / R_star
-            return (15.0 * M_star / (8.0 * math.pi * (R_star**3))) * (1.0 - x * x)
+    def graph_rho(r):
+        if r < R_graph:
+            x = r / R_graph
+            return (15.0 * M_graph / (8.0 * math.pi * (R_graph**3))) * (1.0 - x * x)
         return 0.0
 
-    def star_z_prime(r):
-        u = 2.0 * star_mass(r) / r
+    def graph_z_prime(r):
+        u = 2.0 * graph_mass(r) / r
         return math.sqrt(u / (1.0 - u))
 
-    def star_grad_z_sq(r):
-        zp = star_z_prime(r)
+    def graph_grad_z_sq(r):
+        zp = graph_z_prime(r)
         return (zp * zp) / (1.0 + zp * zp)
 
-    def eval_star_point(r):
+    def eval_graph_point(r):
         eps = 1e-6 * r
-        zp = star_z_prime(r)
-        zpp = (star_z_prime(r + eps) - star_z_prime(r - eps)) / (2.0 * eps)
+        zp = graph_z_prime(r)
+        zpp = (graph_z_prime(r + eps) - graph_z_prime(r - eps)) / (2.0 * eps)
         # Principal curvatures of graph (r, th, ph) -> (r omega, z(r)) in E^4
         ksph = zp / (r * math.sqrt(1.0 + zp * zp))
         kmer = zpp / ((1.0 + zp * zp) ** 1.5)
@@ -287,19 +287,19 @@ if __name__ == "__main__":
         #   M^r_r = (1/2) R - Ric^r_r = (1 - 1/A)/r^2
         #   M^th_th = (1/2) R - Ric^th_th = A'/(2 r A^2)
         A = 1.0 + zp * zp
-        Ap = ((1.0 + star_z_prime(r + eps) ** 2) - (1.0 + star_z_prime(r - eps) ** 2)) / (2.0 * eps)
+        Ap = ((1.0 + graph_z_prime(r + eps) ** 2) - (1.0 + graph_z_prime(r - eps) ** 2)) / (2.0 * eps)
         M_rr = (1.0 - 1.0 / A) / (r * r)
         M_tt = Ap / (2.0 * r * A * A)
         det_M = M_rr * M_tt * M_tt
-        gz2 = star_grad_z_sq(r)
-        d_rgz2 = ((r + eps) * star_grad_z_sq(r + eps) - (r - eps) * star_grad_z_sq(r - eps)) / (2.0 * eps)
+        gz2 = graph_grad_z_sq(r)
+        d_rgz2 = ((r + eps) * graph_grad_z_sq(r + eps) - (r - eps) * graph_grad_z_sq(r - eps)) / (2.0 * eps)
         d_gz2_r2 = (
-            star_grad_z_sq(r + eps) / ((r + eps) ** 2) - star_grad_z_sq(r - eps) / ((r - eps) ** 2)
+            graph_grad_z_sq(r + eps) / ((r + eps) ** 2) - graph_grad_z_sq(r - eps) / ((r - eps) ** 2)
         ) / (2.0 * eps)
         return {
-            "m": star_mass(r),
-            "rho": star_rho(r),
-            "bar_rho": star_mass(r) / ((4.0 / 3.0) * math.pi * (r**3)),
+            "m": graph_mass(r),
+            "rho": graph_rho(r),
+            "bar_rho": graph_mass(r) / ((4.0 / 3.0) * math.pi * (r**3)),
             "gz2": gz2,
             "ksph": ksph,
             "kmer": kmer,
@@ -313,16 +313,16 @@ if __name__ == "__main__":
         }
 
     x_seam = math.sqrt(5.0 / 6.0)
-    r_seam = x_seam * R_star
-    test_rs = [0.3 * R_star, 0.7 * R_star, r_seam, 0.95 * R_star, 1.5 * R_star]
-    max_star_err = 0.0
+    r_seam = x_seam * R_graph
+    test_rs = [0.3 * R_graph, 0.7 * R_graph, r_seam, 0.95 * R_graph, 1.5 * R_graph]
+    max_graph_err = 0.0
     seam_vals = {}
     for rv in test_rs:
-        st = eval_star_point(rv)
+        st = eval_graph_point(rv)
         four_pi_rho = 4.0 * math.pi * st["rho"]
         C_exact = (8.0 / 3.0) * math.pi * st["rho"] - 2.0 * st["m"] / (rv**3)
-        max_star_err = max(
-            max_star_err,
+        max_graph_err = max(
+            max_graph_err,
             abs(-0.5 * st["gz2"] - (-st["m"] / rv)),
             abs(st["rho_from_k"] - four_pi_rho),
             abs(st["rho_from_gz"] - four_pi_rho),
@@ -333,12 +333,12 @@ if __name__ == "__main__":
         )
         seam_vals[rv] = st
 
-    st_in = seam_vals[0.7 * R_star]
+    st_in = seam_vals[0.7 * R_graph]
     st_at = seam_vals[r_seam]
-    st_out = seam_vals[0.95 * R_star]
-    st_ext = seam_vals[1.5 * R_star]
+    st_out = seam_vals[0.95 * R_graph]
+    st_ext = seam_vals[1.5 * R_graph]
     seam_ok = (
-        max_star_err < 1e-11
+        max_graph_err < 1e-11
         and st_in["M_tt"] > 0.0
         and abs(st_at["rho"] - st_at["bar_rho"] / 3.0) < 1e-14
         and abs(st_at["M_tt"]) < 1e-12
@@ -347,14 +347,14 @@ if __name__ == "__main__":
         and st_ext["M_tt"] < 0.0
     )
     check(
-        "P2 Items 7 & 8: static star curvature split, -|nabla z|^2/2=-m/r, and det M=0 seam at rho=bar_rho/3",
+        "P2 radial graph curvature split, -|nabla z|^2/2=-m/r, and det M=0 seam at rho=bar_rho/3",
         seam_ok,
-        f"max err={max_star_err:.2e}, M^th_th(0.7R)={st_in['M_tt']:+.3e}, M^th_th(x_*)={st_at['M_tt']:+.2e}, "
+        f"max err={max_graph_err:.2e}, M^th_th(0.7R)={st_in['M_tt']:+.3e}, M^th_th(x_*)={st_at['M_tt']:+.2e}, "
         f"M^th_th(0.95R)={st_out['M_tt']:+.3e}, M^th_th(1.5R)={st_ext['M_tt']:+.3e}",
     )
 
     # ==========================================================================
-    # P3: Item 9 — Ceiling-Flamm length coincidence for hard step wall
+    # P3: moments of the step weight
     # ==========================================================================
     # Exact moments M_p = int_0^1 u^p (1 - u)^alpha du = p! alpha! / (p + alpha + 1)!
     def beta_moment_exact(p, alpha):
@@ -363,16 +363,16 @@ if __name__ == "__main__":
     M0_step = beta_moment_exact(0, 0)  # int_0^1 1 du = 1
     M1_step = beta_moment_exact(1, 0)  # int_0^1 u du = 1/2
     sigma_G2_step = Fr(9, 2) * M1_step / (M0_step**2)
-    # 2 G M / R = (8 pi / 3) * (6 pi / (M0 Lam^2)) * (M1 Lam^4 / (8 pi^2)) * R^2 = (2 M1 / M0) * (Lam R)^2
+    # (2 M1 / M0) * (Lam R)^2 is 1 at R = 1/Lam exactly when 2 M1 / M0 = 1
     cf_coeff_step = Fr(8, 3) * Fr(6, 1) * Fr(1, 8) * (M1_step / M0_step)
     check(
-        "P3 Item 9: hard step wall moments M_0=1, M_1=1/2 give sigma G^2=9/4 and 2GM/R=(Lam R)^2=1 at R=1/Lam",
+        "P3 step weight moments M_0=1, M_1=1/2 give (9/2)M_1/M_0^2=9/4 and (2M_1/M_0)(Lam R)^2=1 at R=1/Lam",
         M0_step == 1 and M1_step == Fr(1, 2) and sigma_G2_step == Fr(9, 4) and cf_coeff_step == 1,
-        f"M_0={M0_step}, M_1={M1_step}, sigma*G^2={sigma_G2_step}, 2M_1/M_0={cf_coeff_step}",
+        f"M_0={M0_step}, M_1={M1_step}, (9/2)M_1/M_0^2={sigma_G2_step}, 2M_1/M_0={cf_coeff_step}",
     )
 
     # ==========================================================================
-    # P4: Items 10 & 12 — Shared cubic T(T^2 - 1) on S^3 & trace duality
+    # P4: Shared cubic T(T^2 - 1) on S^3 & trace duality
     # ==========================================================================
     # Scalar harmonics on S^3 for l = 0, 1, 2, 3 (n = l + 1 = 1..4):
     Y_modes = [
@@ -453,13 +453,13 @@ if __name__ == "__main__":
             duality_ok = False
 
     check(
-        "P4 Items 10 & 12: S^3 scalar -Delta (n=1..4), TT curl=-n (n=3..5), cubic T(T^2-1), trace duality (n=1..24)",
+        "P4 S^3 scalar -Delta (n=1..4), TT curl=-n (n=3..5), cubic T(T^2-1), trace duality (n=1..24)",
         scal_ok and tt_ok and duality_ok,
         "scalar -Delta=n^2-1, TT curl=-n, Tr_{TT,n}(delta^2 J) == -(1/8) Tr_{scal,n}((B^2-1)(B^2-4)) for n=1..24",
     )
 
     # ==========================================================================
-    # P5: Item 11 — Exact polynomial integration of quadratic AF/Smarr deficits
+    # P5: Exact polynomial integration of quadratic AF deficits
     # ==========================================================================
     f0 = {(0, 0, 0, 0): Fr(1, 5)}
     f1 = poly_add({(1, 0, 0, 0): Fr(1, 3)}, {(0, 0, 1, 0): Fr(-1, 7)})
@@ -527,13 +527,13 @@ if __name__ == "__main__":
         ratio_details.append(f"a={a_val}: c2(D2)/c2(D1)={c2_d2 / c2_d1}")
 
     check(
-        "P5 Item 11: exact S^3 polynomial integration of W_2^2-3W_1W_3 and O(eps^2) W_1^2-3W_0W_2 ratio a^2",
+        "P5 exact S^3 polynomial integration of W_2^2-3W_1W_3 and O(eps^2) W_1^2-3W_0W_2 ratio a^2",
         p5_ok,
         f"D1(f0)={d1_f0}, D1(f1)={d1_f1}, avg(f_perp (B^2-4) f_perp)={quad_form_fp}; " + ", ".join(ratio_details),
     )
 
     # ==========================================================================
-    # P6: Item 13 — Modular inversion, lemniscatic closed forms, pi/1440 sum rule
+    # P6: Modular inversion, lemniscatic closed forms, pi/1440 sum rule
     # ==========================================================================
     pi = math.pi
     max_inv_err = 0.0
@@ -556,7 +556,7 @@ if __name__ == "__main__":
     err_sum = abs(sum_rule_lhs - sum_rule_rhs)
 
     check(
-        "P6 Item 13: E(u)=E(pi^2/u), stationary identity, lemniscatic I'(pi), I''(pi), and pi/1440 sum rule",
+        "P6 E(u)=E(pi^2/u), stationary identity, lemniscatic I'(pi), I''(pi), and pi/1440 sum rule",
         max_inv_err < 1e-15 and stat_res < 1e-15 and err_Ip < 1e-15 and err_Ipp < 1e-15 and err_sum < 1e-15,
         f"inv_err={max_inv_err:.2e}, stat={stat_res:.2e}, dI'={err_Ip:.2e}, dI''={err_Ipp:.2e}, dSum={err_sum:.2e}",
     )
@@ -564,12 +564,12 @@ if __name__ == "__main__":
     # ==========================================================================
     # Controls (must break claimed identities)
     # ==========================================================================
-    # C1: Non-step cutoff weights break Ceiling-Flamm 2 M_1 / M_0 == 1
+    # C1: Non-step weights break 2 M_1 / M_0 == 1
     cf_a1 = 2 * beta_moment_exact(1, 1) / beta_moment_exact(0, 1)  # (1 - u): 2/3
     cf_a2 = 2 * beta_moment_exact(1, 2) / beta_moment_exact(0, 2)  # (1 - u)^2: 1/2
     cf_exp = Fr(2, 1)  # e^{-u} on [0, inf): M_0 = 0! = 1, M_1 = 1! = 1 => 2 M_1/M_0 = 2
     check(
-        "C1 [control] Smooth/exponential wall weights break Ceiling-Flamm 2 M_1 / M_0 == 1",
+        "C1 [control] Smooth/exponential weights break 2 M_1 / M_0 == 1",
         cf_a1 != 1 and cf_a2 != 1 and cf_exp != 1,
         f"(1-u): {cf_a1}, (1-u)^2: {cf_a2}, e^-u: {cf_exp}",
     )

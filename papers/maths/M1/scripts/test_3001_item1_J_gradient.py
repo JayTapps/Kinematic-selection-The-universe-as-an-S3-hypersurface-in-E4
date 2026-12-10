@@ -4,8 +4,7 @@ test_3001_item1_J_gradient.py — Exact Rational 4-Jet Verification of the J-Fun
 First Variation, 4th-Order Euler-Lagrange Gradient nabla J(g), and Shared Jet Library.
 
 Serves:
-  - Derivation §102.1, row 148 (J stationary on realizable metrics, Euler-Lagrange formula)
-  - Gemini running notes §1.1A-B, D (Item 1 / MB Open Problem 2)
+  - J stationary on realizable metrics and its Euler-Lagrange formula (MB Open Problem 2)
   - Shared exact rational jet library imported by tests 3002, 3004, 3012, 3014, 3020.
 
 Conventions:
@@ -35,7 +34,7 @@ Controls (must fail the claimed condition):
   C2 [control] On the flat metric g = I_3, the double-curl curvature remainder vanishes
                identically at y=0 (contrasting with curved g_arb in P5).
 
-Changes from initial version (card G-06, 25 Nov 2026):
+Changes from initial version (25 Nov 2026):
   - Converted to ks-scripts standard with check() printing [PASS]/[FAIL] and exit 1 on failure.
   - Replaced internal Jet.inv/Jet.sqrt assertions with ValueError checks (zero bare asserts).
   - Added explicit checks P1, P3, P5 and controls C1, C2 while keeping all exported library

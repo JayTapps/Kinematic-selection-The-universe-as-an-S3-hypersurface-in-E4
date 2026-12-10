@@ -1,42 +1,50 @@
-RUN LOG -- verification scripts for J. Thrussell, 'The linearised realizability operator at the round odd
-sphere is Branson's intertwiner: Cotton–York duality, $\zeta_{TT}^{(n)}(0) = \dim SO(n+1, 1)$, exact
-functional determinants, and spin-2/spin-0 trace duality' (December 2026).
+# M4 run log — final run, 2026-12-10
 
-Final runs of every script in its bundled form on 9 December 2026 under python3 -I. No script was edited
-after its run.
-Python 3.13.18; sympy 1.14.0; numpy 2.5.3; scipy 1.18.1; mpmath 1.3.0.
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
-==================================================================================================
-test_3017_items_6_to_13.py   (exit 0, 0.1 s, 9 PASS, 0 FAIL)
-==================================================================================================
-[PASS] P1 Item 6: hyperboloid chord identity and differential inversive distance   (max chord err=8.88e-15, max diff err=6.77e-13)
-[PASS] P2 Items 7 & 8: static star curvature split, -|nabla z|^2/2=-m/r, and det M=0 seam at rho=bar_rho/3   (max err=1.19e-12, M^th_th(0.7R)=+4.120e-03, M^th_th(x_*)=+0.00e+00, M^th_th(0.95R)=-8.300e-04, M^th_th(1.5R)=-5.926e-04)
-[PASS] P3 Item 9: hard step wall moments M_0=1, M_1=1/2 give sigma G^2=9/4 and 2GM/R=(Lam R)^2=1 at R=1/Lam   (M_0=1, M_1=1/2, sigma*G^2=9/4, 2M_1/M_0=1)
-[PASS] P4 Items 10 & 12: S^3 scalar -Delta (n=1..4), TT curl=-n (n=3..5), cubic T(T^2-1), trace duality (n=1..24)   (scalar -Delta=n^2-1, TT curl=-n, Tr_{TT,n}(delta^2 J) == -(1/8) Tr_{scal,n}((B^2-1)(B^2-4)) for n=1..24)
-[PASS] P5 Item 11: exact S^3 polynomial integration of W_2^2-3W_1W_3 and O(eps^2) W_1^2-3W_0W_2 ratio a^2   (D1(f0)=0, D1(f1)=0, avg(f_perp (B^2-4) f_perp)=179/3456; a=3/2: c2(D2)/c2(D1)=9/4, a=5/3: c2(D2)/c2(D1)=25/9)
-[PASS] P6 Item 13: E(u)=E(pi^2/u), stationary identity, lemniscatic I'(pi), I''(pi), and pi/1440 sum rule   (inv_err=1.96e-16, stat=3.47e-18, dI'=5.20e-18, dI''=2.60e-18, dSum=8.67e-19)
-[PASS] C1 [control] Smooth/exponential wall weights break Ceiling-Flamm 2 M_1 / M_0 == 1   ((1-u): 2/3, (1-u)^2: 1/2, e^-u: 2)
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_3017_items_6_to_13 | 9 | 9 | 0 | 0 | 1 s |
+| test_3018_smarr_measure_bridge | 7 | 7 | 0 | 0 | 1 s |
+| test_3040_ext_f_odd_dims_helicity_regge | 12 | 12 | 0 | 0 | 3 s |
+| test_3045_m4_exact_determinants_and_duality | 5 | 5 | 0 | 0 | 6 s |
+| test_333_zeta_count_scope | 4 | 4 | 0 | 0 | 10 s |
+| test_336_round_sphere_linearisation | 5 | 5 | 0 | 0 | 32 s |
+| test_625_dF_equals_dC | 2 | 2 | 0 | 0 | 52 s |
+| test_627_zeta_tt_count | 5 | 5 | 0 | 0 | 1 s |
+| test_629_branson_intertwiner | 2 | 2 | 0 | 0 | 55 s |
+| test_631_gemini_extensions_two | 1 | 1 | 0 | 0 | 1 s |
+| test_662_lift_and_corrugation | 5 | 5 | 0 | 0 | 1 s |
+| test_672_ext_theorem38_zeta_tt_odd_spheres | 7 | 7 | 0 | 0 | 1 s |
+
+Total: 64 checks, 0 failures.
+
+```
+################ test_3017_items_6_to_13.py   (exit 0, 1 s)
+[PASS] P1 hyperboloid chord identity and differential inversive distance   (max chord err=8.88e-15, max diff err=6.77e-13)
+[PASS] P2 radial graph curvature split, -|nabla z|^2/2=-m/r, and det M=0 seam at rho=bar_rho/3   (max err=1.19e-12, M^th_th(0.7R)=+4.120e-03, M^th_th(x_*)=+0.00e+00, M^th_th(0.95R)=-8.300e-04, M^th_th(1.5R)=-5.926e-04)
+[PASS] P3 step weight moments M_0=1, M_1=1/2 give (9/2)M_1/M_0^2=9/4 and (2M_1/M_0)(Lam R)^2=1 at R=1/Lam   (M_0=1, M_1=1/2, (9/2)M_1/M_0^2=9/4, 2M_1/M_0=1)
+[PASS] P4 S^3 scalar -Delta (n=1..4), TT curl=-n (n=3..5), cubic T(T^2-1), trace duality (n=1..24)   (scalar -Delta=n^2-1, TT curl=-n, Tr_{TT,n}(delta^2 J) == -(1/8) Tr_{scal,n}((B^2-1)(B^2-4)) for n=1..24)
+[PASS] P5 exact S^3 polynomial integration of W_2^2-3W_1W_3 and O(eps^2) W_1^2-3W_0W_2 ratio a^2   (D1(f0)=0, D1(f1)=0, avg(f_perp (B^2-4) f_perp)=179/3456; a=3/2: c2(D2)/c2(D1)=9/4, a=5/3: c2(D2)/c2(D1)=25/9)
+[PASS] P6 E(u)=E(pi^2/u), stationary identity, lemniscatic I'(pi), I''(pi), and pi/1440 sum rule   (inv_err=1.96e-16, stat=3.47e-18, dI'=5.20e-18, dI''=2.60e-18, dSum=8.67e-19)
+[PASS] C1 [control] Smooth/exponential weights break 2 M_1 / M_0 == 1   ((1-u): 2/3, (1-u)^2: 1/2, e^-u: 2)
 [PASS] C2 [control] Replacing (B^2-4) with -Delta fails to kill n=2 mode f_1 and breaks W_2^2-3W_1W_3   (avg(f1 (-Delta) f1)=29/294 != 0, deficit=179/18432 != rhs_bad=59623/1806336)
 [PASS] C3 [control] Off-self-dual u=2 breaks stationary identity and sigma_2 breaks pi/1440 sum rule   (stat(u=2)=4.825e-02, |sum(sigma_2) - pi/1440|=7.571e-06)
 
 ALL PASS
 
-==================================================================================================
-test_3018_smarr_measure_bridge.py   (exit 0, 0.0 s, 7 PASS, 0 FAIL)
-==================================================================================================
+################ test_3018_smarr_measure_bridge.py   (exit 0, 1 s)
 [PASS] P1 Exact S^3 polynomial integration: w_2^2 - 3 w_1 w_3 == 3 a^2 avg(zeta (B^2 - 4) zeta) == spectral sum   (avg(zeta)=0, deficit=157/256, op_rhs=157/256, spec_rhs=157/256)
-[PASS] P2 Thermodynamic-gravitational dent bridge E-2TS=int zeta delta_rho dV and Smarr Boltzmann weight   ((E-2TS)/pi=785/4608, (beta/2)(E-2TS)/pi^2=785/3072)
+[PASS] P2 deficit identity E-2TS=int zeta delta_rho dV and its Gaussian weight   ((E-2TS)/pi=785/4608, (beta/2)(E-2TS)/pi^2=785/3072)
 [PASS] P3 Triple Measure-Observable Duality across harmonic shells 3 <= n <= 19   (all 4 shell traces equal n(n^2 - 4) for n=3..19)
-[PASS] P4 Closed-form walled sum sum_{n=3}^N n(n^2 - 4) == (N-2)(N-1)(N+2)(N+3)/4 for N=3..19   (samples N=3..8: {3: 15, 4: 63, 5: 168, 8: 1155})
+[PASS] P4 Closed-form shell sum sum_{n=3}^N n(n^2 - 4) == (N-2)(N-1)(N+2)(N+3)/4 for N=3..19   (samples N=3..8: {3: 15, 4: 63, 5: 168, 8: 1155})
 [PASS] C1 [control] Nonzero mean mode zeta_0=1/4 breaks w_2^2 - 3 w_1 w_3 == 3 a^2 avg(zeta (B^2-4) zeta)   (deficit=157/256, rhs_nz=-167/256, diff=81/64)
 [PASS] C2 [control] Perturbed operator (-Delta - 2) breaks w_2^2 - 3 w_1 w_3 identity   (deficit=157/256 != rhs(-Delta-2)=1035597/1254400)
 [PASS] C3 [control] Wrong TT multiplicity 2(n^2-1) and wrong Paneitz factor -4 break duality for all n=3..19   (all 17 shells fail duality under either perturbation)
 
 ALL PASS
 
-==================================================================================================
-test_3040_ext_f_odd_dims_helicity_regge.py   (exit 0, 2.4 s, 12 PASS, 0 FAIL)
-==================================================================================================
+################ test_3040_ext_f_odd_dims_helicity_regge.py   (exit 0, 3 s)
 === test_3040: Extension F / Track 4 (Odd Dims S^{2m+1}, Chiral Helicity, Regge 4-Polytopes) ===
 [PASS] P1a [symbolic]: Thm 38(1) Lovelock M^{(n)} direct delta-contraction: M^{(n)}|_{S^n}=Id & delta M^{(n)} = (1/(n-2)) delta(-G)   (diag(n=3,5,7)={3: True, 5: True, 7: True}, offdiag(n=3,5)={3: True, 5: True})
 [PASS] P1b [symbolic]: Thm 38(2) DF^{(n)}|_{TT} == DC|_{TT} = (1/(2(n-2))) Cod(-Delta+2) & exact gaps 288, 120, 2688/25   (gaps(n=3,5,7)=(288, 120, 2688/25))
@@ -52,10 +60,8 @@ test_3040_ext_f_odd_dims_helicity_regge.py   (exit 0, 2.4 s, 12 PASS, 0 FAIL)
 [PASS] P3c [numeric, tol 1e-12]: Prop 40(2) vertex normal-cone volume sum = 2 pi^2 on regular & deformed (1,1.5,1.5,0.7) 16-cells   (err_reg=7.11e-15, err_def=1.07e-14, def_cone_vols=[1.7408, 3.68997, 3.68997, 0.74887] (spread=4.93x))
 === SUMMARY: 0 failure(s) ===
 
-==================================================================================================
-test_3045_m4_exact_determinants_and_duality.py   (exit 0, 4.3 s, 5 PASS, 0 FAIL)
-==================================================================================================
-[PASS] P1 Exact closed-form S^3 determinants (P_1, P_3, P_3^2/2, P_1P_3/16 on TT, and scalar dent B^2-4)   (max_err=7.338e-44, P3=-14.03719683838342, P1P3/16=-49.05369541230183, dent=0.7686154466064963)
+################ test_3045_m4_exact_determinants_and_duality.py   (exit 0, 6 s)
+[PASS] P1 Exact closed-form S^3 determinants (P_1, P_3, P_3^2/2, P_1P_3/16 on TT, and scalar perturbation B^2-4)   (max_err=7.338e-44, P3=-14.03719683838342, P1P3/16=-49.05369541230183, perturbation=0.7686154466064963)
 [PASS] P2 Exact closed-form S^5 TT determinant ln det_zeta(DF^{(5)*} DF^{(5)}|_{TT}) = -27 zeta(5)/(8pi^4) + 81 zeta(3)/(8pi^2) + 9 ln 2 - 15 ln 3 - 36 ln pi   (zeta_5(0)=21.0, ld5=-50.25390023622183, err=8.553e-50)
 [PASS] P3 Universal odd-power cancellation (zero Glaisher-Kinkelin) & zero multiplicative anomaly for even-power multipliers   (odd_coeffs=[], O(s^1)=0, max_anom=0.0)
 [PASS] C1 [control] Omitting m = 2 boundary correction (+6 ln 2) breaks ln det_zeta(P_3|_{TT}) by 6 ln 2   (err=4.158883083 (expected 6 ln 2 = 4.158883083))
@@ -64,9 +70,7 @@ test_3045_m4_exact_determinants_and_duality.py   (exit 0, 4.3 s, 5 PASS, 0 FAIL)
 SUMMARY: 5/5 checks passed.
 ALL PASS
 
-==================================================================================================
-test_333_zeta_count_scope.py   (exit 0, 7.6 s, 4 PASS, 0 FAIL)
-==================================================================================================
+################ test_333_zeta_count_scope.py   (exit 0, 10 s)
 P1  the continuation against direct sums
   [PASS] continuation = direct sum at s = 2, 3 for all five lambda  -- n^3 + 7n, 2n^5 + n^3/2, n^3 + n^2, n^3 - n^2/2, n^3 + 2
 P2  even powers: zeta(0) = 10
@@ -78,9 +82,7 @@ P4  a third odd power changes it too
 
 test_333: ALL PASS
 
-==================================================================================================
-test_336_round_sphere_linearisation.py   (exit 0, 23.2 s, 5 PASS, 0 FAIL)
-==================================================================================================
+################ test_336_round_sphere_linearisation.py   (exit 0, 32 s)
 P1  DF_gamma h = Cod (1/2)(-Lap + 2) h on transverse-traceless jets
       120 jet coefficients, 50 constraint equations, 70 free
   [PASS] O(eps) of F(gamma + eps h) at 0 = Cod((1/2)(-Lap h + 2h))(0) on three random TT jets; differs off TT  -- trial 0: equal; trial 1: equal; trial 2: equal; control differs: True
@@ -95,17 +97,13 @@ P5  the shell dipole's decomposition
 
 test_336: ALL PASS
 
-==================================================================================================
-test_625_dF_equals_dC.py   (exit 0, 40.6 s, 2 PASS, 0 FAIL)
-==================================================================================================
+################ test_625_dF_equals_dC.py   (exit 0, 52 s)
 [PASS] P1 F(gamma) = C(gamma) = 0, and DF_gamma(H) = DC_gamma(H) for general H at two rational points   (e.g. (0,1,2): DF = 982939805/99574272, DC = 982939805/99574272)
 [PASS] P2 controls: both sides vanish on 2u gamma and on L_X gamma
 
 ALL PASS
 
-==================================================================================================
-test_627_zeta_tt_count.py   (exit 0, 0.5 s, 5 PASS, 0 FAIL)
-==================================================================================================
+################ test_627_zeta_tt_count.py   (exit 0, 1 s)
 [PASS] P1 TT: sum_{n>=3} 2(n^2 - 4) regularised = +10   (10.0)
 [PASS] P2 im K exact part: sum_{n>=3} n^2 regularised = -5   (-5.0)
 [PASS] P3 im K coexact part: sum_{m>=3} 2(m^2 - 1) regularised = -5; im K = -10; Sym^2_0 = TT + im K = 0   (-5.0)
@@ -114,32 +112,18 @@ test_627_zeta_tt_count.py   (exit 0, 0.5 s, 5 PASS, 0 FAIL)
 
 ALL PASS
 
-==================================================================================================
-test_629_branson_intertwiner.py   (exit 0, 44.2 s, 2 PASS, 0 FAIL)
-==================================================================================================
+################ test_629_branson_intertwiner.py   (exit 0, 55 s)
 [PASS] P1 on TT: curl preserves TT, curl^2 = nabla*nabla + 3, eigenvalues +-n (n >= 3 integer), multiplicities n^2 - 4 each sign (n <= 7)   (max |eig - integer| = 2.8e-14; weighted counts 3: 5/5, 4: 12/12, 5: 21/21, 6: 32/32, 7: 45/45)
 [PASS] P2 DC_gamma(Omega^-2 Phi^* H) = Phi^* DC_gamma(H) for the Moebius dilation y -> 2y (exact, two points)
 
 ALL PASS
 
-==================================================================================================
-test_631_gemini_extensions_two.py   (exit 0, 1.8 s, 7 PASS, 0 FAIL)
-==================================================================================================
-[PASS] P1 I = eN: I^2 = -1, eI = N, NI = -e, ~I = -I; w = e dX = dl + dn I, w ~w = dl^2 + dn^2
-[PASS] P2 omega = theta T torsion-free; Gauss and Codazzi for b = theta T; A+ = 2 theta T flat, A- = 0; CS(A+) = 1   (CS(A+) = 1)
-[PASS] P3 Ric = s1 K - K^2, R = 2 s2, G = -adj K, tr(adj K K) = 3 det K; det(I + tK) = 1 + t s1 + t^2 s2 + t^3 s3; the unit sphere's collar is (pi^2/2)((1+d)^4 - 1)
+################ test_631_gemini_extensions_two.py   (exit 0, 1 s)
 [PASS] P4 Tr_zeta(delta^2 J on TT) = 0 (polynomial sum and continuation to s = -1); zeta_TT(0) + 2 zeta_scal(0) = 0   (polynomial 0.0, continued -6.03e-22)
-[PASS] P5 Flamm leaf + tilt = Schwarzschild; PPN beta = gamma = 1; Nordstrom gamma = -1; deflection 4M/b against 0   (KS 4*M/b, Nordstrom 0)
-[PASS] P6 centraliser 4-dim, stabiliser of the normal 1-dim (L_i - R_i); o(6) n sp(6) = 9; hypercharges, charges, anomalies; the Z6 kernel; the quaternion Yukawa   (kernel order 6)
-[PASS] P7 phi_{p,q}(a + b l) = p a p-bar + (q b p-bar) l is an octonion automorphism; (-1, 1) gives a - b l; (-1, -1) is trivial
 
-ALL PASS
-
-==================================================================================================
-test_662_lift_and_corrugation.py   (exit 0, 0.5 s, 5 PASS, 0 FAIL)
-==================================================================================================
+################ test_662_lift_and_corrugation.py   (exit 0, 1 s)
 PASS  P1 det = (1+h)^4 ((1+h)^2 + |grad h|^2); volume element 1 + 3h + 3h^2 + |grad h|^2/2
-PASS  P2 at fixed four-volume: no first variation; the second is (|grad h|^2 - 3h^2)/2, the dent operator
+PASS  P2 at fixed four-volume: no first variation; the second is (|grad h|^2 - 3h^2)/2, the perturbation operator
 PASS  P3 level n carries n^2 - s^2 helicity-s modes per chirality = the eigenvalue of D_0 - s^2 there
       first failure of multiplicativity: s = 1 at (2, 3), s = 2 at (3, 4)
 PASS  P4 only the scalar ladder's count is multiplicative; the ladders' zetas are zeta(w - 2) - s^2 zeta(w)
@@ -147,9 +131,7 @@ PASS  P5 control: the diagonal SU(2) content s .. n-1 sums to n^2 - s^2
 
 ALL PASS
 
-==================================================================================================
-test_672_ext_theorem38_zeta_tt_odd_spheres.py   (exit 0, 0.5 s, 7 PASS, 0 FAIL)
-==================================================================================================
+################ test_672_ext_theorem38_zeta_tt_odd_spheres.py   (exit 0, 1 s)
 [PASS] P1 [exact]: Rubin-Ordonez at n = 3 equals 2((l+1)^2 - 4)   (d(l)=2*(l - 1)*(l + 3))
 [PASS] P2 [exact]: zeta_TT^(3)(0) = 10   (zeta(0)=10)
 [PASS] P2 [exact]: zeta_TT^(5)(0) = 21   (zeta(0)=21)
@@ -158,7 +140,4 @@ test_672_ext_theorem38_zeta_tt_odd_spheres.py   (exit 0, 0.5 s, 7 PASS, 0 FAIL)
 [PASS] C1 [control]: summing from l = 3 at n = 5 does not give 21   (zeta(0)=-63)
 [PASS] C2 [control]: dropping (n+1)(n-2)/2 at n = 5 does not give 21   (zeta(0)=7/3)
 === SUMMARY: 0 failure(s) ===
-
-==================================================================================================
-TOTAL: 12 scripts, 70 PASS, 0 FAIL, exit 0 for every script (125.7 s)
-==================================================================================================
+```

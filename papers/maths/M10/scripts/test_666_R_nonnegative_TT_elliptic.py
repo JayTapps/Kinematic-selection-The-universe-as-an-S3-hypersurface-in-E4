@@ -1,9 +1,9 @@
 """test_666 -- nonnegative scalar curvature makes the realizability symbol TT-injective everywhere on det M > 0.
 
-Derivation §88.2; ledger row 172. From Gemini's independent-route draft, Part I.4 (rh/gemini_nov26, 17 November),
-gated by Fable's x18 I.4 as a random search; here proved symbolically and applied to static leaves.
+Serves: M10 (see its Appendix V). Proposed by Gemini (17 November 2026) and found first by a random search; here
+proved symbolically and applied to spherically symmetric hypersurfaces.
 
-Setting (§88.2): the symbol is TT-injective at xi iff xi^T T_1 xi != 0, T_1 = sigma_1 g - K, so the TT slice serves
+Setting: the symbol is TT-injective at xi iff xi^T T_1 xi != 0, T_1 = sigma_1 g - K, so the TT slice serves
 exactly where T_1 is definite; with k1 <= k2 <= k3 that is where k1 + k2 and k2 + k3 share a sign. By Gauss,
 R = 2 sigma_2(K). On {det M > 0}, det K != 0; T_1(-K) = -T_1(K), so take det K > 0.
 
@@ -13,10 +13,10 @@ Claims registered before the run:
      c - b, c - a, -(a + b) are all negative. So R >= 0 on {det M > 0} makes T_1 definite.
  P2. (random search, 2e5 draws) no K with det K != 0, sigma_2 >= 0 and T_1 indefinite.
  P3. The exact condition on the indefinite branch is c < min(a, b), weaker than R >= 0: diag(-3, -2, 1.5) has R < 0
-     and T_1 definite; §88.2's diag(2, 3, -3) has R = -18 and T_1 indefinite (controls).
- P4. Static spherical leaves (time-symmetric, R = 16 pi G rho): M = diag(Q, P, P), K~ = cof(M)/sqrt(det M) has
-     eigenvalues (|P|/sqrt Q, sqrt Q sgn P, sqrt Q sgn P). On the Schwarzschild exterior (rho = 0), the Plummer leaf at
-     every radius off its seam, and a uniform ball inside and outside, T_1 is definite wherever det M > 0, the funnels
+     and T_1 definite; diag(2, 3, -3) has R = -18 and T_1 indefinite (controls).
+ P4. Spherically symmetric hypersurfaces (R = 16 pi G rho, rho >= 0): M = diag(Q, P, P), K~ = cof(M)/sqrt(det M) has
+     eigenvalues (|P|/sqrt Q, sqrt Q sgn P, sqrt Q sgn P). On the Flamm graph (rho = 0), the Plummer-profile graph at
+     every radius off its seam, and a constant-rho cap inside and outside, T_1 is definite wherever det M > 0, the funnels
      (P < 0) included.
 
 Exits 0 if every check passes, 1 otherwise.
@@ -71,7 +71,7 @@ kB = [2, 3, -3]
 s2A = kA[0]*kA[1] + kA[0]*kA[2] + kA[1]*kA[2]
 s2B = kB[0]*kB[1] + kB[0]*kB[2] + kB[1]*kB[2]
 print(f"      diag(-3,-2,1.5): R = {2*s2A}, T_1 = {T1_eigs(kA)};  diag(2,3,-3): R = {2*s2B}, T_1 = {T1_eigs(kB)}")
-gate("P3 controls: R < 0 with T_1 definite (the exact condition c < min(a,b) is weaker); §88.2's diag(2,3,-3) not",
+gate("P3 controls: R < 0 with T_1 definite (the exact condition c < min(a,b) is weaker); diag(2,3,-3) not",
      s2A < 0 and definite(T1_eigs(kA)) and s2B < 0 and not definite(T1_eigs(kB)))
 
 # P4
@@ -96,12 +96,12 @@ def check_profile(mfun, radii, name):
 
 
 radii = [0.05*i for i in range(1, 200)]
-okP4 = check_profile(sp.Integer(1) + 0*r, [3 + 0.1*i for i in range(100)], "Schwarzschild exterior")
+okP4 = check_profile(sp.Integer(1) + 0*r, [3 + 0.1*i for i in range(100)], "Flamm graph")
 okP4 &= check_profile(sp.Rational(1, 100)*r**3/(r**2 + 1)**sp.Rational(3, 2), radii, "Plummer, m = 0.01, lambda = 1")
 Rb = 5
 mball = sp.Piecewise((sp.Rational(1, 50)*(r/Rb)**3, r < Rb), (sp.Rational(1, 50), True))
 okP4 &= check_profile(mball, [0.1*i for i in range(1, 100)], "uniform ball, m = 0.02, radius 5")
-gate("P4 static leaves with rho >= 0: T_1 definite wherever det M > 0, funnels included", okP4)
+gate("P4 spherically symmetric hypersurfaces with rho >= 0: T_1 definite wherever det M > 0, funnels included", okP4)
 
 print("\nALL PASS" if ok else "\nSOME FAIL")
 sys.exit(0 if ok else 1)

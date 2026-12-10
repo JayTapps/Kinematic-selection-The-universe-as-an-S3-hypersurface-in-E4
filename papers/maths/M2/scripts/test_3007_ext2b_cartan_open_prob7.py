@@ -2,7 +2,7 @@
 r"""test_3007_ext2b_cartan_open_prob7 — Principal symbol, flat-R^3 triaxial counterexample, and 5/6-jet involutivity on S^3.
 
 Serves:
-  Derivation §102.3, STATUS_LEDGER row 151 (MB Open Problem 7 — local non-rank-1 solutions
+  MB Open Problem 7 (local non-rank-1 solutions
   to Cod_gamma(S_f) = 0 via Cartan-Kahler involutivity).
 
 Conventions:

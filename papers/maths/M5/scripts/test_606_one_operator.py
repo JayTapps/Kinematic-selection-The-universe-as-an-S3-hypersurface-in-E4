@@ -5,7 +5,7 @@ test_606 -- THE ROUND THREE-SPHERE IN FLAT R^4: B = sqrt(-Delta + 1) IS THE HALF
             OPERATOR, BRANSON'S P_1, P_3 AND THE CONFORMAL FAMILY'S FISHER METRIC ARE FUNCTIONS OF B WITH ONE SHARED
             KERNEL, THE TRANSLATIONS
 
-For S1 (draft sections 2-5 and Appendix V).
+Serves: M5 (see its Appendix V).
 
 Conventions. Unit S^3 in R^4, normalised measure d mu = d nu/(2 pi^2). Spherical harmonics of degree l have -Delta
 eigenvalue l(l+2); B = sqrt(-Delta + 1) has eigenvalue n = l + 1. Chordal distance |x - y|, with |x - y|^2 = 2(1 - t),

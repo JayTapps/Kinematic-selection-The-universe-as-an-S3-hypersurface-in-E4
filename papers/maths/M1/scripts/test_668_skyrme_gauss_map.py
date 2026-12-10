@@ -1,12 +1,11 @@
-"""test_668 -- the leaf's Gauss map is a degree-one Skyrme field: its quartic Skyrme term is the squared intrinsic
-Einstein tensor, its energy is bounded by J, and the bound is saturated only by the round leaf.
+"""test_668 -- the hypersurface's Gauss map is a degree-one Skyrme field: its quartic Skyrme term is the squared intrinsic
+Einstein tensor, its energy is bounded by J, and the bound is saturated only by the round hypersurface.
 
-Derivation §34g (Remark 34g.7); ledger row 174. From Gemini's independent-route draft, Extension III, E3.1 and
-Part III.2 (rh/gemini_nov26, 17 November), gated by Fable's x18 E3.1 (the completed square); here the strain, the
-degree, the bound and its equality case are computed.
+Serves: M1 (see its Appendix V: P1-P4). Proposed by Gemini (17 November 2026); here the strain, the degree, the
+bound and its equality case are computed. This bundle copy keeps the checks M1 uses.
 
 Manton's geometric Skyrme energy of a map U: Sigma -> S^3 is built from its strain D = U*(round metric):
-E = (kappa2/2) int sigma_1(D) + (kappa4/2) int sigma_2(D). For the leaf's Gauss map nu, Weingarten gives
+E = (kappa2/2) int sigma_1(D) + (kappa4/2) int sigma_2(D). For the hypersurface's Gauss map nu, Weingarten gives
 d nu = K, so D = K^2 (the third fundamental form).
 
 Claims registered before the run:
@@ -18,12 +17,9 @@ Claims registered before the run:
  P3. (symbolic) (kappa2/2)|K|^2 + (kappa4/2)|adj K|^2 = (kappa2/2)|K - s l adj K|^2 + 3 sqrt(kappa2 kappa4) |det K|,
      l = sqrt(kappa4/kappa2), s = sign det K; so E >= 3 sqrt(kappa2 kappa4) J, and with J >= 2 pi^2 (MB Proposition
      5.1) E >= 6 pi^2 sqrt(kappa2 kappa4).
- P4. Equality: K = s l adj K pointwise forces |k1| = |k2| = |k3| = 1/l, so the round leaf of radius l. On round
-     leaves E(a) = 3 pi^2 (kappa2 a + kappa4/a), least at a = l with E = 6 pi^2 sqrt(kappa2 kappa4); the ellipsoid of P2
+ P4. Equality: K = s l adj K pointwise forces |k1| = |k2| = |k3| = 1/l, so the round hypersurface of radius l. On round
+     hypersurfaces E(a) = 3 pi^2 (kappa2 a + kappa4/a), least at a = l with E = 6 pi^2 sqrt(kappa2 kappa4); the ellipsoid of P2
      lies strictly above the bound.
- P5. With canon's round-leaf energy, 3 pi a/2G (the energy rung) + 31/240a (Remark 34j.9), kappa2 = 1/2 pi G and
-     kappa4 = 31/720 pi^2, so l^2 = 31 G/360 pi: with G = 6 pi/Lambda^2, Lambda l = sqrt(31/60) = 0.719, below the first
-     ignition (Lambda a = 1).
 
 [First run, 3 December 2026: P3 failed on a slip in the check, not the claim: its negative-determinant case was
 diag(-k1, -k2, k3), whose determinant is positive. Now three cases, each with its sign checked: diag(k1, k2, k3),
@@ -160,18 +156,7 @@ Eell = E_ellipsoid(1.0, 1.0)
 bound = 6*math.pi**2
 print(f"      ellipsoid's Skyrme energy (kappa2 = kappa4 = 1): {Eell:.6f}, bound 6 pi^2 = {bound:.6f}")
 okP4 &= Eell > bound*(1 + 1e-3)
-gate("P4 equality only on the round leaf of radius sqrt(kappa4/kappa2); the ellipsoid lies above", okP4)
-
-# P5
-G_, L_ = sp.symbols('G Lambda', positive=True)
-kap2c = sp.solve(sp.Eq(3*sp.pi**2*k2_*a, 3*sp.pi*a/(2*G_)), k2_)[0]
-kap4c = sp.solve(sp.Eq(3*sp.pi**2*k4_/a, sp.Rational(31, 240)/a), k4_)[0]
-l2 = sp.simplify(kap4c/kap2c)
-Ll = sp.sqrt(sp.simplify(l2.subs(G_, 6*sp.pi/L_**2)*L_**2))
-print(f"      kappa2 = {kap2c}, kappa4 = {kap4c}, l^2 = {l2}, Lambda l = {Ll} = {float(Ll):.4f}")
-gate("P5 canon's round-leaf coefficients: l^2 = 31 G/360 pi, Lambda l = sqrt(31/60) < 1",
-     sp.simplify(kap2c - 1/(2*sp.pi*G_)) == 0 and sp.simplify(kap4c - sp.Rational(31, 720)/sp.pi**2) == 0
-     and sp.simplify(l2 - 31*G_/(360*sp.pi)) == 0 and sp.simplify(Ll - sp.sqrt(sp.Rational(31, 60))) == 0 and Ll < 1)
+gate("P4 equality only on the round hypersurface of radius sqrt(kappa4/kappa2); the ellipsoid lies above", okP4)
 
 print("\nALL PASS" if ok else "\nSOME FAIL")
 sys.exit(0 if ok else 1)

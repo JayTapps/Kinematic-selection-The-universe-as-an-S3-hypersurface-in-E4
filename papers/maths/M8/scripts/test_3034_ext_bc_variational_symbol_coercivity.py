@@ -1,10 +1,8 @@
 """test_3034 -- Extensions B & C (Vol. 1) + Theorem 35 (Vol. 2): variational identities, principal symbol, and coercivity.
 
 Serves:
-  - working docs/current/gemini_extended_maths_07dec26/Vol1_Extensions_BC_A.md
-    (Extension B Step 1, Proposition 3, Proposition 4, Theorem 5 algebraic core, Theorem 7, Theorem 8(2))
-  - working docs/current/gemini_extended_maths_07dec26/Vol2_Extensions_ADE.md
-    (Theorem 35(1): 4-term sum-of-squares symbol norm on S_xi across both branches U_+ and U_-)
+  - M8 (see its Appendix V), including the 4-term sum-of-squares symbol norm on S_xi across both
+    branches U_+ and U_-.
 
 Conventions:
   - Orthonormal frame at p in Sigma^3 with unit covector xi = e_3 (index 2), P = I - xi (x) xi,

@@ -1,29 +1,28 @@
-"""test_659 -- the step-cutoff spectral action is the count of modes under the wall, and the count gives G = 6 pi/Lambda^2.
+"""test_659 -- the step-cutoff spectral action on the cylinder R x S^3(a) is a mode count with one term,
+X^4/(16a); its Lambda^2 coefficient, matched to (1/16 pi G) int R, gives G = 6 pi/Lambda^2.
 
-Derivation §34j, Remark 34j.11; ledger row 165. From Fable's x10 A and x14 B (rh/fable_nov26, 11-12 November),
-rewritten. Exact (sympy) except where a number is printed.
+Serves: M5 (see its Appendix V). Exact (sympy) except where a number is printed.
 
 Chamseddine and Connes's spectral action with a step cutoff is a count: the number of modes of the operator below
-Lambda^2. Take the stack in the frame where the advance is a length, the cylinder R x S^3(a), with the scalar's
-modes n^2 - 1 + (a omega)^2 <= (Lambda a)^2 (degeneracy n^2), and write X^2 = (Lambda a)^2 + 1.
+Lambda^2. On the cylinder R x S^3(a), with the scalar's modes n^2 - 1 + (a omega)^2 <= (Lambda a)^2
+(degeneracy n^2), write X^2 = (Lambda a)^2 + 1.
 
 Claims registered before the run:
- P1. The count per unit advance is (1/pi a) int_0^X n^2 sqrt(X^2 - n^2) dn = X^4/(16 a): one term in X.
-     Route 2's zero-point sum (§34j, read not re-derived) is (1/2a) int_0^X n^3 dn = X^4/(8 a).
- P2. Expanded, count = Lambda^4 a^3/16 + Lambda^2 a/8 + 1/(16 a), and Route 2's local part
+ P1. The count per unit length of the axis is (1/pi a) int_0^X n^2 sqrt(X^2 - n^2) dn = X^4/(16 a): one term in X.
+     The zero-point sum is (1/2a) int_0^X n^3 dn = X^4/(8 a).
+ P2. Expanded, count = Lambda^4 a^3/16 + Lambda^2 a/8 + 1/(16 a), and the zero-point sum's local part
      (Lambda^4/16 pi^2) W_0 + (Lambda^2/24 pi^2) W_2 + 1/(8a) is twice it, term by term (W_0 = 2 pi^2 a^3, W_2 = 6 pi^2 a).
- P3. Read as the Einstein-Hilbert action per unit advance, (1/16 pi G) int R with R = 6/a^2, the count's Lambda^2 term
-     gives G = 6 pi/Lambda^2: counting the modes under the wall gives Route 2's G.
- P4. That action is the ladder's F and Route 2 is its energy rung E = W_2/4 pi G: E = 2F.
+ P3. Matching the count's Lambda^2 term to (1/16 pi G) int R per unit length (R = 6/a^2) gives G = 6 pi/Lambda^2.
+ P4. With F that action and E = W_2/4 pi G: E = 2F.
  P5. The count is the step-cutoff heat-kernel expansion on the cylinder,
-     (1/16 pi^2)[(Lambda^4/2) Vol + Lambda^2 int R/6 + (1/72) int R^2], and twice its R^2 term is Remark 34j.9's
+     (1/16 pi^2)[(Lambda^4/2) Vol + Lambda^2 int R/6 + (1/72) int R^2], and twice its R^2 term is
      (1/576 pi^2) int R^2 = 1/(8a).
  P6. Discreteness adds no X^2 term: over one unit of X at X = 300, the mean of (discrete count - X^4/16) is below 2%
      of X^2/8.
- P7. On a leaf of dimension d (degeneracy n^(d-1), frequency n/a) the ratio of zero-point sum to count is
+ P7. On a hypersurface of dimension d (degeneracy n^(d-1), frequency n/a) the ratio of zero-point sum to count is
      pi/((d+1) B(d/2, 3/2)) = 1, pi/2, 2, 3 pi/4 at d = 1..4; direct sums at X = 400 give 2 (d = 3) and pi/2 (d = 2)
      to 2%.
- P8. A ladder with E ~ a^(d-2) (the Einstein-Hilbert rung), S ~ a^(d-1) (the area law), T ~ 1/a and dE = T dS has
+ P8. A ladder with E ~ a^(d-2), S ~ a^(d-1), T ~ 1/a and dE = T dS has
      E/F = d - 1; the two ratios agree at d = 3 and at no other d from 2 to 12.
 
 Exits 0 if every check passes, 1 otherwise.
@@ -48,8 +47,8 @@ th = sp.symbols('th', real=True)
 # P1 (n = X sin th turns the integral into X^4 int sin^2 cos^2)
 count = X**4*sp.integrate(sp.sin(th)**2*sp.cos(th)**2, (th, 0, sp.pi/2))/sp.pi/a
 zero_pt = sp.integrate(n**3, (n, 0, X))/2/a
-gate("P1 count per unit advance = X^4/(16a), one term", sp.simplify(count - X**4/(16*a)) == 0)
-gate("P1 Route 2's zero-point sum = X^4/(8a), one term", sp.simplify(zero_pt - X**4/(8*a)) == 0)
+gate("P1 count per unit length = X^4/(16a), one term", sp.simplify(count - X**4/(16*a)) == 0)
+gate("P1 the zero-point sum = X^4/(8a), one term", sp.simplify(zero_pt - X**4/(8*a)) == 0)
 
 # P2
 cnt = sp.expand(count.subs(X, sp.sqrt(L**2*a**2 + 1)))
@@ -57,13 +56,13 @@ gate("P2 count = Lambda^4 a^3/16 + Lambda^2 a/8 + 1/(16a)",
      sp.simplify(cnt - (L**4*a**3/16 + L**2*a/8 + 1/(16*a))) == 0)
 W0, W2 = 2*sp.pi**2*a**3, 6*sp.pi**2*a
 route2 = L**4/(16*sp.pi**2)*W0 + L**2/(24*sp.pi**2)*W2 + 1/(8*a)
-gate("P2 Route 2's local part = 2 x count, term by term", sp.simplify(route2 - 2*cnt) == 0)
+gate("P2 the zero-point local part = 2 x count, term by term", sp.simplify(route2 - 2*cnt) == 0)
 
 # P3, P4
 EH = 1/(16*sp.pi*G)*(6/a**2)*W0
 Gsol = sp.solve(sp.Eq(EH, L**2*a/8), G)[0]
-gate("P3 counting the modes under the wall gives G = 6 pi/Lambda^2", sp.simplify(Gsol - 6*sp.pi/L**2) == 0)
-gate("P4 the Einstein-Hilbert action per unit advance is half the energy rung: E = 2F",
+gate("P3 the count's Lambda^2 term gives G = 6 pi/Lambda^2", sp.simplify(Gsol - 6*sp.pi/L**2) == 0)
+gate("P4 the action per unit length is half of E = W_2/4 pi G: E = 2F",
      sp.simplify(W2/(4*sp.pi*G) - 2*EH) == 0)
 
 # P5

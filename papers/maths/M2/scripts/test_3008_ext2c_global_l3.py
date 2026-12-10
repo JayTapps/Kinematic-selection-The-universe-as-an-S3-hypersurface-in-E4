@@ -2,7 +2,7 @@
 r"""test_3008_ext2c_global_l3 — Global l = 3 cubic rigidity on S^3 and flat-R^3 triaxial Saint-Venant check.
 
 Serves:
-  Derivation §102.3, STATUS_LEDGER row 151 (MB Open Problem 7 — global l = 3 test on S^3
+  MB Open Problem 7 (global l = 3 test on S^3
   versus local flat-R^3 triaxial counterexample).
 
 Conventions:

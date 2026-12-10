@@ -1,14 +1,17 @@
-RUN LOG -- verification scripts for J. Thrussell, 'Three-manifolds as hypersurfaces of four-dimensional
-space forms: the shifted Einstein adjugate, unimodular Lie groups, and the eight Thurston geometries'
-(December 2026).
+# M9 run log — final run, 2026-12-10
 
-Final runs of every script in its bundled form on 9 December 2026 under python3 -I. No script was edited
-after its run.
-Python 3.13.18; sympy 1.14.0; numpy 2.5.3; scipy 1.18.1; mpmath 1.3.0.
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
-==================================================================================================
-test_3038_ext_d2_spaceforms_bianchi_thurston.py   (exit 0, 6.7 s, 14 PASS, 0 FAIL)
-==================================================================================================
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_3038_ext_d2_spaceforms_bianchi_thurston | 14 | 14 | 0 | 0 | 8 s |
+| test_3041_m9_explicit_embeddings_unimodular | 15 | 15 | 0 | 0 | 5 s |
+| test_671_m9_chern_simons_and_bfz_sol | 12 | 12 | 0 | 0 | 3 s |
+
+Total: 41 checks, 0 failures.
+
+```
+################ test_3038_ext_d2_spaceforms_bianchi_thurston.py   (exit 0, 8 s)
 === test_3038: Extension D Part 2 (Space Forms, Bianchi IX, Thurston Atlas) ===
 [PASS] P1a [symbolic]: Thm 29(1) space-form shift identities tr(Y_k)=0, (K_k Y_k)^anti=0, div_1(Y_k)=0 for all kappa   (tr=0, div1=[0, 0, 0])
 [PASS] P1b [symbolic]: Thm 29(3)-(4) exact global J'_kappa(h) and J'_kappa(K_kappa) on general Bianchi IX for all kappa   (diffs_3=[0, 0, 0], diff_4=0)
@@ -26,9 +29,7 @@ test_3038_ext_d2_spaceforms_bianchi_thurston.py   (exit 0, 6.7 s, 14 PASS, 0 FAI
 [PASS] P3d [symbolic]: BONUS anisotropic SL2_tilde rank-1 (l1=l2+l3, kappa=-l1 l3) ALSO obstructed: e_0(psi)=e_2(psi)=0, |e_1(psi)|=sqrt(l1 l3)>0   (M_shift=[0, 2*l3_s*(l2_s + l3_s), 0], alg_cond=-K00*(l2_s + l3_s) + K22*l3_s, dp=(0, sqrt(l3_s)*sqrt(l2_s + l3_s), 0))
 === SUMMARY: 0 failure(s) ===
 
-==================================================================================================
-test_3041_m9_explicit_embeddings_unimodular.py   (exit 0, 4.0 s, 15 PASS, 0 FAIL)
-==================================================================================================
+################ test_3041_m9_explicit_embeddings_unimodular.py   (exit 0, 5 s)
 === test_3041: M9 Companion (Explicit Sol -> H^4(-1), Cartan SO(3)-Orbits, Unimodular Groups, Thurston Products) ===
 [PASS] P1a [symbolic]: Thm 6.2(1) explicit X(u,v,z) in H^4(-1) induces Sol metric, unit normal N in S^4_{-1}, K=diag(sqrt(2)e^{-z},sqrt(2)e^z,0), Ric=(0,0,-2)   (K_sec=(1,-1,-1), Ric=[0, 0, -2])
 [PASS] P1b [symbolic]: Remark 6.4 exact O^+(4,1) congruence Q * f_BFZ == X and Q * g_BFZ == N   (Q_isom=True, det(Q)=-1, bfz_match=True, normal_match=True)
@@ -47,9 +48,7 @@ test_3041_m9_explicit_embeddings_unimodular.py   (exit 0, 4.0 s, 15 PASS, 0 FAIL
 [PASS] P5 [symbolic]: Thm 3.1 unit-S^3 scaling dJ_kappa/dt = -3 pi^2 kappa sqrt(1-kappa) & non-symmetric Y positivity tr(Y^2) = |K^{1/2} Y K^{-1/2}|^2 >= 0   (dJ_direct=-3*pi**2*kappa*sqrt(1 - kappa), S_sym=True, Y_nonsym=True)
 === SUMMARY: 0 failure(s) ===
 
-==================================================================================================
-test_671_m9_chern_simons_and_bfz_sol.py   (exit 0, 2.3 s, 12 PASS, 0 FAIL)
-==================================================================================================
+################ test_671_m9_chern_simons_and_bfz_sol.py   (exit 0, 3 s)
 [PASS] P1a [exact]: -(1/8pi^2) * raw integral at the unit round metric = -2   (raw=16*pi**2)
 [PASS] P1b [exact]: Milnor (2, 2, 5/2) lies in U (M > 0) and CS_Pont lies in (-4, -2)   (M=[25/16, 25/16, 5/16], CS_Pont=-17/8)
 [PASS] P1b [exact]: Milnor (9/4, 2, 7/4) lies in U (M > 0) and CS_Pont lies in (-4, -2)   (M=[7/16, 17/16, 23/16], CS_Pont=-44/21)
@@ -63,7 +62,4 @@ test_671_m9_chern_simons_and_bfz_sol.py   (exit 0, 2.3 s, 12 PASS, 0 FAIL)
 [PASS] C2 [control]: BFZ Cor. 15's {-2,-4,-4} differs from the computed Ricci eigenvalues   (computed=[-2, 0, 0])
 [PASS] C3 [control]: BFZ's stated principal curvatures have product 1, not the computed sigma_2 = 2   (product=1, sigma2=2)
 === SUMMARY: 0 failure(s) ===
-
-==================================================================================================
-TOTAL: 3 scripts, 41 PASS, 0 FAIL, exit 0 for every script (13.0 s)
-==================================================================================================
+```

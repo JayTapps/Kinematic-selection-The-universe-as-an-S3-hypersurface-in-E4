@@ -1,28 +1,25 @@
 #!/usr/bin/env python3
 """
-test_311 -- 17.8 ON THE NATIVE MEASURE, THE SHAPE-SPLITTING FISHER LAW, THE CONFORMAL FISHER LADDER,
-AND POLYA'S KERNEL ON THE STACK (GEMINI, 20 OCTOBER), CHECKED
+test_311 -- the radial Green-function shift on nested three-spheres, the shape-splitting Fisher law, the
+conformal Fisher ladder, and Polya's kernel (proposed by Gemini, 20 October 2026; checked here)
 
-Write-up: KS_extensions_writeup_oct26.md, L24. Intake:
-working docs/current/intake_17oct26/gemini_17.8_fisher_polya_20oct26.txt. Canon used: §34j Route 2
-(G_l(a, a') = a_<^l/(2 sigma n a_>^(l+2))), L21.3 (one-leaf precision), Proposition 40.3's dictionary
-(stiffness sigma - rho along the advance, sigma + t_i along the leaf), Corollary 34k.2, L9.4, L17
-(the stage operator's heat trace), Proposition 44.3 (ignition steps ln n).
+Serves: M5 (see its Appendix V). The nested spheres of radius a in E^4 carry the Green function
+G_l(a, a') = a_<^l/(2 sigma n a_>^(l+2)) (n = l + 1), with sigma a fixed positive constant.
 
 PRE-REGISTERED:
-  P1 [E4] 17.8 on the native measure. With radially constant stress (A along the advance, B along the
-          leaf), the one-leaf covariance shift from Route 2's Green function is
+  P1 [E4] the radial Green-function shift. With a radially constant symmetric tensor (A along the normal,
+          B along the sphere), the one-sphere covariance shift from the Green function above is
           chi_n = (A + B)/2 sigma + (A - B)/(2 sigma n^2) (numerical radial integrals, n = 2..6). For
-          4D-isotropic stress the 1/n^2 term vanishes (a pure rescaling, Corollary 34k.2); with
+          an isotropic tensor (A = B) the 1/n^2 term vanishes (a pure rescaling); with
           A = -rho, B = p the spectrum-deforming term is -(rho + p)/(2 sigma n^2).
   P2 [E4] the shape-splitting law. For f = 4 cos^2 chi - 1 (unit norm), P_n f P_n on level n has
           eigenvalues 1 - 2j(j+1)/(n^2-1) with multiplicity 2j+1 (j = 0..n-1), trace 0, and
           Tr[(P_n f P_n)^2] = n^2/3, so the intra-level Fisher information is 2n^2/3 (n = 2..5, explicit
-          harmonic bases). And to first order the 4D Green function on the deformed leaf
-          r = a e^(eps f) is G_0 (1 - eps (f + f')), which is the intake's delta C = -(c_i + c_j) f_ij.
+          harmonic bases). And to first order the 4D Green function on the deformed hypersurface
+          r = a e^(eps f) is G_0 (1 - eps (f + f')), the first-order kernel shift delta C = -(c_i + c_j) f_ij.
   P3 [E4] the conformal Fisher ladder: the density Gamma(d)/(pi^(d/2) Gamma(d/2)) s^d/(|x-X|^2+s^2)^d
           has Fisher metric (d^2/(d+1)) (ds^2 + dX^2)/s^2: 4/3, 9/4, 16/5 at d = 2, 3, 4.
-  P4 [E4] Polya's kernel on the stack, corrected. (d^2/du^2 - 1/4)[e^(u/2) sum exp(-pi n^2 e^(2u))] is
+  P4 [E4] Polya's kernel in the radial variable. (d^2/du^2 - 1/4)[e^(u/2) sum exp(-pi n^2 e^(2u))] is
           sum 2 pi n^2 (2 pi n^2 e^(2u) - 3) e^(5u/2) exp(-pi n^2 e^(2u)), even in u, and
           Xi(t) = 2 int_0^inf Phi cos(tu) du (t = 0, 5, 20, and a zero at 14.1347). It is the convolution
           sum n^(-1/2) Phi_1(u + ln n). The single-mode factor s(s-1) pi^(-s/2) Gamma(s/2)/2 is zero-free
@@ -46,7 +43,7 @@ def check(name, ok, detail=""):
 
 
 # ---------------------------------------------------------------- P1
-print("P1  17.8 on the native measure")
+print("P1  the radial Green-function shift")
 sigma, a = 9 / 4, 1.3
 ok = True
 for n in range(2, 7):
@@ -58,7 +55,7 @@ for n in range(2, 7):
     for A, B in [(0.3, 0.3), (-0.5, 0.2), (0.0, 1.0)]:
         chi = (A * IA + B * IB) / C0
         ok &= abs(chi - ((A + B) / (2 * sigma) + (A - B) / (2 * sigma * n * n))) < 1e-10
-check("chi_n = (A + B)/2 sigma + (A - B)/(2 sigma n^2) from Route 2's radial Green function, n = 2..6", ok)
+check("chi_n = (A + B)/2 sigma + (A - B)/(2 sigma n^2) from the radial Green function, n = 2..6", ok)
 chis = []
 for n in range(2, 7):
     l = n - 1; lam = l * (l + 2); C0 = 1 / (2 * sigma * n * a * a)
@@ -67,7 +64,7 @@ for n in range(2, 7):
     IA = quad(lambda r: r**3 * dG(r)**2, 0, a)[0] + quad(lambda r: r**3 * dG(r)**2, a, np.inf)[0]
     IB = quad(lambda r: r * lam * G(r)**2, 0, a)[0] + quad(lambda r: r * lam * G(r)**2, a, np.inf)[0]
     chis.append(0.3 * (IA + IB) / C0)
-check("4D-isotropic stress (A = B): chi_n is the same at every level, a pure rescaling (numerical)",
+check("isotropic tensor (A = B): chi_n is the same at every level, a pure rescaling (numerical)",
       max(chis) - min(chis) < 1e-10, f"chi = {chis[0]:.12f}")
 
 # ---------------------------------------------------------------- P2
@@ -144,7 +141,7 @@ for d in (2, 3, 4):
           abs(norm - 1) < 1e-15 and abs(Iss - target) < 1e-15 and abs(Ixx - target) < 1e-15, mp.nstr(Iss * s0**2, 10))
 
 # ---------------------------------------------------------------- P4
-print("P4  Polya's kernel on the stack, with the intake's two slips corrected")
+print("P4  Polya's kernel in the radial variable, with two slips in the proposal corrected")
 psit = lambda v: mp.e**(v / 2) * sum(mp.e**(-mp.pi * n * n * mp.e**(2 * v)) for n in range(1, 12))
 
 
@@ -169,7 +166,7 @@ check("Xi(t) = 2 int_0^inf Phi cos(tu) du at t = 0, 5, 20, and zero at t = 14.13
 Phi1 = lambda u: 2 * mp.pi * (2 * mp.pi * mp.e**(2 * u) - 3) * mp.e**(5 * u / 2) * mp.e**(-mp.pi * mp.e**(2 * u))
 uu = mp.mpf('0.2')
 conv = sum(mp.mpf(n)**(-0.5) * Phi1(uu + mp.log(n)) for n in range(1, 12))
-check("Phi = sum n^(-1/2) Phi_1(u + ln n): the ignition comb convolved with one mode's kernel", abs(conv - Phi(uu)) < 1e-12)
+check("Phi = sum n^(-1/2) Phi_1(u + ln n): the comb sum n^(-1/2) delta(u + ln n) convolved with one mode's kernel", abs(conv - Phi(uu)) < 1e-12)
 F1 = lambda s: s * (s - 1) / 2 * mp.pi**(-s / 2) * mp.gamma(s / 2)
 grid = [F1(mp.mpf(x) / 10 + 1j * y) for x in range(1, 10) for y in (0.5, 3, 14, 30)]
 check("the single-mode factor is zero-free in the strip; its zero at s = 1 cancels zeta's pole",

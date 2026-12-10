@@ -3,7 +3,7 @@
 parallel-motion invariance, curve tubes & Fary-Milnor, and symbolic Milnor AF deficit square.
 
 Serves:
-  - working docs/current/maths_drafts_dec26/M1_bundle/paper/M1.md
+  - M1
     (Theorems 3.1-3.5, Proposition 3.6, Corollary 3.7, Proposition 5.2).
 
 Conventions:

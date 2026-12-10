@@ -5,8 +5,7 @@ Indefinite Branch, Global J <= 2 pi^2, Unique Round Critical Point) and Degree-5
 Noether Bianchi Identity div_g(nabla J(g)) == 0.
 
 Serves:
-  - Derivation §102.1-§102.2, rows 148, 149 (MB §9 #1-2 on left-invariant metrics; Noether Bianchi)
-  - Gemini running notes §1.1E, §1.1D (Extension 1)
+  - MB §9 #1-2 on left-invariant metrics, and the Noether Bianchi identity
 
 Conventions:
   - Pure Python stdlib only; exact rational arithmetic via fractions.Fraction.
@@ -39,7 +38,7 @@ Controls (must fail the claimed condition):
                curvature tensor K_bad = -G_cov inside the same Sym(curl_g *Cod_g(K)) operator
                breaks divergence-freeness on the degree-5 jet (div != 0).
 
-Changes from initial version (card G-06, 25 Nov 2026):
+Changes from initial version (25 Nov 2026):
   - Converted to ks-scripts standard with check() printing [PASS]/[FAIL] and exit 1 on failure.
   - Replaced internal detM assert with ValueError check (zero bare asserts).
   - Added controls C1, C2, C3.

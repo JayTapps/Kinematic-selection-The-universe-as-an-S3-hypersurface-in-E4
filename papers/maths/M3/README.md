@@ -19,7 +19,7 @@
 | `scripts/test_3018_smarr_measure_bridge.py` | finite-amplitude multi-mode spectral identity $W_2^2 - 3W_1W_3 = 6\pi^2 a^2\int\zeta(B^2-4)\zeta\,d\nu$ and negative controls (7 checks total; P1, C1–C2 serve M3) |
 | `scripts/test_3019_ext6_cubic_AF_and_mellin.py` | Reilly adjugate pairing $\int\det L_\zeta = \tfrac{1}{3}\int\zeta\sigma_2(L_\zeta)$, exact all-amplitude $W_1^2 - 3W_0W_2$, and Ferus skewness pairing $\mathcal C_3 = -\tfrac{2}{3}\int\tilde\varphi(B^2-4)\tilde f$, controls (7 checks total; P1–P3, C1–C2 serve M3; also imported by `test_3020`) |
 | `scripts/test_3020_ext7_noether_ladder.py` | Noether's $16 + 3$ laws, depressed Steiner cubic & $(I_2, \mathcal C_3)$, zonal prolate/oblate sign split, fourth-order $\nabla W_1$ & Bianchi $\operatorname{div}\nabla W_1 = 0$ & realizable $D_B\cdot K = 0$, TT ladder $\lambda_0\dots\lambda_3$ & shared AF Hessian $\tfrac{3}{4}(n^2-1)^2$ & $\zeta$-traces, Milnor AF square, controls (14 checks total; P1–P8, C1–C3 serve M3) |
-| `RUN_LOG.txt` | verbatim output of all nine scripts under `python3 -I` (69 checks, all pass) |
+| `RUN_LOG.txt` | verbatim output of all nine scripts under `python3 -I` (60 checks, all pass) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check (`P1`, `P2`, …) that reproduce it.

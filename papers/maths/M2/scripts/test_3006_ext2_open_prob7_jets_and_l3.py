@@ -2,7 +2,7 @@
 r"""test_3006_ext2_open_prob7_jets_and_l3 — Local 3-jet and 4-jet compatibility of Cod_gamma(S_f) = 0 on S^3.
 
 Serves:
-  Derivation §102.3, STATUS_LEDGER row 151 (MB Open Problem 7 — local 3-jet and 4-jet
+  MB Open Problem 7 (local 3-jet and 4-jet
   compatibility of Cod_gamma(S_f) = 0 at a point with 3 distinct eigenvalues of L_f).
 
 Conventions:

@@ -4,9 +4,8 @@ test_3002_check_delta_G.py — Exact Jet Verification of the 3D Curved Double-Cu
 Bilinear Remainder, K~-Orthogonality, and the Trace Law for nabla J(g).
 
 Serves:
-  - Cross-checks list (`working docs/current/KS_cross_checks.md`, §4):
+  - The checks:
     double-curl remainder Delta^{cd}(M, h), K~_{cd} Delta^{cd} == 0, trace of nabla J(g)
-  - Gemini running notes §1.1C-D
 
 Conventions:
   - Pure Python stdlib only; imports exact rational 4-jet fixtures from test_3001.
@@ -28,7 +27,7 @@ Controls (must fail the claimed condition):
                B_{cd} = diag(1, 2, 3) (not proportional to M^{-1}) gives nonzero contraction.
   C3 [control] Flipping the sign in the trace law RHS gives tr_g(nabla J) - (1/4) div_g(v) != 0.
 
-Changes from initial version (card G-06, 25 Nov 2026):
+Changes from initial version (25 Nov 2026):
   - Converted to ks-scripts standard with check() printing [PASS]/[FAIL] and exit 1 on failure.
   - Fixed docstring sign typo on P3 (code verified -(1/4) div(v) = (1/4)(nabla^a nabla^b K~_{ab} - Delta_g H~)).
   - Added explicit check P2 (K~_{cd} Delta^{cd} == 0, previously only stated in docstring) and controls C1-C3.

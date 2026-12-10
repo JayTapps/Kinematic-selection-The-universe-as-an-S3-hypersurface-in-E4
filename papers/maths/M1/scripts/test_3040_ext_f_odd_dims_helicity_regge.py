@@ -1,8 +1,7 @@
 """test_3040 -- Extension F / Track 4 (Vol. 3 Thms 38-39, Prop 40): Odd dims S^{2m+1}, chiral helicity, Regge 4-polytopes.
 
 Serves:
-  - working docs/current/gemini_extended_maths_07dec26/Vol3_Extension_F_Track4.md
-    (Theorems 38-39 and Proposition 40; source draft Thms 37-38 & Prop 39).
+  - M1 and M4 (see their Appendix V).
 
 Conventions:
   - Odd sphere S^n, n = 2m + 1 >= 3, unit round metric gamma (constant sectional curvature +1).

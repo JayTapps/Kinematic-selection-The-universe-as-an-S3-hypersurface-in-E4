@@ -3,7 +3,7 @@
 full 2-parameter global H^3 family, and Ferus-Steiner cubic pairing.
 
 Serves:
-  - working docs/current/maths_drafts_dec26/M2_bundle/paper/M2.md
+  - M2
     (Proposition 2.1, Proposition 2.2, Theorem 5.1, Theorem 5.2, Theorem 6.1, Theorem 7.2)
 
 Conventions:

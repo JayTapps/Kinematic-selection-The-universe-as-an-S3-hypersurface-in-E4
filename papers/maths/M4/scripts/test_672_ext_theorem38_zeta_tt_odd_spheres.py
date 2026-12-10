@@ -1,7 +1,7 @@
-"""test_672: independent check of the extensions' Theorem 38: zeta_TT^(n)(0) = dim SO(n+1,1) on odd spheres S^n.
+"""test_672: independent check of zeta_TT^(n)(0) = dim SO(n+1,1) on odd spheres S^n.
 
-Serves: `working docs/current/gemini_extended_maths_07dec26/Vol3_Extension_F_Track4.md`, Theorem 38(3); MA
-Remark 6.1 and section 12 (the n = 3 case, zeta_TT(0) = 10, is canon section 79.1 and test_627). Written 8 December
+Serves: M4 (see its Appendix V); MA
+Remark 6.1 and section 12 (the n = 3 case, zeta_TT(0) = 10, is test_627). Written 8 December
 2026 in the review of the extensions, by a route that does not use test_3040's Weyl-dimension computation.
 
 Method. The TT multiplicities on the unit S^n at harmonic level l >= 2 are Rubin and Ordonez's (J. Math. Phys. 25

@@ -1,9 +1,7 @@
 """test_3036 -- Extension A Part 2 (Vol. 1 Thms 12-14; Vol. 2 Thms 19-21, Prop 22, Thms 23-25): Pythagorean coords, flat surfaces, H^3, Step 7.
 
 Serves:
-  - working docs/current/gemini_extended_maths_07dec26/Vol1_Extensions_BC_A.md (Theorems 12-14)
-  - working docs/current/gemini_extended_maths_07dec26/Vol2_Extensions_ADE.md
-    (Theorems 19, 20, 21, Proposition 22, Theorems 23, 24, Proposition 25)
+  - M2 (see its Appendix V).
 
 Conventions:
   - Constant-curvature 3-manifold M^3(kappa): L_f = nabla^2 f + kappa f g, S(L) = -adj_g(L) + (1/2) sigma_2(L) g,

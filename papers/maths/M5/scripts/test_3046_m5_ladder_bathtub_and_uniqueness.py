@@ -4,7 +4,7 @@ with controls, general-d bathtub moment ratio and d = 3 rationality scan, and al
 Weyl-ratio uniqueness proof (rho_spec(d) = sqrt(pi) Gamma((d+1)/2)/Gamma(d/2) < sqrt(pi d/2) < d - 1).
 
 Serves:
-  - working docs/current/maths_drafts_dec26/M5_bundle/paper/M5.md
+  - M5
     (Theorems 2.1, 3.1, 3.2, 4.1, 4.2, and 4.3).
 
 Conventions:
@@ -149,7 +149,7 @@ def run_p3():
     for dv in range(2, 8):
         p_v = mp.mpf(dv + 1) / (dv - 1)
         r_step_v = (mp.mpf(2) / (dv + 1)) * (mp.mpf(dv - 1) / 2) ** p_v
-        # Exponential wall e^{-u}: M_p = Gamma(p+1)
+        # Exponential cutoff e^{-u}: M_p = Gamma(p+1)
         r_exp_v = mp.gamma(mp.mpf(dv + 1) / 2) / (mp.gamma(mp.mpf(dv - 1) / 2) ** p_v)
         bat_ok &= (r_exp_v > r_step_v * (1 + mp.mpf("1e-6")))
         for av in (1, 2):

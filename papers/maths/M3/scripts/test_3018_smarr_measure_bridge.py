@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-r"""test_3018_smarr_measure_bridge — Smarr-dent-measure bridge and walled sum n(n^2 - 4).
+r"""test_3018_smarr_measure_bridge — Deficit-measure identities and the shell sum n(n^2 - 4).
 
-Serves: cross-checks for the Smarr-dent-measure bridge across harmonic shells (§104, G1, S5):
+Serves: M3 and M4 (see their Appendix V):
   1. Non-perturbative identity W_2^2 - 3 W_1 W_3 == 6 pi^2 a^2 int_{S^3} zeta (B^2 - 4) zeta dnu
      on finite-amplitude multi-mode zero-mean support functions h = a (1 + zeta) on S^3.
-  2. Unit-coefficient thermodynamic-gravitational dent bridge E - 2 T S = a^3 int_{S^3} zeta delta_rho dnu
-     and Smarr Gaussian Boltzmann weight beta (E - 2 T S)/2 = (a^2 / (4 G)) int_{S^3} zeta (B^2 - 4) zeta dnu.
-  3. Triple Measure-Observable Duality at every shell n >= 3 and closed-form walled sum
+  2. Unit-coefficient deficit identity E - 2 T S = a^3 int_{S^3} zeta delta_rho dnu
+     and its Gaussian weight beta (E - 2 T S)/2 = (a^2 / (4 G)) int_{S^3} zeta (B^2 - 4) zeta dnu.
+  3. Triple duality at every shell n >= 3 and closed-form shell sum
      sum_{n=3}^N n (n^2 - 4) == (N - 2)(N - 1)(N + 2)(N + 3) / 4.
 
 Conventions:
@@ -23,18 +23,18 @@ Pre-registered claims:
      -Delta zeta_l == l(l + 2) zeta_l for l = 1, 2, 3 (eigenvalues 3, 8, 15), and direct polynomial
      integration w_2^2 - 3 w_1 w_3 equals both 3 a^2 avg(zeta (-Delta - 3) zeta) and the spectral sum
      3 a^2 (0 avg(zeta_1^2) + 5 avg(zeta_2^2) + 12 avg(zeta_3^2)).
-  P2 [exact] Thermodynamic-gravitational dent bridge at a = 3/2, G = 2/5 with (B^2 - 4) zeta = 4 pi G a^2 delta_rho
+  P2 [exact] Deficit identity at a = 3/2, G = 2/5 with (B^2 - 4) zeta = 4 pi G a^2 delta_rho
      and beta = 2 pi a: (W_2^2 - 3 W_1 W_3)/(4 pi G W_2) == a^3 int_{S^3} zeta delta_rho dnu and
      (beta/2)(E - 2 T S) == (a^2 / (4 G)) int_{S^3} zeta (B^2 - 4) zeta dnu identically.
   P3 [exact] Triple Measure-Observable Duality at every shell 3 <= n <= 19:
      Tr_{scal,n}(P_3^{-1}(B^2-1)(B^2-4)) == Tr_{scal,n}(P_1^{-1}(B^2-4))
      == -8 Tr_{TT,n}(P_3^{-1} delta^2 J|_{TT}) == +(1/2) Tr_{TT,n}(P_1) == n(n^2 - 4).
-  P4 [exact] Closed-form walled sum sum_{n=3}^N n(n^2 - 4) == (N - 2)(N - 1)(N + 2)(N + 3) / 4
+  P4 [exact] Closed-form shell sum sum_{n=3}^N n(n^2 - 4) == (N - 2)(N - 1)(N + 2)(N + 3) / 4
      for all 3 <= N <= 19, matching sample values (N=3: 15, N=4: 63, N=5: 168, N=8: 1155).
   C1 [control] Violating the zero-mean condition (zeta -> zeta + 1/4) breaks the equality
      w_2^2 - 3 w_1 w_3 == 3 a^2 avg(zeta (B^2 - 4) zeta) by an exact nonzero constant-mode shift.
   C2 [control] Replacing (B^2 - 4) = -Delta - 3 with -Delta - 2 breaks the exact equality against
-     w_2^2 - 3 w_1 w_3 on the finite-amplitude multi-mode dent.
+     w_2^2 - 3 w_1 w_3 on the finite-amplitude multi-mode perturbation.
   C3 [control] Substituting wrong TT multiplicity 2(n^2 - 1) or wrong Paneitz factor -4 (instead of -8)
      breaks the Triple Measure-Observable Duality at every shell 3 <= n <= 19.
 """
@@ -162,7 +162,7 @@ def eval_w123(h_poly):
 
 
 if __name__ == "__main__":
-    # P1: Non-perturbative Smarr-dent identity on finite-amplitude multi-mode support function
+    # P1: Non-perturbative deficit identity on finite-amplitude multi-mode support function
     a_rad = Fr(3, 2)
     P_1 = {(0, 0, 0, 0): a_rad}
     zeta_1 = poly_add({(1, 0, 0, 0): Fr(1, 5)}, {(0, 0, 1, 0): Fr(-1, 7)})
@@ -199,7 +199,7 @@ if __name__ == "__main__":
         f"avg(zeta)={avg_zeta}, deficit={deficit_exact}, op_rhs={rhs_operator}, spec_rhs={rhs_spectral}",
     )
 
-    # P2: Unit-coefficient thermodynamic-gravitational dent bridge & Smarr Boltzmann weight
+    # P2: Unit-coefficient deficit identity & its Gaussian weight
     # Tracking exact rational coefficients of powers of pi:
     #   W_k = 2 pi^2 w_k => W_2^2 - 3 W_1 W_3 = 4 pi^4 (w_2^2 - 3 w_1 w_3)
     #   E - 2 T S = (W_2^2 - 3 W_1 W_3) / (4 pi G W_2) = (4 pi^4 deficit) / (8 pi^3 G w_2) = (pi / (2 G)) * (deficit / w_2)
@@ -213,7 +213,7 @@ if __name__ == "__main__":
     boltz_lhs_div_pi2 = a_rad * E_m_2TS_div_pi
     boltz_rhs_div_pi2 = (a_rad**2) * quad_B2m4 / (2 * G_val)
     check(
-        "P2 Thermodynamic-gravitational dent bridge E-2TS=int zeta delta_rho dV and Smarr Boltzmann weight",
+        "P2 deficit identity E-2TS=int zeta delta_rho dV and its Gaussian weight",
         E_m_2TS_div_pi == dent_int_div_pi and boltz_lhs_div_pi2 == boltz_rhs_div_pi2,
         f"(E-2TS)/pi={E_m_2TS_div_pi}, (beta/2)(E-2TS)/pi^2={boltz_lhs_div_pi2}",
     )
@@ -241,7 +241,7 @@ if __name__ == "__main__":
         "all 4 shell traces equal n(n^2 - 4) for n=3..19",
     )
 
-    # P4: Closed-form walled sum sum_{n=3}^N n(n^2 - 4) == (N - 2)(N - 1)(N + 2)(N + 3) / 4
+    # P4: Closed-form shell sum sum_{n=3}^N n(n^2 - 4) == (N - 2)(N - 1)(N + 2)(N + 3) / 4
     sum_ok = True
     sample_vals = {}
     for N in range(3, 20):
@@ -253,7 +253,7 @@ if __name__ == "__main__":
             sample_vals[N] = s_val
     samples_ok = sample_vals == {3: Fr(15), 4: Fr(63), 5: Fr(168), 8: Fr(1155)}
     check(
-        "P4 Closed-form walled sum sum_{n=3}^N n(n^2 - 4) == (N-2)(N-1)(N+2)(N+3)/4 for N=3..19",
+        "P4 Closed-form shell sum sum_{n=3}^N n(n^2 - 4) == (N-2)(N-1)(N+2)(N+3)/4 for N=3..19",
         sum_ok and samples_ok,
         f"samples N=3..8: { {k: int(v) for k, v in sample_vals.items()} }",
     )
@@ -271,7 +271,7 @@ if __name__ == "__main__":
         f"deficit={def_nz}, rhs_nz={rhs_nz}, diff={def_nz - rhs_nz}",
     )
 
-    # C2 [control]: Perturbed operator (-Delta - 2) breaks exact Smarr-dent identity
+    # C2 [control]: Perturbed operator (-Delta - 2) breaks the exact deficit identity
     op_bad_zeta = poly_add({k: -v for k, v in lap_s3(zeta).items()}, zeta, Fr(-2))
     rhs_bad_op = 3 * (a_rad**2) * sphere_avg(poly_mul(zeta, op_bad_zeta))
     check(

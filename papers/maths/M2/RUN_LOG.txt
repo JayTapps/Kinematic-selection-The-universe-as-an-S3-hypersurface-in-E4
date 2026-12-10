@@ -1,13 +1,20 @@
-RUN LOG -- verification scripts for J. Thrussell, 'The conformal Codazzi equation on three-dimensional
-space forms: Ferus potentials, triply orthogonal systems, and global rigidity' (December 2026).
+# M2 run log — final run, 2026-12-10
 
-Final runs of every script in its bundled form on 9 December 2026 under python3 -I. No script was edited
-after its run.
-Python 3.13.18; sympy 1.14.0; numpy 2.5.3; scipy 1.18.1; mpmath 1.3.0.
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
-==================================================================================================
-test_3006_ext2_open_prob7_jets_and_l3.py   (exit 0, 0.6 s, 6 PASS, 0 FAIL)
-==================================================================================================
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_3006_ext2_open_prob7_jets_and_l3 | 6 | 6 | 0 | 0 | 1 s |
+| test_3007_ext2b_cartan_open_prob7 | 9 | 9 | 0 | 0 | 1 s |
+| test_3008_ext2c_global_l3 | 6 | 6 | 0 | 0 | 1 s |
+| test_3035_ext_a1_cubics_rank1_rigidity | 15 | 15 | 0 | 0 | 90 s |
+| test_3036_ext_a2_pythagorean_flat_h3_step7 | 12 | 12 | 0 | 0 | 25 s |
+| test_3043_m2_ferus_ambient_lame_and_h3 | 9 | 9 | 0 | 0 | 27 s |
+
+Total: 57 checks, 0 failures.
+
+```
+################ test_3006_ext2_open_prob7_jets_and_l3.py   (exit 0, 1 s)
 [PASS] P1: 3-jet map M3 at L(0)=diag(1,2,4) has rank 4, ker dim 6, and verified kernel   (base_Cod0_zero=True, rank=4, dim_ker3=6, ker3_verified=True)
 [PASS] P2: 4-jet map M4 (27x15) has rank 9, ker dim 6, coker dim 18 with w^T M4 = 0   (rank=9, dim_ker4=6, dim_coker4=18, coker_ortho=True)
 [PASS] P3: All 18 cokernel pairings w_i . d1(Cod(S_{f2}))(0) vanish at T = 0   (nonzero=0/18)
@@ -17,9 +24,7 @@ test_3006_ext2_open_prob7_jets_and_l3.py   (exit 0, 0.6 s, 6 PASS, 0 FAIL)
 
 ALL PASS
 
-==================================================================================================
-test_3007_ext2b_cartan_open_prob7.py   (exit 0, 0.8 s, 9 PASS, 0 FAIL)
-==================================================================================================
+################ test_3007_ext2b_cartan_open_prob7.py   (exit 0, 1 s)
 [PASS] P1: All 6 characteristic covectors for L=diag(1,10,26) satisfy (P_xi L P_xi)^tf = 0 over Q[i]   (verified=6/6)
 [PASS] P2: All 6 characteristic plane waves (xi_r . y)^k lie in ker(sigma_k(Cod S_f)) for k=3..6   (verified=24/24)
 [PASS] P3: Flat-R^3 triaxial f=(1/2)(y0^2+2y1^2+5y2^2) satisfies D^2 w = S_f and df(x)df = L_X delta - 2 w delta   (det(D^2 f)=10, S_f_diag=[Fraction(-3, 2), Fraction(7, 2), Fraction(13, 2)], D2w_eq_S=True, gauge_id=True)
@@ -32,9 +37,7 @@ test_3007_ext2b_cartan_open_prob7.py   (exit 0, 0.8 s, 9 PASS, 0 FAIL)
 
 ALL PASS
 
-==================================================================================================
-test_3008_ext2c_global_l3.py   (exit 0, 0.7 s, 6 PASS, 0 FAIL)
-==================================================================================================
+################ test_3008_ext2c_global_l3.py   (exit 0, 1 s)
 [PASS] P1: Pure-axis cubics x_i^3 (i=0..3) satisfy Cod_gamma(S_f) = 0 at both S^3 test points   (zero_cases=8/8)
 [PASS] P2: 6 cubic cross-term Codazzi tensors C_{ij} across 2 S^3 points have full rank 6   (rank=6/6, matrix=18x6)
 [PASS] P3: Non-zonal l=3 spherical harmonics x0*x1*x2 and x0^2*x1 - x1*x2^2 have Cod_gamma(S_f) != 0   (nz(x0x1x2)=9/9, nz(x0^2x1-x1x2^2)=9/9)
@@ -44,9 +47,7 @@ test_3008_ext2c_global_l3.py   (exit 0, 0.7 s, 6 PASS, 0 FAIL)
 
 ALL PASS
 
-==================================================================================================
-test_3035_ext_a1_cubics_rank1_rigidity.py   (exit 0, 71.9 s, 15 PASS, 0 FAIL)
-==================================================================================================
+################ test_3035_ext_a1_cubics_rank1_rigidity.py   (exit 0, 90 s)
 === test_3035: Extension A Part 1 (Cubics and Rank-1 Rigidity) ===
 [PASS] P1a [symbolic]: Prop 10 flat R^3 solution F=x0*x1*x2 satisfies S_F = D^2 phi_flat   (S_flat - D^2 phi_flat == 0)
 [PASS] P1b [symbolic]: Prop 10 S^3 obstruction leading 3-jet Y_f^{(3)} matches exact formula + consistency identities   (Y_12=-6*x0*x1**2 + 6*x0*x2**2, div=[0, 0, 0], tr(L1 Y3)=0)
@@ -65,9 +66,7 @@ test_3035_ext_a1_cubics_rank1_rigidity.py   (exit 0, 71.9 s, 15 PASS, 0 FAIL)
 [PASS] C1c [control]: Thm 18 Case 3 with wrong c201=q0 (off sqrt(5) q0) gives Y_f != 0   (Y_ctrl_max=480)
 === SUMMARY: 0 failure(s) ===
 
-==================================================================================================
-test_3036_ext_a2_pythagorean_flat_h3_step7.py   (exit 0, 19.8 s, 12 PASS, 0 FAIL)
-==================================================================================================
+################ test_3036_ext_a2_pythagorean_flat_h3_step7.py   (exit 0, 25 s)
 === test_3036: Extension A Part 2 (Pythagorean Coords, Flat Surfaces, H^3, Step 7) ===
 [PASS] P1 [symbolic]: Thm 14(1) P(L)=L^2-2S(L), tr=(3/2)|L^tf|^2, det=-Delta_eig, and R(P(D^2(xyz)))=0 at (1,1/2,1/3)   (det_P(1,1/2,1/3)=-82657/11664 < 0, Riemann_zero=True)
 [PASS] P2 [symbolic]: Thm 14(2) O(2)xO(2) family satisfies S_f = L_phi, exact P(L_f), and Riemann(P) == 0   (S_eq_Lphi=True, P_match=True, flat=True)
@@ -83,9 +82,7 @@ test_3036_ext_a2_pythagorean_flat_h3_step7.py   (exit 0, 19.8 s, 12 PASS, 0 FAIL
 [PASS] P7 [numeric, tol 1e-7]: Prop 22 H_2+H_3 analytic gradient & pure-numpy BFGS (unconstrained -> rank-1, barrier -> bounded away from 0)   (grad_err=3.08e-10, max_uncon_L=9.84e-19, max_gap=1.52e-06, min_bar_L=9.05e-05)
 === SUMMARY: 0 failure(s) ===
 
-==================================================================================================
-test_3043_m2_ferus_ambient_lame_and_h3.py   (exit 0, 20.9 s, 9 PASS, 0 FAIL)
-==================================================================================================
+################ test_3043_m2_ferus_ambient_lame_and_h3.py   (exit 0, 27 s)
 ========================================================================
 test_3043 -- M2 ambient Ferus (all 3 families), Lame forms, H^3 family, pairing
 ========================================================================
@@ -100,7 +97,4 @@ test_3043 -- M2 ambient Ferus (all 3 families), Lame forms, H^3 family, pairing
 [PASS] P4 [symbolic]: Ferus-Steiner pairing int det(L_f) = (2/3) int phi (Delta + 3) f on x0^2, x0^3, x0^2-1/4   (x0^2:pi**2/32, x0^3:0, x0^2-1/4:5*pi**2/32)
 ------------------------------------------------------------------------
 ALL CHECKS PASSED (9/9).
-
-==================================================================================================
-TOTAL: 6 scripts, 57 PASS, 0 FAIL, exit 0 for every script (114.7 s)
-==================================================================================================
+```

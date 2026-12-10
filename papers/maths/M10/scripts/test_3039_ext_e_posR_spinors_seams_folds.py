@@ -1,8 +1,7 @@
 """test_3039 -- Extension E (Vol. 2 Thms 33, 34, 36, 37): R >= 0, chiral spinor Weitzenbock, fold seams, A_{2m-1} hierarchy.
 
 Serves:
-  - working docs/current/gemini_extended_maths_07dec26/Vol2_Extensions_ADE.md
-    (Theorems 33, 34, 36, 37; Theorem 35's 4-term coercivity identity is verified in test_3034.)
+  - M10 (see its Appendix V).
 
 Conventions:
   - Clifford multiplication on S^3 / Sigma^3: e_i . = -i sigma_i, satisfying
@@ -359,7 +358,7 @@ def run_p2():
     )
 
     # Control C1b: (1) flipping the sign of the 0th-order contracted Codazzi term breaks the identity;
-    # (2) breaking Gauss (adding +c_err to R_scal without changing K) leaves +(1/2) c_err psi residual!
+    # (2) breaking Gauss (adding +c_err to R_scal without changing K) hypersurfaces +(1/2) c_err psi residual!
     # Test on the plus sign directly:
     # Since LHS - RHS == 0 on Gauss, flipping sign of cod_defect_0 changes residual by +cod_defect_0 C[0] psi != 0.
     # Let's compute explicitly without applying Gauss to check the exact Gauss defect coefficient too!

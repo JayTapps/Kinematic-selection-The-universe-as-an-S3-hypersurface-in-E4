@@ -1,13 +1,17 @@
-RUN LOG -- verification scripts for J. Thrussell, 'Local geometry of the realizable set, variational
-stability of the Einstein volume, and the DeWitt cone on three-manifolds' (December 2026).
+# M8 run log — final run, 2026-12-10
 
-Final runs of every script in its bundled form on 9 December 2026 under python3 -I. No script was edited
-after its run.
-Python 3.13.18; sympy 1.14.0; numpy 2.5.3; scipy 1.18.1; mpmath 1.3.0.
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
-==================================================================================================
-test_3034_ext_bc_variational_symbol_coercivity.py   (exit 0, 14.9 s, 17 PASS, 0 FAIL)
-==================================================================================================
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_3034_ext_bc_variational_symbol_coercivity | 17 | 17 | 0 | 0 | 15 s |
+| test_3037_ext_d1_global_j_flow_ym | 13 | 13 | 0 | 0 | 2 s |
+| test_3042_m8_dewitt_cones_and_flow_threshold | 15 | 15 | 0 | 0 | 11 s |
+
+Total: 45 checks, 0 failures.
+
+```
+################ test_3034_ext_bc_variational_symbol_coercivity.py   (exit 0, 15 s)
 === test_3034: Extensions B & C + Theorem 35 (Variational, Symbol, Coercivity) ===
 [PASS] P1a [symbolic]: Prop 3 exact 4th-order symbol matches direct (D adj_K)^{-1} solve   (diff=0)
 [PASS] P1b [symbolic]: Prop 3 symbol vanishes on {xi (o) v} and span{P K P}   (gauge=0, K_perp=0)
@@ -28,9 +32,7 @@ test_3034_ext_bc_variational_symbol_coercivity.py   (exit 0, 14.9 s, 17 PASS, 0 
 [PASS] C1c [control]: Thm 35(1) 4-term quadratic numerator degenerates at singular K (b=q=0)   (numerator_at_(t=0,u=1)=0)
 === SUMMARY: 0 failure(s) ===
 
-==================================================================================================
-test_3037_ext_d1_global_j_flow_ym.py   (exit 0, 1.9 s, 13 PASS, 0 FAIL)
-==================================================================================================
+################ test_3037_ext_d1_global_j_flow_ym.py   (exit 0, 2 s)
 === test_3037: Extension D Part 1 (Global J <= 2pi^2, Monotone Flow, Yang-Mills) ===
 [PASS] P1a [symbolic]: Thm 26 A^2 B^2 det M = (A'A'')(-B'B'') and endpoint integral = 1   (boundary_int=1)
 [PASS] P1b [numeric, tol 1e-13]: Thm 26 non-realizable toral metric lies in U_+, J/(2pi^2)=0.9649121315, deficit exact   (J/(2pi^2)=0.9649121315, deficit_err=1.11e-14)
@@ -47,9 +49,7 @@ test_3037_ext_d1_global_j_flow_ym.py   (exit 0, 1.9 s, 13 PASS, 0 FAIL)
 [PASS] P4b [numeric]: Thm 32 integrated Yang-Mills bound (1/8) inf(2k/(1+k^2)) E <= dJ/dt <= (1/8) E on O(2)xO(2) metric   (lo=4.043334 <= dJ/dt=4.798142 <= hi=5.054168, max_cond=2.0000)
 === SUMMARY: 0 failure(s) ===
 
-==================================================================================================
-test_3042_m8_dewitt_cones_and_flow_threshold.py   (exit 0, 8.8 s, 15 PASS, 0 FAIL)
-==================================================================================================
+################ test_3042_m8_dewitt_cones_and_flow_threshold.py   (exit 0, 11 s)
 ========================================================================
 test_3042 -- M8 DeWitt cones, radial-graph threshold, flow alpha=1/2, DN symbol
 ========================================================================
@@ -70,7 +70,4 @@ test_3042 -- M8 DeWitt cones, radial-graph threshold, flow alpha=1/2, DN symbol
 [PASS] C3 [control, must fail]: TT gauge tr(h)=0 drops 13x6 DN symbol rank from 6 to 5 past TT-wall   (TT-gauge rank=5 (< 6))
 ------------------------------------------------------------------------
 ALL CHECKS PASSED (15/15).
-
-==================================================================================================
-TOTAL: 3 scripts, 45 PASS, 0 FAIL, exit 0 for every script (25.6 s)
-==================================================================================================
+```

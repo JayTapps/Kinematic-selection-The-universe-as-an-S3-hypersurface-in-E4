@@ -3,10 +3,9 @@ alpha-interpolated cross-curvature flow threshold, Lemma 1 / slice / Combescure 
 full 13x6 Douglis-Nirenberg symbol rank on both branches U_+ and U_-.
 
 Serves:
-  - working docs/current/maths_drafts_dec26/M8_bundle/paper/M8.md
+  - M8
     (Lemma 2.1, Theorem 2.2, Proposition 3.2(3), Theorem 6.1, Theorem 6.2, Theorem 7.1,
      Proposition 7.2, Theorem 8.1, Proposition 8.2)
-  - working docs/current/KS_reconstruction_made_physical_02dec26.md §7.1 (DeWitt cone laws)
 
 Conventions:
   - Pointwise DeWitt supermetric on Sym^2(T^*_p Sigma):

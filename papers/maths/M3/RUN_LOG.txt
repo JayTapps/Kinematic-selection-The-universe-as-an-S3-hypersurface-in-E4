@@ -1,14 +1,23 @@
-RUN LOG -- verification scripts for J. Thrussell, 'The quermassintegral ladder of convex hypersurfaces in
-Euclidean four-space: exact Alexandrov–Fenchel deficits, the depressed Steiner cubic, and Noether
-conservation laws' (December 2026).
+# M3 run log — final run, 2026-12-10
 
-Final runs of every script in its bundled form on 9 December 2026 under python3 -I. No script was edited
-after its run.
-Python 3.13.18; sympy 1.14.0; numpy 2.5.3; scipy 1.18.1; mpmath 1.3.0.
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
-==================================================================================================
-test_3001_item1_J_gradient.py   (exit 0, 1.6 s, 7 PASS, 0 FAIL)
-==================================================================================================
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_3001_item1_J_gradient | 7 | 7 | 0 | 0 | 2 s |
+| test_3017_items_6_to_13 | 9 | 9 | 0 | 0 | 1 s |
+| test_3018_smarr_measure_bridge | 7 | 7 | 0 | 0 | 1 s |
+| test_3019_ext6_cubic_AF_and_mellin | 7 | 7 | 0 | 0 | 1 s |
+| test_3020_ext7_noether_ladder | 11 | 11 | 0 | 0 | 3 s |
+| test_623_gemini_extensions_one | 2 | 2 | 0 | 0 | 1 s |
+| test_633_flat_ambient_forced | 6 | 6 | 0 | 0 | 1 s |
+| test_661_the_steiner_quartic | 6 | 6 | 0 | 0 | 10 s |
+| test_662_lift_and_corrugation | 5 | 5 | 0 | 0 | 1 s |
+
+Total: 60 checks, 0 failures.
+
+```
+################ test_3001_item1_J_gradient.py   (exit 0, 2 s)
 [PASS] P1 [exact]: det(M) * det(g) == det(-G_{ab}) to jet degree D-2 on generic curved g_arb   (det(-G)(0)=116978915323/859963392000, diff(0)=0)
 [PASS] P2 [exact]: anisotropic metric g_aniso has M(0)=diag(1,4,9), det M(0)=36, and nabla J(0) != 0   (M_diag=[Fraction(1, 1), Fraction(4, 1), Fraction(9, 1)], detM(0)=36, gradJ_00=-42297247/12441600)
 [PASS] P3 [exact]: d/dtau(sqrt(det M) sqrt(det g)) == -(1/2) K~^{ab} delta G_{ab}(h) sqrt(det g) at y=0   (lhs=93/40, rhs=93/40, diff=0)
@@ -19,38 +28,32 @@ test_3001_item1_J_gradient.py   (exit 0, 1.6 s, 7 PASS, 0 FAIL)
 
 ALL PASS
 
-==================================================================================================
-test_3017_items_6_to_13.py   (exit 0, 0.1 s, 9 PASS, 0 FAIL)
-==================================================================================================
-[PASS] P1 Item 6: hyperboloid chord identity and differential inversive distance   (max chord err=8.88e-15, max diff err=6.77e-13)
-[PASS] P2 Items 7 & 8: static star curvature split, -|nabla z|^2/2=-m/r, and det M=0 seam at rho=bar_rho/3   (max err=1.19e-12, M^th_th(0.7R)=+4.120e-03, M^th_th(x_*)=+0.00e+00, M^th_th(0.95R)=-8.300e-04, M^th_th(1.5R)=-5.926e-04)
-[PASS] P3 Item 9: hard step wall moments M_0=1, M_1=1/2 give sigma G^2=9/4 and 2GM/R=(Lam R)^2=1 at R=1/Lam   (M_0=1, M_1=1/2, sigma*G^2=9/4, 2M_1/M_0=1)
-[PASS] P4 Items 10 & 12: S^3 scalar -Delta (n=1..4), TT curl=-n (n=3..5), cubic T(T^2-1), trace duality (n=1..24)   (scalar -Delta=n^2-1, TT curl=-n, Tr_{TT,n}(delta^2 J) == -(1/8) Tr_{scal,n}((B^2-1)(B^2-4)) for n=1..24)
-[PASS] P5 Item 11: exact S^3 polynomial integration of W_2^2-3W_1W_3 and O(eps^2) W_1^2-3W_0W_2 ratio a^2   (D1(f0)=0, D1(f1)=0, avg(f_perp (B^2-4) f_perp)=179/3456; a=3/2: c2(D2)/c2(D1)=9/4, a=5/3: c2(D2)/c2(D1)=25/9)
-[PASS] P6 Item 13: E(u)=E(pi^2/u), stationary identity, lemniscatic I'(pi), I''(pi), and pi/1440 sum rule   (inv_err=1.96e-16, stat=3.47e-18, dI'=5.20e-18, dI''=2.60e-18, dSum=8.67e-19)
-[PASS] C1 [control] Smooth/exponential wall weights break Ceiling-Flamm 2 M_1 / M_0 == 1   ((1-u): 2/3, (1-u)^2: 1/2, e^-u: 2)
+################ test_3017_items_6_to_13.py   (exit 0, 1 s)
+[PASS] P1 hyperboloid chord identity and differential inversive distance   (max chord err=8.88e-15, max diff err=6.77e-13)
+[PASS] P2 radial graph curvature split, -|nabla z|^2/2=-m/r, and det M=0 seam at rho=bar_rho/3   (max err=1.19e-12, M^th_th(0.7R)=+4.120e-03, M^th_th(x_*)=+0.00e+00, M^th_th(0.95R)=-8.300e-04, M^th_th(1.5R)=-5.926e-04)
+[PASS] P3 step weight moments M_0=1, M_1=1/2 give (9/2)M_1/M_0^2=9/4 and (2M_1/M_0)(Lam R)^2=1 at R=1/Lam   (M_0=1, M_1=1/2, (9/2)M_1/M_0^2=9/4, 2M_1/M_0=1)
+[PASS] P4 S^3 scalar -Delta (n=1..4), TT curl=-n (n=3..5), cubic T(T^2-1), trace duality (n=1..24)   (scalar -Delta=n^2-1, TT curl=-n, Tr_{TT,n}(delta^2 J) == -(1/8) Tr_{scal,n}((B^2-1)(B^2-4)) for n=1..24)
+[PASS] P5 exact S^3 polynomial integration of W_2^2-3W_1W_3 and O(eps^2) W_1^2-3W_0W_2 ratio a^2   (D1(f0)=0, D1(f1)=0, avg(f_perp (B^2-4) f_perp)=179/3456; a=3/2: c2(D2)/c2(D1)=9/4, a=5/3: c2(D2)/c2(D1)=25/9)
+[PASS] P6 E(u)=E(pi^2/u), stationary identity, lemniscatic I'(pi), I''(pi), and pi/1440 sum rule   (inv_err=1.96e-16, stat=3.47e-18, dI'=5.20e-18, dI''=2.60e-18, dSum=8.67e-19)
+[PASS] C1 [control] Smooth/exponential weights break 2 M_1 / M_0 == 1   ((1-u): 2/3, (1-u)^2: 1/2, e^-u: 2)
 [PASS] C2 [control] Replacing (B^2-4) with -Delta fails to kill n=2 mode f_1 and breaks W_2^2-3W_1W_3   (avg(f1 (-Delta) f1)=29/294 != 0, deficit=179/18432 != rhs_bad=59623/1806336)
 [PASS] C3 [control] Off-self-dual u=2 breaks stationary identity and sigma_2 breaks pi/1440 sum rule   (stat(u=2)=4.825e-02, |sum(sigma_2) - pi/1440|=7.571e-06)
 
 ALL PASS
 
-==================================================================================================
-test_3018_smarr_measure_bridge.py   (exit 0, 0.0 s, 7 PASS, 0 FAIL)
-==================================================================================================
+################ test_3018_smarr_measure_bridge.py   (exit 0, 1 s)
 [PASS] P1 Exact S^3 polynomial integration: w_2^2 - 3 w_1 w_3 == 3 a^2 avg(zeta (B^2 - 4) zeta) == spectral sum   (avg(zeta)=0, deficit=157/256, op_rhs=157/256, spec_rhs=157/256)
-[PASS] P2 Thermodynamic-gravitational dent bridge E-2TS=int zeta delta_rho dV and Smarr Boltzmann weight   ((E-2TS)/pi=785/4608, (beta/2)(E-2TS)/pi^2=785/3072)
+[PASS] P2 deficit identity E-2TS=int zeta delta_rho dV and its Gaussian weight   ((E-2TS)/pi=785/4608, (beta/2)(E-2TS)/pi^2=785/3072)
 [PASS] P3 Triple Measure-Observable Duality across harmonic shells 3 <= n <= 19   (all 4 shell traces equal n(n^2 - 4) for n=3..19)
-[PASS] P4 Closed-form walled sum sum_{n=3}^N n(n^2 - 4) == (N-2)(N-1)(N+2)(N+3)/4 for N=3..19   (samples N=3..8: {3: 15, 4: 63, 5: 168, 8: 1155})
+[PASS] P4 Closed-form shell sum sum_{n=3}^N n(n^2 - 4) == (N-2)(N-1)(N+2)(N+3)/4 for N=3..19   (samples N=3..8: {3: 15, 4: 63, 5: 168, 8: 1155})
 [PASS] C1 [control] Nonzero mean mode zeta_0=1/4 breaks w_2^2 - 3 w_1 w_3 == 3 a^2 avg(zeta (B^2-4) zeta)   (deficit=157/256, rhs_nz=-167/256, diff=81/64)
 [PASS] C2 [control] Perturbed operator (-Delta - 2) breaks w_2^2 - 3 w_1 w_3 identity   (deficit=157/256 != rhs(-Delta-2)=1035597/1254400)
 [PASS] C3 [control] Wrong TT multiplicity 2(n^2-1) and wrong Paneitz factor -4 break duality for all n=3..19   (all 17 shells fail duality under either perturbation)
 
 ALL PASS
 
-==================================================================================================
-test_3019_ext6_cubic_AF_and_mellin.py   (exit 0, 0.1 s, 7 PASS, 0 FAIL)
-==================================================================================================
-[PASS] P1 Reilly / MA Lemma 4.6(2) pairing on non-zonal finite dent: avg(det L_zeta) == (1/3) avg(zeta sigma_2(L_zeta))   (avg(zeta)=0, avg(det L_zeta)=16057/3456000, (1/3) avg(zeta s2)=16057/3456000)
+################ test_3019_ext6_cubic_AF_and_mellin.py   (exit 0, 1 s)
+[PASS] P1 Reilly / MA Lemma 4.6(2) pairing on non-zonal finite perturbation: avg(det L_zeta) == (1/3) avg(zeta sigma_2(L_zeta))   (avg(zeta)=0, avg(det L_zeta)=16057/3456000, (1/3) avg(zeta s2)=16057/3456000)
 [PASS] P2 Exact all-orders W_1^2 - 3 W_0 W_2 identity at finite amplitude (a=3/2)   (def2=92431489/163840000, rhs=92431489/163840000)
 [PASS] P3 Ferus-potential skewness pairing on z=x0^2-1/4: tr(L_phi)=(1/2)sigma_2(L_z) and avg(det L_z)=-(2/3)avg(phi(B^2-4)z)   ((B^2-4)z=5z on S^3: True, avg(det L_z)=5/64, rhs=5/64, avg(det L_-z)=-5/64)
 [PASS] P4 Modular inversion E(u)=E(pi^2/u) and completed-zeta Mellin identity pi^{-s} M[E](s)=(1/8)(s^2-1)Lambda(2+s)Lambda(2-s)   (inv_err=1.54e-16, dir_vs_lam=5.14e-16, quad_vs_lam=7.19e-16)
@@ -60,73 +63,51 @@ test_3019_ext6_cubic_AF_and_mellin.py   (exit 0, 0.1 s, 7 PASS, 0 FAIL)
 
 ALL PASS
 
-==================================================================================================
-test_3020_ext7_noether_ladder.py   (exit 0, 2.8 s, 14 PASS, 0 FAIL)
-==================================================================================================
+################ test_3020_ext7_noether_ladder.py   (exit 0, 3 s)
 [PASS] P1 Noether I: 16 translation laws, 3 scaling laws, invariant I_2 and I_3, depressed Steiner cubic, u_crit^2 > 0   (I_2=1447/9600, I_3/27=16057/3456000, u_crit^2=1447/86400 (u_crit=0.129413))
 [PASS] P2 Zonal quadrupole +/- (x0^2 - 1/4): C_3/(2pi^2)=+/-5/64, I_2=15/16, w_0(u_crit) flips sign   (c3=+/-5/64, i2=15/16, w0(u_crit)=(+0.010886, -0.145364))
 [PASS] C1 [control] Perturbed combination w_2^2 - 2 w_1 w_3 is not invariant across delta in {0, 1/2, 3, -1/3}   (distinct values=4/4: [Fraction(174247, 14400), Fraction(271447, 14400)]...)
 [PASS] P3 Noether II 4th-order nabla W_1(g) on generic anisotropic non-realizable metric in U: EL and trace law   (el_res=0, tr_res=0, diag(nabla W_1)=[Fraction(288409387, 49766400), Fraction(-13131215, 497664), Fraction(134930989, 3110400)])
-[PASS] P4 Realizable triaxial leaf K(0)=diag(1,2,4)+cubic: EL=0, trace=0, D_B.K=0, (nabla W_1).K=R/2   (D_B.K=0, (nabla W_1).K=14, R/2=14)
+[PASS] P4 Realizable triaxial hypersurface K(0)=diag(1,2,4)+cubic: EL=0, trace=0, D_B.K=0, (nabla W_1).K=R/2   (D_B.K=0, (nabla W_1).K=14, R/2=14)
 [PASS] P5 Degree-5 jet Noether II Bianchi law div_g(nabla W_1(g)) == [0, 0, 0] on anisotropic 5-jet   (div=[Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], max|nabla W_1(0)|=23084527/497664)
 [PASS] C2 [control] Omitting 4th-order double-curl term D_B breaks off-shell EL and degree-5 Bianchi law   (EL_adm_only_res=-510699703/24883200, div_g(adm_part)=[Fraction(235, 864), Fraction(-259, 54), Fraction(-45, 32)])
 [PASS] P6 Exact S^3 TT modes n=3,4,5: delta M=-(n^2-1)h/2, 4-rung lam_0..3, AF1_TT == AF2_TT == (3/4)(n^2-1)^2   (n=3: AF=48, n=4: AF=675/4, n=5: AF=432)
 [PASS] P7 4-rung TT zeta-regularized traces from polynomials 2(n^2-4) lam_k(n): [-5,-9,-4,0] and Tr_zeta(AF)=+3   (Tr_zeta(lam_0..3)=[Fraction(-5, 1), Fraction(-9, 1), Fraction(-4, 1), Fraction(0, 1)], Tr_zeta(AF1)=3, Tr_zeta(AF2)=3, direct=3)
-[PASS] P8 Global Milnor Smarr/AF identity from Koszul connection: w_2^2-3w_1w_3 == (3/2) Vol^2 ||M^{tf}||_F^2 >= 0   (verified across 4 Milnor points (round S^3 gives 0, anisotropic points > 0))
+[PASS] P8 Global Milnor AF identity from Koszul connection: w_2^2-3w_1w_3 == (3/2) Vol^2 ||M^{tf}||_F^2 >= 0   (verified across 4 Milnor points (round S^3 gives 0, anisotropic points > 0))
 [PASS] C3 [control] Outside U_Milnor (1,1,5) has negative M eigenvalue; perturbed AF1 coeff breaks AF1==AF2   (M_eigs(1,1,5)=[Fraction(5, 1), Fraction(5, 1), Fraction(-11, 1)], perturbed AF1!=AF2 at n=3,4,5: True)
-[PASS] P9 Relativistic uniform and non-uniform anisotropic stars: Q_Komar=F(m+4pi r^3 p_r) and Tolman dQ/dr   (unif_err=2.17e-16, unif_m_err=2.17e-16, nu_err=1.05e-15, nu_tol=4.12e-16)
-[PASS] P10 E^4 Flamm horizon (M=5): vertex curvature kappa == (1/2)f'(2M) == 1/(4M) and Q_Wald == T_H S_H == M/2   (kappa=1/20, A_H/pi=400, Q_Wald=5/2, M/2=5/2)
-[PASS] C4 [control] Omitting focusing factor F(r) breaks Q_Komar identity inside both stars at r=0.4 R_s   (unif_rel_err_noF=0.427, nu_rel_err_noF=0.193)
 
 ALL PASS
 
-==================================================================================================
-test_623_gemini_extensions_one.py   (exit 0, 37.2 s, 8 PASS, 0 FAIL)
-==================================================================================================
-P1  negative mass is excluded near infinity
-[PASS] P1 Schwarzschild, isotropic: M = -G has eigenvalues (2M, -M, -M)/r^3 at leading order; det M ~ 2M^3/r^9   (r^3 x eigenvalues -> [2*M, -M, -M], r^9 det -> 2*M**3)
-[PASS] P1 plus a smooth O(r^-2) term: M = -G has eigenvalues (2M, -M, -M)/r^3 at leading order; det M ~ 2M^3/r^9   (r^3 x eigenvalues -> [2*M, -M, -M], r^9 det -> 2*M**3)
-P2  the OS reflection kernel along the advance has rank one
-[PASS] P2 with two bound states of -6 sech^2 s, G(-s, s') (s, s' > 0) has rank one   (bound states 2, s2/s1 = 1.72e-14)
-P3  W_2 is Fisher information plus 3 int rho, in n = 3
-[PASS] P3 R(rho^2 gamma) formula; W_2 = 3 int rho + int |grad rho|^2/rho; log-Sobolev with constant 1/6   (cos chi: W2 = 60.5707155209, entropy 0.0113363 <= 0.0114247)
-P4  Alexandrov-Fenchel as concavity along the advance
+################ test_623_gemini_extensions_one.py   (exit 0, 1 s)
+P4  Alexandrov-Fenchel as concavity along the parallel family
 [PASS] P4 the three concavity identities; strict on the box's parallel bodies (W_3 = 2 pi^2), equalities on the ball
-P5  the free-energy identity is the integrated Hamiltonian constraint
-[PASS] P5 rho_Lambda W_0(l) = F(l) = 3 pi l/4G = int R dV/16 pi G; a_0/l >= 17.3 (|Omega_k| < 0.0023), 27.9 (0.00088)   (17.26, 27.9)
-P6  S5: the Thomas-Fermi error is 25/(12 K^2)
-[PASS] P6 E_TF/E - 1 = 25/(12 K^2) + O(K^-3) at K = 500, 4000; leading excess 5K^3/24 = (5/48) R N, R = 6
-P7  G1's second Alexandrov-Fenchel bound
-[PASS] P7 E^3/V >= 27 pi/16 G^3: equality on the ball, strict on the box's parallel bodies
+P7  the bound W_2^3/W_0 >= 108 pi^4
+[PASS] P7 E^3/V >= 27 pi/16 G^3 (W_2^3/W_0 >= 108 pi^4): equality on the ball, strict on the box's parallel bodies
 
 ALL PASS
 
-==================================================================================================
-test_633_flat_ambient_forced.py   (exit 0, 1.0 s, 6 PASS, 0 FAIL)
-==================================================================================================
+################ test_633_flat_ambient_forced.py   (exit 0, 1 s)
 PASS  P1 space-form Steiner chain, pointwise, k = 0..3
 PASS  P2 geodesic spheres of S^4, H^4 and E^4 obey the chain
 PASS  P3 W_3 constant for c = 0 only
 PASS  P4 curvature x intrinsic radius = cos r, cosh r, 1
-PASS  P5 flat: first-law temperature = 1/(2 pi a)
+PASS  P5 flat: T = (dE/dr)/(dS/dr) = 1/(2 pi a)
 PASS  P5 S^4: not cot r/2pi, not 1/(2 pi sin r); zero at tan^2 r = 1/2
-      S^4 first-law temperature: (3*cos(r)**2 - 2)/(pi*(3*sin(2*r)/2 - tan(r)))
+      S^4: T = (3*cos(r)**2 - 2)/(pi*(3*sin(2*r)/2 - tan(r)))
 
 ALL PASS
 
-==================================================================================================
-test_661_the_steiner_quartic.py   (exit 0, 8.4 s, 6 PASS, 0 FAIL)
-==================================================================================================
-      round leaf: [-1.0002+0.j     -1.    +0.0002j -1.    -0.0002j -0.9998+0.j    ]
+################ test_661_the_steiner_quartic.py   (exit 0, 10 s)
+      round hypersurface: [-1.0002+0.j     -1.    +0.0002j -1.    -0.0002j -0.9998+0.j    ]
       l = 2, eps = 0.02: convex True; zeros [-1.07961+0.j      -0.9763 +0.01579j -0.9763 -0.01579j -0.96779+0.j     ]; Newton gaps ['1.44e-02', '1.53e-02', '1.62e-02']
       l = 2, eps = 0.05: convex True; zeros [-1.19903+0.j      -0.94075+0.03948j -0.94075-0.03948j -0.91948+0.j     ]; Newton gaps ['7.41e-02', '8.67e-02', '1.01e-01']
       l = 2, eps = 0.1: convex True; zeros [-1.39806+0.j      -0.88149+0.07897j -0.88149-0.07897j -0.83896+0.j     ]; Newton gaps ['2.10e-01', '2.91e-01', '4.06e-01']
       l = 3, eps = 0.02: convex True; zeros [-1.11015+0.j      -1.     +0.05032j -1.     -0.05032j -0.88985+0.j     ]; Newton gaps ['3.99e-02', '3.90e-02', '3.90e-02']
       l = 3, eps = 0.05: convex True; zeros [-1.27536+0.j     -1.     +0.1258j -1.     -0.1258j -0.72464+0.j    ]; Newton gaps ['2.80e-01', '2.46e-01', '2.44e-01']
       l = 3, eps = 0.1: convex False; zeros [-1.55073+0.j     -1.     +0.2516j -1.     -0.2516j -0.44927+0.j    ]; Newton gaps ['1.54e+00', '1.01e+00', '9.74e-01']
-PASS  P1 the advance acts on the quartic by shifts (zeros move by -0.3 under an advance of 0.3)
+PASS  P1 a parallel step acts on the quartic by shifts (zeros move by -0.3 under a step of 0.3)
 PASS  P2 Alexandrov-Fenchel is Newton's inequalities: real zeros imply them; all equalities iff a fourfold zero
-PASS  P3 the round leaf: one fourfold zero at -R, every Newton inequality an equality
+PASS  P3 the round hypersurface: one fourfold zero at -R, every Newton inequality an equality
 PASS  P4 smooth convex zonal deformations: Newton strict, two real zeros and a complex pair, linear in eps
       4-cube zeros: ['-1.55745', '-1.03305', '-0.59208', '-0.212723']
 PASS  P5 the 4-cube, its parallel bodies and two boxes have four real zeros: real zeros do not select roundness
@@ -134,18 +115,13 @@ PASS  P6 control, two dimensions: real zeros <=> isoperimetric inequality, true 
 
 ALL PASS
 
-==================================================================================================
-test_662_lift_and_corrugation.py   (exit 0, 0.5 s, 5 PASS, 0 FAIL)
-==================================================================================================
+################ test_662_lift_and_corrugation.py   (exit 0, 1 s)
 PASS  P1 det = (1+h)^4 ((1+h)^2 + |grad h|^2); volume element 1 + 3h + 3h^2 + |grad h|^2/2
-PASS  P2 at fixed four-volume: no first variation; the second is (|grad h|^2 - 3h^2)/2, the dent operator
+PASS  P2 at fixed four-volume: no first variation; the second is (|grad h|^2 - 3h^2)/2, the perturbation operator
 PASS  P3 level n carries n^2 - s^2 helicity-s modes per chirality = the eigenvalue of D_0 - s^2 there
       first failure of multiplicativity: s = 1 at (2, 3), s = 2 at (3, 4)
 PASS  P4 only the scalar ladder's count is multiplicative; the ladders' zetas are zeta(w - 2) - s^2 zeta(w)
 PASS  P5 control: the diagonal SU(2) content s .. n-1 sums to n^2 - s^2
 
 ALL PASS
-
-==================================================================================================
-TOTAL: 9 scripts, 69 PASS, 0 FAIL, exit 0 for every script (51.8 s)
-==================================================================================================
+```

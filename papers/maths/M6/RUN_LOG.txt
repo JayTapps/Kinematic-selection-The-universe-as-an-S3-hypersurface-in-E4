@@ -1,14 +1,15 @@
-RUN LOG -- verification scripts for J. Thrussell, 'Kubota's integral-geometric formulas on hypersurfaces
-of Euclidean four-space: exact projection constants, the signed non-convex extension, fold excesses, and
-intrinsic branch signs' (December 2026).
+# M6 run log — final run, 2026-12-10
 
-Final runs of every script in its bundled form on 9 December 2026 under python3 -I. No script was edited
-after its run.
-Python 3.13.18; sympy 1.14.0; numpy 2.5.3; scipy 1.18.1; mpmath 1.3.0.
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
-==================================================================================================
-test_3047_m6_signed_kubota_R4.py   (exit 0, 2.5 s, 13 PASS, 0 FAIL)
-==================================================================================================
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_3047_m6_signed_kubota_R4 | 13 | 13 | 0 | 0 | 3 s |
+
+Total: 13 checks, 0 failures.
+
+```
+################ test_3047_m6_signed_kubota_R4.py   (exit 0, 3 s)
 === test_3047_m6_signed_kubota_R4.py ===
 [PASS] P1a: Symbolic Schur-complement & Reilly identities <T_r w, Kw> = kappa_w * sigma_r(K_proj) (r=0,1,2)  (all 6 polynomial differences identically 0)
 [PASS] P1b: Exact S^2_x averages give (1/3)sigma_1, (2/3)sigma_2, sigma_3  (avgs = (k1/3 + k2/3 + k3/3, 2*k1*k2/3 + 2*k1*k3/3 + 2*k2*k3/3, k1*k2*k3))
@@ -25,7 +26,4 @@ test_3047_m6_signed_kubota_R4.py   (exit 0, 2.5 s, 13 PASS, 0 FAIL)
 [PASS] C3 [control]: Dropping sgn(det K) in intrinsic W_3 yields J_abs != 2 pi^2  (J_abs=34.07365 vs W3=2pi^2=19.73921, rel_err=0.7262)
 
 SUMMARY: 13 PASS, 0 FAIL
-
-==================================================================================================
-TOTAL: 1 scripts, 13 PASS, 0 FAIL, exit 0 for every script (2.5 s)
-==================================================================================================
+```
