@@ -1219,7 +1219,7 @@ second-order structure at the dipole. Paper VII cites it for every derivation.
 
 Papers I–VIII are deposited and take errata only, and Papers 9–11 are deposited as drafts and are
 still being revised. Mathematics papers 1–5 are superseded by MA and MB and take no further errata.
-MA and MB are deposited with their verification scripts (`MA_bundle/`, `MB_bundle/`). Each paper is in `papers/physics papers/` or
+MA and MB are deposited with their verification scripts (`papers/maths/MA/`, `papers/maths/MB/`). Each paper is in `papers/physics papers/` or
 `papers/maths papers/` as `.md`, with a `.pdf` built from it. The repo holds version 4 of
 mathematics paper 1; the deposit is version 3. The master derivation and the synthesis are in
 `derivation/`.
@@ -1959,8 +1959,8 @@ Correspondence: jaythrussell@gmail.com
 | framework anchor | `KS_ANCHOR_v5_sep26.md` |
 | master mathematics — the source of truth | `derivation/KS_complete_mathematical_derivation_sep26_v3.md` |
 | synthesis | `derivation/KS_synthesis_sep26.md` |
-| the mathematics, publication form: local questions | MA, `working docs/current/maths_rewrite/MA_draft.md`; deposited as `papers/maths papers/MA_bundle/` ([10.5281/zenodo.23765514](https://doi.org/10.5281/zenodo.23765514)) |
-| the mathematics, publication form: global questions | MB, `working docs/current/maths_rewrite/MB_draft.md`; deposited as `papers/maths papers/MB_bundle/` ([10.5281/zenodo.23805266](https://doi.org/10.5281/zenodo.23805266)) |
+| the mathematics, publication form: local questions | MA, `working docs/current/maths_rewrite/MA_draft.md`; deposited as `papers/maths/MA/` ([10.5281/zenodo.23765514](https://doi.org/10.5281/zenodo.23765514)) |
+| the mathematics, publication form: global questions | MB, `working docs/current/maths_rewrite/MB_draft.md`; deposited as `papers/maths/MB/` ([10.5281/zenodo.23805266](https://doi.org/10.5281/zenodo.23805266)) |
 | the papers | `papers/physics papers/` and `papers/maths papers/` |
 | programme summary | `PROGRAMME_SUMMARY_sep26.md` |
 | archive front matter | `README_sep26.md` |
@@ -2346,7 +2346,7 @@ document wins.*
   map, the supersession manifest and the test index pointed the tests 600–621 at the intake folder; the archive map's
   gate line read "600–632". "Physics drafts" became "physics papers" in the review lines of the README, the archive
   map and the summary.
-- The lint's clean list and PROJECT_CANON point at `papers/physics papers/<ID>_bundle/paper/<ID>.md`.
+- The lint's clean list and PROJECT_CANON point at `papers/physics/<ID>/paper/<ID>.md`.
 
 ## 17 November 2026: archive tidying
 

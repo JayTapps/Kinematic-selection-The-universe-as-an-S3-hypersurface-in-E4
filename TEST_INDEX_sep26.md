@@ -6,9 +6,9 @@ explicit pass criteria outranks any prose statement of its result. The status of
 
 **Where the scripts are.** `scripts/main suite/` holds tests 15–355 and 622–672 with the libraries they import; `scripts/gemini/` holds
 Gemini's tests, numbered from 3001, with their `RUN_LOG.txt`;
-`scripts/referee_tests/` holds 180–190; the MA and MB bundles (`papers/maths papers/MA_bundle/scripts/`,
-`MB_bundle/scripts/`) hold their papers' tests; each physics paper holds its own (600–621) in
-`papers/physics papers/<ID>_bundle/scripts/`; the scripts written before September 2026 are in
+`scripts/referee_tests/` holds 180–190; the MA and MB bundles (`papers/maths/MA/scripts/`,
+`papers/maths/MB/scripts/`) hold their papers' tests; each physics paper holds its own (600–621) in
+`papers/physics/<ID>/scripts/`; the scripts written before September 2026 are in
 `scripts/pre sep 2026 scripts_superseded/`, the retired ones in its `retired/`.
 
 **How to read an entry.** Most scripts print PASS or FAIL against criteria stated before the check and exit 1 on a
@@ -470,7 +470,7 @@ spectrum's source is the inflaton, which is hosted (ledger rows 46, 137).*
 
 ## Tests 273–355
 
-*Self-contained, each pre-registering its claims and exiting non-zero on any failure. The run log is `working docs/current/scripts_15oct26/RUN_RESULTS_15oct26.txt`. MA's bundle (325–327, 329–344 and 354, with the library `ratjets.py`) and MB's (345–353 and 355) carry their own run logs, `papers/maths papers/MA_bundle/RUN_LOG.txt` and `papers/maths papers/MB_bundle/RUN_LOG.txt`. 273–280 come from `working docs/current/intake_15oct26/`; 291 and 292 are Gemini's. The working write-up the entries cite is `working docs/current/KS_extensions_writeup_oct26.md`.*
+*Self-contained, each pre-registering its claims and exiting non-zero on any failure. The run log is `working docs/current/scripts_15oct26/RUN_RESULTS_15oct26.txt`. MA's bundle (325–327, 329–344 and 354, with the library `ratjets.py`) and MB's (345–353 and 355) carry their own run logs, `papers/maths/MA/RUN_LOG.txt` and `papers/maths/MB/RUN_LOG.txt`. 273–280 come from `working docs/current/intake_15oct26/`; 291 and 292 are Gemini's. The working write-up the entries cite is `working docs/current/KS_extensions_writeup_oct26.md`.*
 
 | script | what it shows |
 |---|---|

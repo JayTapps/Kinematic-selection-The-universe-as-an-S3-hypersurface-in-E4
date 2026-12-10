@@ -367,7 +367,7 @@ hypothesis is to show that Weil's functional is one of the measure's own positiv
   is the linearised Cotton operator $DC_\gamma$, with $\zeta_{TT}(0) = \dim SO(n+1,1)$ [191]; with $R \ge 0$ the floor
   $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ holds on every star-shaped leaf, and without it fails [118, 197]; and among the
   four-dimensional space forms only flat $E^4$ makes $J$ stationary on its leaves [198].
-  (derivation §111; bundles in `papers/maths papers/M1_bundle/` to `M10_bundle/`)
+  (derivation §111; bundles in `papers/maths/M1/` to `papers/maths/M10/`)
 - **The octality matrix** [131] sets thirty-seven objects in eight fields; every cell of rows 1–30 is read, and only
   four cells of rows 31–37 have no reading in KS.
 
@@ -456,7 +456,7 @@ Codazzi equation on the whole sphere, the birth of folds, the operator at every 
 the Fisher ladder, Kubota's formulas, the quermassintegral floors off convexity, and the four-dimensional space forms.
 
 **The physics papers.** Seventeen papers cut from the derivation by audience, deposited at Zenodo, each with its own
-tests and run log (`papers/physics papers/<ID>_bundle/`; DOIs in `README_sep26.md`). The plan is
+tests and run log (`papers/physics/<ID>/`; DOIs in `README_sep26.md`). The plan is
 `working docs/current/KS_physics_paper_plan_01nov26.md`.
 
 ## 14. Prior art and positioning
@@ -500,7 +500,7 @@ completes the series: collapse as the conditional wavefunction on one leaf, with
 All seventeen are also on aiXiv (aixiv.online), R2 as 2611.01891, the next fifteen as 2611.01894–2611.01908 and W8 as
 2612.03222
 (each paper's ID is in `aixiv/published.json` and the paper plan). The ten maths papers M1–M10 (9 December, version 1.0)
-extend MA and MB; their bundles are in `papers/maths papers/M1_bundle/` to `M10_bundle/`.
+extend MA and MB; their bundles are in `papers/maths/M1/` to `papers/maths/M10/`.
 
 | item | DOI |
 |---|---|

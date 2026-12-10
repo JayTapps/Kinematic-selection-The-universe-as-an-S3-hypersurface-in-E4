@@ -24,10 +24,10 @@ Paths are from the repository root.
 | working method | `WORKING_METHODOLOGY.md` |
 | handoff between sessions | `HANDOFF_nov26.md` |
 | Project mirror list | `PROJECT_CANON.txt` |
-| the mathematics, local questions | MA: source `working docs/current/maths_rewrite/MA_draft.md`; deposit `papers/maths papers/MA_bundle/` (concept [10.5281/zenodo.23765514](https://doi.org/10.5281/zenodo.23765514), version 5.1) |
-| the mathematics, global questions | MB: source `working docs/current/maths_rewrite/MB_draft.md`; deposit `papers/maths papers/MB_bundle/` (concept [10.5281/zenodo.23805266](https://doi.org/10.5281/zenodo.23805266), version 4.1) |
+| the mathematics, local questions | MA: source `working docs/current/maths_rewrite/MA_draft.md`; deposit `papers/maths/MA/` (concept [10.5281/zenodo.23765514](https://doi.org/10.5281/zenodo.23765514), version 5.1) |
+| the mathematics, global questions | MB: source `working docs/current/maths_rewrite/MB_draft.md`; deposit `papers/maths/MB/` (concept [10.5281/zenodo.23805266](https://doi.org/10.5281/zenodo.23805266), version 4.1) |
 | the deposited papers | `papers/physics papers/` and `papers/maths papers/` |
-| the physics papers of November 2026 | `papers/physics papers/<ID>_bundle/` (deposited; DOIs in `README_sep26.md`); W8, held, in `working docs/current/intake_physics_drafts_nov26/W8/`; planned in `working docs/current/KS_physics_paper_plan_01nov26.md` |
+| the physics papers of November 2026 | `papers/physics/<ID>/` (deposited; DOIs in `README_sep26.md`); W8, held, in `working docs/current/intake_physics_drafts_nov26/W8/`; planned in `working docs/current/KS_physics_paper_plan_01nov26.md` |
 | the test suite | `scripts/main suite/`, `scripts/referee_tests/`, the MA and MB bundles' `scripts/`, and each draft's `scripts/` |
 | the lint and the open-problems check | `build/stale_lint.py`, `build/check_open_problems.py` |
 | AI disclosure | `AI_DISCLOSURE.txt` |

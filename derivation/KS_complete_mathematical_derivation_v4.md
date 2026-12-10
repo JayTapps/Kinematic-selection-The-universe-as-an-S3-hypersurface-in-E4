@@ -4726,7 +4726,7 @@ realizable up to a conformal factor either (MB Proposition 5.21).
 
 ## §111. The ten maths papers: the realizable set near every convex leaf, floors on $J$, the global Codazzi equation, folds, the round odd spheres and the space forms — Holds (`test_3034`–`test_3049`)
 *M1–M10 (December 2026) extend MA and MB, assuming nothing about the framework. Each carries its scripts and run log in
-`papers/maths papers/M<n>_bundle/`; the DOIs are in `README_sep26.md`. Their results are ledger rows 185–198, and
+`papers/maths/M<n>/`; the DOIs are in `README_sep26.md`. Their results are ledger rows 185–198, and
 rows 22, 69 and 118 move with them.*
 
 ### §111.1 The realizable set near every convex leaf (M8; rows 69, 185, 186, 188)

@@ -284,7 +284,7 @@ completes the series: collapse as the conditional wavefunction on one leaf, with
 All seventeen are also on aiXiv (aixiv.online), R2 as 2611.01891, the next fifteen as 2611.01894–2611.01908 and W8 as
 2612.03222
 (each paper's ID is in `aixiv/published.json` and the paper plan). The ten maths papers M1–M10 (9 December, version 1.0)
-extend MA and MB; their bundles are in `papers/maths papers/M1_bundle/` to `M10_bundle/`.
+extend MA and MB; their bundles are in `papers/maths/M1/` to `papers/maths/M10/`.
 
 | item | DOI |
 |---|---|
@@ -344,11 +344,11 @@ Correspondence: jaythrussell@gmail.com
 
 **Where the papers are.** Papers I–VIII, 9–11 and the Paper II appendix are in `papers/physics papers/`, and
 mathematics papers 1–5 in `papers/maths papers/`, each as `.md` with a `.pdf` built from it. MA and MB are deposited
-with their verification scripts and run logs (`papers/maths papers/MA_bundle/`, `MB_bundle/`): MA with tests 325–327,
+with their verification scripts and run logs (`papers/maths/MA/`, `papers/maths/MB/`): MA with tests 325–327,
 329–344, 354, 625–627 and 629 and the library `ratjets.py`; MB with tests 345–353, 355, 624 and 628. Their sources are
 `working docs/current/maths_rewrite/MA_draft.md` and `MB_draft.md`. The master derivation and the synthesis are in
 `derivation/`; the repository's derivation is ahead of its deposit. The seventeen physics papers (R1–W8) are in
-`papers/physics papers/<ID>_bundle/`, each with its paper (`.md` and `.pdf`), its tests, its run log and a README, as
+`papers/physics/<ID>/`, each with its paper (`.md` and `.pdf`), its tests, its run log and a README, as
 deposited. The drafting record is in
 `working docs/current/intake_physics_drafts_nov26/`, which is in the repository and not in the deposit; the plan is
 `working docs/current/KS_physics_paper_plan_01nov26.md`.

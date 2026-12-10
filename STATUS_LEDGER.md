@@ -262,23 +262,23 @@ docstrings, CHANGELOG files, RETRACTIONS and intake folders.
 
 Files that pass the lint. `--gate` fails the commit if any of them picks up a hit.
 
-- `papers/physics papers/G1_bundle/paper/G1.md`
-- `papers/physics papers/Q1_bundle/paper/Q1.md`
-- `papers/physics papers/R1_bundle/paper/R1.md`
-- `papers/physics papers/R2_bundle/paper/R2.md`
-- `papers/physics papers/R3_bundle/paper/R3.md`
-- `papers/physics papers/S1_bundle/paper/S1.md`
-- `papers/physics papers/S2_bundle/paper/S2.md`
-- `papers/physics papers/S4_bundle/paper/S4.md`
-- `papers/physics papers/S5_bundle/paper/S5.md`
-- `papers/physics papers/W1_bundle/paper/W1.md`
-- `papers/physics papers/W2_bundle/paper/W2.md`
-- `papers/physics papers/W3_bundle/paper/W3.md`
-- `papers/physics papers/W4_bundle/paper/W4.md`
-- `papers/physics papers/W5_bundle/paper/W5.md`
-- `papers/physics papers/W6_bundle/paper/W6.md`
-- `papers/physics papers/W7_bundle/paper/W7.md`
-- `papers/physics papers/W8_bundle/paper/W8.md`
+- `papers/physics/G1/paper/G1.md`
+- `papers/physics/Q1/paper/Q1.md`
+- `papers/physics/R1/paper/R1.md`
+- `papers/physics/R2/paper/R2.md`
+- `papers/physics/R3/paper/R3.md`
+- `papers/physics/S1/paper/S1.md`
+- `papers/physics/S2/paper/S2.md`
+- `papers/physics/S4/paper/S4.md`
+- `papers/physics/S5/paper/S5.md`
+- `papers/physics/W1/paper/W1.md`
+- `papers/physics/W2/paper/W2.md`
+- `papers/physics/W3/paper/W3.md`
+- `papers/physics/W4/paper/W4.md`
+- `papers/physics/W5/paper/W5.md`
+- `papers/physics/W6/paper/W6.md`
+- `papers/physics/W7/paper/W7.md`
+- `papers/physics/W8/paper/W8.md`
 - `working docs/current/maths_rewrite/MA_draft.md`
 - `working docs/current/maths_rewrite/MB_draft.md`
 - `derivation/KS_complete_mathematical_derivation_v4.md`
@@ -311,12 +311,12 @@ notices and Appendix C (the errata of the deposited papers they replace), topolo
 - `OPEN_PROBLEMS.md` `^# Open problems$|^Every open problem and lead of the programme`
 - `KS_ANCHOR_v6_nov26.md` `superseded_working files|superseded wording|an identification not yet derived`
 - `RETRACTIONS_sep26.md` `generations are open \(ledger row 20\)|connects to the convex branch is open$|"Put a Gaussian wall`
-- `papers/physics papers/Q1_bundle/paper/Q1.md` `Madelung \(1927\) had read`
-- `papers/physics papers/S2_bundle/paper/S2.md` `the expansion no longer stops`
+- `papers/physics/Q1/paper/Q1.md` `Madelung \(1927\) had read`
+- `papers/physics/S2/paper/S2.md` `the expansion no longer stops`
 - `working docs/current/maths_rewrite/MA_draft.md` `supersedes|superseded for this paper|is withdrawn|are withdrawn|An earlier version (reported|asserted)|earlier counts|re-posed after its first|records the first run`
 - `working docs/current/maths_rewrite/MA_draft.md` `conjectured (to be|for surfaces)|^## 13\. Open problems|is open in the space`
 - `working docs/current/maths_rewrite/MB_draft.md` `supersedes|superseded for this paper|is withdrawn|are withdrawn|re-posed after its first run`
 - `working docs/current/maths_rewrite/MB_draft.md` `is open, by continuity|That is open \(§9\)|an open question|is open \(§9, problem 7\)|remain open \(§9\)|^## 9\. Open problems|\[MA, open problem 1\]|Open problem [23]|is settled \[Corollary|which Remark 5\.3 left open`
-- `papers/physics papers/W5_bundle/paper/W5.md` `what sets \$\\ell\$ is open|with open questions about the|are open, as they are in standard|^2 November 2026\.\*$|Where the data stand \(2 November 2026\)`
-- `papers/physics papers/W6_bundle/paper/W6.md` `That is left open|How a flow approaches them is not derived`
+- `papers/physics/W5/paper/W5.md` `what sets \$\\ell\$ is open|with open questions about the|are open, as they are in standard|^2 November 2026\.\*$|Where the data stand \(2 November 2026\)`
+- `papers/physics/W6/paper/W6.md` `That is left open|How a flow approaches them is not derived`
 - `derivation/KS_complete_mathematical_derivation_v4.md` `the Kogut.Susskind form\) has symmetry`

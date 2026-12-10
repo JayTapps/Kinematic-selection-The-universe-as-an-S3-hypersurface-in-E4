@@ -112,8 +112,8 @@ disagrees with a numbered test carrying explicit pass criteria, the test wins, a
 
 | # | title | file | DOI |
 |---|---|---|---|
-| MA | Riemannian three-manifolds as hypersurfaces of Euclidean four-space: the realizability operator, its symbol, and its linearisation at the round sphere | `MA_bundle/paper/MA` | concept [23765514](https://doi.org/10.5281/zenodo.23765514); version 6.1 [24723795](https://doi.org/10.5281/zenodo.24723795) |
-| MB | Closed three-manifolds as hypersurfaces of Euclidean four-space: compactness, the homogeneous geometries, and total absolute curvature | `MB_bundle/paper/MB` | concept [23805266](https://doi.org/10.5281/zenodo.23805266); version 5.1 [24723797](https://doi.org/10.5281/zenodo.24723797) |
+| MA | Riemannian three-manifolds as hypersurfaces of Euclidean four-space: the realizability operator, its symbol, and its linearisation at the round sphere | `papers/maths/MA/paper/MA` | concept [23765514](https://doi.org/10.5281/zenodo.23765514); version 6.1 [24723795](https://doi.org/10.5281/zenodo.24723795) |
+| MB | Closed three-manifolds as hypersurfaces of Euclidean four-space: compactness, the homogeneous geometries, and total absolute curvature | `papers/maths/MB/paper/MB` | concept [23805266](https://doi.org/10.5281/zenodo.23805266); version 5.1 [24723797](https://doi.org/10.5281/zenodo.24723797) |
 | 1 | The Einstein adjugate and the Codazzi obstruction | `KS_maths_paper_1_v4` (deposit v3; erratum `KS_maths_paper_1_v3_erratum`) | [21978286](https://doi.org/10.5281/zenodo.21978286) |
 | 2 | Meagerness of the realizable set, and a degenerate-branch obstruction | `KS_maths_paper_2_v2` | [22171949](https://doi.org/10.5281/zenodo.22171949) |
 | 3 | An exclusion atlas for the Thurston geometries | `KS_maths_paper_3_v2` | [22172083](https://doi.org/10.5281/zenodo.22172083) |
@@ -123,7 +123,7 @@ disagrees with a numbered test carrying explicit pass criteria, the test wins, a
 A deposited text is fixed. A failed idea it carries is listed in `RETRACTIONS_sep26.md` with the deposit; an erratum to
 a result that holds is in the paper's erratum file or its next Zenodo version. Papers 9–11 are deposited as drafts; the
 physics draft G1 recuts Papers 9 and 10 for geometric analysts. MA and MB each list in their Appendix C every
-statement of mathematics papers 1–5 that changes. `MA_bundle/` and `MB_bundle/` are MA's and MB's deposits (paper,
+statement of mathematics papers 1–5 that changes. `papers/maths/MA/` and `papers/maths/MB/` are MA's and MB's deposits (paper,
 scripts, run log), with their sources in `working docs/current/maths_rewrite/`; `MA_hexagon/` and `MB_hexagon/` hold
 the LaTeX sources sent to Hexagon. The script bundle for each earlier paper is in `scripts/per paper/`.
 
@@ -137,7 +137,7 @@ requirements file is in the repository.
 | folder | contents |
 |---|---|
 | `main suite/` | 435 files: 396 numbered and named tests (15–355 and 622–672, with letter variants, the legacy named tests and the twelve scope tests), the helper and audit scripts (`audit2_*`, `run_b*`, `t107d`–`t110`, `g196`–`g200`, `verify*`, `vf2`, `patch4`, `ks_selector_szekeres_gate`), copies of the libraries, and `_SILENT_SCRIPTS.txt` |
-| `gemini/` | tests 3001–3049 (with `RUN_LOG.txt` for 3001–3033; 3034–3049 are logged in the run logs of the maths papers' bundles, `papers/maths papers/M1_bundle/` to `M10_bundle/`), self-contained scripts running under `python3 -I` |
+| `gemini/` | tests 3001–3049 (with `RUN_LOG.txt` for 3001–3033; 3034–3049 are logged in the run logs of the maths papers' bundles, `papers/maths/M1/` to `papers/maths/M10/`), self-contained scripts running under `python3 -I` |
 | `referee_tests/` | tests 180–190, with copies of three libraries. 181–189 are only here; 180 and 190 are identical to the main-suite copies |
 | `libraries/` | `bijet`, `ratjets`, `ks_jlib`, `ks_speclib`, `ks_pathlib`: the master copies. The copies in the test folders are identical. The three `ks_*` libraries carry `__main__` guards; `bijet` runs its self-test on import |
 | `graph/` | the octality matrix as a graph: `build_graph.py`, `build_atlas.py`, `curated.json`, the atlas template and a README |
@@ -145,7 +145,7 @@ requirements file is in the repository.
 | `pre sep 2026 scripts_superseded/` | 117 scripts written before September 2026: tests 1–5 under their `testN_` names, earlier copies of tests 15–84 and of the legacy and scope tests, `rederive_m_rho.py`, and `retired/` — the retired tests 18–20, `historical/` (tests 6–14 and the KO-era tests 16, 17, 23, 24, 27, 30–32) and the June `session scripts/` |
 
 MA's and MB's tests are also in their bundles; each physics paper's tests (600–621) are in its bundle,
-`papers/physics papers/<ID>_bundle/scripts/`.
+`papers/physics/<ID>/scripts/`.
 
 **Not every script gates.** Every script in the main suite loads its libraries under `python3 -I` from any folder.
 The older scripts carry an exit-code wrapper that turns printed verdicts into an exit code and exits 1 on a crash or a
