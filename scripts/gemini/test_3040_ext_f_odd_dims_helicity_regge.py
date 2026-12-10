@@ -30,7 +30,7 @@ Claims registered before the run:
          (1/4)[cs(A_+) - cs(A_-)] = det(K) dV (on Gauss) AND the exact sum identity
          (1/2)[cs(A_+) + cs(A_-)] = cs(Gamma) - (1/2) <K, Y>_g dV identically!
      (b) On Berger spheres g_r (0 < r < 2/sqrt(3), unit-S^3 convention Vol = 2 pi^2 r):
-         H(g_r) = -64 pi^2 r^2 (r^2 - 1)^2 / (4 - 3 r^2) <= 0, vanishing to exact order 2 at r = 1,
+         H(g_r) = -(1/2) Vol <K, Y> = 32 pi^2 r^2 (r^2 - 1)^2 / (4 - 3 r^2) >= 0, vanishing to exact order 2 at r = 1,
          and at r = 1 (F = 0) int cs(Gamma) in 4 pi^2 Z while Pontryagin shift -(r^2 - 1)^2 matches order-2 vanishing.
   P3 [symbolic + numeric] Proposition 40 (Discrete Regge-calculus 4-polytopes):
      (a) Exact symmetric 16-cell realizability iff l12^2+l34^2 = l13^2+l24^2 = l14^2+l23^2 AND a_i^2 > 0
@@ -497,8 +497,8 @@ def run_p2():
         k3: r**2 / s_berg,
     }
     Vol_berg = 2 * sp.pi**2 * r
-    H_berg = sp.simplify((Vol_berg * KY_inner.subs(berg_sub)).subs(s_berg**2, 4 - 3 * r**2))
-    H_berg_exp = -64 * sp.pi**2 * r**2 * (r**2 - 1) ** 2 / (4 - 3 * r**2)
+    H_berg = sp.simplify((-sp.Rational(1, 2) * Vol_berg * KY_inner.subs(berg_sub)).subs(s_berg**2, 4 - 3 * r**2))  # H = -(1/2) int <K, Y> dV
+    H_berg_exp = 32 * sp.pi**2 * r**2 * (r**2 - 1) ** 2 / (4 - 3 * r**2)
     H_diff = sp.simplify(H_berg - H_berg_exp)
 
     # Also evaluate int cs(Gamma) on Berger g_r!
@@ -511,18 +511,18 @@ def run_p2():
     H_series_r1 = sp.series(H_berg_exp, r, 1, 3).removeO()
 
     check(
-        "P2b [symbolic]: Thm 39(1)-(2) Berger H(g_r) = -64 pi^2 r^2 (r^2-1)^2 / (4-3r^2), order-2 at r=1, int cs(Gamma)|_{r=1} = 4pi^2",
-        H_diff == 0 and int_csG_at1 == 4 * sp.pi**2 and sp.simplify(H_series_r1 - (-256 * sp.pi**2 * (r - 1) ** 2)) == 0,
+        "P2b [symbolic]: Thm 39(1)-(2) Berger H(g_r) = 32 pi^2 r^2 (r^2-1)^2 / (4-3r^2), order-2 at r=1, int cs(Gamma)|_{r=1} = 4pi^2",
+        H_diff == 0 and int_csG_at1 == 4 * sp.pi**2 and sp.simplify(H_series_r1 - (128 * sp.pi**2 * (r - 1) ** 2)) == 0,
         f"H_lead={H_series_r1}, int_cs(Gamma)|_{{r=1}}={int_csG_at1}, csG_shift={csG_shift}",
     )
 
     # Control C1b: Orientation reversal (e_3 -> -e_3 flips lam -> -lam, mu -> -mu, eps -> -eps, Y -> -Y, H -> -H!)
-    # Check directly: with opposite orientation eps' = -eps (so Y' = -Y), H'(g_r) = -H(g_r) > 0 for r != 1!
+    # Check directly: with opposite orientation eps' = -eps (so Y' = -Y), H'(g_r) = -H(g_r) < 0 for r != 1
     H_flipped = sp.simplify(-H_berg_exp.subs(r, sp.Rational(1, 2)))
     H_orig = sp.simplify(H_berg_exp.subs(r, sp.Rational(1, 2)))
     check(
         "C1b [control]: orientation reversal flips H(g_r) -> -H(g_r) (parity-odd, not sign-definite)",
-        H_orig < 0 and H_flipped == -H_orig and H_flipped > 0,
+        H_orig > 0 and H_flipped == -H_orig and H_flipped < 0,
         f"H(r=1/2)={H_orig}, H_flipped={H_flipped}",
     )
 

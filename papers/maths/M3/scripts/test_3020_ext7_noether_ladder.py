@@ -18,7 +18,8 @@ Pre-registered claims:
      I_3 = 27 w_0 w_3^2 - 9 w_1 w_2 w_3 + 2 w_2^3 == 27 avg(det L_{f~}) are invariant across delta,
      the depressed Steiner cubic holds identically, and u_crit^2 = I_2/9 > 0.
   P2 [exact + numeric] Skewness sign flip on zonal quadrupole +/- (x0^2 - 1/4): C_3/(2 pi^2) = +/- 5/64,
-     I_2 = 15/16, and at the W_1 = 0 radius u_crit = sqrt(5/48), w_0(u_crit) > 0 for (+) and < 0 for (-).
+     I_2 = 15/16 (this script's I_2 = w_2^2 - 3 w_1 w_3 is 3 I_2/(2 pi^2) in M3's notation, where
+     I_2/(2 pi^2) = 5/16), and at the W_1 = 0 radius u_crit = sqrt(5/48), w_0(u_crit) > 0 for (+) and < 0 for (-).
   P3 [exact] Noether II 4th-order entropy gradient nabla W_1(g) on generic anisotropic non-realizable
      metric in U (Jet4): Euler-Lagrange variation identity and scaling trace law hold identically.
   P4 [exact] Triaxial realizable hypersurface z = (y0^2 + 2 y1^2 + 4 y2^2)/2 + y0 y1 y2/3 (Jet4): Euler-Lagrange
