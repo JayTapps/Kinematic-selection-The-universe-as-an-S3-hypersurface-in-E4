@@ -4,7 +4,7 @@ What each numbered test checks, and where it is. The tests are the archive's ver
 explicit pass criteria outranks any prose statement of its result. The status of each result is in
 `STATUS_LEDGER.md`, whose rows name their tests; the deposits are listed in `README_sep26.md`.
 
-**Where the scripts are.** `scripts/main suite/` holds tests 15–355 and 622–672 with the libraries they import; `scripts/gemini/` holds
+**Where the scripts are.** `scripts/main suite/` holds tests 15–355, 622–672 and 678 with the libraries they import; `scripts/gemini/` holds
 Gemini's tests, numbered from 3001, with their `RUN_LOG.txt`;
 `scripts/referee_tests/` holds 180–190; the MA and MB bundles (`papers/maths/MA/scripts/`,
 `papers/maths/MB/scripts/`) hold their papers' tests; each physics paper holds its own (600–621) in
@@ -637,6 +637,7 @@ use them, each with a `RUN_LOG.txt` beside its `scripts/`; 622–640 are in `scr
 | `test_675_photon_jacobi_term_numeric` | Pappas note bundle | full geodesics: the $a^2\Delta M_2$ photon coefficient at $R^{-5}$ is $-0.208$ (prediction with the Jacobi term $-0.2025$; without it $-0.1215$). 1 check |
 | `test_676_gamma6_and_table2` | Pappas note bundle | $\gamma_6$ from Pappas's eqs. (11)–(12) with his printed $f$, $\omega$: unique, $\gamma_5 = 0$ (G1); Table 2's FPS photon $0.4731^\circ$ with it (G2). 2 checks |
 | `test_677_tables_1_2_4_spot_checks` | Pappas note bundle | independent integrator: Table 1's FPS dust $0.5491^\circ$ (N1); Table 2 on the printed metric (N2); Table 4's Kerr (exact Boyer–Lindquist) and FPS orbits, 16.26, 10.68, 11.06 Hz (N3); control: $u^t$'s $\omega$-term sign (C1). 5 checks |
+| `test_678_row47_drifting_throat_os` | main suite | ledger row 47: $z = \mathrm{sech}^\nu$ gives the reflectionless well with ground state $n^2 - 1$ (P1); $\sigma = iT$ to the closed-slicing Mukhanov–Sasaki equation, Hankel index $\tfrac32 + \delta$, $n_s - 1 = -2\delta$ (P2); the Gamma-ratio leaf spectrum against an independent ODE integration (P3); even wells rank one and positive (P4); the monotonic drift's first-order change antisymmetric, the throat correlator even (P5); any perturbation negative only at second order (P6); control: reflecting off the throat fails (C1). 7 checks |
 
 ## Tests 3001–3033 — Gemini's extensions
 

@@ -45,7 +45,7 @@ These are definite; the data decide them (derivation §72.2).
 
 ### Cosmology and the early leaf
 
-- the inflaton's potential from the geometry (row 46); the OS step to first order in the drift of $\ell$ (row 47);
+- the inflaton's potential from the geometry (row 46);
 - the minimally coupled scalar's full action per unit advance on the de Sitter stack (row 48);
 - primordial non-Gaussianity, $f_{\rm NL}$ from the lift's nonlinear geometry (row 73);
 - neutrino masses with the closed-curvature window: on the background distances it tightens $\sum m_\nu$ and favours the

@@ -230,7 +230,7 @@ Tensor content is not thereby denied. It rides as a $C^{1,\alpha}$ corrugation, 
 | 1 | (P): space is flat $E^4$ with no time; matter lies on its proper-time level sets, hypersurfaces of $E^4$ (the leaf); OS is the only bridge | postulate (the only one) | — |
 | 2 | the leaf advances along its normal, monotonically, from small leaves to large | forced (Theorem 3.1) | reconstruction's forward semigroup (Prop 3.2, Bernstein); parallel hypersurfaces exist outward forever and focus inward (Riccati $dk/dd = -k^2$); nucleation (Coleman; Coleman–Glaser–Martin): the round leaf grows after continuation; the soap bubble (Alexandrov; Segre–Levi-Civita; Thm 25.4): concentric spheres, advance = radius; entropy (monotone Hadwiger, §34h): every rung grows iff outward; thermodynamic consistency (Alexandrov–Fenchel, §34g); observation: expansion with $w = -1$ never turns over |
 | 3 | signature $(-,+,+,+)$ | derived | OS reconstruction (§4); the four-speed budget under the quarter turn, $\mathrm{diag}(1,1) \to \mathrm{diag}(-1,1)$ (Prop 2.1a, `test_658` P2) |
-| 47 | the OS step to first order in the drift of $\ell$ (the reverse pipeline's part 2) | open | — |
+| 47 | the OS step to first order in the drift of $\ell$ (the reverse pipeline's part 2) | derived | Proposition 4a.2h |
 | 77 | reflection positivity for a light minimally coupled field on an expanding leaf: the inflaton | derived | the mass lowers de Sitter's well and keeps it even about the reflection leaf (Prop 4a.2g, `test_652` P7) |
 | 82 | the four-speed budget under the quarter turn: the worldline's tilt continues to the rapidity, $\alpha = -i\eta$, giving $\gamma$, $u\cdot u = -1$, $v = c\tanh\eta < c$, Einstein's addition and one light cone (the complex null cone of $E^4$'s one metric), so $c$ is units and universal; the budget is the mass shell, $u_w = m/E$; the ceiling is the same cone on the leaf; time dilation; light has no clock | derived | Pythagoras in $E^4$; the quarter turn (§46); the complex quadric (§77) |
 | 83 | the postulate supplies OS's hypotheses; the isometry group and $c$'s invariance are the reconstruction's | derived | Prop 4.3; Theorem 4.2 |
@@ -764,13 +764,45 @@ corrugation's.
 
 **What comes from elsewhere.**
 - $\ell$, i.e. which leaf reflects. $H = 1/\ell$ comes with de Sitter's weight; during inflation $H$ is set by
-  the inflaton's potential (ledger rows 24, 46, 47).
+  the inflaton's potential (ledger rows 24, 46).
 - The field's potential, which sets the amplitude and the tilt (row 46).
 - The homogeneous level $n = 1$ at $m = \xi = 0$ exactly. There $G_{\min}$ and $G_P$ both diverge:
   this is the constant zero mode, and a massless minimally coupled field has no de Sitter-invariant
   state (Allen 1985). Any mass lifts it (Proposition 4a.2g).
 
-*Part 2 (ledger row 47): these leaf correlations run forward through OS.*
+*Part 2 (ledger row 47): these leaf correlations run forward through OS, with $\ell$ drifting.*
+
+**Proposition 4a.2h (the drifting throat).** [E4][OS] *Let a field's pump on the stack be $z(\sigma) > 0$, so that at
+$S^3$ level $n$ the leaf operator is $H_n = -\partial^2 + n^2 - 1 + z''/z$ (Proposition 4a.2d's reduction), and take a
+leaf $\sigma_*$ as the reflection leaf.*
+1. *(Rank one.) For every $z$ and every $\sigma_*$ the reflected kernel is rank one,
+   $G_n(\sigma_* - s, \sigma_* + t) = u_L(\sigma_* - s)\,u_R(\sigma_* + t)/W$, with $u_L$, $u_R$ the solutions decaying to the left
+   and right and $W$ their Wronskian. The reflection form is non-negative exactly when $u_L(\sigma_* - s) = u_R(\sigma_* + s)$,
+   that is when $H_n$ is even about $\sigma_*$; otherwise its negative part is of order $\lvert u_L - u_R\rvert^2$.*
+2. *(First order in the drift.) A drift of $\ell$ of size $\varepsilon$ per e-fold moves the throat to the leaf $\sigma_*$
+   where $z$ is extremal and changes $u_L - u_R$ at first order only, so the reflection form is non-negative through first
+   order: the OS step runs to first order in the drift. For the monotonic drift $\ell(\sigma) = \ell e^{\varepsilon\sigma}$,
+   $\sigma_* = \operatorname{artanh}\varepsilon$ and the first-order change of the potential is odd about $\sigma_*$, so the
+   reflected kernel changes only antisymmetrically at first order and the equal-time correlator on the reflection leaf has
+   no first-order shift.*
+3. *(Exact, for a drift even about the reflection leaf.) For $z = \mathrm{sech}^{\nu}\sigma$, $\nu = 1 + \delta$, the
+   operator is the reflectionless well $H_n = -\partial^2 + \mu^2 - \nu(\nu + 1)\,\mathrm{sech}^2\sigma$ with
+   $\mu^2 = n^2 - 1 + \nu^2$. Its ground state is $\mathrm{sech}^\nu\sigma$ at $n^2 - 1$ for every $\delta$, so §4a.2c's
+   $n = 1$ zero stays at zero and every $n \ge 2$ is gapped; the reflection is exact at every order; and on the
+   reflection leaf*
+   $$G_n(0, 0; \delta) = \frac{\Gamma\big(\tfrac{\mu - \nu}{2}\big)\,\Gamma\big(\tfrac{\mu + \nu + 1}{2}\big)}{4\,\Gamma\big(\tfrac{\mu - \nu + 1}{2}\big)\,\Gamma\big(\tfrac{\mu + \nu + 2}{2}\big)},$$
+   *which is Proposition 4a.2d's $n/(2(n^2 - 1))$ at $\delta = 0$.*
+4. *(Forward through OS.) Continuing the correlators by $\sigma = iT$, with $T$ the closed slicing's conformal time, turns
+   $H_n$ into the closed-slicing Mukhanov–Sasaki operator with pump $z = \sec^\nu T$. Near the end of the slicing,
+   $z \propto (-\eta)^{-\nu}$ with $\eta = T - \pi/2$, so the modes are Hankel functions of index $\tfrac32 + \delta$ and the
+   curvature spectrum has $n_s - 1 = -2\delta$. With $\delta = 3\varepsilon - \eta_V$ this is the first-order slow-roll tilt,
+   and it is §45.3's $n_s - 1 = 2(1 - s)$ with the well's exponent $s = \nu$.*
+
+*`test_678`; Gemini's derivation `test_3059`.* The tilt is the known first-order slow-roll result (Stewart and Lyth 1993),
+which standard inflation reaches by the in-in calculation in the Bunch–Davies state (Maldacena 2003). KS's route is the
+leaf operator's reflected kernel: it is rank one at every leaf, so whether the OS step goes through is one comparison,
+$u_L$ against $u_R$, and its failure is quadratic in the asymmetry. Running the step to first order in the drift needs
+nothing more; run exactly, the drift enters evenly about the reflection leaf.
 
 ### §4a.3 Reflection positivity for free Dirac fields
 
@@ -6639,9 +6671,10 @@ $E^4$.
 3. Each mode is born at the wall with $H/\Lambda < 2\times10^{-5}$, deep inside the Hubble radius: the
    standard starting condition. KS has no modes shorter than the wall, so inflation's
    trans-Planckian problem does not arise, and any imprint is at most $H/\Lambda$.
-4. With $\ell$ changing, no leaf is an exact mirror, so the OS step has to be run to first order
-   in the drift (§4a.2c, Part 2). This is ledger row 47, a step standard physics runs on its side too
-   (Maldacena 2003).
+4. With $\ell$ changing, no leaf is an exact mirror. The reflected kernel is rank one at every leaf, so positivity
+   fails only at second order in the asymmetry: the OS step runs to first order in the drift, and exactly when the drift
+   enters evenly about the reflection leaf, where it gives $n_s - 1 = -2\delta$ (Proposition 4a.2h; ledger row 47).
+   Standard physics runs the same step by the in-in calculation (Maldacena 2003).
 
 **The precondition is derived.** The tension is a Planck-scale vacuum energy, which would give $H = \Lambda$. For the
 inflaton's potential to set $H$ the tension must not gravitate, and it does not (Proposition 34k.7, ledger row 59).
@@ -9066,8 +9099,7 @@ These are definite; the data decide them.
 3. **Generations** (§48; ledger row 20; the triality route closed, §98).
 
 **Cosmology and the early leaf.**
-- the inflaton's potential from the geometry (§45.3; ledger row 46), and the OS step to first order in the drift of
-  $\ell$ (§4a.2c, §45.3; ledger row 47);
+- the inflaton's potential from the geometry (§45.3; ledger row 46);
 - the minimally coupled scalar's full action per unit advance on the de Sitter stack (§50; ledger row 48);
 - primordial non-Gaussianity, $f_{\rm NL}$ from the lift's nonlinear geometry (ledger row 73);
 - neutrino masses with the closed-curvature window: on the background distances it tightens $\sum m_\nu$ and favours the
