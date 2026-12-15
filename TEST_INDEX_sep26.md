@@ -8,7 +8,8 @@ explicit pass criteria outranks any prose statement of its result. The status of
 Gemini's tests, numbered from 3001, with their `RUN_LOG.txt`;
 `scripts/referee_tests/` holds 180–190; the MA and MB bundles (`papers/maths/MA/scripts/`,
 `papers/maths/MB/scripts/`) hold their papers' tests; each physics paper holds its own (600–621) in
-`papers/physics/<ID>/scripts/`; the scripts written before September 2026 are in
+`papers/physics/<ID>/scripts/`; the Pappas note's bundle holds 673–677 with Gemini's 3065, 3066, 3068 and 3069
+(`working docs/current/kerr_pappas_14dec26/pure_gr_note/scripts/`); the scripts written before September 2026 are in
 `scripts/pre sep 2026 scripts_superseded/`, the retired ones in its `retired/`.
 
 **How to read an entry.** Most scripts print PASS or FAIL against criteria stated before the check and exit 1 on a
@@ -631,6 +632,11 @@ use them, each with a `RUN_LOG.txt` beside its `scripts/`; 622–640 are in `scr
 | `test_670_bunch_davies_is_the_measures_vacuum` | main suite | ledger row 183: on the round $S^4$ the Bunch–Davies function solves the equation off the diagonal for masses in both series (P1), has unit Hadamard strength (P2), is finite at the antipode (P3) and is the spectral inverse of $-\Delta + M^2$ (P4); the solutions regular at the antipode form a line (P5); every $\alpha$-vacuum diverges at the antipode (P6); the conformal point gives the conformal vacuum (P7) |
 | `test_671_m9_chern_simons_and_bfz_sol` | main suite | M9 (working draft): the Chern–Simons invariant of a left-invariant $SU(2)$ metric from its Milnor frame, normalised to MB 5.21 (P1); exactly $-20$ on Cartan's family $\lambda = (p^2, q^2, (p+q)^2)$ (P2); the Berger closed form (P3); Bryant–Florit–Ziller's $f_{-1}$ from their (15) is Sol, Ricci $\{0,0,-2\}$, principal curvatures $\sqrt2e^{\pm t}$ (P4–P6); controls: Berger $r = 3/2$ non-integral, their Corollary 15 and stated curvatures disagree (C1–C3). 12 checks |
 | `test_672_ext_theorem38_zeta_tt_odd_spheres` | main suite | the extensions' Theorem 38: Rubin–Ordóñez TT multiplicities (P1 at $n = 3$) give $\zeta_{TT}^{(n)}(0) = \dim SO(n+1,1)$ = 10, 21, 36, 55 at $n = 3, 5, 7, 9$ (P2), independently of `test_3040`; controls: a shifted level and a dropped prefactor fail (C1–C2). 7 checks |
+| `test_673_freefall_multipole_closed_form` | Pappas note bundle (`working docs/current/kerr_pappas_14dec26/pure_gr_note/scripts/`) | E = 1, L = 0 free fall past a static $\ell$-pole on Schwarzschild, Regge–Wheeler gauge: $\Delta\theta_\ell = M_\ell\partial_\theta P_\ell/[\ell(2\ell-1)Mr^\ell]\,[1 + \frac{\ell(\ell+5)(2\ell-1)}{(\ell+1)(2\ell+1)}\frac Mr]$ for $\ell = 2$–$6$, $u_\theta$'s factor $\frac{(\ell+5)(2\ell-1)}{2\ell+1}$ (P1); 14/5 and 28/5 (P2). 6 checks |
+| `test_674_pappas_printed_metric_hierarchy` | Pappas note bundle | on Pappas (2017)'s printed metric with its own series code: Kerr's separated potentials (K1); the dust $u_\theta$ hierarchy through $r^{-9/2}$ (D1); the $\pm L$ drift $10\Delta S_3 - 3a\Delta M_2$ (D2); $\delta\Omega_{\rm dust}$ (D3); the Hartle–Thorne bridge (D4); $\Delta\theta$ through $r^{-5}$ with Picard bending (D5); the principal-null photon hierarchy through $R^{-5}$ with the Jacobi term (P1). 7 checks |
+| `test_675_photon_jacobi_term_numeric` | Pappas note bundle | full geodesics: the $a^2\Delta M_2$ photon coefficient at $R^{-5}$ is $-0.208$ (prediction with the Jacobi term $-0.2025$; without it $-0.1215$). 1 check |
+| `test_676_gamma6_and_table2` | Pappas note bundle | $\gamma_6$ from Pappas's eqs. (11)–(12) with his printed $f$, $\omega$: unique, $\gamma_5 = 0$ (G1); Table 2's FPS photon $0.4731^\circ$ with it (G2). 2 checks |
+| `test_677_tables_1_2_4_spot_checks` | Pappas note bundle | independent integrator: Table 1's FPS dust $0.5491^\circ$ (N1); Table 2 on the printed metric (N2); Table 4's Kerr (exact Boyer–Lindquist) and FPS orbits, 16.26, 10.68, 11.06 Hz (N3); control: $u^t$'s $\omega$-term sign (C1). 5 checks |
 
 ## Tests 3001–3033 — Gemini's extensions
 
