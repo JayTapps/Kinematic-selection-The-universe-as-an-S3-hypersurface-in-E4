@@ -725,6 +725,15 @@ use them, each with a `RUN_LOG.txt` beside its `scripts/`; 622–640 are in `scr
 | `test_3048_m7_starshaped_sigma2_landscape` | gemini | M7 research (G-30): the $SO(3)$-symmetric proof, the star-shaped counterexamples with $W_2 < 0$, the mean-convex counterexamples to Formulation B, the smoothed minimal Clifford cone, the $R \ge 0$ case; 12 checks |
 | `test_3049_m7_exact_hyperboloid_proofs` | gemini | M7 (G-31): exact Sturm certificates for global mean convexity of the two rational hyperboloids, the log-sum-exp smoothing identity in $\mathbb R^4$, the exact asymptotic quotients at $c = 1, \tfrac{23}{20}, \tfrac{201}{200}$, the Regime IIb identities and flow form $M \ge 0$, the slopes $c_A$ (exact) and $c_{\min}$ (numerical); 9 checks |
 
+## Test 3071 and Batch 1 — the matrix's columns 9–13
+
+*From branch `gemini/matrix-cols-9-13-16dec26` (16 December), reviewed in `working docs/current/matrix_cols_9_to_13_16dec26/REVIEW_16dec26.md`; run log in that folder.*
+
+| test | where | checks |
+|---|---|---|
+| `test_3071_matrix_cols_9_to_13_expansion` | gemini | columns 9–13's new cells: twistor cohomology on the first leaves, the $\mathbb{CP}^3$ Todd class (P1); the twistor support function and $SL(4,\mathbb C)$ placement (P2); the Flamm and Reissner–Nordström throats' meridional Ricci $-2\kappa/r_+$ (P3); the radial graph's linearised $W_2$ (P4); the RN throat's Reeb caustics and steady Euler flow (P5); the radial graph's Legendrian lift (P6); chiral Beltrami fields and Moffatt helicity $\pm4\pi^2$ on $SU(2)$ (P7); the Paneitz kernel as the kinematic-space $dS_2$ metric and the Pöschl–Teller well (P8); the oscillator mutual information and $\mathrm{Spin}(4)$ (P9); the elastic shell spectrum and Casimir pressure (P10); strong ellipticity $u < \sigma$, the half-collar $\theta$-term, RN neck softening (P11); six controls (C1–C6). 17 checks |
+| `test_twistors_soap_bubbles_and_extensions` | `working docs/current/matrix_cols_9_to_13_16dec26/batch1/` | Batch 1 (`twistors_and_soap.py`): twistors, corrugated CR, soap bubbles, the Hurwitz foam, all-helicity information, EiBI, spherical Cauchy, Flamm and Kerr; 27 checks |
+
 ## Retired — read `RETRACTIONS_sep26.md` first
 
 `scripts/pre sep 2026 scripts_superseded/retired/`: `test_18_J_sensitivity.py`, `test_19_KOA_leaf_embedding.py`, `test_20_predictions_vs_KOA.py` — the J-factor void-embedding claim (RETRACTIONS F1): det-M (Gauss) criterion only, on surfaces of revolution where Codazzi is automatic; structurally blind to the real obstruction.
