@@ -101,8 +101,6 @@ These are definite; the data decide them (derivation §72.2).
 - the primordial lift inside the ceiling down to the lumps' funnels (row 56);
 - an inhomogeneous slip's helicity as a quantized Chern–Simons level (row 72; the homogeneous slip has no leaf);
 - the inflaton as the field that thaws today (row 81).
-- OpenAI's tripod rate as the leaf's Fisher ladder by one mechanism: $D_*$ on $d$ legs as the $d$-leg network
-  tensor's extremal price (row 184).
 
 ## Work the archive owes
 
