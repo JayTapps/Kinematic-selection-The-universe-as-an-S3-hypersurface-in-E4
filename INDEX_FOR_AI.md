@@ -675,12 +675,17 @@ temperature is $T = 1/2\pi\bar h$, with $\bar h$ the mean support function.
 We show that the two meet exactly. The price of one bit shared among the points of $\Sigma$ is $GE$, with coefficient
 one, because Steiner's formula gives $W_2 = 4\pi V_1$. The price therefore depends on $\Sigma$ only through $\bar h$,
 grows at the rate $3\pi/2$ along the normal flow, obeys $d(GE) = G\,T\,dS$, and satisfies
-$T\times\text{price} = 3/4$. If $\Sigma$ is a spatial slice of a solution of Einstein's equations at a moment of time
+$T\times\text{price} = 3/4$, so the energy is a function of the temperature alone, $E = 3/4GT$, with negative heat
+capacity for every convex $\Sigma$. If $\Sigma$ is a spatial slice of a solution of Einstein's equations at a moment of time
 symmetry, Gauss's equation and the Hamiltonian constraint turn the price into $2GM$, with $M$ the proper mass: one bit
-shared across the slice costs its Schwarzschild radius. The same tensor geometry gives the exponent $9/4$ of matrix
+shared across the slice costs its Schwarzschild radius. Gauss's equation makes the price intrinsic,
+$\frac1{8\pi}\int_\Sigma R\,dV$, so it can be heard: it is $6\sqrt\pi$ times the $t^{-1/2}$ coefficient of the heat
+trace of $\Sigma$'s Laplacian, and convex hypersurfaces with the same spectrum have the same price. Convexity is needed:
+on the equal double bubble the price, which sees only the convex hull, falls below $GE$. The same tensor geometry gives the exponent $9/4$ of matrix
 multiplication from a tripod's shared-label rate $D_* = \sum a_i - (\sum a_i^{-1})^{-1}$ (OpenAI 2026b). We note that
 $D_*$ is the tripod's length less its effective resistance from centre to tips, which is the conditional variance of a
-Gaussian free field's centre given the tips, and that the $d$-leg ratio $d^2/(d+1)$ is the Fisher information in scale
+Gaussian free field's centre given the tips, that the pairwise wire lengths are the tip-to-tip resistances of the
+same network, and that the $d$-leg ratio $d^2/(d+1)$ is the Fisher information in scale
 of the conformal family on $\mathbb R^d$ [M5]. The identities are checked numerically on non-round hypersurfaces from
-their fundamental forms alone.
+their fundamental forms and intrinsic metrics alone.
 

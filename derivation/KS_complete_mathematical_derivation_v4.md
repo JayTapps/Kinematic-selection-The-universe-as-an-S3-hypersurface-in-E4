@@ -2932,13 +2932,27 @@ normalised so that a segment costs its length (OpenAI 2026, Theorem 1.1). For ev
    (Proposition 34f.3, $\int\sigma_3 = 2\pi^2$).*
 4. *On a time-symmetric leaf, Gauss ($R = 2\sigma_2$) and the Hamiltonian constraint ($R = 16\pi G\rho$) make the price
    $GE = \tfrac1{8\pi}\int R\,dV = 2GM$: one bit shared across the leaf costs its Schwarzschild radius.*
+5. *The price is heard. By Gauss it is intrinsic to the leaf's metric, $\tfrac1{8\pi}\int R\,dV$, so it is the
+   leaf's first heat-trace coefficient: $\mathrm{Tr}\,e^{t\Delta} = W_0/(4\pi t)^{3/2} + \text{price}/6\sqrt{\pi t} +
+   O(t^{1/2})$ and $\mathrm{Res}_{s=1/2}\,\zeta_\Delta = \text{price}/6\pi$ (Minakshisundaram–Pleijel; McKean–Singer).
+   Convex leaves with the same Laplace spectrum have the same price.*
+6. *The energy is a function of the temperature alone, $E = 3/4GT$ for every convex leaf, so $dE/dT = -3/4GT^2 < 0$;
+   and Alexandrov–Fenchel ($E \ge 2TS$, Theorem 34g.1) reads $S \le 2\,\text{price}^2/3G$, equality only round.*
+7. *Convexity is where the price and the energy meet. The price sees only the convex hull, $V_1(\mathrm{conv}\,\Sigma)$;
+   the energy is the additive extension of $V_1$ to the body. On the equal double bubble (unit balls with centres a unit
+   apart) the price is $3\pi/2 + 1$ and $GE = 2\pi - \sqrt3/4$, larger; on M7's Clifford plateau $W_2 < 0$, smaller.*
 
 (`test_683` P1–P5, on an ellipsoid and on a leaf with finite $\ell = 2$ and $\ell = 3$ content, from the fundamental
-forms alone.)
+forms alone; `test_684` P1–P3, P6, the residue on the unit sphere from its eigenvalues, $\int R\,dV$ on two ellipsoids
+and the rounded double bubble from their induced metrics.)
 
 Their price is forced to be $V_1$, Hadwiger's degree-one valuation, and the ladder's rungs are the intrinsic volumes
 ($\int\sigma_k\,dV \propto V_{3-k}$ on convex leaves), so the two meet with nothing adjusted: their normalisation gives
-a segment its length, and the ladder's comes from integrating $T\,dS$. The exponent's side is §69.3.
+a segment its length, and the ladder's comes from integrating $T\,dS$. The exponent's side is §69.3. There the tripod's
+pairwise wires $a_i + a_j$ are the tip-to-tip resistances of the same resistor star whose centre-to-tips resistance is
+subtracted in $D_* = L - R_{\rm eff}$, so the wires total the tips' Kirchhoff index; and the stack's middle-leaf variance
+(§80.4) is exactly $2n$ times the two-leg resistance with a mass $n$, the Green function of $-d^2/da^2 + n^2$ with both
+ends held (`test_684` P4–P5).
 
 *See also §67.*
 
