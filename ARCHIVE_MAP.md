@@ -62,7 +62,7 @@ Several folder names contain spaces. Quote them in a shell.
 | `KS_CHAIN_MAP_sep26.md` | the chains of results: what each node uses, what checks it, what it does not claim |
 | `KS_supersession_manifest_sep26.md` | **the live file for every role**, and where the replaced files are |
 | `ARCHIVE_MAP.md` | this map |
-| `TEST_INDEX_sep26.md` | every numbered test to 672 and 3001–3049: what each checks and where it is. *Not a list of passing results* |
+| `TEST_INDEX_sep26.md` | every numbered test to 686 and 3001–3073: what each checks and where it is. *Not a list of passing results* |
 | `WORKING_METHODOLOGY.md` | the rules the work is run by |
 | `HANDOFF_nov26.md` | the handoff between sessions: where the work stands, what is next, the publishing rules, the traps |
 | `PROJECT_CANON.txt` | which files mirror into the claude.ai Project |
@@ -137,7 +137,7 @@ requirements file is in the repository.
 | folder | contents |
 |---|---|
 | `main suite/` | 435 files: 396 numbered and named tests (15–355 and 622–672, with letter variants, the legacy named tests and the twelve scope tests), the helper and audit scripts (`audit2_*`, `run_b*`, `t107d`–`t110`, `g196`–`g200`, `verify*`, `vf2`, `patch4`, `ks_selector_szekeres_gate`), copies of the libraries, and `_SILENT_SCRIPTS.txt` |
-| `gemini/` | tests 3001–3049 (with `RUN_LOG.txt` for 3001–3033; 3034–3049 are logged in the run logs of the maths papers' bundles, `papers/maths/M1/` to `papers/maths/M10/`), self-contained scripts running under `python3 -I` |
+| `gemini/` | tests 3001–3073 (with `RUN_LOG.txt` for 3001–3033; 3034–3049 are logged in the run logs of the maths papers' bundles, `papers/maths/M1/` to `papers/maths/M10/`, 3059–3063 in their reviews, and 3071–3073 in S6's bundle), self-contained scripts running under `python3 -I` |
 | `referee_tests/` | tests 180–190, with copies of three libraries. 181–189 are only here; 180 and 190 are identical to the main-suite copies |
 | `libraries/` | `bijet`, `ratjets`, `ks_jlib`, `ks_speclib`, `ks_pathlib`: the master copies. The copies in the test folders are identical. The three `ks_*` libraries carry `__main__` guards; `bijet` runs its self-test on import |
 | `graph/` | the octality matrix as a graph: `build_graph.py`, `build_atlas.py`, `curated.json`, the atlas template and a README |
@@ -151,7 +151,7 @@ MA's and MB's tests are also in their bundles; each physics paper's tests (600�
 The older scripts carry an exit-code wrapper that turns printed verdicts into an exit code and exits 1 on a crash or a
 nonzero `sys.exit`; 30 of them carry G-11's gated checks, and 56 scripts that print no verdict are classified in
 `_SILENT_SCRIPTS.txt` (13 exploratory, 36 replaced, 7 retired) — for those, exit 0 means only that they ran, not a
-pass. Tests 157–355, 600–672, 3001–3049 and the referee tests carry their own gates.
+pass. Tests 157–355, 600–686, 3001–3073 and the referee tests carry their own gates.
 
 **Numbering.** Tests 1–14 exist only under their `testN_` names, in `pre sep 2026 scripts_superseded/`. 118, 127 and
 151 are libraries, not tests. 37, 42 and 43 are not used. Three file names carry a download suffix ` (1)` (190, 200,

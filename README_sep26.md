@@ -284,6 +284,9 @@ completes the series: collapse as the conditional wavefunction on one leaf, with
 G2 (16 December, version 1.1) is a short note: the price of one bit shared across a convex hypersurface in
 OpenAI's Euclidean tensor geometry is the energy of its Steiner first law, $GE$, with coefficient one, and it is
 heard in the hypersurface's Laplace spectrum; tests 651, 683 and 684 (version 1.1).
+S6 (16 December, version 1.0) explains the octality matrix: one operator ($B$ and Branson's $P_1$, $P_3$ as the
+restricted ambient Green functions), three involutions, and the facts special to three dimensions in four; its
+supplement is the catalogue of all 481 cells and the atlas; tests 685, 686 and 3071–3073.
 R1–W8 and G2 are also on aiXiv (aixiv.online), R2 as 2611.01891, the next fifteen as 2611.01894–2611.01908 and W8 as
 2612.03222 and G2 as 2612.06085
 (each paper's ID is in `aixiv/published.json` and the paper plan). The ten maths papers M1–M10 (9 December, version 1.0)
@@ -322,6 +325,7 @@ extend MA and MB; their bundles are in `papers/maths/M1/` to `papers/maths/M10/`
 | **W7** — The Einstein–Rosen bridge as one smooth leaf: one entropy, two saddles, and no pinch-off in a flat four-space base | [10.5281/zenodo.24322837](https://doi.org/10.5281/zenodo.24322837) |
 | **W8** — Collapse without spontaneous radiation: the conditional wavefunction on one leaf, the Diósi–Penrose energy as two lifts, and the quantum Jeans scale on a closed universe | [10.5281/zenodo.25023874](https://doi.org/10.5281/zenodo.25023874) |
 | **G2** — The price of a shared bit is the energy of a hypersurface: Euclidean tensor prices and the Steiner ladder in four dimensions | [10.5281/zenodo.25300589](https://doi.org/10.5281/zenodo.25300589) |
+| **S6** — One sphere in thirteen fields: Branson's operators, three involutions, and the coincidences of three dimensions in four | [10.5281/zenodo.25304500](https://doi.org/10.5281/zenodo.25304500) |
 | Paper I — the postulate and its forced consequences | [10.5281/zenodo.20946486](https://doi.org/10.5281/zenodo.20946486) |
 | Paper II — what can be a leaf (with the mathematical appendix) | [10.5281/zenodo.20946777](https://doi.org/10.5281/zenodo.20946777) |
 | Paper III — horizons and boundaries | [10.5281/zenodo.20947189](https://doi.org/10.5281/zenodo.20947189) |
@@ -351,7 +355,7 @@ mathematics papers 1–5 in `papers/maths papers/`, each as `.md` with a `.pdf` 
 with their verification scripts and run logs (`papers/maths/MA/`, `papers/maths/MB/`): MA with tests 325–327,
 329–344, 354, 625–627 and 629 and the library `ratjets.py`; MB with tests 345–353, 355, 624 and 628. Their sources are
 `working docs/current/maths_rewrite/MA_draft.md` and `MB_draft.md`. The master derivation and the synthesis are in
-`derivation/`; the repository's derivation is ahead of its deposit. The eighteen physics papers (R1–W8 and G2) are in
+`derivation/`; the repository's derivation is ahead of its deposit. The nineteen physics papers (R1–W8, G2 and S6) are in
 `papers/physics/<ID>/`, each with its paper (`.md` and `.pdf`), its tests, its run log and a README, as
 deposited. The drafting record is in
 `working docs/current/intake_physics_drafts_nov26/`, which is in the repository and not in the deposit; the plan is
@@ -378,8 +382,8 @@ kinematic-selection-archive/
 ├── AI_DISCLOSURE.txt                     AI-assistance disclosure
 ├── derivation/                           the master derivation, the synthesis, and the derivation's changelog
 ├── papers/
-│   ├── physics papers/                   Papers I–VIII (with the Paper II appendix), 9–11, and the eighteen
-│   │                                     papers R1–W8 and G2 as <ID>_bundle/
+│   ├── physics papers/                   Papers I–VIII (with the Paper II appendix), 9–11, and the nineteen
+│   │                                     papers R1–W8, G2 and S6 as <ID>_bundle/
 │   └── maths papers/                     MA and MB with their bundles, and mathematics papers 1–5
 ├── scripts/
 │   ├── main suite/                       tests 15–355 and 622–670, legacy and scope tests, helpers, _SILENT_SCRIPTS.txt
