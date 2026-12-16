@@ -501,7 +501,7 @@ completes the series: collapse as the conditional wavefunction on one leaf, with
 G2 (16 December, version 1.1) is a short note: the price of one bit shared across a convex hypersurface in
 OpenAI's Euclidean tensor geometry is the energy of its Steiner first law, $GE$, with coefficient one, and it is
 heard in the hypersurface's Laplace spectrum; tests 651, 683 and 684 (version 1.1).
-S6 (16 December, version 1.0) explains the octality matrix: one operator ($B$ and Branson's $P_1$, $P_3$ as the
+S6 (16 December, version 1.0.1, 10.5281/zenodo.25309365) explains the octality matrix: one operator ($B$ and Branson's $P_1$, $P_3$ as the
 restricted ambient Green functions), three involutions, and the facts special to three dimensions in four; its
 supplement is the catalogue of all 481 cells and the atlas; tests 685, 686 and 3071–3073.
 R1–W8, G2 and S6 are also on aiXiv (aixiv.online), R2 as 2611.01891, the next fifteen as 2611.01894–2611.01908, W8 as
