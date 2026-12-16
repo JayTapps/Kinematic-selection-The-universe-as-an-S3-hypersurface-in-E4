@@ -1,0 +1,34 @@
+# G2 run log — final run, 2026-12-16
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_651_tripod_rate_is_the_fisher_ladder | 8 | 8 | 0 | 0 | 1 s |
+| test_683_shared_bit_price_is_the_ladder_energy | 8 | 8 | 0 | 0 | 21 s |
+
+Total: 16 checks, 0 failures.
+
+```
+################ test_651_tripod_rate_is_the_fisher_ladder.py   (exit 0, 1 s)
+PASS P1 total wire length = (d-1) * sum(a), d = 2..6
+PASS P2 equal-arm ratio = d^2/(d+1) for all d
+PASS P2 rungs 4/3, 9/4, 16/5 at d = 2, 3, 4 (shells, leaf, instanton)
+PASS P3 D_*(1,1,1) = 8/3 and 6/(8/3) = 9/4
+PASS P4 Euclidean rate sum(a) = 3 gives ratio 2
+PASS P5 ratio <= d^2/(d+1) for every arm vector (AM-HM bound identity 0; max excess 0.00e+00)
+PASS P6 d^2/(d+1) = (d/2)^2 only at d = 3 (solutions [3])
+PASS P6 rung(d-1)*rung(d) = d only at d = 3 (solutions [3]); 3/(4/3) = 9/4
+ALL PASS
+
+################ test_683_shared_bit_price_is_the_ladder_energy.py   (exit 0, 21 s)
+[PASS] P1  sqrt(2pi) E max<g,s> is a segment's length, half a triangle's perimeter, and V_1 = (3/4pi) int h in R^4   (segment 0.9999; triangle 1.4583 vs 1.4587; ellipsoid Gaussian width 5.57462 vs V_1 5.57343)
+[PASS] P2  on the ellipsoid leaf, from its fundamental forms alone: E = W_2/(4 pi) equals V_1, the price of a shared bit   (E = 5.57343468, V_1 = 5.57343468, W_3/2pi^2 = 1.000000000)
+[PASS] P3  shape is free: with l = 2 and l = 3 content at finite amplitude E = 3pi/2 = (3pi/2) hbar; W_1 moves   (E = 4.712388980 (3pi/2 = 4.712388980), hbar = 1.0000000000, W_1 = 59.11276 vs round 59.21763)
+[PASS] P4  along the advance dE/da = 3pi/2 = V_1(B^4) and dE = T dS; T E = 3/4; W_3 = 2pi^2 (both leaves)   (dE/da 4.7123890, T dS/da 4.7123890, TE 0.7500000000; dE/da 4.7123890, T dS/da 4.7123890, TE 0.7500000000)
+[PASS] P5  time-symmetric leaf: price = (1/8pi) int R dV = 2GM, the Schwarzschild radius of its mass
+[PASS] P6  the exponent: Fisher in scale d^2/(d+1) (4/3, 9/4, 16/5); tripod ratio 9/4; D_* = L - R_eff = L - Var(centre | tips)   (Fisher {2: 4/3, 3: 9/4, 4: 16/5}; ratio 9/4; R_eff = a1*a2*a3/(a1*a2 + a1*a3 + a2*a3))
+[PASS] C1  [control] the ordinary mean width is not the price: E/w = 3pi/4   (E/w = 2.35619449)
+[PASS] C2  [control] a Euclidean placement of the three sites gives ratio 2, not 9/4
+OVERALL: PASS
+```

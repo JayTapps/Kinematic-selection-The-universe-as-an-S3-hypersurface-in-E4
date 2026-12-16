@@ -660,3 +660,27 @@ from the node-to-density Jacobian and local gravity, a self-gravitating quantum 
 $\omega_\ell^2 = \hbar^2\lambda_\ell^2/4m^2a^4 - 4\pi G\rho_0$, and the lowest physical mode, $\ell = 2$, is stable if
 and only if $\rho_0 < 4\hbar^2/\pi Gm^2a^4$.
 
+## G2: The price of a shared bit is the energy of a hypersurface: Euclidean tensor prices and the Steiner ladder in four dimensions
+
+Folder: `papers/physics/G2/`. Paper: `papers/physics/G2/paper/G2.md`. Concept DOI: 10.5281/zenodo.25300589 (https://doi.org/10.5281/zenodo.25300589).
+
+A recent construction in Strassen's asymptotic spectrum of tensors assigns prices to tensors whose indices are placed
+at points of a Euclidean space (OpenAI 2026a). A wire between two points costs their distance, and a label with $q$
+values shared among a finite set $S$ of points costs $W(S)\log_2 q$, where $W(S) = \sqrt{2\pi}\,\mathbb E\max_{s\in S}
+\langle g, s\rangle$ is the first intrinsic volume of the convex hull of $S$. Separately, a closed convex hypersurface
+$\Sigma$ in flat four-space carries a thermodynamics along its normal flow [G1]. With entropy $S = W_1/4G$ and energy
+$E = W_2/4\pi G$, where $W_k = \int_\Sigma\sigma_k\,dV$ are its curvature integrals, Steiner's chain is a first law whose
+temperature is $T = 1/2\pi\bar h$, with $\bar h$ the mean support function.
+
+We show that the two meet exactly. The price of one bit shared among the points of $\Sigma$ is $GE$, with coefficient
+one, because Steiner's formula gives $W_2 = 4\pi V_1$. The price therefore depends on $\Sigma$ only through $\bar h$,
+grows at the rate $3\pi/2$ along the normal flow, obeys $d(GE) = G\,T\,dS$, and satisfies
+$T\times\text{price} = 3/4$. If $\Sigma$ is a spatial slice of a solution of Einstein's equations at a moment of time
+symmetry, Gauss's equation and the Hamiltonian constraint turn the price into $2GM$, with $M$ the proper mass: one bit
+shared across the slice costs its Schwarzschild radius. The same tensor geometry gives the exponent $9/4$ of matrix
+multiplication from a tripod's shared-label rate $D_* = \sum a_i - (\sum a_i^{-1})^{-1}$ (OpenAI 2026b). We note that
+$D_*$ is the tripod's length less its effective resistance from centre to tips, which is the conditional variance of a
+Gaussian free field's centre given the tips, and that the $d$-leg ratio $d^2/(d+1)$ is the Fisher information in scale
+of the conformal family on $\mathbb R^d$ [M5]. The identities are checked numerically on non-round hypersurfaces from
+their fundamental forms alone.
+
