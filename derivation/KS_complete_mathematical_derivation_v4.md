@@ -2279,6 +2279,7 @@ quadrupole (§33).
 | 12 | the exact Kerr leaf: no drift, three squares, $R = -4Ma^2rP_2/\Sigma^3$, not conformally flat, and $\det\mathbb M < 0$ at every point for $a \ne 0$, so its content is corrugation | derived | own Christoffels; untwisted BL; vacuum Hamiltonian constraint; Cotton tensor; $\mathbb M$ in closed form |
 | 13 | the star's drift is $\propto Q - Q_{\rm Kerr}$ | derived | Hartle–Thorne in one chart |
 | 176 | the star's far leaf reads the quadrupole: at $O(1/r^5)$, $\mathbb M = Q\,\mathbb M_{\rm closed}$ for every slowly rotating body, $R = 4QP_2/r^5$; the free-fall leaf stays radially flat at $O(J^2)$ | derived | the eikonal with $g_{tt}g_{rr} = -1$; the Hartle–Thorne and Doran leaves at $O(1/r^5)$ |
+| 80 | Kerr at fast spin: Kerr's two leaves are Schwarzschild's plus spin. The infalling leaf crosses every horizon and carries Smarr's metric there; it is outside the Gauss gate at every spin, so all of its spin is corrugation. The bridge's throat is Smarr's horizon, totally geodesic, with $\det\mathbb M = \tfrac14K_S^2(K_S - R)$ there and $K_S^3/4$ at its poles, so the bridge is inside the Gauss gate for $a \le (\sqrt3/2)M$ and a polar cap leaves it above; at $O(a^2)$ about Flamm one function is left for the corrugation, $a^2M(8M - 3r)P_2/r^4$ | derived; open: the ceiling beyond $O(a^2)$ at a near-extremal horizon (§72) | Doran's leaf at $r_+$; the Boyer–Lindquist slice through its throat; Gauss for a totally geodesic surface; the lift along Flamm's normal |
 | 14 | the truncated metric's $O(J^2)$ drift | artefact | — |
 | 103 | van Stockum and Gödel carry no leaf, and are excluded twice over, independently of their closed timelike curves | forbidden | vorticity; causality |
 
@@ -2372,8 +2373,53 @@ Christoffel symbols at three rational points, agreeing to 15 digits.)
 (`test_621` P5)
 
 **Corollary 32.6 (it is admissible).** *The metric content falls as $Ma^2/r^3$ and the curvature as $r^{-5}$, so by
-Theorem 18.2 its coarse-grained average vanishes, and no homogeneous shear survives. The corrugation slope is of
-order $a/r$, far below the ceiling of Condition 18.1 for any physical body.*
+Theorem 18.2 its coarse-grained average vanishes, and no homogeneous shear survives. Read against Schwarzschild's
+smooth leaf, what the corrugation carries at $O(a^2)$ is one function, $a^2M(8M - 3r)P_2(\cos\theta)/r^4$ of the radial
+metric on the bridge (Proposition 32.7), $a^2/8M^2$ at the horizon, so at this order its slope is far below the
+ceiling of Condition 18.1 for every spin.*
+
+**Proposition 32.7 (Kerr's two leaves at a fast horizon).** *Schwarzschild has two smooth leaves: the flat
+Painlevé–Gullstrand leaf of dust falling from rest, and Flamm's leaf of the observers at rest (W7's bridge). Kerr's
+leaves are each of them plus spin: Doran's leaf (Proposition 32.2), and the Boyer–Lindquist slice, the rest spaces of
+the observers who do not rotate relative to infinity,*
+$$h = \frac{4\Sigma}{\rho^2 + r_+ - r_-}\,d\rho^2 + \Sigma\,d\theta^2 + \frac{A\sin^2\theta}{\Sigma}\,d\phi^2, \qquad r = r_+ + \rho^2, \quad A = (r^2 + a^2)^2 - a^2\Delta\sin^2\theta,$$
+*smooth through its throat $\rho = 0$. Here $r_\pm = M \pm \sqrt{M^2 - a^2}$ and $\Sigma_+ = r_+^2 + a^2\cos^2\theta$.*
+1. *The infalling leaf crosses the horizon of every Kerr hole, $0 \le a \le M$ (Proposition 32.2), and its section
+   $r = r_+$ is Smarr's horizon, $\Sigma_+\,d\theta^2 + (r_+^2 + a^2)^2\sin^2\theta\,d\tilde\phi^2/\Sigma_+$, as every
+   cross-section of the horizon is. It is outside the Gauss gate at every point for every $a \ne 0$ (Theorem 32.4a,
+   recomputed at $r_+$ for $a/M = \tfrac12, \tfrac{\sqrt3}2, 0.9, 0.998, 1$), so its flat base takes none of the spin
+   and the corrugation carries all of it, at every spin alike.*
+2. *The bridge has Smarr's horizon as its throat, and the throat is totally geodesic, so the sectional curvature of
+   its plane is Smarr's Gauss curvature*
+   $$K_S = \frac{(r_+^2 + a^2)(r_+^2 - 3a^2\cos^2\theta)}{\Sigma_+^3}.$$
+   *At the throat $\mathbb M = \mathrm{diag}\big(K_S,\ \tfrac12(R - K_S),\ -\tfrac12K_S\big)$ in $(\rho, \theta, \phi)$, so*
+   $$\det\mathbb M = \tfrac14K_S^2\,(K_S - R).$$
+   *The slice is maximal, so $R = |K|^2 \ge 0$, and $R$ vanishes at the throat's poles, where*
+   $$\det\mathbb M = \frac{K_S^3}{4} = \frac{(r_+^2 - 3a^2)^3}{4(r_+^2 + a^2)^6}.$$
+3. *So the bridge is inside the Gauss gate everywhere for $a < (\sqrt3/2)M$, and there, with $R \ge 0$, TT-elliptic
+   (§88.2, ledger row 172). At $a = (\sqrt3/2)M$ the throat's poles reach the gate's edge; above it a polar cap of the
+   throat leaves the gate, reaching lower latitudes as $a$ grows and the equator only at $a = M$, where $R = K_S$ there.*
+4. *At $O(a^2)$ about Flamm's embedding $X = ((2M + \rho^2)\,\omega,\ \sqrt{8M}\,\rho)$ the spin splits into a
+   relabelling, a lift along Flamm's normal, and what is left. The $\ell = 0$ part and three of the four $\ell = 2$
+   components are taken by the relabelling $Y = Z_2P_2\,\partial_\rho + W_2\,\partial_\theta P_2\,\partial_\theta$ and the
+   lift $U_2P_2$,*
+   $$W_2 = -\frac{4M + \rho^2}{6r^3}, \qquad Z_2 = -\frac{\rho\,(5M + \rho^2)}{6r^3}, \qquad U_2 = -\frac{\sqrt{2M}\,(4M + \rho^2)}{2r^{5/2}},$$
+   *regular through the throat, and one function is left for the corrugation, $a^2c\,P_2(\cos\theta)\,d\rho^2$ with*
+   $$\frac{c}{g_{\rho\rho}} = \frac{M(8M - 3r)}{r^4}: \qquad \frac{a^2}{8M^2}\ \text{at the throat}, \qquad -\frac{3Ma^2}{r^3}\ \text{far out}.$$
+   *Without the lift, as over a flat base, the $\ell = 2$ trace is not taken.*
+
+(`test_679` P1–P6, C1–C3: the throat in closed form, the gate checked over the bridge out to $r \approx 38M$ at eleven
+spins; Gemini's `test_3061` for the horizon section.)
+
+So Kerr is Schwarzschild plus spin on either leaf, and what the spin costs the corrugation depends on the smooth leaf
+it rides. On the infalling leaf the base is flat and takes nothing: the whole of the spin is corrugation, at every
+spin, and Smarr's value leaves no mark. On the bridge the base is Flamm's curved leaf, whose lift takes all but one
+function, and Smarr's spin is where the leaf itself changes. Its throat is Smarr's surface; a totally geodesic
+surface's Gauss curvature is the normal eigenvalue of $\mathbb M$; and the poles carry no scalar curvature, so there
+$\det\mathbb M = K_S^3/4$. The horizon surface alone embeds in $E^4$ at every spin (Frolov 2006); what Smarr's sign
+marks in $E^4$ is the Gauss gate of the leaf whose throat it is. Whether the corrugation stays under Condition 18.1
+beyond $O(a^2)$ at a near-extremal horizon, in the bridge's polar cap and on the infalling leaf at $r_+$, is ledger
+row 80's open part (§72).
 
 ---
 
@@ -8957,6 +9003,9 @@ cited from a secondary source are in §36d and marked as such.*
   partition functions; Lagarias, *Acta Arith.* 89 (1999), the positivity of $\mathrm{Re}\,\xi'/\xi$;
   Weil's criterion in Bombieri's form (2000); Coleman (1977), the $O(4)$ bounce.
 - Lam, the graph cases of the Riemannian positive mass and Penrose inequalities: 1010.4256.
+- Frolov, the Kerr–Newman horizon of a rapidly rotating hole embedded globally in $E^4$, *Phys. Rev. D* 73, 064021
+  (2006): gr-qc/0601104. Not on arXiv: Smarr, *Phys. Rev. D* 7, 289 (1973), the surface geometry of charged rotating
+  black holes.
 - Conti, De Lellis and Székelyhidi, h-principle and rigidity for $C^{1,\alpha}$ isometric embeddings:
   0905.0370.
 - DESI DR2, BAO and cosmological constraints: 2503.14738. DES Y6: 2605.27221. BICEP/Keck 2021,
@@ -9054,7 +9103,6 @@ A mass on one leaf and a separation between two leaves are one variable, $\nu u 
 | 73 | primordial non-Gaussianity: $f_{\rm NL}$ from the lift's nonlinear geometry against Planck | open | — |
 | 74 | neutrino masses with the closed-curvature window (DESI's $\sum m_\nu$ against the oscillation minimum) | open with CMB lensing and the full likelihood; on the background distances derived: the closed window tightens $\sum m_\nu$ (95%: 0.111 eV at $\Omega_k = 0$, 0.079 eV at $\Omega_k = -0.0015$) and favours the normal ordering | §85's refit (DESI DR2, Planck 2018 distance priors) |
 | 78 | quantitative almost-rigidity: a leaf within $\varepsilon$ of realizable is within $f(\varepsilon)$ of round | open | Kupferman–Maor–Shachar; Cheeger–Colding |
-| 80 | Kerr at fast spin: whether a leaf crosses a horizon spinning faster than $(\sqrt3/2)M$, where the horizon's polar curvature turns negative (Smarr) | open | — |
 
 ## §72. Open problems
 
@@ -9117,7 +9165,10 @@ These are definite; the data decide them.
   non-overhanging region with a convex or mean-convex throat (Theorem 105.1, ledger row 154);
 - censorship beyond spherical symmetry, the hoop form of §76.3 (ledger row 25), and how a flow approaches the
   kernel's cap (ledger row 66);
-- Kerr at fast spin: whether a leaf crosses a horizon spinning faster than $(\sqrt3/2)M$ (ledger row 80);
+- the ceiling at a near-extremal Kerr horizon: at $O(a^2)$ the corrugation on the bridge carries
+  $a^2M(8M - 3r)P_2/r^4$ of the radial metric, $a^2/8M^2$ at the throat (Proposition 32.7); whether it stays under
+  Condition 18.1 beyond that order, in the bridge's polar cap above $(\sqrt3/2)M$ and on the infalling leaf at $r_+$,
+  up to $a = M$ (ledger row 80);
 - a binary black hole as one leaf, a closed $S^3$ with two throats of Brill–Lindquist type (ledger row 71);
 - gravitational-wave energy as the weak-limit defect of $K\wedge K$ (ledger row 70).
 
