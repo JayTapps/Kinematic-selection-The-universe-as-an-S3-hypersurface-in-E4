@@ -90,7 +90,7 @@ graph LR
 **Cite:** Schneider (*Convex Bodies*); Lovelock; Gauss–Bonnet–Chern; Fefferman–Graham; AMOP arXiv:2003.06425 (the two
 renormalization schemes coincide iff the boundary Weyl tensor vanishes, automatic at $d = 3$).
 
-**Papers:** Paper 9; the draft G1 cuts it for geometric analysts.
+**Papers:** Paper 9; G1 cuts it for geometric analysts.
 
 ---
 
@@ -115,6 +115,7 @@ graph LR
 | **selection** | Alexandrov–Fenchel; Steiner quartic; Manton Skyrme | $F$ = EH rung iff the body is a ball; deficit $64\pi^2t^2$ (`test_249`); AF as the Steiner quartic's Newton inequalities with the round leaf its fourfold zero (Remark 34g.6, `test_661`) [168]; Gauss map a degree-one Skyrme field saturated only round (Remark 34g.7, `test_668`) [174] | a route to the round leaf (CHAIN 4) |
 | **second law** | monotone Hadwiger | every rung non-decreasing (`test_252`) | Huisken is a proof device; the advance is the evolution |
 | **area law** | Jacobson | the same cutoff gives $S$ and $G$; $\xi = 0$ forced (`test_253`; §34l) | static leaf (Remark 34l.3) |
+| **the price of a shared bit** | OpenAI's Euclidean tensor prices; intrinsic volumes; Steiner's chain | the price of one bit shared across a convex leaf (the first intrinsic volume of its hull) is the ladder energy $E = \int T\,dS$ with coefficient one; shape is free, $E = \tfrac{3\pi}2\bar h$; $TE = \tfrac34$; the price is heard in the leaf's Laplace spectrum, $6\pi\,\mathrm{Res}_{s=1/2}\,\zeta$ (Proposition 34f.8, `test_683`, `test_684`, `test_651`) [184] | convexity is needed: the equal double bubble's price is not its $GE$ |
 | **concavity** | Alexandrov–Fenchel | AF is concavity along the advance, the geometric Costa and Stam (`test_623` P4) [28]; $E^3/V \ge 27\pi/16G^3$, equality on the ball [27] | — |
 | **at every amplitude & Noether II** | $L_\zeta$ Codazzi; S5's dent law; depressed Steiner cubic; off-shell Euler–Lagrange | $W_2^2 - 3W_1W_3 = 6\pi^2a^2\int\zeta(B^2 - 4)\zeta$, $E - 2TS = \int\zeta\,\delta\rho\,dV$, $W_1^2 - 3W_0W_2$ identity; $\mathcal C_3 = \int\det L_{\tilde f}$ beside $\mathcal C_2$, $W_1 = 0$ at $u_{\rm crit} = (2G/3\pi)\sqrt{\mathcal C_2}$; Noether's sixteen translation laws (`test_3017`, `test_3019`, `test_3020`; §104) [153]; **every rung's gradient conserved** by Noether's second theorem (`test_3020` P3–P5, §104) [177]; TT ladder AF Hessian $\tfrac34(n^2-1)^2$ (`test_3020` P6–P7) [178] | — |
 
@@ -224,7 +225,7 @@ graph LR
 | **degenerate locus** | rank duality | an interface: umbilic from above, sub-Riemannian from below (`test_237`); on a spherical leaf the profile's inflection (`test_261`); the Codazzi block system (Theorem 39.2) [117]; polynomial forms (§91) [141] | ⬜ §26a across the locus [68]; the four Sbrana–Cartan classes [79] |
 | **routes to round** | Segre–Levi-Civita; Alexandrov–Fenchel | the case check; isoparametric (§26b); thermodynamic (`test_249`) | — |
 | **curvature inequalities** | Chern–Lashof; AF | $\int\lvert A\rvert^3 \ge 6\sqrt3\,\pi^2$; $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ on convex leaves (Propositions 39.4–39.5) [118] | — |
-| **conformal factors** | Saint-Venant; $DF_\gamma = DC_\gamma$; Ferus; Cartan–Kähler | $DF_\gamma(df\otimes df) = \mathrm{Cod}_\gamma(S_f)$ (`test_639`) [147]; $(df\otimes df)^{TT} = 0$ iff developable in the $O(2)$ sector (`test_628`); Hessian rank $\le 1$ beyond the zonal (`test_624`); locally $L_f$ has a double eigenvalue $\psi$ iff $S_f = \psi L_f - \tfrac12\psi^2\gamma$, quadratic $f$ and four-axis cubic give Family 1 only, and with three distinct eigenvalues the system is involutive ($s_1 = 6$, six functions of one variable), so rank-one families are not all the local solutions (`test_3004`–`test_3008`, §102.3) [151] | ⬜ outside the $O(2)$ sector on $S^3$ [22, 36] |
+| **conformal factors** | Saint-Venant; $DF_\gamma = DC_\gamma$; Ferus; Cartan–Kähler | $DF_\gamma(df\otimes df) = \mathrm{Cod}_\gamma(S_f)$ (`test_639`) [147]; $(df\otimes df)^{TT} = 0$ iff developable in the $O(2)$ sector (`test_628`); Hessian rank $\le 1$ beyond the zonal (`test_624`); locally $L_f$ has a double eigenvalue $\psi$ iff $S_f = \psi L_f - \tfrac12\psi^2\gamma$, quadratic $f$ and four-axis cubic give Family 1 only, and with three distinct eigenvalues the system is involutive ($s_1 = 6$, six functions of one variable), so rank-one families are not all the local solutions (`test_3004`–`test_3008`, §102.3) [151]; globally no solution is triaxial everywhere, and none comes from a cubic, a first-order bifurcation or an $O(2)\times O(2)$ metric (M2) [192] | ⬜ outside the $O(2)$ sector on $S^3$: a solution with a proper triaxial region [36] |
 | **what it puts at stake** | §37 | a confirmed open universe ($\Omega_k > 0$ in Planck's sign convention); detected non-trivial topology; order-one homogeneous shear | — |
 
 **Cite:** Thurston; Milnor; Ellis–MacCallum; Cao–Ni–Saloff-Coste arXiv:0708.1922; Cao–Guckenheimer–Saloff-Coste
@@ -267,7 +268,7 @@ graph TD
 | **$G$ with matter** | leaf-by-leaf measure | $G_T/G = 2\sqrt\gamma/(1+\gamma)$: no first-order change (`test_259`); the gauge bosons leave $G$ unchanged (`test_303` P3) [127] | — |
 | **contact term** | Wick | $\langle\nabla f\nabla f\rangle$ is algebraic in $T$ (`test_250`) | not GR's $h$ (Remark 34k.4) |
 | **induced series** | $\mathrm{Tr}\log(\sigma\delta + T)$ | convergence radius = the measure's domain (`test_238`); local interactions preserve reflection positivity (Osterwalder–Seiler; `test_241`) | — |
-| **$\sigma = 9/4$** | the ceiling and the step | forced: ceiling scale = $G$'s cutoff (`test_245`); natively, one field (`test_258` P7); the Fisher $9/4$ is the same number, only in $E^4$ (`test_311`, `test_312`, `test_651` tripod route) [113, 130] | not the Friedrich bound (`test_236`); 💡 tripod bridge [184] |
+| **$\sigma = 9/4$** | the ceiling and the step | forced: ceiling scale = $G$'s cutoff (`test_245`); natively, one field (`test_258` P7); the Fisher $9/4$ is the same number, only in $E^4$ (`test_311`, `test_312`); at $d = 3$ OpenAI's tripod rate $9/4$ is $\sigma$, and the shared-bit price is the ladder energy (Proposition 34f.8, `test_651`, `test_683`) [113, 130, 184] | not the Friedrich bound (`test_236`) |
 | **$a_0$ at saturation** | — | $a_0 = \sigma$ at every wall, the corrugation's zero-point energy (`test_258` P8) | — |
 | **the cosmological constant reduced** | Prop 34k.7; the reflection leaf's well | the tension does not gravitate (Proposition 34k.7, `test_653`) [59]; the observed term is the reflection leaf's well, $\Lambda_{\rm obs} = 3/\ell^2$ with $w = -1$ and $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ (`test_303` P4) [4, 129] | ⬜ what sets $\ell$ [24] |
 | **Casimir term** | — | $31/(240a)$: the textbook $1/(240a)$ plus the slope wall's $1/(8a)$ (`test_269`) | the ladder's one scale-free term |
@@ -341,8 +342,7 @@ graph TD
 | **spectrum** | — | on the $S^3$ stack the corrugation is conformally coupled; its composite is a reflection-positive continuum, never amplified, negligible at CMB scales (`test_262`) | — |
 | **B-modes** | Remark 37.2 | a scalar's TT stress is second order, so the inflaton sources tensors at second order; $r \approx 0$, definite [11] | — |
 | **memory and ringdown** | §84's classical sector | Bondi balance and Christodoulou's memory with §84.1's flux; Regge–Wheeler–Zerilli isospectrality, Leaver's spectrum, greybody factors (`test_3026`, `test_3029`, §106) [75] | — |
-
-⬜ Gravitational-wave energy as the weak-limit defect of $K\wedge K$ [70].
+| **gravitational-wave energy** | Isaacson; Burnett; Green–Wald; $2\sigma_2(D^2f)$ a null Lagrangian | a wave's energy is the weak-limit defect of $K\wedge K$; Burnett's limit sits exactly at the $C^{1,1/2}$ threshold; the leaf and the advance give half of Isaacson's $t_{00}$ each, and the trace-reversed defect is his stress (Proposition 38.7, `test_680`, `test_3062`) [70] | — |
 
 ---
 
@@ -371,10 +371,12 @@ graph TD
 | **the dent** | [M] $R = 16\pi G\rho$ | $\zeta_\ell = 4\pi Ga^2\delta\rho_\ell/(\lambda_\ell - 3)$, GR's $(\nabla^2 + 3K)$; $\ell = 1$ is a diffeomorphism (`test_271`, `test_298`) | — |
 | **caps** | — | area law in the vacuum, volume law in heat (`test_264` P0–P3) | — |
 | **the measured spectrum through OS** | — | OS carries the tilt across unchanged; the lift is $\mathcal R$ and $\delta N$; KS's own fields give $n_s = 3$ or a flat spectrum (`test_297`, `test_299`) [137] | 🔵 the scalar spectrum's source is the inflaton [46] |
+| **the OS step on a drifting throat** | the stack's reflected kernel; Pöschl–Teller; Mukhanov–Sasaki | the reflected kernel is rank one at every leaf, $u_Lu_R/W$, so positivity fails only at second order in the asymmetry and the step runs to first order in the drift; exact for a drift even about the reflection leaf, $z = \mathrm{sech}^{1+\delta}\sigma$, with $n_s - 1 = -2\delta$ (Proposition 4a.2h, `test_678`, `test_3059`) [47] | — |
+| **non-Gaussianity** | in-in; Maldacena's consistency relation; Bunch–Davies [183] | the lift is gauge in exact de Sitter and adds no non-Gaussianity of its own; with the hosted inflaton the bispectrum is Maldacena's, $f_{\rm NL}^{\rm local} = \tfrac5{12}(1 - n_s) = 0.0146$, no folded shape, KS's corrections below $4\times10^{-10}$ (Proposition 63.1, `test_681`, `test_3063`) [73] | — |
 | **neutrino masses** | §85's refit (DESI DR2, Planck 2018 priors) | on the background distances, the closed-curvature window tightens $\sum m_\nu$ (95%: 0.111 eV at $\Omega_k = 0$, 0.079 eV at $\Omega_k = -0.0015$) and favours normal ordering (`test_3027`, §110) [74] | ⬜ CMB lensing and the full likelihood [74, 76] |
 
-⬜ The inflaton's potential from the geometry [46]; the OS step to first order in the drift of $\ell$ [47]; the
-minimally coupled scalar's full action per unit advance [48]; $f_{\rm NL}$ [73]. 💡 The lift inside the ceiling down to the lumps' funnels [56]; the inflaton as the field
+⬜ The inflaton's potential from the geometry [46]; the
+minimally coupled scalar's full action per unit advance [48]. 💡 The lift inside the ceiling down to the lumps' funnels [56]; the inflaton as the field
 that thaws today [81].
 
 ---
@@ -388,6 +390,7 @@ graph LR
   C --> D["a rotating body is<br/>structure within a leaf"]
   D --> E["the exact Kerr leaf:<br/>no drift, three squares"]
   D --> F["a star's drift ∝ Q − Q_Kerr"]
+  E --> H["Kerr's two leaves at a fast horizon:<br/>Smarr's spin is the bridge's Gauss gate"]
   A --> G["van Stockum, Gödel ✗"]
 ```
 
@@ -396,7 +399,8 @@ graph LR
 | **condition (A)** | Frobenius | Theorem 7.1, Proposition 7.2, Corollary 7.3 [88] | — |
 | **vorticity** | the vorticity propagation equation; Kelvin, Ehlers | Theorem 8.1, Corollary 8.2, Remark 8.3 [89] | — |
 | **Hamilton–Jacobi congruence** | $u_a = -\partial_aS$ | unit, irrotational, geodesic, fixed by its data on one leaf (Theorem 9.1) [90] | — |
-| **the Kerr leaf** | its own Christoffels; untwisted Boyer–Lindquist; the vacuum Hamiltonian constraint; the Cotton tensor; $\mathbb M$ in closed form | no drift; $R = -4Ma^2rP_2/\Sigma^3$; not conformally flat; $\det\mathbb M < 0$ at every point for $a \ne 0$, so its content is corrugation (Theorems 32.3–32.4a, `test_621`, `test_604`, `test_3014`, `test_3015`) [12] | ⬜ fast spin beyond $(\sqrt3/2)M$ [80] |
+| **the Kerr leaf** | its own Christoffels; untwisted Boyer–Lindquist; the vacuum Hamiltonian constraint; the Cotton tensor; $\mathbb M$ in closed form | no drift; $R = -4Ma^2rP_2/\Sigma^3$; not conformally flat; $\det\mathbb M < 0$ at every point for $a \ne 0$, so its content is corrugation (Theorems 32.3–32.4a, `test_621`, `test_604`, `test_3014`, `test_3015`) [12] | — |
+| **Kerr's two leaves at a fast horizon** | Schwarzschild's two smooth leaves in $E^4$; Doran's slice; Boyer–Lindquist; Smarr's horizon | the infalling (Doran) leaf is outside the Gauss gate at every spin, so all of its spin is corrugation; the bridge (the Boyer–Lindquist slice) has Smarr's horizon as a totally geodesic throat, $\det\mathbb M = K_S^3/4$ at its poles, so Smarr's spin $(\sqrt3/2)M$ is where its throat leaves the Gauss gate; at $O(a^2)$ one function is left for the corrugation, $a^2M(8M - 3r)P_2/r^4$ (Proposition 32.7, `test_679`, `test_3061`) [80] | ⬜ the ceiling beyond $O(a^2)$ near extremality [80] |
 | **a rotating star** | Hartle–Thorne in one chart | the drift is $\propto Q - Q_{\rm Kerr}$ (Theorem 33.2, `test_619`) [13] | — |
 | **gravitoelectromagnetism** | §40a | $\mathbf B_g$ is the vorticity exactly; frame dragging checked against Gravity Probe B and LARES 2 [21, 136] | — |
 | **exclusions** | vorticity; causality | ⛔ van Stockum and Gödel, independently of their closed timelike curves (Theorem 26.3, Proposition 27.1) [103] | — |
@@ -442,9 +446,9 @@ graph TD
 | **fermions** | $\gamma_4P_L\gamma_4 = P_R$ | chirality conjugation; mass the unique chirality coupling; $\eta(0) = \tfrac12$ (Propositions 4b.1–4b.6, `test_308`, `test_309`) [86]; fermion Jacobian curvature correction $-\tfrac5{48}\int R\rho$ (§42.3, `test_623`) [51] | — |
 | **CPT exact with the wall** | Jost's argument in $E^4$; $-I_4 \in W(F_4)$ | $-I_4$ is a rotation of $E^4$, $U_+(\pi) = \gamma_5$, $U_+(\pi)U_-(\pi) = -I$; wall invariant under $k \to -k$, with Jost's step for interacting lattice fermions resting on row 163's fermion action (`test_3022`, §107) [158] | — |
 | **CP** | the positive measure | $\bar\theta = 0$ [7]; ⛔ a fundamental axion [8]; a pseudoscalar through a chiral anomaly (KSVZ, DFSZ) allowed [9]; $\beta = 0$ [10] (Proposition 40.5) | — |
-| **gauge fields, QED & Hurwitz lattice** | Hodge spectrum on $S^3$; 4D Hurwitz lattice ($D_4, W(F_4)$); Celmaster triangles; Osterwalder–Seiler site reflection; Ward identity | gap $2/a$, no flat connections (`test_274`) [120]; Yang–Mills on every walled leaf finite, reflection positive, unique vacuum and a gap (§74) [132]; for all interacting fields (Yang–Mills and QED) the wall is the Hurwitz lattice at $1/\Lambda$ (corrugation keeping its continuous wall): no anisotropic operator through dimension 6, first Lorentz violation $O((E/\Lambda)^4)$, scalars and gauge fields reflection positive, precision QED untouched to $O(m^2/\Lambda^2)$ (`test_656`, `test_3030`, `test_3031`, §74, §109.2–109.4) [162, 163] | ⬜ the gap at $\Lambda_{\rm QCD}$ on a large leaf [60]; $\alpha_s$ at the cutoff [50]; a reflection-positive fermion action on the Hurwitz lattice (`test_657`; Kähler–Dirac on Hurwitz cells is the lead) [163] |
+| **gauge fields, QED & Hurwitz lattice** | Hodge spectrum on $S^3$; 4D Hurwitz lattice ($D_4, W(F_4)$); Celmaster triangles; Osterwalder–Seiler site reflection; Ward identity | gap $2/a$, no flat connections (`test_274`) [120]; Yang–Mills on every walled leaf finite, reflection positive, unique vacuum and a gap (§74) [132]; for all interacting fields (Yang–Mills and QED) the wall is the Hurwitz lattice at $1/\Lambda$ (corrugation keeping its continuous wall): no anisotropic operator through dimension 6, first Lorentz violation $O((E/\Lambda)^4)$, scalars and gauge fields reflection positive, precision QED untouched to $O(m^2/\Lambda^2)$ (`test_656`, `test_3030`, `test_3031`, §74, §109.2–109.4) [162, 163] | ⬜ the gap at $\Lambda_{\rm QCD}$ on a large leaf [60]; a reflection-positive fermion action on the Hurwitz lattice (`test_657`; Kähler–Dirac on Hurwitz cells is the lead) [163] |
 | **neutrality and hypercharge** | closed-leaf neutrality; weak step | $N_cy_Q + y_L = 0$, equivalent to $\mathrm{tr}(B - L) = 0$ (`test_634`, §95) [144] | — |
-| **the Standard Model's fibre algebra** | quaternions; Pati–Salam | $U(2)$ from the Hopf structure, $U(3)$ two ways, the 16-plet, $\mathbb Z_6$, one Higgs doublet (`test_631` P6) [42]; wall vacuum energy sees Veltman $\mathrm{Str}\,M^2$ and $\mathrm{Str}\,M^4$ (`test_665`, §97) [61] | 💡 the identification [42]; the Higgs quartic measured at the wall [61] |
+| **the Standard Model's fibre algebra** | quaternions; Pati–Salam | $U(2)$ from the Hopf structure, $U(3)$ two ways, the 16-plet, $\mathbb Z_6$, one Higgs doublet (`test_631` P6) [42]; wall vacuum energy sees Veltman $\mathrm{Str}\,M^2$ and $\mathrm{Str}\,M^4$ (`test_665`, §97) [61]; 🔵 the gauge couplings' size at the wall is measured, $1/g_i^2(\Lambda) = (2.566, 3.974, 4.344)$, as the hosted masses are, the charges and their ratios the leaf's, and the Hurwitz lattice's one-loop matching moves $\lambda(\Lambda)$ by $6.8\times10^{-4}$ (`test_682`, `test_3060`, §97) [50, 61] | 💡 the identification [42]; the Higgs quartic measured at the wall [61] |
 | **generations** | five gates (§48) | the OS reflection kernel has rank one per mode, so profiles along the advance cannot multiply species (`test_623` P2) [20]; triality relates one generation, its mirror and position plus a Higgs-like internal vector (§98) [43] | ⬜ the number [20] |
 | **baryon asymmetry** | Proposition 4b.6, Proposition 38.3 | its sign [49] | ⬜ its size [49] |
 
@@ -482,7 +486,9 @@ Every object of derivation §55's coherence register — the rotation in the pla
 reflection, one wall, $\sigma$, the cutoff leaf, $\ell = 1$, the Flamm leaf, Gauss–Codazzi, the Steiner ladder, the
 single corrugation field, lift, slip, node Jacobian, closed leaf, de Sitter's reflection leaf, $\zeta(-3)$, mass as
 reach, and the 4D 2-form — reappears across these chains without adjustment, and all seventeen December sections
-(§§94–110) fit inside the existing 37 rows of §61's octality matrix (`working docs/current/graph_08dec26/`).
+(§§94–110) fit inside the 37 rows of §61's octality matrix, which reads them in thirteen fields, 481 cells (twistors,
+optimal transport, contact geometry, quantum channels and elasticity joining the first eight) [131]. Paper S6 explains
+why it holds together, with the catalogue of every cell and the atlas as its supplement.
 
 | A | B | the identification | where |
 |---|---|---|---|
@@ -516,6 +522,7 @@ reach, and the 4D 2-form — reappears across these chains without adjustment, a
 | de Sitter's boosts | tilts of a leaf | the centre moving (`test_272`) | C8 ↔ C4 |
 | stack's $\Delta^2$ | Paneitz, minimal × conformal | `test_272` | C8 ↔ C7 |
 | Fisher $9/4$ | the tension's $9/4$ | one number, only in $E^4$ (`test_311`, `test_651`) | C12 ↔ C5 |
+| price of a shared bit | the ladder energy | coefficient one (`test_683`); heard in the spectrum (`test_684`) | C1b ↔ C5 |
 | lift and slip | gravitational potentials | $\mathbf B_g$ is the vorticity (`test_630`) | C11 ↔ C9 |
 | the wall | the step & Hurwitz lattice | Riemann's $\Gamma$ from the heat trace (`test_306`); Hurwitz $W(F_4)$ for interacting fields (`test_656`) | C13 ↔ C5 ↔ C11 |
 | $DF_\gamma$ | the Cotton operator | pointwise (`test_625`) | C3 ↔ C6 |
@@ -530,7 +537,7 @@ The internal links weigh most: they cannot be explained by having read the same 
 
 | # | chain | needs KS? | where |
 |---|---|---|---|
-| **M1** | Steiner → quermassintegrals → Lovelock split | no | Paper 9; draft G1 |
+| **M1** | Steiner → quermassintegrals → Lovelock split | no | Paper 9; G1 |
 | **M2** | in a flat ambient all gravitational action is boundary | no | Paper 9 |
 | **M3** | non-unimodular Bianchi excluded | no | MB (`test_215`) |
 | **M4** | the symbol: injective modulo the immersions, TT-injective iff $\xi^{\mathsf T}(\sigma_1g - K)\xi \ne 0$, meagre | no | MA |
@@ -538,18 +545,20 @@ The internal links weigh most: they cannot be explained by having read the same 
 | **M6** | contractibility of the convex branch by support functions | no | `test_214` |
 | **M7** | the cap identity for every static $f$, and $Z = \rho$ | no | `test_218`, `test_219` |
 | **M8** | the ceiling is the spacelike condition | yes | Paper 11 |
-| **M9** | no graviton pole, so Weinberg–Witten has no subject | yes | Paper 11; draft W1 |
-| **M10** | the $E^4$ measure and the no-equation framing | yes | the anchor; draft W4 |
-| **M11** | the ladder as thermodynamics | partly | Paper 10; draft G1 |
+| **M9** | no graviton pole, so Weinberg–Witten has no subject | yes | Paper 11; W1 |
+| **M10** | the $E^4$ measure and the no-equation framing | yes | the anchor; W4 |
+| **M11** | the ladder as thermodynamics | partly | Paper 10; G1 |
 | **M12** | indefinite leaves only behind a degenerate locus | no | MB (`test_255`, `test_267`) |
 | **M13** | the branch map of a spherical leaf | partly | `test_261` |
-| **M14** | $G$ and $\sigma$ on the $S^3$ stack | yes | `test_257`–`test_259`; draft W1 |
+| **M14** | $G$ and $\sigma$ on the $S^3$ stack | yes | `test_257`–`test_259`; W1 |
 | **M15** | the leaf's Casimir energy | yes | `test_269`, `test_270` |
 | **M16** | de Sitter run back through OS | yes | `test_272` |
-| **M17** | clocks inside a star: the tilt times the focusing of radial light | no | draft R2 |
-| **M18** | the Paneitz kernel on a great circle is Dyson's log-gas | no | draft S4 |
-| **M19** | the quantum potential on embedded hypersurfaces | no | draft Q1 |
-| **M20** | the Einstein–Rosen bridge as one leaf and the Page curve | yes | draft W7 |
+| **M17** | clocks inside a star: the tilt times the focusing of radial light | no | R2 |
+| **M18** | the Paneitz kernel on a great circle is Dyson's log-gas | no | S4 |
+| **M19** | the quantum potential on embedded hypersurfaces | no | Q1 |
+| **M20** | the Einstein–Rosen bridge as one leaf and the Page curve | yes | W7 |
+| **M21** | the price of a shared bit is the energy of a convex hypersurface | no | G2 |
+| **M22** | one sphere in thirteen fields: Branson's operators, three involutions, three in four | partly | S6 |
 
 ---
 
@@ -559,14 +568,13 @@ The full list, with the leads, is `OPEN_PROBLEMS.md`. By chain:
 
 | chain | unsolved | rows |
 |---|---|---|
-| C3 | the chart modulo diffeomorphisms; the $C^{1,1/2}$ estimate | 69, 58 |
-| C4 | indefinite to convex; §26a across the degenerate locus; Sbrana–Cartan; almost-rigidity; conformal factors outside $O(2)$ on $S^3$ | 67, 68, 79, 78, 22, 36 |
+| C3 | the $C^{1,1/2}$ estimate; $J \le 2\pi^2$ on all of $\mathcal U(S^3)$ | 58, 187 |
+| C4 | indefinite to convex; §26a across the degenerate locus; Sbrana–Cartan; almost-rigidity; conformal factors outside $O(2)$ on $S^3$ (a solution with a proper triaxial region) | 67, 68, 79, 78, 36 |
 | C5 | what sets $\ell$; the approach to the cap | 24, 66 |
-| C7 | gravitational-wave energy | 70 |
-| C8 | the inflaton's potential; the OS step to first order; the minimally coupled action; $f_{\rm NL}$; neutrino masses with CMB lensing and the full likelihood; the refit with Union3 | 46, 47, 48, 73, 74, 76 |
-| C9 | Kerr at fast spin | 80 |
+| C8 | the inflaton's potential; the minimally coupled action; neutrino masses with CMB lensing and the full likelihood; the refit with Union3 | 46, 48, 74, 76 |
+| C9 | the ceiling beyond $O(a^2)$ near extremality | 80 |
 | C10 | the hoop form; the Penrose inequality on general closed leaves; a binary black hole | 25, 57, 71 |
-| C11 | generations; the Yang–Mills gap's scale; $\alpha_s$; the baryon asymmetry's size; a reflection-positive fermion action on the Hurwitz lattice | 20, 60, 50, 49, 163 |
+| C11 | generations; the Yang–Mills gap's scale; the baryon asymmetry's size; a reflection-positive fermion action on the Hurwitz lattice | 20, 60, 49, 163 |
 | C13 | Weil's positivity; the zeros as free-fermion nodes | 53, 54 |
 | the octality matrix | the full shape derivative of a moving wall; a wall-adapted displaced stack; angular transfer and density; whole-leaf branch weights | 62, 63, 64, 65 |
 
