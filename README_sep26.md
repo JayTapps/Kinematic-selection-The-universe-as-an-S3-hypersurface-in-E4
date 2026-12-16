@@ -287,9 +287,9 @@ heard in the hypersurface's Laplace spectrum; tests 651, 683 and 684 (version 1.
 S6 (16 December, version 1.0) explains the octality matrix: one operator ($B$ and Branson's $P_1$, $P_3$ as the
 restricted ambient Green functions), three involutions, and the facts special to three dimensions in four; its
 supplement is the catalogue of all 481 cells and the atlas; tests 685, 686 and 3071–3073.
-R1–W8 and G2 are also on aiXiv (aixiv.online), R2 as 2611.01891, the next fifteen as 2611.01894–2611.01908 and W8 as
-2612.03222 and G2 as 2612.06085
-(each paper's ID is in `aixiv/published.json` and the paper plan). The ten maths papers M1–M10 (9 December, version 1.0)
+R1–W8, G2 and S6 are also on aiXiv (aixiv.online), R2 as 2611.01891, the next fifteen as 2611.01894–2611.01908, W8 as
+2612.03222, G2 as 2612.06085 and S6 as 2612.06100 (each paper's ID is in `aixiv/published.json` and the paper plan);
+every paper is also on alphaXiv (`alphaxiv/pdf_ids.json`) and Hexagon (`hexagon/published.json`; S6 is hexagon:2612.03137). The ten maths papers M1–M10 (9 December, version 1.0)
 extend MA and MB; their bundles are in `papers/maths/M1/` to `papers/maths/M10/`.
 
 | item | DOI |
