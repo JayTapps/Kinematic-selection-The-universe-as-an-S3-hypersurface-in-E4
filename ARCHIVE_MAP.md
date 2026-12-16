@@ -191,7 +191,7 @@ Not papers: the dated working record. `KS_supersession_manifest_sep26.md` lists 
 | `KS_outreach_list_22oct26.md`, `KS_outreach_contacts_08nov26.md` | outreach |
 | `maths_rewrite/` | MA's and MB's sources and drafting notes |
 | `maths_drafts_dec26/` | the working notes of the maths papers M1–M10: each paper's drafting and polish handoff |
-| `intake_physics_drafts_nov26/` | the drafting record of all seventeen physics papers: the brief, the findings, the notes, W8's draft |
+| `intake_physics_drafts_nov26/` | the drafting record of the seventeen physics papers R1–W8: the brief, the findings, the notes, W8's draft |
 | `intake_15oct26/`, `intake_17oct26/`, `intake_24oct26/`, `intake_25oct26/`, `intake_gemini_carbon_12nov26/` | intake folders, as received |
 | `gemini_extended_maths_07dec26/`, `m6_m7_research_dec26/`, `paper_dossiers_dec26/`, `downstream_dec26/` | Gemini's December work as received, with its handoffs and Claude's reviews; kept out of the archive's deposit like every intake folder |
 | `graph_08dec26/`, `refit_24oct26/`, `scratch_26oct26/`, `scripts_15oct26/` | working folders; `graph_08dec26/` holds the rebuilt octality graph, and `scripts_15oct26/` holds the run log of tests 273–355 |
