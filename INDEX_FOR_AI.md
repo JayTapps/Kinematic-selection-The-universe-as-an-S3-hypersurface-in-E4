@@ -689,3 +689,29 @@ same network, and that the $d$-leg ratio $d^2/(d+1)$ is the Fisher information i
 of the conformal family on $\mathbb R^d$ [M5]. The identities are checked numerically on non-round hypersurfaces from
 their fundamental forms and intrinsic metrics alone.
 
+## S6: One sphere in thirteen fields: Branson's operators, three involutions, and the coincidences of three dimensions in four
+
+Folder: `papers/physics/S6/`. Paper: `papers/physics/S6/paper/S6.md`. Concept DOI: 10.5281/zenodo.25304500 (https://doi.org/10.5281/zenodo.25304500).
+
+A closed hypersurface in flat four-space, and above all the round three-sphere, can be read in many fields at once:
+Riemannian geometry and general relativity, quantum field theory, Bohmian mechanics, Liouville theory and log-gases,
+thermodynamics, information theory, number theory, twistors, optimal transport, contact geometry and fluids, quantum
+channels and kinematic space, and elasticity and topological phases. A programme built on such a hypersurface records
+these readings in a matrix of 37 objects by 13 fields, 481 cells; each filled cell cites the check that computes it or
+the result it reads, or is marked as a lead. This note explains why the matrix holds together. Three reasons carry most of it. First, one operator: on
+the unit three-sphere every rotation-invariant operator is a function of $B = \sqrt{-\Delta + 1}$, whose spectrum is
+the integers $n$ with multiplicity $n^2$, and the flat ambient fixes which functions appear, because its Green functions
+of $\Delta$ and $\Delta^2$ restrict to Branson's $(2P_1)^{-1}$ and $(4P_3)^{-1}$, with $P_1 = B$ and
+$P_3 = B(B^2 - 1)$. So the regularised spectral sums of the rows are values of Riemann's zeta function and its
+derivatives, and the translations of four-space are the one kernel shared by the sphere's three classical second
+variations. Second, three involutions, each with a fixed locus
+the matrix keeps returning to: the inversion through the unit sphere, which is Penrose's twistor conjugation and an
+anti-contactomorphism; the Gauss map's exchange of the shape operator and the radii of curvature, which exchanges the
+hypersurface's energy and entropy; and the modular exchange $\tau \leftrightarrow \pi^2/\tau$ of what two spheres share.
+Third, the dimension: a three-dimensional hypersurface in four dimensions is where Gauss's equation has as many
+equations as unknowns, where the Einstein tensor is the adjugate of the shape operator, where total scalar curvature is
+linear in the support function, where $\mathfrak{so}(4)$ splits into two copies of $\mathfrak{so}(3)$, where $\Delta^2$
+has a logarithmic kernel and the 2-form star is scale-free, where the conformal Fisher coefficient $d^2/(d+1)$ equals
+the square of the sphere's half mean curvature, $(d/2)^2$, and where the Hurwitz lattice lives. We check each coincidence, and say which
+facts the matrix uses that hold in every dimension.
+

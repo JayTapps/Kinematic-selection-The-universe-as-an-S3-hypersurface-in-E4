@@ -1,0 +1,131 @@
+# S6 run log — final run, 2026-12-16
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| test_3071_matrix_cols_9_to_13_expansion | 17 | 17 | 0 | 0 | 8 s |
+| test_3072_matrix_cols_9_13_baseline | 25 | 25 | 0 | 0 | 4 s |
+| test_3073_twistors_soap_bubbles | 27 | 27 | 0 | 0 | 7 s |
+| test_685_matrix_cols_9_13_remaining_cells | 6 | 6 | 0 | 0 | 2 s |
+| test_686_three_in_four | 10 | 10 | 0 | 0 | 1 s |
+
+Total: 85 checks, 0 failures.
+
+```
+################ test_3071_matrix_cols_9_to_13_expansion.py   (exit 0, 8 s)
+================================================================================
+TEST 3071: COLUMNS 9-13 EXPANSION CELLS (EXACT SYMBOLIC & 55-DIGIT MPMATH)
+================================================================================
+[PASS] P1 (Col 9: 8.9, 24.9, 26.9, 27.9 - Twistor cohomology, first leaves, Hilbert series, CP^3 Todd): d_s(n)=n^2-s^2; s=2 vanishes at n=1,2 & ignites 10 modes at n=3; Td(CP^3)=1+2x+(11/6)x^2+x^3+(251/720)x^4; HRR=C(k+3,3)
+[PASS] P2 (Col 9: 6.9, 17.9, 33.9, 35.9 - Flat Ward dA=0, twistor support h(nu), SL(4,C) T_V & D_sig, conformal K->cK): d(d phi)=0 (flat Ward); Re(pi^H nu^H om)/|pi|^2 = h(nu), det(skew)=|nabla h|^2; T_V in SL(4,C); g(cK)=sqrt(c)g(K)
+[PASS] P3 (Col 10: 13.10, 30.10 - Exact Flamm & RN LSV meridional Ricci R_ss(r_+) = -2 kappa_RN / r_+): R_ss(r_+)=-2 kappa_RN/r_+ (-1/(4M^2) Flamm -> 0 extremal CD(0,3)); R=2q^2/r^4
+[PASS] P4 (Col 10: 2.10, 17.10, 32.10, 34.10 - Radial-graph W_2^2, Legendre-Fenchel, 1D monotonicity): Otto W_2^2(n=2) == McCann == 3b^2 (W_2^2/2DKL=1/3); grad phi^*=A^-1 y; cross-mono = 2(r2-r1)(P2-P1) > 0
+[PASS] P5 (Col 11: 30.11 - RN Reeb caustic times & exact 3D steady Euler twistor fluid on RN throat): t_in=-r_+, t_out=1/kappa_RN->+inf; p_B=((1+kappa r_+)/2)cos^2 th: 3/4 (Flamm) -> 1/2 (extremal)
+[PASS] P6 (Col 11: 4.11, 32.11 - Exact Legendrian 1-jet lift of arbitrary radial graph & contact Hamiltonian): alpha|_Lambda_zeta = N.dX == 0 identically for arbitrary zeta(chi,th,ph); H_cont = eps a zeta
+[PASS] P7 (Col 11: 10.11, 19.11, 26.11 - Tight contact Hopf, chiral Beltrami *d e=+-2e, Moffatt helicity == CS): de^3 == 2 e^1^e^2; Vol(S^3)=2pi^2; Moffatt/CS helicity = +4pi^2 (left) / -4pi^2 (right); m=1 deg=3+3
+[PASS] P8 (Col 12: 7.12 - Paneitz log kernel == Kinematic Space dS_2 Crofton density == Poschl-Teller well): +d1 d2 ln(2 sin((th2-th1)/2))=1/(4 sin^2); R(dS_2)==+2; -2 d^2/dsig^2 ln(2 cosh sig)==-2 sech^2 sig
+[PASS] P9 (Col 12: 8.12, 10.12, 27.12, 32.12 - Oscillator MI <-> B_4/8, Spin(4) 2-qubit, Hellinger == Helfrich): I(0.05) 3-term err=3.7857e-50; -B_4/8=1/240; Spin(4) 2-qubit exact; 4 d_H^2 == eps^2(n^2-4)^2
+[PASS] P10 (Col 13: 8.13, 24.13, 26.13 - Elastic shell spectrum, zero buckling N<3, Debye->Casimir pressure): E_shell(2)=0; n=3 ignites 9 modes; zeta(-3)/(2a)+1/(8a)=31/(240a) => p_Cas=+31/(1440pi^2 a^4)
+[PASS] P11 (Col 13: 17.13, 18.13, 23.13, 30.13 - Strong ellipticity u<sigma, 4D theta-term, RN neck softening): min eig(T^EM)=-u => K>0 iff u<sigma; half-collar int F_s^F_s = -s pi^2; RN k_mer/k_sph: -1/2 -> 0
+[PASS] C1 (Control Col 9: nonzero placement translation V != 0 breaks (2,2) twistor norm on |X|=1): At |X|=1: Z^H H Z = 0, shifted by V=(1/2,0,0,0) gives 5/4 != 0
+[PASS] C2 (Control Col 10: shell crossing strictly increases 1D W_2^2 transport cost): Crossing cost minus monotone cost = 4 > 0
+[PASS] C3 (Control Col 11: omitting -nabla zeta from N breaks Legendrian vanishing alpha != 0): x_hat . d_chi X = a_r*exp(zeta(chi, th, ph))*Derivative(zeta(chi, th, ph), chi) != 0 (requires true normal N = (x_hat - nabla zeta)/sqrt(1+|nabla zeta|^2))
+[PASS] C4 (Control Col 11: off-throat RN breaks steady Euler & irrotational gradient flow has zero helicity): Off-throat d_th(L_ph)|_(z=1,rp=2,rm=1) = -sqrt(130)/208 != 0; gradient helicity = 0
+[PASS] C5 (Control Col 12: flipping kinematic-space signature destroys dS_2 curvature R = +2): Flipped signature gives R = -2 != +2
+[PASS] C6 (Control Col 13: u = 3 > sigma = 9/4 breaks Legendre-Hadamard strong ellipticity): min eigenvalue of K = (9/4)I + T^EM at u=3 is -3/4 < 0
+================================================================================
+SUMMARY: 17/17 PASS, 0 FAIL
+================================================================================
+
+################ test_3072_matrix_cols_9_13_baseline.py   (exit 0, 4 s)
+==============================================================================
+VERIFICATION SUITE: WILD MIRRORS + COLUMNS 9-13 CELL EXPLORATION
+==============================================================================
+[PASS] WM1 (Penrose conjugation == OS inversion X -> X/|X|^2): om^H (X/|X|^2) = pi^H identically; Z^H H Z = (|X|^2 - 1)|pi|^2 == 0 iff |X| = 1
+[PASS] WM2 (Position <-> Normal DeWitt Mirror: Energy <-> Entropy): -G_DW(K,K)dV = 2*tr(L_h)dnu (-> 8pi G E); -G_DW(L_h,L_h)dnu = 2*sig2(L_h)dnu (-> 8 G S)
+[PASS] WM3 (Skyrme strong-weak T-duality under K <-> L_h = K^{-1}): |K|^2 dV = (|adj L_h|^2 / det L_h) dnu; |adj K|^2 dV = (|L_h|^2 / det L_h) dnu
+[PASS] WM4 (Contact Reeb flow on S(T^* E^4) == parallel advance): alpha = N.dX, R = N.d/dX gives alpha(R)=|N|^2=1, iota_R(d alpha)=-(1/2)d(|N|^2)=0
+[PASS] M1 (Col 10 - Cell 12.10: Exact McCann W_2 map & closed-form S^3 KL divergence): tan(chi/2)=((1-b)/(1+b))tan(th/2); max KL err=6.0185e-36; W2^2/(2 DKL)->1/3
+[PASS] M2 (Col 12 - Cells 3.12 & 9.12: Qubit ceiling entropy & Crofton-Kubota AF law): S_vN^max = 0.87242934 bits; W_2^2 - 3W_1W_3 == 9pi^3(pi w_bar^2 - A_shad)
+[PASS] B1a (Col 9 - Cell 4.9: Radial lift in CP^3 -> dent law & Obata variance): mean delta_tau = (2pi Ga/3) delta_rho; Var(delta_tau) = |nabla^2_0 zeta|^2 / (120 a^2)
+[PASS] B1b (Col 10 - Cell 28.10: Diosi-Penrose vs Wasserstein-2 mode ratio): E_G(n) / (2pi Ga^2 rho0 W_2^2(n)) = (n^2-1)/(n^2-4) -> 1 (short scales)
+[PASS] B1c (Col 11 - Cell 13.11: Flamm twistor fluid V = J_+ N solves steady Euler on throat): At throat z=0: L_z=L_ph=0, L_th = d/dth((3/4)cos^2 th) (exact steady Euler!); t_in=-2M, t_out=+4M
+[PASS] B1d (Col 12 - Cell 26.12: Exact inter-leaf clock Fisher identity & UV scaling): F_clock == I^(0)'' - S4 err=2.4074e-35; UV ratio(u=0.02)=0.9999999992
+[PASS] B1e (Col 13 - Cells 4.13 & 32.13: Young-Laplace load & Helfrich == support Fisher): sigma=9/4 => delta_p = 9pi G a delta_rho; int(H-3/a)^2 dV = eps^2 a^3 g_Fisher^{area}(zeta,zeta)
+[PASS] B2a (Col 9 - Cells 7.9 & 23.9: CP^3 Fubini-Study == Omega, Poschl-Teller well, & CPT == -H): 2|pi|^2/|Z|^2 = Omega, -2 sech^2 = -8|om|^2|pi|^2/|Z|^4; (-H)Z = (-om, +pi) == CPT -I_4
+[PASS] B2b (Col 10 - Cells 11.10 & 36.10: Corrugated elliptic area excess & Kantorovich 1.5 bits): At a=1: area = 1.216006723; fold-belt center H_Kantorovich = (3/2)ln 2
+[PASS] B2c (Col 11 - Cell 7.11: Paneitz kernel on great S^2 == Kirchhoff point-vortex Green fn): Delta_{S^2} ln(2 sin(chi/2)) == -1/2 => G_P = (1/(4pi)) G_Kirchhoff
+[PASS] B2d (Col 12 - Cell 24.12: First leaves zero-qubit gravitational code space): Shape-mode dimensions N=1..6: [0, 0, 9, 25, 50, 86]
+[PASS] B2e (Col 13 - Cells 13.13 & 27.13: Universal p-neck J=2pi^2, 3D catenoid <-> E_4(i), Casimir pressure): Z_max/r_0=1.311028777, E_4(i)=(48/pi^4)(Z_max/r_0)^4, J_comp=2pi^2, p_Cas=31/(1440pi^2 a^4)
+[PASS] B3a (Col 9 - Cells 19.9 & 30.9: BPST == 12 Omega^4 & RN horizon tau_rad - 2 tau_tan == pi T_RN): BPST Q=1; RN tau_rad - 2 tau_tan = (1/2)kappa_RN = pi T_RN; anisotropy 4*rp/(rp+rm): 4->2
+[PASS] B3b (Col 10 - Cell 15.10: Spherical Cauchy saturates BOTH sharp Log-Sobolev & Talagrand): D_KL/I -> 1/(2d)=1/6, W_2^2/D_KL -> 2/d=2/3, I/W_2^2 -> d^2=9=4*sigma
+[PASS] B3c (Col 11 - Cell 2.11: OS inversion == exact conformal anti-contactomorphism on S(T^* E^4)): |N_tilde|^2 = |N|^2 = 1 and N_tilde . dX_tilde == -(1/|X|^2)(N . dX)
+[PASS] B3d (Col 12 - Cells 22.12 & 30.12: Choi CPTP positivity & extremal RN entropy ratio 1/4): Choi charpoly = lam^2(lam-(1-eta))(lam-(1+eta)) => PSD iff u >= 0; S_RN(M,q=M)/S_Schw(M) = 1/4
+[PASS] B3e (Col 13 - Cells 7.13 & 19.13: 4D biharmonic plate Green fn & TI surface phase +i): Delta_{E^4}^2(-ln r / 8pi^2) = delta^(4); exp(2pi i * 5/4) = +i (exact quarter turn!)
+[PASS] C1 (Control: off-throat z != 0 Flamm twistor fluid breaks steady Euler): d(L_ph)/dth != 0 at z = 1 (steady Euler holds strictly ON the throat z = 0)
+[PASS] C2 (Control: backward advance eta = 3/2 > 1 breaks Choi CPTP positivity): min Choi eigenvalue at eta=3/2 is -0.50 < 0
+[PASS] C3 (Control: unreflected normal under X -> X/|X|^2 fails contact invariance): N . d(X/|X|^2) is NOT proportional to N . dX without normal reflection
+[PASS] C4 (Control: p = 2 neck is neither Flamm R=0 nor minimal catenoid H=0): At p=2: 2*k_mer+k_sph = -1 != 0 (R != 0), k_mer+2*k_sph = +1 != 0 (H != 0)
+==============================================================================
+SUMMARY: 25/25 PASS, 0 FAIL
+==============================================================================
+
+################ test_3073_twistors_soap_bubbles.py   (exit 0, 7 s)
+==============================================================================
+VERIFICATION SUITE: TWISTORS, CORRUGATED CR MATRICES, SOAP BUBBLES,
+HURWITZ D4 FOAM, ALL-HELICITY E4/E2 INFORMATION, EIBI-NMG, FLAMM & KERR
+==============================================================================
+[PASS] P1a (Soap film intrinsic Skyrme strain & Jacobi operator): Ric = -K^2 = -D, R = -|K|^2 = -sig1(D), sig2(D) = |G|^2
+[PASS] P1b (Soap film DeWitt spacelike & never TT-admissible): G_DW(K,K) = +|K|^2 > 0 (spacelike), T_1(K) = -K (indefinite on U_-)
+[PASS] P2a (Double bubble Noether/Young-Laplace lock): W0_total = 4*V_db = pi*(9*sqrt(3) + 16*pi)/6
+[PASS] P2b (Double bubble W2 ridge == [M7] IBP & W3 == 2pi^2): W2_outer = pi*(-sqrt(3) + 8*pi), W3_outer = 2*pi^2
+[PASS] P2c (Double bubble J crosses [M1] 4pi^2 gap while QB, QA > 1): J/(2pi^2) = 5/3 + sqrt(3)/pi ~ 2.217996 > 2, QB=1.1891, QA=1.3598
+[PASS] P3a (Exact twistor quarter-turn (X + (delta + it)N)pi = (X + delta N + t V(z))pi): V(z) = J_+(z)N purely tangent, unit, stereographic S^2 at N = e_4
+[PASS] P3b (Twistor Levi matrix Gudermannian angle & eigenvalues): det = -1/4, eigs = +/- (1/2)e^{+/-eta}, mixing angle tan(phi)=e^eta <=> gd(eta) = 2*phi - pi/2
+[PASS] P3c (3D Penrose twistor operator & cross-chirality height equations on Row 37): P_a psi = +/- (1/2)(K^tf e_a).psi; cross-chirality gives nabla u = -K W, nabla W = u K
+[PASS] P3d (Twistor-fiber averages, variance, DeWitt cone, & [M6] Kubota flux): div V=0, curl V=s T1 V, mean=2/3 sig1, Var=2/15|K^tf|^2, R=3/2 avg|curl|^2-3/4 avg|LVg|^2, Kubota=2/3 sig2
+[PASS] P4a (Finite-slope corrugated twistor Levi matrix & Born-Infeld factor): L_HV = -i/2, det(L_unit) = -1/4 identically; L_HH = -kap*sin^2(theta)/(4(1+s^2)^{3/2})
+[PASS] P4b (Corrugated CR density matrix & BOTH helicities h_R z^2 + h_L conj(z)^2 on flat CP^1): tr=1, det=w(1-w)sin^2, -V^T S^tf V = -2/(1+|z|^2)^2 [h_R z^2 + h_L zb^2], Var = (4/15)(h_+^2+h_x^2)
+[PASS] P4c (Corrugated Penrose field effective kinetic action): <g_N^{ij} d_i phi d_j phi> = (delta^{ij} - S_eff^{ij}) d_i phi d_j phi + tr(S_eff)(d_N phi)^2
+[PASS] P5 (Eddington-Born-Infeld J_{-1/beta} == BHT 3D New Massive Gravity == Heron): beta^1: R/4, beta^2: -(1/4)(|Ric|^2 - 3/8 R^2) = -(1/8)Heron(M), beta^3: -prod(m_i+m_j-m_k)/16
+[PASS] P6a (General-d Bohmian quantum potential & Fisher ladder E[Q] = (d/4)rung(d)sinh^2 r): Q_Bohm = (d/4)((d+2)u^2 - 4cosh(r)u - (d-2)); u_b^2 sin^2 chi = sin^2 theta
+[PASS] P6b (S^3 polynomial mean E[x]=b(3-b^2)/2 & sharp Heisenberg-CR saturating 9/4 = rung(3)): sharp(b=0.01)=2.25015 -> 9/4=rung(3); b->1^- gives 81/16=rung(3)^2
+[PASS] P7a (Hurwitz D4 = 12 FCC + 6 fwd + 6 bwd; 120-deg Plateau foam in 4D & 3D): 24-cell (96 ridges) & 3D FCC rhombic dodecahedron both have exact 120-deg dihedral angles
+[PASS] P7b (24 Hurwitz units Hopf-project onto 6 octahedron vertices with mult 4): Exact match between 6 forward 45-deg crossing bonds and Hopf image of 24 Hurwitz units
+[PASS] P7c (One-line analytic proof of Row 163 Hurwitz Wilson-fermion obstruction): spec(A) = -sqrt(2)C +/- sqrt(4 r^2 C^2 + 2|S|^2) => indefinite for every r whenever |S| > 0
+[PASS] P8a (Exact E4/E2 modular formulas for s = 0, 1, 2 inter-leaf information): max modular err = 2.5944e-38
+[PASS] P8b (Spin-2 I^(2) matches -5 ln u & -(1/2)ln det(2 P1|_TT) from [M4]; Row 40 kills ln u): M4 lock err=1.6667e-14, Row 40 zero-log err=3.4444e-13
+[PASS] P9a (Flamm throat twistor Levi trace == kappa_Hawking = 2pi T_H in radial plane): tau(2M, theta) = (1 + 3 cos^2 theta)/(16M); radial=1/(4M)=kappa_H, 4:1 anisotropy
+[PASS] P9b (Exact Kerr shear beta_max=a/r_+, golden ratio at extremal, & equatorial E^3 slope <= 1): beta_max = a/r_+ <= 1; extremal lam_+ = phi^2; (dR_eq/ds)^2 = (1 - M a^2/r^3)^2 <= 1
+[PASS] P9c (Row 80: Smooth E^4 (k=1,2) embedding of extremal Kerr horizon pole->equator): pole jet (a3=-1/24, c2=1/4) matches K_hor=-1/2; ODE reaches equator psi=2.65257 rad
+[PASS] C1 (Control: wrong DeWitt sign breaks Flamm curl/shear balance): sum |K|^2 + (tr K)^2 != 0 on Flamm (R = 0 needs minus sign)
+[PASS] C2 (Control: physical I^(2) without 6 Killing modes breaks pure modularity): discrepancy = 0.43624 (= 3|ln(1-e^-2)|)
+[PASS] C3 (Control: hypercubic Z^4 is 90-deg non-Plateau & its r=1 link IS a projector): Z^4 adjacent dot=0 (90 deg, not 120 deg); g4(1-g4) has clean projector eigs {0, 0, -2, -2}
+[PASS] C4 (Control: axisymmetric E^3 extremal Kerr horizon violates (dR/ds)^2 <= 1): max (dR_circ/ds)^2 in E^3 = 27/16 = 1.6875 > 1 (fails E^3, passes E^4)
+==============================================================================
+SUMMARY: 27/27 PASS, 0 FAIL
+==============================================================================
+
+################ test_685_matrix_cols_9_13_remaining_cells.py   (exit 0, 2 s)
+[PASS] P1 cell 24.12: nine modes at n = 3 share -(9/2) ln(1 - e^(-6u)) = (9/2) ln(1/6u) + O(u)   (limit of the difference 0)
+[PASS] P2 cell 13.12: tanh r = e^(-4 pi M omega) at beta = 8 pi M; pure at zero slope   (tanh r = exp(-4*pi*M*omega), w(0) = 0, tr rho^2 = 1)
+[PASS] P3 cells 31.9, 31.11: a Levi-flat direction exists iff the TT symbol has a characteristic covector   (2000/2000 agree; 485 definite T_1 with neither)
+[PASS] C2 [control] a strictly 2-convex K: no Levi-flat direction and no characteristic covector   (T_1 = diag(2.1, 1.9, 2.2))
+[PASS] P4 cells 13.10, 25.10: R_ss = -f'/r increases outside the horizon, minimum -2 kappa/r_+ at the neck   (R_ss(r_+) + 2 kappa/r_+ = 0, dR_ss/dr > 0 outside: True; R_ss(r_+) + 2 kappa/r_+ = 0, dR_ss/dr > 0 outside: True)
+[PASS] C1 [control] the draft's ln(1/2u) leaves a constant -(9/2) ln 3   (offset log(sqrt(3)/243))
+ALL PASS
+
+################ test_686_three_in_four.py   (exit 0, 1 s)
+[PASS] P1 n(n+1)/2 = n^2(n^2-1)/12 only at n = 3; there adj(M)/sqrt(det M) = sign(det K) K with M = -G   (equal at [3]; max deviation 5.0e-14)
+[PASS] P2 G = -T_2(K) for n = 2..6; adj K = -G only at n = 3   (n=2: |G+T2| 9e-16, |adjK+G| 2.7e+00; n=3: |G+T2| 4e-15, |adjK+G| 8.9e-16; n=4: |G+T2| 1e-14, |adjK+G| 1.6e+01; n=5: |G+T2| 2e-14, |adjK+G| 3.6e+01; n=6: |G+T2| 2e-14, |adjK+G| 8.9e+01)
+[PASS] P3 sigma_2(K) dV = sigma_(n-2)(K^-1) dnu (n = 3..6); e_(n-2) additive only at n = 3   (pointwise max rel. dev 5.3e-16; additive at [3])
+[PASS] P4 so(n) commutant dims {3:1, 4:2, 5:1, 6:1, 7:1}; Lambda^2_+ and Lambda^2_- commute and each closes; the star on 2-forms is scale-free only at D = 4   (commutants {3: 1, 4: 2, 5: 1, 6: 1, 7: 1}; [L+, L-] max 0e+00)
+[PASS] P5 Delta^2 ln r = -2(D-2)(D-4)/r^4; at D = 4 Delta(-ln r/8pi^2) = -1/(4 pi^2 r^2)   (Delta^2 ln r = -2*(D - 4)*(D - 2)/r**4; Delta G = -1/(4*pi**2*r**2))
+[PASS] P6 24 Hurwitz units closed under multiplication; (1+i) x units = the 24 roots of D_4; kissing number 24   (|units| 24, shortest 24)
+[PASS] P7 d^2/(d+1) = (d/2)^2 only at d = 3, value 9/4   (equal at [3])
+[PASS] P8 on S^d the Dirichlet-to-Neumann half-sum is l + (d-1)/2 = B_d, d = 2..7
+[PASS] C1 [control] at n = 4: counts 10 vs 20, adj K != -G, e_2 not additive   (|adj K + G| = 1.70)
+[PASS] C2 [control] Delta ln r = 2/r^2 in four dimensions; the 2-form star scales at D = 3, 5   (Delta ln r = 2/r**2)
+ALL PASS
+```
