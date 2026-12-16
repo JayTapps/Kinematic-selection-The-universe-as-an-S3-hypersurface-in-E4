@@ -397,6 +397,14 @@ forced.
 **And the last chain-rule step reads $dE/da = 3\pi\chi/2$: the energy grows linearly
 at a rate fixed by the Euler characteristic.**
 
+**The energy is the price of a shared bit.** In OpenAI's Euclidean tensor geometry a
+label shared among sites costs the first intrinsic volume $V_1$ of their convex hull,
+and for every convex leaf $V_1 = \frac1{4\pi}\int\sigma_2\,dV = E$, with coefficient
+one. Shape is free, $E = \tfrac{3\pi}2\bar h$; $TE = \tfrac34$ for every convex leaf;
+on a time-symmetric leaf the price is $2GM$; and the price is heard, being the leaf's
+first heat-trace coefficient, $\mathrm{Res}_{s=1/2}\,\zeta_\Delta = \text{price}/6\pi$.
+*Proposition 34f.8, row 184, `test_683`, `test_684`; paper G2.*
+
 ## The second law
 
 **Monotone Hadwiger** classifies the monotone invariant valuations as the
@@ -643,6 +651,13 @@ at $O(1/r^5)$ identically for Hartle–Thorne and Kerr's Doran leaf and stays ra
 *(Proposition 33.4, row 176, `test_3016`)*. **Frame dragging threads the leaf; it does not rotate it** — by the
 threading theorem of §8, so Condition (A) still holds.
 
+**Kerr's two leaves are Schwarzschild's two smooth leaves plus spin.** The infalling (Doran) leaf crosses every
+horizon and is outside the Gauss gate at every spin, so all of its spin is corrugation. The bridge, the Boyer–Lindquist
+slice, has Smarr's horizon as a totally geodesic throat, with $\det\mathbb M = K_S^3/4$ at its poles: **Smarr's spin
+$(\sqrt3/2)M$ is where the bridge's throat leaves the $E^4$ Gauss gate.** At $O(a^2)$ about Flamm one function is left
+for the corrugation, $a^2M(8M - 3r)P_2/r^4$. *Proposition 32.7, row 80, `test_679`; row 80's open part is the ceiling beyond
+$O(a^2)$ near extremality.*
+
 ## The shell family and the canal tie
 
 **The inhomogeneous case is the quasi-spherical Szekeres family**, and it embeds
@@ -692,6 +707,9 @@ mass is the unique chirality coupling. *§4b.*
 oscillation phase is the advance's share of the four-speed budget *(§109.1, row 161)*. The Standard Model's fibre
 algebra comes out of the leaf's quaternionic structure — $U(2)$ from the Hopf fibration, $U(3)$ two ways, the 16-plet
 with its anomalies cancelling, one Higgs doublet — and its identification with the Standard Model is a lead *(§40.6)*.
+The charges and their ratios are the leaf's; the gauge couplings' size at the wall is measured,
+$1/g_i^2(\Lambda) = (2.566, 3.974, 4.344)$, as the hosted masses are, and the Hurwitz lattice's one-loop matching moves
+the Higgs quartic at the wall by $6.8\times10^{-4}$ *(§97, rows 50 and 61, `test_682`)*.
 
 ## Black holes
 
@@ -731,7 +749,9 @@ pairing harmonic and winding *(§99, row 166)*. The step that remains is positiv
 curve reads the static leaf's convex/funnel zones and rank-one peak *(§39.4, row 173, `test_667`)*; $R \ge 0$
 forces TT-ellipticity wherever $\det\mathbb M > 0$ *(§88.2, row 172, `test_666`)*; every sector of the Einstein tensor
 is checked, radiation, rotation (Gravity Probe B, LARES 2), memory/ringdown *(§106)* and the cosmological history
-*(§82–§84)*. **KS's late universe is a closed leaf with $w = -1$**: the closed curvature absorbs none of the evolving-$w$
+*(§82–§84)*. **A gravitational wave's energy is the weak-limit defect of $K\wedge K$**: Burnett's limit sits exactly at
+the $C^{1,1/2}$ threshold, the leaf and the advance give half of Isaacson's $t_{00}$ each, and the trace-reversed defect
+is his stress *(Proposition 38.7, row 70, `test_680`)*. **KS's late universe is a closed leaf with $w = -1$**: the closed curvature absorbs none of the evolving-$w$
 preference, tightens $\sum m_\nu$ on background distances *(§110)*, and curvature data bound today's leaf at
 $a_0/\ell \ge 17.3$. *§85.*
 
@@ -779,6 +799,12 @@ adjustable couplings can absorb a discrepancy. **This one has nothing to turn.**
 reflection-positive continuum never amplified by expansion (`test_262`), and a scalar's transverse-traceless stress is
 second order, so the inflaton sources tensors only at second order: $r \approx 0$. *Remark 37.2, §84.1.*
 
+**The bispectrum is Maldacena's.** The lift is gauge in exact de Sitter and adds no non-Gaussianity of its own; with
+the hosted inflaton in its Bunch–Davies state, $f_{\rm NL}^{\rm local} = \tfrac5{12}(1 - n_s) = 0.0146$, with no folded
+shape and KS's corrections below $4\times10^{-10}$ *(Proposition 63.1, row 73, `test_681`)*. The reconstruction's step
+runs on a drifting throat to first order in the drift, exactly for a drift even about the reflection leaf, where it
+gives $n_s - 1 = -2\delta$ *(Proposition 4a.2h, row 47, `test_678`)*.
+
 **On $w$.** The tension's sweep does not gravitate *(Proposition 34k.7, row 59)*; the observed cosmological term is the
 reflection leaf's well, $w = -1$ exactly, and renormalization cannot move it *(Proposition 34d.1)*. An evolving total
 $w$ would be a hosted scalar rolling on top of the cosmological term; DESI and DES test whether one rolls today.
@@ -795,8 +821,8 @@ The full list, each item a ledger row, is `OPEN_PROBLEMS.md`. The major ones:
 | **the number of generations** | five gates any route must pass (§48, row 20); triality closed (§98) |
 | **the Hurwitz fermion action** | a reflection-positive fermion action on the Hurwitz lattice, the wall for interacting fields (row 163, `test_657`; Kähler–Dirac on Hurwitz cells is the lead) |
 | **the Yang–Mills gap on a large leaf** | the interacting measure is built — finite, reflection positive, unique vacuum and a gap — on every walled leaf (§74); whether the gap stays at $\Lambda_{\rm QCD}$ as the leaf grows is shared with standard physics (row 60) |
-| **the inflaton** | its potential from the geometry (row 46), the OS step to first order in the drift of $\ell$ (row 47), and $f_{\rm NL}$ (row 73) |
-| **the realizable set** | whether every indefinite realizable leaf connects to the convex branch (row 67); quantitative almost-rigidity (row 78); $J \le 2\pi^2$ on all of $\mathcal U(S^3)$, derived near every convex realizable metric (rows 186, 187); a solution of $(df\otimes df)^{TT} = 0$ on $S^3$ with a proper triaxial region, none being triaxial everywhere (rows 22, 36, 192) |
+| **the inflaton** | its potential from the geometry (row 46) and the minimally coupled scalar's full action per unit advance (row 48); the OS step on a drifting throat (row 47) and $f_{\rm NL}$ (row 73) are derived |
+| **the realizable set** | whether every indefinite realizable leaf connects to the convex branch (row 67); quantitative almost-rigidity (row 78); $J \le 2\pi^2$ on all of $\mathcal U(S^3)$, derived near every convex realizable metric (rows 186, 187); a solution of $(df\otimes df)^{TT} = 0$ on $S^3$ with a proper triaxial region, none being triaxial everywhere (rows 36, 192) |
 
 # XI. Terminology, and two things routinely confused
 
