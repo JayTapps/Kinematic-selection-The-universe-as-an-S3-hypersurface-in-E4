@@ -368,8 +368,9 @@ hypothesis is to show that Weil's functional is one of the measure's own positiv
   $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ holds on every star-shaped leaf, and without it fails [118, 197]; and among the
   four-dimensional space forms only flat $E^4$ makes $J$ stationary on its leaves [198].
   (derivation §111; bundles in `papers/maths/M1/` to `papers/maths/M10/`)
-- **The octality matrix** [131] sets thirty-seven objects in eight fields; every cell of rows 1–30 is read, and only
-  four cells of rows 31–37 have no reading in KS.
+- **The octality matrix** [131] sets thirty-seven objects in thirteen fields. In the first eight every cell of rows 1–30
+  is read, and only four cells of rows 31–37 have no reading in KS; in the five added fields (twistors, optimal
+  transport, contact geometry, quantum information, elasticity) 114 of 185 cells name the check that computes them.
 
 ## 11. What would kill it
 

@@ -195,6 +195,7 @@ Not papers: the dated working record. `KS_supersession_manifest_sep26.md` lists 
 | `intake_15oct26/`, `intake_17oct26/`, `intake_24oct26/`, `intake_25oct26/`, `intake_gemini_carbon_12nov26/` | intake folders, as received |
 | `gemini_extended_maths_07dec26/`, `m6_m7_research_dec26/`, `paper_dossiers_dec26/`, `downstream_dec26/` | Gemini's December work as received, with its handoffs and Claude's reviews; kept out of the archive's deposit like every intake folder |
 | `graph_08dec26/`, `refit_24oct26/`, `scratch_26oct26/`, `scripts_15oct26/` | working folders; `graph_08dec26/` holds the rebuilt octality graph, and `scripts_15oct26/` holds the run log of tests 273–355 |
+| `matrix_cols_9_to_13_16dec26/`, `p16_matrix_atlas_13col_16dec26/` | the matrix's fields 9–13 as Gemini built them, with Claude's review and grading; the catalogue of all 481 cells (S6's supplement), the 13-field graph and the atlas the site serves (`graph_13col/`); intake material, kept out of the archive's deposit |
 
 `superseded/` — earlier findings and plans, the working plans that have been carried out, and the October handoff.
 
@@ -229,7 +230,8 @@ Figures from Papers I–VI (`fig_ks1_*` … `fig_ks6_*`), and `E4_sign_robustnes
 ## software/
 
 `leafgeom/`, with its README. The octality matrix's graph, its builder and the atlas page's template are in
-`scripts/graph/`, with a README; the built graph is `working docs/current/graph_08dec26/`.
+`scripts/graph/`, with a README; the built graph is `working docs/current/graph_08dec26/`. The 13-field graph, read from both
+spreads of §61, and its atlas are built in `working docs/current/p16_matrix_atlas_13col_16dec26/graph_13col/`.
 
 ---
 

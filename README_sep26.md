@@ -251,7 +251,7 @@ solution of $(df\otimes df)^{TT} = 0$ is triaxial everywhere [192]; on every rou
 is the linearised Cotton operator $DC_\gamma$, with $\zeta_{TT}(0) = \dim SO(n+1,1)$ [191]; with $R \ge 0$ the floor
 $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ holds on every star-shaped leaf, and without it fails [118, 197]; and among the
 four-dimensional space forms only flat $E^4$ makes $J$ stationary on its leaves [198]. The tensor dressing rides as a $C^{1,\alpha}$
-corrugation [96]. The octality matrix sets thirty-seven objects in eight fields [131].
+corrugation [96]. The octality matrix sets thirty-seven objects in thirteen fields [131].
 
 **What would kill it.** Each of these is excluded by a theorem (derivation §37): a confirmed open universe
 ($\Omega_k > 0$ in Planck's sign convention) [6], order-one homogeneous shear [94], detected non-trivial topology [95],

@@ -739,9 +739,12 @@ $a_0/\ell \ge 17.3$. *§85.*
 
 **Six core objects** — the rotation in the plane of the advance, one orientation, one reflection, one wall, the
 Steiner ladder, $\ell = 1$ — carry every sector from one postulate without adjustment *(§55, coherence register)*.
-**Thirty-seven objects in eight fields** form the octality matrix: every cell of rows 1–30 is read, all seventeen
-December sections (§§94–110) fit inside the existing thirty-seven objects with no new row, and exactly four cells of
-rows 31–37 (`31.6, 31.7, 36.3, 36.5`) have no reading in KS. *§55, §61, §§65–67, §§78–79, §§86–87.*
+**Thirty-seven objects in thirteen fields** form the octality matrix: in the first eight fields every cell of rows 1–30
+is read, all seventeen December sections (§§94–110) fit inside the existing thirty-seven objects with no new row, and
+exactly four cells of rows 31–37 (`31.6, 31.7, 36.3, 36.5`) have no reading in KS. Fields 9–13 read the same objects in
+twistor space, optimal transport, contact geometry and Euler flow, quantum information and elasticity: 114 cells name
+the check that computes them, 35 cite canon, a proposition or the literature, 21 are leads and 15 are blank
+(`test_3071`–`test_3073`, `test_685`). *§55, §61, §§65–67, §§78–79, §§86–87.*
 
 # VIII. Dimension-generality
 
