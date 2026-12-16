@@ -315,6 +315,14 @@ the leaf, which is a symmetry. A matter scalar has no such symmetry, so nothing 
 *What stands.* The quartic at the wall is measured, $-0.0099 \pm 0.0036$, zero for a top mass of $171.0$ GeV
 (`test_636`): the Standard Model is near-critical at the wall's scale, a hosted fact (§97).
 
+**F35. The wall sets the gauge couplings' size** (ledger row 50, card C-11; Gemini's `test_3060`, `test_682`).
+*Why it fails.* Three routes, each at the wall $\Lambda = \sqrt{6\pi}M_{\rm Pl}$. Compositeness ($1/g^2 = 0$ there) runs
+down to the wrong sign for $SU(2)$ and $SU(3)$. The wall's own count, $1/g^2 = 2f_0/\pi^2 = 0.203$, is 21 times short of
+the measured $1/g_3^2(\Lambda) = 4.344$ and gives one value for all three. The 16-plet's $\sin^2\theta_W = 3/8$ is not
+the measured $0.4816$ at the wall.
+*What stands.* The charges and their ratios are the leaf's (the 16-plet, row 42); the couplings' size at the wall is
+measured, $1/g_i^2(\Lambda) = (2.566, 3.974, 4.344)$, as the hosted masses are (§97).
+
 ## Mathematics
 
 **M1. The inverse-free symbol's rank rises to 3 at the degenerate locus** (`test_233` P3).

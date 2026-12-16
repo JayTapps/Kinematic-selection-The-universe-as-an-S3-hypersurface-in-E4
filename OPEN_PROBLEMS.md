@@ -13,7 +13,7 @@ physics shares is not a gap in KS. The work the archive itself still owes is at 
   leaf of radius $\ell$, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ with coefficient one (derivation §50, §70.1).
 - **The Yang–Mills gap on a large leaf** (row 60). On every walled leaf the interacting measure is built: finite,
   reflection positive, a unique vacuum and a gap (§74). Whether the gap stays at $\Lambda_{\rm QCD}$ as the leaf
-  grows, at the wall's actual coupling, is the open part; $\alpha_s$ at the cutoff is row 50.
+  grows, at the wall's measured coupling (row 50), is the open part.
 
 ## Predictions under test
 
@@ -47,7 +47,6 @@ These are definite; the data decide them (derivation §72.2).
 
 - the inflaton's potential from the geometry (row 46);
 - the minimally coupled scalar's full action per unit advance on the de Sitter stack (row 48);
-- primordial non-Gaussianity, $f_{\rm NL}$ from the lift's nonlinear geometry (row 73);
 - neutrino masses with the closed-curvature window: on the background distances it tightens $\sum m_\nu$ and favours the
   normal ordering; with CMB lensing and the full likelihood (row 74);
 - the refit with Union3 and the full CMB likelihood (row 76).
@@ -55,7 +54,6 @@ These are definite; the data decide them (derivation §72.2).
 ### Matter and fields
 
 - the size of the baryon asymmetry, its sign derived (row 49);
-- $\alpha_s$ at the cutoff from the geometry (row 50);
 - a reflection-positive fermion action on the Hurwitz lattice, the wall for interacting fields (row 163). Wilson's term
   lifts its 71 doublers, but no $W(F_4)$-symmetric Wilson-type action is reflection positive, while Wilson's hypercubic
   one is (`test_657`). The lead is Kähler–Dirac fermions on its cells, forms that carry the advance's arrow
@@ -71,8 +69,7 @@ These are definite; the data decide them (derivation §72.2).
   $a^2M(8M - 3r)P_2/r^4$ of the radial metric, $a^2/8M^2$ at the throat (Proposition 32.7); whether it stays under
   Condition 18.1 beyond that order, in the bridge's polar cap above $(\sqrt3/2)M$ and on the infalling leaf at $r_+$,
   up to $a = M$;
-- a binary black hole as one leaf, a closed $S^3$ with two throats (row 71);
-- gravitational-wave energy as the weak-limit defect of $K\wedge K$ (row 70).
+- a binary black hole as one leaf, a closed $S^3$ with two throats (row 71).
 
 ### Mathematics of the realizable set
 

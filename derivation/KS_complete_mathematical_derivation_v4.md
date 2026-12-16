@@ -4085,6 +4085,7 @@ None of these is exotic; each is an actively searched possibility. That the excl
 | 36 | $(df\otimes df)^{TT} = 0$ in the $O(2)$-invariant sector (MB open problem 7): $(df\otimes df)^{TT} = 0$ iff $\det D^2F = 0$ (developable graphs: cylinders, cones, tangent developables); the Möbius images of zonal functions are not solutions; outside the sector open on $S^3$ (locally they are not all, row 151), the Codazzi system of row 147 | derived in the sector; open outside | averaging + 2-d Saint-Venant; locality of $DF_\gamma$; MA Thm E(1) |
 | 38 | the round leaf's chiral pair is $(A^+, A^-) = (g^{-1}dg, 0)$, $\deg\nu = 1 - 0$ | derived | left-invariant frame; Gauss and Codazzi |
 | 69 | a manifold chart for the realizable set modulo diffeomorphisms near $\gamma$ (the Ebin–Marsden half) | derived (row 185; M8 Theorem 2.2) | the implicit function theorem on the TT complement, $DF_\gamma\vert_{TT}$ invertible (MA Thm E); Ebin's divergence-free slice |
+| 70 | gravitational-wave energy is the weak-limit defect of $K\wedge K$: Burnett's limit sits at the $C^{1,1/2}$ threshold, the leading curvature is a null Lagrangian, the defect of $\mathbb M = \mathrm{adj}\,K$ is $\tfrac14\langle\partial^ih\,\partial_jh - \tfrac12\delta|\partial h|^2\rangle$, and after the turn the leaf and the advance give half of Isaacson's energy each, the trace-reversed defect his stress | derived | Prop 38.5's split; §64.3 #2's threshold; the null Lagrangian $2\sigma_2(D^2f)$; Isaacson, Burnett, Green–Wald; the fluid parallel (Reynolds stress, Onsager's ⅓) |
 | 116 | Gauss and Codazzi are the flatness of two chiral connections; the realizability operator is the chiral curvature; reversing the normal swaps them | derived | — |
 | 117 | the degenerate locus: rank duality, the Codazzi block system, realizability there | derived | — |
 | 118 | $\int\lvert K\rvert^3 \ge 6\sqrt3\,\pi^2$ on every closed hypersurface, and $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ on convex leaves and on every star-shaped leaf with $R \ge 0$ (every time-symmetric star-shaped leaf with $\rho \ge 0$), equality only round where $R > 0$; without $R \ge 0$ it fails, even for star-shaped mean-convex hypersurfaces (row 197) | derived | AM–GM with Chern–Lashof; Alexandrov–Fenchel; for $R \ge 0$, $\sigma_2 > 0$ forces $\sigma_1 > 0$ (2-convexity), with Huang–Wu and mean curvature flow at $R \ge 0$, then Guan–Li's quermassintegral inequalities on star-shaped 2-convex hypersurfaces |
@@ -4189,6 +4190,40 @@ dressing fits.
 two real halves (`test_295` P0). In Minkowski the halves of $SL(2,\mathbb C)$ are complex
 conjugates, which is why chiral (Ashtekar-type) connections in Lorentzian gravity are complex.
 Here both are real, and the reconstruction carries the result across (§40.6).
+
+**Proposition 38.7 (gravitational-wave energy is the weak-limit defect of $K\wedge K$).** [E4 → OS] *Let a leaf carry
+a gravitational wave in Burnett's limit: amplitude and wavelength both of order $\varepsilon$, so $h \sim \varepsilon$
+and $\partial h \sim 1$.*
+1. *The limit sits at §64.3 #2's threshold. A corrugation of height $\varepsilon^{1+\alpha}f(x/\varepsilon)$ has slope
+   $\varepsilon^\alpha$, stretch $\varepsilon^{2\alpha}$ and shape operator $\varepsilon^{\alpha - 1}$. The leading term
+   of its curvature, $2\sigma_2(D^2f) = \partial_i(f_i\,\Delta f - f_jf_{ij})$, is a null Lagrangian and averages to
+   zero. The next term is $\varepsilon^{4\alpha - 2}\langle c\rangle$, with*
+   $$c = -|\nabla f|^2\sigma_2(D^2f) - 2\sigma_1(D^2f)\,\nabla f\cdot D^2f\,\nabla f + 2\,\nabla f\cdot(D^2f)^2\,\nabla f.$$
+   *So the averaged curvature vanishes above $\alpha = \tfrac12$, is finite at it, and grows without bound below it. At
+   $\alpha = \tfrac12$ the stretch is $\varepsilon$, which is Burnett's scaling. A corrugation in one variable (a
+   cylinder) or in two (a surface times a line, whose total curvature Gauss–Bonnet kills) carries no defect.*
+2. *The wave is outside the Gauss gate. For $h_+$, $h_\times$ along $z$, at leading order
+   $\det\mathbb M = -\tfrac1{16}|h''|^2|h'|^2 < 0$, so the wave rides as corrugation (Theorem 17.3, Corollary 17.5). The
+   weak limit of $\mathbb M = \mathrm{adj}\,K$ exceeds the smooth background's by*
+   $$\mathcal D^i{}_j = \tfrac14\big\langle\partial^ih_{ab}\,\partial_jh_{ab} - \tfrac12\delta^i{}_j\,|\partial h|^2\big\rangle,$$
+   *which is $\tfrac18\langle|\partial_zh|^2\rangle\,\mathrm{diag}(-1, -1, +1)$ for one wave: Proposition 38.5's defect,
+   even in the chiral split.*
+3. *After the turn, the averaged Hamiltonian constraint splits evenly. The leaf's part is
+   $\langle R\rangle = 2\,\mathrm{tr}\,\mathcal D = -\tfrac14\langle|\partial h|^2\rangle$ and the advance's is
+   $\langle2\sigma_2(K^{(4)})\rangle = -\tfrac14\langle|\dot h|^2\rangle$, equal on shell. The smooth background takes
+   their negative as its source, $16\pi G\,t_{00} = -\langle R\rangle - \langle2\sigma_2(K^{(4)})\rangle$, so
+   $t_{00} = \langle\dot h_{ab}\dot h_{ab}\rangle/32\pi G$, half from each (§84.1). The trace-reversed defect is
+   Isaacson's stress, for a wave in any direction and for crossed waves:*
+   $$8\pi G\,t^i{}_j = \mathcal D^i{}_j - \delta^i{}_j\,\mathrm{tr}\,\mathcal D = \tfrac14\big\langle\partial^ih_{ab}\,\partial_jh_{ab}\big\rangle,$$
+   *with $|\partial h|^2 = \partial_kh_{ab}\,\partial_kh_{ab}$ summed over all indices.*
+
+(`test_680` P1–P6, C1–C2; Gemini's `test_3062`.)
+
+So the energy a gravitational wave carries is what Gauss's quadratic loses in the average. The regularity at which
+that loss is finite is the threshold §64.3 #2 found for the Gauss map's Jacobian, and it is the scaling at which
+Burnett's limit gives the wave a finite energy (Isaacson 1968; Burnett 1989; Green and Wald 2011). For fluids
+Onsager's ⅓ plays the same part, with the Reynolds stress as the defect (Isett 2018). Here the exponent is ½ because
+the one nonlinearity is a product of two derivatives of the normal. The estimate at ½ itself is ledger row 58.
 
 *See also §64.*
 
@@ -4914,7 +4949,7 @@ rows 22, 69 and 118 move with them.*
 | 43 | triality on $T\oplus T^*E^4$ relates one generation, its mirror and a vector | derived | space $\times$ internal: matter, mirror matter, a vector (§98) |
 | 48 | the minimally coupled scalar's full action per unit advance on the de Sitter stack | open | — |
 | 49 | the size of the baryon asymmetry | open; its sign derived (Prop 4b.6, Prop 38.3) | — |
-| 50 | $\alpha_s$ at the cutoff from the geometry | open; the running hosted | — |
+| 50 | the gauge couplings at the cutoff, $\alpha_s$ among them | hosted (measured, §97); the charges and their ratios derived (row 42) | two-loop running |
 | 51 | the curvature correction to the fermion Jacobian: $E = E_{\rm TF} - \tfrac5{48}\int R\rho$ (§42.3) | derived | the exact shell sums (row 32) |
 | 60 | the Yang–Mills gap on a large walled leaf stays at $\Lambda_{\rm QCD}$, at the wall's actual coupling | open; finite, reflection positive, unique vacuum and a gap on every leaf derived | the Hurwitz lattice (§109.4); Osterwalder–Seiler |
 | 120 | the closed leaf's gauge gap $2/a$; no flat connections | derived | Hodge spectrum on $S^3$ |
@@ -4923,7 +4958,7 @@ rows 22, 69 and 118 move with them.*
 | 129 | the cosmological constant reduced: the reflection leaf's well is the coefficient-one de Sitter vacuum energy, $w = -1$, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ | derived as a reduction | — |
 | 132 | Yang–Mills on every walled leaf: finite, reflection positive, a unique vacuum and a gap | derived | the Hurwitz lattice with Celmaster's triangle action (§109.4); Osterwalder–Seiler's site reflection; the transfer matrix (Lüscher) |
 | 144 | the charge sum $N_cy_Q + y_L = 0$ from neutrality and the admitted sectors | derived | the weak step's charge; Remark 40.2a; Prop 40.2; $\mathrm{tr}(B-L) = 0$ |
-| 61 | the Higgs quartic at the wall; the wall's vacuum energy through $\mathrm{Str}\,M^2$ and $\mathrm{Str}\,M^4$ | hosted (measured, §97) | two-loop running |
+| 61 | the Higgs quartic at the wall; the wall's vacuum energy through $\mathrm{Str}\,M^2$ and $\mathrm{Str}\,M^4$ | hosted (measured, §97); the Hurwitz lattice's matching moves it by $6.8\times10^{-4}$ | two-loop running |
 | 161 | the neutrino oscillation phase is the advance's share of the four-speed budget: $-m\tau + Et = pL$, $\Delta\phi = -\Delta m^2L/2E$; in a static field $\frac{\Delta m^2}{2E_\infty}\int F\,dr$ | derived | §2's budget; §83's focusing |
 | 162 | QED on the walled leaf: a sharp cut gives the photon a mass of order $e\Lambda$, so §74.2's lattice is the wall for abelian fields too; tree amplitudes, the optical theorem, $g - 2$ and the Lamb shift unchanged to $O(m^2/\Lambda^2)$ | derived | the Ward identity at one loop; §74.2 |
 | 163 | the wall for interacting hosted fields is the Hurwitz lattice ($\mathbb H$'s integers, $D_4$, point group $W(F_4)$) at $1/\Lambda$, the corrugation kept continuous: its symmetry forbids every anisotropic operator through dimension 6, so loops induce no species-dependent speed of light and the first Lorentz violation is $O((E/\Lambda)^4)$; a lattice on the leaf alone shifts $c$ by $O(\alpha)$ (Collins, Perez, Sudarsky, Urrutia and Vucetich 2004), and the hypercubic lattice's dimension-6 terms exceed the cosmic-ray bounds; its scalars and gauge fields are reflection positive | derived; open: a reflection-positive fermion action on the Hurwitz lattice (no $W(F_4)$-symmetric Wilson-type action is; Wilson's hypercubic one is) | the invariant tensors of $W(F_4)$ (characters, Molien); the 24-cell a 5-design; Osterwalder–Seiler's site reflection; Celmaster's triangle action; Wilson's term lifts its 71 doublers |
@@ -5284,8 +5319,8 @@ Higgs; the count of generations is ledger row 20.
 - **Dimensional transmutation — Holds, as hosted running.** Standard Model running from
   $\alpha_s(M_Z) = 0.118$ gives $\alpha_s(\Lambda_{\rm UV}) \approx 1/54$ at
   $\Lambda_{\rm UV} = \sqrt{6\pi}\,M_{\rm Pl}$. The one-loop estimate of $Gm_p^2$ from it is about $3\times10^{-40}$,
-  against $(m_p/M_{\rm Pl})^2 \approx 6\times10^{-39}$. $\alpha_s(\Lambda_{\rm UV})$ from the geometry is ledger
-   row 50.
+  against $(m_p/M_{\rm Pl})^2 \approx 6\times10^{-39}$. $\alpha_s(\Lambda_{\rm UV})$ is measured, as the hosted
+   fields' masses are (§97, ledger row 50).
 - **No smearing length is needed.** Collapse is the conditional wavefunction's (§43.3). The coupled minimum of the
   Diósi–Penrose lift energy plus the Fisher term is the Schrödinger–Newton length $\hbar^2/Gm^3$, about $10^{22}$ m for a
   nucleon, a different scale (§70.2).
@@ -5368,7 +5403,7 @@ Two finite numbers compete on today's leaf ($a \ge 1.7\times10^{62}\,\ell_p$, Re
 $2/a \lesssim 1.4\times10^{-34}$ eV. The confinement scale is $\Lambda_{\rm QCD}$, where lattice simulations put the
 lightest glueball at about 1.7 GeV. That the walled leaf's gap $\Delta(a)$ stays at $\Lambda_{\rm QCD}$ as the leaf
 grows, at the wall's coupling, is ledger row 60; the running estimate $\alpha_s(\Lambda) \approx 1/54$ (§53) is weak
-coupling, and $g(\Lambda)$ is ledger row 50. No infinity enters: the question is which of two finite numbers the gap
+coupling, and $g(\Lambda)$ is measured (§97, ledger row 50). No infinity enters: the question is which of two finite numbers the gap
 is on a large finite leaf.
 
 **References:** Wilson, PRD 10, 2445 (1974); Kogut and Susskind, PRD 11, 395 (1975); Lüscher,
@@ -5388,7 +5423,7 @@ $SU(2)^2U(1)$ anomaly condition reached from the leaf's $\ell = 0$ kernel: an an
 net charge. The same equation is $\mathrm{tr}(B - L) = 0$ on three leaf slots and one advance slot (row 42), with
 $y = (B - L)/2$ on the doublets: $N_c = 3$ is the leaf's dimension in one route and the charge balance in the other.
 
-## §97. The Higgs quartic at the wall and the wall's vacuum energy — Measured (`test_636`, `test_665`)
+## §97. The Higgs quartic at the wall and the wall's vacuum energy — Measured (`test_636`, `test_665`, `test_682`)
 
 [OS], hosted numbers. Two-loop running of $(g_1, g_2, g_3, y_t, \lambda)$ from Buttazzo et al.'s matched values at the
 top mass (arXiv:1307.3536, eqs 55–60), validated against their three-loop couplings at the Planck scale (all five to
@@ -5422,6 +5457,30 @@ number at a physical wall, which the measured Higgs mass sits against, as a host
 the wall nearly blind to the Higgs length in both supertraces, a measured fact quoted at the scale the base gives.
 Froggatt and Nielsen (1996) and Shaposhnikov and Wetterich (2009) put a Planck-scale condition in to predict the top
 and Higgs masses; here none is put in.
+
+**The wall's own lattice** (`test_682` P5–P6, Gemini's `test_3060`; ledger row 61). The wall's lattice is Hurwitz's
+(§109.4). Its 24-neighbour Laplacian is isotropic through $k^4$, $p^2 = k^2 - (k^2)^2/24 + O(k^6)$, where the
+hypercubic one is not ($-1/12$ on an axis, $-1/48$ on a diagonal). Its one-loop bubble's matching constant is
+$C = 6.06$ (hypercubic: $3.79$), so matching the running above to the lattice at the wall moves the quartic uniformly
+by $(C/2)\,\beta_\lambda(\Lambda) = 6.8\times10^{-4}$, a fifth of its uncertainty. The near-criticality is the
+measured fact in either scheme; $\lambda(\Lambda) = 0$ needs $M_t = 171.0$ GeV in both.
+
+**The gauge couplings at the wall** (`test_682` P1–P4, Gemini's `test_3060`; ledger row 50). [OS], hosted numbers. The
+same running gives $1/g_i^2(\Lambda) = (2.566, 3.974, 4.344)$ for $(g_1, g_2, g_3)$, $g_1$ in GUT normalisation, so
+$\alpha_s(\Lambda) = 1/54.6$. The leaf derives the charges: the 16-plet, its anomalies cancelling, and the ratios of
+its traces (§40.6, ledger row 42). The couplings' size at the wall is measured, as the hosted masses are, and three
+routes to it fail there:
+- compositeness, $1/g^2 = 0$ at the wall (Terazawa, Chikashige and Akama 1977), runs down with
+  $b = (41/10, -19/6, -7)$ to $1/\alpha_i(M_Z) = (26.69, -20.62, -45.57)$: the wrong sign for $SU(2)$ and $SU(3)$,
+  whose $b$ would turn positive only with 6 and 9 generations;
+- the wall's own count, the spectral action's dimensionless term with $f_0 = 1$ for the step, gives
+  $1/g^2 = 2f_0/\pi^2 = 0.203$ (Chamseddine, Connes and Marcolli's normalisation), 21 times short of the measured
+  $1/g_3^2(\Lambda)$, and one value for all three where the measured ones are split by a factor 1.69;
+- the 16-plet's traces give $\sin^2\theta_W = \mathrm{tr}\,T_{3L}^2/\mathrm{tr}\,Q^2 = 3/8$, against the measured
+  $0.4816$ at the wall.
+
+So the charges are the leaf's and the couplings' size at the wall is measured, as every theory measures it
+(RETRACTIONS F35).
 
 ## §98. Triality relates one generation, its mirror and the Higgs-like vector — Holds (`test_637`)
 
@@ -6616,6 +6675,7 @@ from $\sum n$ directly, is a lead (ledger row 55).
 | 56 | the primordial lift stays inside the ceiling down to the lumps' funnels (with the transfer function and the seam) | lead | — |
 | 57 | the Penrose inequality with the throat's area on the closed leaf | open in general; the leaf-area form derived, and the throat form for a non-overhanging region with a convex or mean-convex star-shaped throat (row 154) | Alexandrov–Fenchel + the energy rung; the Newton flux on any hypersurface |
 | 58 | the $C^{1,1/2}$ estimate for the chiral realizability equations (Bony's paraproduct on $K\wedge K$, $\mathcal C = 0$ as div–curl input) | open; ½ derived as the only possible threshold | Brezis–Nguyen |
+| 73 | primordial non-Gaussianity from the lift: the lift's nonlinear term is a displacement along the advance, gauge in exact de Sitter; with the hosted inflaton and Bunch–Davies the bispectrum is Maldacena's, $f_{\rm NL}^{\rm local} = \tfrac5{12}(1 - n_s) = 0.0146$ (the consistency relation), equilateral $+\tfrac{25}{36}\varepsilon$; no folded shape; KS's own corrections below $(H/\Lambda)^2 < 4\times10^{-10}$ | derived (a prediction) | §63's lift as $\delta N$; Proposition 4a.2; the in-in integrals; Theorem 34k.10 |
 | 76 | the cosmology refit with Union3 and the full CMB likelihood | open | the compressed-CMB refit done (§85) |
 | 137 | the measured spectrum through OS: OS keeps the tilt; the lift is $\mathcal R$ and $\delta N$, the carrier; the source is the hosted inflaton in its derived home on the stack, KS's own sector sitting at the wall | derived | the $S^4$ Green function through the chord; the dent law as the curvature-perturbation identity; $\delta N$ |
 
@@ -6779,7 +6839,31 @@ and the lift records the offset.
   funnels take over: a Milky-Way-mass lump's static radius is about 1.3 Mpc (Remark 28.4, with the
   observed $\Lambda$). The check with the transfer function and the seam completes the lead (ledger row 56).
 
-**Names:** Starobinsky, Sasaki–Stewart, Lyth–Malik–Sasaki.
+**Proposition 63.1 (the lift adds no non-Gaussianity of its own).** [E4 → OS]
+1. *The lift's nonlinear term is a displacement along the advance. The radial graph $r = ae^\zeta$, with metric
+   $a^2e^{2\zeta}(\gamma + d\zeta^2)$, turns into the slice $t = \tau + \zeta/H$ of de Sitter, with metric
+   $a^2e^{2\zeta}\big(\delta - e^{-2\zeta}d\zeta^2/(aH)^2\big)$. In exact de Sitter every slice is equivalent, so the lift
+   carries no interaction there, and its bispectrum starts at slow-roll order.*
+2. *With the hosted inflaton and the measure's one vacuum (Bunch–Davies, Proposition 4a.2, ledger row 183), the bispectrum is
+   Maldacena's. The in-in integrals of the three cubic vertices with the Bunch–Davies modes give*
+   $$B = \frac{H^4}{32\varepsilon}\prod_ik_i^{-3}\Big[-\sum_ik_i^3 + \sum_{i\ne j}k_ik_j^2 + \frac8K\sum_{i<j}k_i^2k_j^2\Big] + \frac{\eta_H}2\sum_{i<j}P_iP_j,$$
+   *with $K = k_1 + k_2 + k_3$. So $f_{\rm NL} = \tfrac5{12}(1 - n_s)$ in the squeezed limit (the consistency relation),
+   $\tfrac{25}{36}\varepsilon$ more at the equilateral point and $\tfrac1{12}\varepsilon$ more in the folded one. At
+   $n_s = 0.9649$ that is $0.0146$, inside Planck 2018's $-0.9 \pm 5.1$ (local) and $-26 \pm 47$ (equilateral).*
+3. *There is no folded, non-Bunch–Davies shape. Any admixture would add terms that grow without bound as
+   $k_1 + k_2 - k_3 \to 0$, and
+   the measure allows none (Proposition 4a.2, ledger row 183).*
+4. *KS's own corrections, the tension's Born–Infeld form and the wall's $R/\Lambda^2$ terms (Theorem 34k.10), enter at
+   $(H/\Lambda)^2 < 4\times10^{-10}$ (§45.3).*
+
+(`test_681`; Gemini's `test_3063`.)
+
+So the lift, KS's carrier, writes the hosted inflaton's bispectrum and adds nothing of its own. The squeezed value is
+the consistency relation, which a local observer does not see (Pajer, Schmidt and Zaldarriaga 2013). With one hosted
+inflaton, then, no local $f_{\rm NL}$ is observable: a detected $|f_{\rm NL}^{\rm local}| \gtrsim 1$ would mean more than
+one hosted field. A folded non-Bunch–Davies signal would kill KS (§37).
+
+**Names:** Starobinsky, Sasaki–Stewart, Lyth–Malik–Sasaki, Maldacena, Pajer–Schmidt–Zaldarriaga.
 
 ---
 
@@ -6866,7 +6950,8 @@ else: above it every term passes to the limit, below it the one product has room
 Conti–De Lellis–Székelyhidi's ⅔ is where their estimate on the metric form closes (three factors in
 the Christoffels), not a threshold of the equations; Cao–Hirsch–Inauen's $1/7$ is flexibility from
 below (Remark 17.5a). The estimate itself at ½, Bony's paraproduct on $K \wedge K$ with $\mathcal C = 0$ as the
-div–curl input, is ledger row 58.
+div–curl input, is ledger row 58. Burnett's high-frequency limit sits exactly at this threshold, and the defect there
+is the gravitational wave's energy (Proposition 38.7, ledger row 70).
 
 **#3. Spin–statistics — Holds as an $E^4$ statement (`test_148`, Theorem 4b.3; `test_307` P3).**
 - [E4] $\mathrm{Spin}(4) = SU(2)_+ \times SU(2)_-$: the rotation by $2\pi$ is $-1$ on spinors and
@@ -7279,7 +7364,8 @@ checks add is the KS reading of every component and the comparison with data.
 - *Helicity (P3).* A rotation by $\theta$ about $k$ turns the radiating pair by $2\theta$. They are
   `test_192`'s two corrugation polarizations (§34ca), here shown to be the only radiation.
 - *Energy (P4).* The averaged second-order Einstein tensor of a wave gives Isaacson's
-  $t_{00} = \langle\dot h_{ij}\dot h_{ij}\rangle/32\pi G$, with the flux outgoing.
+  $t_{00} = \langle\dot h_{ij}\dot h_{ij}\rangle/32\pi G$, with the flux outgoing. On the leaf it is the weak-limit defect of
+  $K\wedge K$, half from the leaf and half from the advance (Proposition 38.7).
 - *The quadrupole formula (P5).* With $h^{TT} = (2G/r)\Lambda(n)\ddot I$ the flux integrates over the
   sphere to $P = \tfrac G5\langle\dddot I^{TF}_{ij}\dddot I^{TF}_{ij}\rangle$ (angular factor $8\pi/5$); a
   circular binary radiates $\tfrac{32}5G^4\mu^2M^3/a^5$, and the Kepler average reproduces
@@ -9003,6 +9089,11 @@ cited from a secondary source are in §36d and marked as such.*
   partition functions; Lagarias, *Acta Arith.* 89 (1999), the positivity of $\mathrm{Re}\,\xi'/\xi$;
   Weil's criterion in Bombieri's form (2000); Coleman (1977), the $O(4)$ bounce.
 - Lam, the graph cases of the Riemannian positive mass and Penrose inequalities: 1010.4256.
+- Maldacena, non-Gaussian features of primordial fluctuations in single field inflationary models: astro-ph/0210603.
+  Pajer, Schmidt and Zaldarriaga, the observed squeezed limit of cosmological three-point functions: 1305.0824.
+- Green and Wald, a new framework for analyzing the effects of small scale inhomogeneities in cosmology: 1011.4920.
+  Isett, a proof of Onsager's conjecture: 1608.08301. Not on arXiv: Isaacson, *Phys. Rev.* 166 (1968) 1263 and 1272;
+  Burnett, *J. Math. Phys.* 30 (1989) 90, the high-frequency limit in general relativity.
 - Frolov, the Kerr–Newman horizon of a rapidly rotating hole embedded globally in $E^4$, *Phys. Rev. D* 73, 064021
   (2006): gr-qc/0601104. Not on arXiv: Smarr, *Phys. Rev. D* 7, 289 (1973), the surface geometry of charged rotating
   black holes.
@@ -9098,9 +9189,7 @@ A mass on one leaf and a separation between two leaves are one variable, $\nu u 
 | 68 | §26a carried across the degenerate locus with Theorem 39.2 | open | — |
 | 24 | what sets the cutoff length $\ell$ | open | — |
 | 25 | the hoop conjecture in the base's form | open | — |
-| 70 | gravitational-wave energy as the weak-limit defect of $K\wedge K$ under corrugations rougher than $C^{1,1/2}$ (Isaacson's stress; Burnett; Green–Wald) | open | the fluid parallel: Reynolds stress, Onsager's 1/3 (Isett) |
 | 71 | a binary black hole as one leaf: a closed $S^3$ with two throats, of Brill–Lindquist type (Misner's data join the throats to each other, a handle, and the leaf is $S^3$, §75) | open | — |
-| 73 | primordial non-Gaussianity: $f_{\rm NL}$ from the lift's nonlinear geometry against Planck | open | — |
 | 74 | neutrino masses with the closed-curvature window (DESI's $\sum m_\nu$ against the oscillation minimum) | open with CMB lensing and the full likelihood; on the background distances derived: the closed window tightens $\sum m_\nu$ (95%: 0.111 eV at $\Omega_k = 0$, 0.079 eV at $\Omega_k = -0.0015$) and favours the normal ordering | §85's refit (DESI DR2, Planck 2018 distance priors) |
 | 78 | quantitative almost-rigidity: a leaf within $\varepsilon$ of realizable is within $f(\varepsilon)$ of round | open | Kupferman–Maor–Shachar; Cheeger–Colding |
 
@@ -9117,7 +9206,7 @@ not a gap in KS.*
 - **The Yang–Mills gap on a large leaf** (Remark 4a.1a, §4a.2, §74; ledger row 60). §74 builds the interacting measure
   on every walled leaf: finite, reflection positive, with a unique vacuum and a gap. The wall and the finite leaf are
   physical ultraviolet and infrared cutoffs, so there is no continuum limit to take; whether the gap stays at
-  $\Lambda_{\rm QCD}$ as the leaf grows, at the wall's coupling, is row 60, and $\alpha_s$ at the cutoff is row 50.
+  $\Lambda_{\rm QCD}$ as the leaf grows, at the wall's measured coupling (row 50), is row 60.
 
 ### §72.2 Predictions under test
 These are definite; the data decide them.
@@ -9149,14 +9238,12 @@ These are definite; the data decide them.
 **Cosmology and the early leaf.**
 - the inflaton's potential from the geometry (§45.3; ledger row 46);
 - the minimally coupled scalar's full action per unit advance on the de Sitter stack (§50; ledger row 48);
-- primordial non-Gaussianity, $f_{\rm NL}$ from the lift's nonlinear geometry (ledger row 73);
 - neutrino masses with the closed-curvature window: on the background distances it tightens $\sum m_\nu$ and favours the
   normal ordering (§110); with CMB lensing and the full likelihood (ledger row 74);
 - the refit with Union3 and the full CMB likelihood (§85; ledger row 76).
 
 **Matter and fields.**
 - the size of the baryon asymmetry, its sign derived (§53, Proposition 4b.6; ledger row 49);
-- $\alpha_s$ at the cutoff from the geometry (§53, §74.6; ledger row 50);
 - a reflection-positive fermion action on the Hurwitz lattice, the wall for interacting fields (§109.4; ledger row
   163), with Kähler–Dirac fermions on its cells as the lead and chirality from a wall as the other route.
 
@@ -9169,8 +9256,7 @@ These are definite; the data decide them.
   $a^2M(8M - 3r)P_2/r^4$ of the radial metric, $a^2/8M^2$ at the throat (Proposition 32.7); whether it stays under
   Condition 18.1 beyond that order, in the bridge's polar cap above $(\sqrt3/2)M$ and on the infalling leaf at $r_+$,
   up to $a = M$ (ledger row 80);
-- a binary black hole as one leaf, a closed $S^3$ with two throats of Brill–Lindquist type (ledger row 71);
-- gravitational-wave energy as the weak-limit defect of $K\wedge K$ (ledger row 70).
+- a binary black hole as one leaf, a closed $S^3$ with two throats of Brill–Lindquist type (ledger row 71).
 
 **Mathematics of the realizable set.**
 - the $C^{1,1/2}$ estimate for the chiral realizability equations, ½ being the only possible threshold (§64.3 #2;
