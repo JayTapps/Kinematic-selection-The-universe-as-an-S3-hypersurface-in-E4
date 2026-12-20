@@ -62,7 +62,7 @@ Several folder names contain spaces. Quote them in a shell.
 | `KS_CHAIN_MAP_sep26.md` | the chains of results: what each node uses, what checks it, what it does not claim |
 | `KS_supersession_manifest_sep26.md` | **the live file for every role**, and where the replaced files are |
 | `ARCHIVE_MAP.md` | this map |
-| `TEST_INDEX_sep26.md` | every numbered test to 686 and 3001–3073: what each checks and where it is. *Not a list of passing results* |
+| `TEST_INDEX_sep26.md` | every numbered test to 687 and 3001–3074: what each checks and where it is. *Not a list of passing results* |
 | `WORKING_METHODOLOGY.md` | the rules the work is run by |
 | `HANDOFF_nov26.md` | the handoff between sessions: where the work stands, what is next, the publishing rules, the traps |
 | `PROJECT_CANON.txt` | which files mirror into the claude.ai Project |
@@ -136,8 +136,8 @@ requirements file is in the repository.
 
 | folder | contents |
 |---|---|
-| `main suite/` | 445 files: 405 numbered and named tests (15–355 and 622–686, with letter variants, the legacy named tests and the twelve scope tests), the helper and audit scripts (`audit2_*`, `run_b*`, `t107d`–`t110`, `g196`–`g200`, `verify*`, `vf2`, `patch4`, `ks_selector_szekeres_gate`), copies of the libraries, and `_SILENT_SCRIPTS.txt` |
-| `gemini/` | tests 3001–3073 (with `RUN_LOG.txt` for 3001–3033; 3034–3049 are logged in the run logs of the maths papers' bundles, `papers/maths/M1/` to `papers/maths/M10/`, 3059–3063 in their reviews, and 3071–3073 in S6's bundle), self-contained scripts running under `python3 -I` |
+| `main suite/` | 446 files: 406 numbered and named tests (15–355 and 622–687, with letter variants, the legacy named tests and the twelve scope tests), the helper and audit scripts (`audit2_*`, `run_b*`, `t107d`–`t110`, `g196`–`g200`, `verify*`, `vf2`, `patch4`, `ks_selector_szekeres_gate`), copies of the libraries, and `_SILENT_SCRIPTS.txt` |
+| `gemini/` | tests 3001–3074 (with `RUN_LOG.txt` for 3001–3033; 3050–3058 in the run logs of `working docs/current/further_explore_11dec26/` and 3074 in `big_witt_ene_bridge_16dec26/`; 3034–3049 are logged in the run logs of the maths papers' bundles, `papers/maths/M1/` to `papers/maths/M10/`, 3059–3063 in their reviews, and 3071–3073 in S6's bundle), self-contained scripts running under `python3 -I` |
 | `referee_tests/` | tests 180–190, with copies of three libraries. 181–189 are only here; 180 and 190 are identical to the main-suite copies |
 | `libraries/` | `bijet`, `ratjets`, `ks_jlib`, `ks_speclib`, `ks_pathlib`: the master copies. The copies in the test folders are identical. The three `ks_*` libraries carry `__main__` guards; `bijet` runs its self-test on import |
 | `graph/` | the octality matrix as a graph: `build_graph.py`, `build_atlas.py`, `curated.json`, the atlas template and a README |
@@ -151,7 +151,7 @@ MA's and MB's tests are also in their bundles; each physics paper's tests (600�
 The older scripts carry an exit-code wrapper that turns printed verdicts into an exit code and exits 1 on a crash or a
 nonzero `sys.exit`; 30 of them carry G-11's gated checks, and 56 scripts that print no verdict are classified in
 `_SILENT_SCRIPTS.txt` (13 exploratory, 36 replaced, 7 retired) — for those, exit 0 means only that they ran, not a
-pass. Tests 157–355, 600–686, 3001–3073 and the referee tests carry their own gates.
+pass. Tests 157–355, 600–687, 3001–3074 and the referee tests carry their own gates.
 
 **Numbering.** Tests 1–14 exist only under their `testN_` names, in `pre sep 2026 scripts_superseded/`. 118, 127 and
 151 are libraries, not tests. 37, 42 and 43 are not used. Three file names carry a download suffix ` (1)` (190, 200,
@@ -197,6 +197,7 @@ Not papers: the dated working record. `KS_supersession_manifest_sep26.md` lists 
 | `gemini_extended_maths_07dec26/`, `m6_m7_research_dec26/`, `paper_dossiers_dec26/`, `downstream_dec26/` | Gemini's December work as received, with its handoffs and Claude's reviews; kept out of the archive's deposit like every intake folder |
 | `graph_08dec26/`, `refit_24oct26/`, `scratch_26oct26/`, `scripts_15oct26/` | working folders; `graph_08dec26/` holds the rebuilt octality graph, and `scripts_15oct26/` holds the run log of tests 273–355 |
 | `kerr_pappas_14dec26/` | the note on Pappas's exterior metrics, every result checked with Claude's own code (tests 673–677, in its `scripts/`) |
+| `further_explore_11dec26/`, `big_witt_ene_bridge_16dec26/` | nine extensions (Kerr's leaf in $E^4$, the odd-dimensional Einstein volume, the leaf's Dirichlet-to-Neumann operator, conformal realizability, the Lorentzian mirror, Darboux–Egorov, Kubota in every dimension, Witten spinors, the odd spheres) with Gemini's write-ups and Claude's review (`REVIEW_20dec26.md`), canon in derivation §112; and the Big Witt note with its review; intake material, kept out of the archive's deposit |
 | `review_15dec26/` | Claude's reviews of Gemini's row work (rows 47, 70, 73, 80, C-11) and the checks of the Pappas note, with their scripts and run logs |
 | `matrix_cols_9_to_13_16dec26/`, `p16_matrix_atlas_13col_16dec26/` | the matrix's fields 9–13 as Gemini built them, with Claude's review and grading; the catalogue of all 481 cells (S6's supplement), the 13-field graph and the atlas the site serves (`graph_13col/`); intake material, kept out of the archive's deposit |
 

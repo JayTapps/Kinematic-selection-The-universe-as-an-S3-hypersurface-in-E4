@@ -2349,8 +2349,9 @@ pulled back to the leaf. The expansion is $K = \alpha'/\Sigma$.* (`test_621` P3�
 rational points), and vanishes identically at $M = 0$. So the leaf around a spinning hole carries genuine tensor
 content, which is neither conformal nor gauge, and it carries it with no meridional drift.* (`test_621` P6)
 
-**Theorem 32.4a (nowhere smoothly realizable).** *With $x = \cos\theta$, $\partial_{\tilde\phi}$ is an eigenvector of
-$\mathbb M = -h^{-1}G(h)$ with eigenvalue $Ma^2r(1 + x^2)/\Sigma^3 > 0$, the meridional block is linear in $M$ at every
+**Theorem 32.4a (nowhere smoothly realizable).** *With $x = \cos\theta$, the 1-form $d\tilde\phi$ is an eigenvector of
+$\mathbb M = -h^{-1}G(h)$ ($\mathbb M^{\tilde\phi}{}_r = \mathbb M^{\tilde\phi}{}_x = 0$; equivalently its metric dual
+$h^{-1}d\tilde\phi$ is an eigenvector, while $\partial_{\tilde\phi}$ is not, since $h_{r\tilde\phi} \ne 0$) with eigenvalue $Ma^2r(1 + x^2)/\Sigma^3 > 0$, the meridional block is linear in $M$ at every
 order in $a$,*
 $$\mathbb M^r{}_r = \frac{3Ma^2r\,[r^2 - 3(r^2 + a^2)x^2 + a^2x^4]}{\Sigma^4}, \qquad \mathbb M^x{}_x = \frac{Ma^2r\,[-3r^2 + (5r^2 + 9a^2)x^2 - 7a^2x^4]}{\Sigma^4},$$
 $$\mathbb M^r{}_x = \frac{Ma^2x\,[r^2(7r^2 + 9a^2) - a^2(5r^2 + 3a^2)x^2]}{\Sigma^4}, \qquad \mathbb M^x{}_r = \frac{1 - x^2}{r^2 + a^2}\,\mathbb M^r{}_x,$$
@@ -2359,7 +2360,9 @@ $$\det\mathbb M = -\frac{M^3a^6r(1 + x^2)}{\Sigma^9(r^2 + a^2)}\Big[3r^2(r^2 + a
 *at every point when $a \ne 0$. So no open piece of the leaf is smoothly realizable (Corollary 11.5): its content is
 carried by the corrugation, as Corollary 32.6 says.* The trace is $\tfrac12R$, Theorem 32.3. (`test_3014`, `test_3015`;
 $\det\mathbb M$, $\mathbb M^{\tilde\phi}{}_{\tilde\phi}$, $\mathbb M^{\tilde\phi}{}_r = 0$ and $R$ also computed here from the metric's own
-Christoffel symbols at three rational points, agreeing to 15 digits.)
+Christoffel symbols at three rational points, agreeing to 15 digits; `test_687` P1 checks the eigen-1-form exactly.)
+Proposition 112.1 writes the leaf as a unit-determinant shear of flat space, and Theorem 112.2 writes its corrugation
+down.
 
 **Corollary 32.5 (order by order).**
 - $O(a^0)$: the flat Painlevé–Gullstrand leaf.
@@ -4965,6 +4968,129 @@ rows 22, 69 and 118 move with them.*
   $H^4(-1)$, unique and extrinsically non-homogeneous, and no compact quotient of Sol immerses in any $M^4(\kappa)$
   (Theorem 6.2, Corollary 6.3); Cartan's isoparametric family has Chern–Simons invariant $-20$ (Proposition 4.4).
   `test_3038`, `test_3041`, `test_671`.
+
+## §112. The extensions of 11–13 December: Kerr's leaf in $E^4$, the Einstein volume in every odd dimension, the leaf's Dirichlet-to-Neumann operator, conformal realizability, the Lorentzian mirror, and the odd spheres — Holds (`test_3050`–`test_3058`, `test_687`)
+*Nine extensions, each with its write-up, every proof and its script in `working docs/current/further_explore_11dec26/`
+(the review is its `REVIEW_20dec26.md`). Every script passes blind under `python3 -I` (72 checks), and `test_687`
+recomputes four of the claims by routes of its own. Each result extends the rows named in its heading, at the status
+the ledger gives them.*
+
+### §112.1 Kerr's leaf in $E^4$ (rows 12, 80, 96, 176)
+- **Proposition 112.1 (the shear form; Piece 0, Propositions 1.1, 4.1).** *In the flat oblate-spheroidal frame of
+  Proposition 32.2's leaf, $h = (e_1^0 - \beta e_3^0)^2 + (e_2^0)^2 + (e_3^0)^2$ with
+  $\beta = a\sin\theta\sqrt{2Mr}/\sqrt{(r^2 + a^2)\Sigma}$: a unit-determinant shear of flat space, with
+  $\beta \le a/r_+ \le 1$ on the exterior. The corrugation kernel $K = \sigma h^{-1}$ is positive on all of $r > 0$, and
+  on $r \ge r_+$ its eigenvalues lie in $[\varphi^{-2}\sigma, \varphi^2\sigma]$ ($\varphi$ the golden ratio) for every
+  $0 \le a \le M$, the bounds reached only at the extremal horizon's equator.* The kernel never reaches the density cap
+  outside the ring.
+- **Theorem 112.2 (the corrugation written down; Piece 0, Theorem 4.2).** *For $0 < c < c_{\max}(a) = \lambda_-(a/r_+)^{1/2}$
+  ($c_{\max} \ge \varphi^{-1}$ for every $a \le M$), the scaled flat map $c\,x_0$ is strictly short on $r \ge r_+$, and
+  $h - c^2h_0$ splits into three positive rank-one primitives, so the exterior is a $C^{1,\alpha}$ corrugation of $E^4$
+  ($\alpha < 1/7$, Cao–Hirsch–Inauen 2025) at every spin up to extremality.* This is Corollary 32.6's corrugation made
+  explicit. For this flat background the stretch ratio reaches 2 at $a/M \approx 0.6213$; whether an adapted smooth
+  background keeps the slope inside Condition 18.1 to $a = M$ is row 80's open part.
+- **Proposition 112.3 (both signs of the quadrupole; Piece 0, Proposition 2.2).** *Oblate exteriors ($Q < 0$, Kerr) fail
+  the Gauss gate (Theorem 32.4a); prolate Hartle–Thorne exteriors ($Q > 0$) pass it and fail Codazzi at
+  $O(r^{-7/2})$.* So no $C^2$ realization exists for either sign of $Q \ne 0$, and Proposition 33.4's far-leaf quadrupole
+  is corrugation content in both cases. As a spacelike hypersurface of $\mathbb R^{3,1}$, Kerr's Doran leaf also fails
+  Codazzi, with orthonormal components $\pm 11\sqrt M a/(2r^{7/2})$ and $\pm 11\sqrt M a/(6r^{7/2})$.
+- **Theorem 112.4 (the content at $O(a^2)$; Piece 0, Theorem 3.2).** *After [R3]'s $O(a)$ gauge, the $O(a^2)$
+  perturbation splits in closed form as $2\zeta_2\delta + \mathcal L_{X_2}\delta + h_2^{TT}$, with a harmonic resonance
+  $\ln(r/r_0)$ term carried by $T_{\rm harm} = \mathcal K(X_{\rm harm})$ (scalar curvature and Cotton–York tensor zero,
+  Ricci tensor not), and its Cotton–York tensor is purely axial and independent of $r_0$.* (`test_3050`.)
+
+### §112.2 The Einstein volume in every odd dimension (rows 148, 174, 186, 191)
+- **Theorem 112.5 (Piece 1, Theorems 2.1–5.1, Proposition 4.2).** *For $J^{(n)}$ on $\Sigma^{2m+1}$: the first
+  variation holds off-shell on all of $\mathrm{Met}(\Sigma^{2m+1})$ (MB Theorem 5.19 at $n = 3$); at the round sphere the
+  TT Hessian has $\mathrm{Tr}_\zeta = 0$, and on $S^5$*
+  $$\ln\det{}_\zeta\big(-Q^{(5)}_{TT}\big) = -\frac{9\zeta(5)}{4\pi^4} + \frac{9\zeta(3)}{2\pi^2} - 90\ln2 - 21\ln3 - 21\ln\pi;$$
+  *the normal-variation square holds with a cubic Gauss-defect remainder $O(\lVert\mathcal G\rVert\lVert F^{(n)}\rVert^2)$
+  (M8 Theorem 5.1 at $n = 3$); the power-weighted Lovelock flows' isotropic exponent equals the Gauss-curvature-flow
+  exponent only at $n = 3$; and the Lovelock–Skyrme Bogomol'nyi bound is saturated only by round spheres (M1 Theorem 6.1
+  at $n = 3$).* An advance on MA's problem 5, row 191's open part. (`test_3051`.)
+
+### §112.3 The curved Calabi–BGG complex, and the leaf's Dirichlet-to-Neumann operator (rows 23, 35, 185, 188; §66.3)
+- **Theorem 112.6 (M4's problem 3; Piece 2, Theorems 1.1–2.1).** *At every strictly convex realizable metric the
+  curved Calabi–BGG complex is exact, with a Gauss-map pullback to $(S^3, \gamma)$, and
+  $\zeta_{\mathcal S(g_0)}(0) = 10$ across the convex cone (Kontsevich–Vishik's odd class): row 23's round value holds at
+  every convex leaf, and $\binom{n+2}{2}$ in every odd dimension.*
+- **Theorem 112.7 (the leaf's Dirichlet-to-Neumann operator; three in four; Piece 2, Theorem 3.1).** *For a closed
+  hypersurface $\Sigma^n \subset E^{n+1}$ let $\mathcal B_\Sigma = \tfrac12(\Lambda_{\rm in} + \Lambda_{\rm out})$, the
+  half-sum of the ambient Dirichlet-to-Neumann maps; the trace of a free field of $E^{n+1}$ on $\Sigma$ has precision
+  $2\mathcal B_\Sigma$, and on the round leaf this is §66.3's one-leaf marginal, precision $2\sigma a^2 B$. Its interior–exterior jump has symbol $\xi^{\mathsf T}T_1(K)\xi/2\lvert\xi\rvert^2$, MA's TT
+  characteristics, and the first heat coefficient of $\mathcal B_\Sigma^2$ is*
+  $$\frac{n - 3}{(4\pi)^{n/2}}\int_\Sigma\Big[\frac{\lvert K^{\rm tf}\rvert^2}{4(n + 2)} - \frac{R}{12n}\Big]\,dV.$$
+  *It vanishes for every shape only at $n = 3$: on every closed leaf of $E^4$ the trace of the ambient free field has the
+  conformal Laplacian's first heat coefficient, and the leaf's extrinsic shape enters nowhere.* On the round $S^3$ this
+  is §66.3's $B^2 = -\Delta + 1 = -\Delta + R/6$; off it, intrinsic and extrinsic curvature cancel together, a fact of
+  three dimensions in four beside S6's §5. (`test_3052` P3–P4; `test_687` P2 recomputes it on ten cylinders
+  $S^p \times \mathbb R^{n-p}$ from Debye's expansions of $I_\nu$ and $K_\nu$.)
+
+### §112.4 Conformal realizability and chiral balance (rows 22, 36, 147, 150, 151)
+- **Theorem 112.8 (Piece 3, Theorems 1.1–2.1).** *$\mathbb M(e^{2u}g) = e^{-2u}\mathbb M_u(g)$ and
+  $\tilde K(e^{2u}g) = e^u K_u(g)$ reduce conformal immersibility of any curved $(\Sigma^3, g)$ in $E^4$ to one
+  third-order scalar equation, whose symbol has six projective characteristics, two real and four complex, on both
+  branches* (MB Theorem 5.17, on every curved three-manifold).
+- **Theorem 112.9 (chiral balance; Piece 3, Theorems 3.1–3.2).** *At the critical scaling $u = \sqrt\varepsilon f$ for
+  $\gamma + \varepsilon h$, conformal immersibility is the prescribed-Cotton equation
+  $\mathrm{Cod}_\gamma(S_f) = DC_\gamma(h)$, equivalently $h^{TT} = (df\otimes df)^{TT}$; and for every $f$ on $S^3$,*
+  $$\int_{S^3}\langle df\otimes df, DY_\gamma(df\otimes df)\rangle\,dV = 0, \qquad
+  CS_{\rm Pont}(\gamma + t^2h) = -2 - \frac{t^4}{8\pi^2}\int_{S^3}\langle h, DY_\gamma h\rangle\,dV + O(t^6).$$
+  *So every chirally imbalanced TT mode is out of reach of a conformal factor:* the infinitesimal mechanism of row 150,
+  since a left-invariant perturbation is purely single-chiral ($DY_\gamma h = 12h$). Row 36's global question is as the
+  ledger states it. (`test_3053`.)
+
+### §112.5 The Lorentzian mirror (rows 105, 189, 193, 198)
+- **Theorem 112.10 (Piece 4, Proposition 1.1, Theorems 2.1–3.1).** *In $\mathrm{dS}_4$, $\mathbb R^{3,1}$ and
+  $\mathrm{AdS}_4$ the spacelike Gauss gate is $\det(+G) > 0$, the complement of the Euclidean one, so the two gates
+  partition the generic metrics. The Euclidean chiral connections and their Lorentzian twins are one holomorphic
+  $\mathfrak{sl}(2, \mathbb C)$ Chern–Simons functional (Ashtekar's $\beta = i$); the flow $\partial_t g = +\tilde K_0^L$
+  is forward parabolic; the closed hyperbolic TT Hessian is $-\tfrac1{16}\langle h, (-\Delta - 3)(-\Delta - 2)h\rangle \le 0$
+  with kernel Mess's deformations; and the Lorentzian Witten–Sen–Codazzi spinor identity holds.*
+- **Theorem 112.11 (Piece 4, Theorems 4.1–4.2, Corollary 4.3).** *A left-invariant metric on $SU(2)$ immerses as a
+  spacelike hypersurface of a Lorentzian space form only if it is round. Sol embeds explicitly and globally in
+  $\mathrm{AdS}_4(-1) \subset \mathbb R^{3,2}$,*
+  $$X^L = \Big(\tfrac{e^z}{\sqrt2}\cosh\sqrt2u,\ \tfrac{e^z}{\sqrt2}\sinh\sqrt2u,\ \tfrac{e^{-z}}{\sqrt2}\cosh\sqrt2v,\
+  \tfrac{e^{-z}}{\sqrt2}\sinh\sqrt2v,\ \sqrt2\sinh z\Big),$$
+  *with shape operator $\mathrm{diag}(\sqrt2e^{-z}, -\sqrt2e^z, 0)$ and $\lvert K\rvert^2 = 4\cosh2z$, so no compact quotient
+  of Sol immerses in any Lorentzian space form; and Nil and the $O(2)$-symmetric $\widetilde{SL}_2(\mathbb R)$ immerse in
+  none of the six four-dimensional space forms.* (`test_3054`; `test_687` P3 for Sol.)
+
+### §112.6 Darboux–Egorov in every dimension (rows 36, 147, 151, 192)
+- **Theorem 112.12 (Piece 5, Theorems 1.1–4.1).** *For a Codazzi tensor with distinct eigenvalues in every dimension
+  $n \ge 3$: the flat metric $P(L) = p'(L)$ has alternating signature $(\lceil n/2\rceil, \lfloor n/2\rfloor)$ and the
+  Pythagorean law $\sum(-1)^{n-i}h_i^2 = 0$ holds; the closed-Lamé system has rank $n - 2$ with a universal Lagrange
+  syzygy; the single quadratic companion $S_2(L)$ of M2 is a Codazzi companion only at $n = 3$; a closed manifold with
+  finite fundamental group carries no everywhere-distinct solution (the cover is $T^n$, of degree at most $2^n$); and the
+  pair $(\eta^{-1}, g^{-1})$ is a Dubrovin flat pencil only for constant eigenvalues.* (`test_3055`.)
+
+### §112.7 Kubota and the quermassintegral floors in every dimension (rows 196, 197)
+- **Theorem 112.13 (Piece 6, Theorems 1.1–4.1).** *M6's signed non-convex Kubota formulas, fold excess
+  $2\binom{n-1}{r}\omega_{n-1}$ and branch-sign parity hold in every $E^{n+1}$, by a generating-function Newton–Schur
+  identity. On the smoothed $SO(p)\times SO(q)$ hyperboloids $m$-convexity interpolates linearly with a strictly increasing
+  waist ladder, and strictly star-shaped $(n - 2)$-convex hypersurfaces break the top-pair inequality
+  $\widetilde W_{n-1}^2 \ge \widetilde W_{n-2}\widetilde W_n$ in $E^4$ to $E^8$:* Guan–Li's and Li–Li's
+  $(n - 1)$-convexity is sharp. M7's problem 1 is as row 197 states it. (`test_3056`.)
+
+### §112.8 Witten spinors on asymptotically flat leaves, and Grassmannian Skyrmions (rows 140, 174, 190, 193)
+- **Theorem 112.14 (M10's problem 2; Piece 7, Theorems 2.1–3.1).** *On an asymptotically Schwarzschild spin exterior
+  with $R \ge 0$ the chiral boundary-mass identity gives $4\pi(m_{\rm ADM} - 2c^2)$; on the Flamm leaf the parallel spinor
+  $\psi_{\rm par}$ is exact at every finite $r$ and absorbs all of the ADM mass; the chiral curvature is the Codazzi
+  defect, and the Flamm defect identity splits Brill–Witten's quadratic mass from $\lVert DF(h^{TT})\rVert^2$.*
+- **Theorem 112.15 (Piece 7, Theorems 4.1–5.1).** *M1's Gauss-map Skyrme bound holds in every codimension: the
+  Grassmannian Skyrme–Gauss–Ricci identity, Böttcher–Wenzel's bound $\sigma_2(D) \ge \lvert G\rvert^2$ with curved normal
+  bundle, a Bogomol'nyi bound with homothetic rigidity, and the BPS spectrum $S^3 \subset E^4$,
+  $S^2\times S^1 \subset E^5$, $T^3 \subset E^6$.* (`test_3057`.)
+
+### §112.9 The odd spheres: mutual information and the Eisenstein tower (rows 130, 164, 165, 166)
+- **Theorem 112.16 (Piece 8, Theorems 1.1–4.1).** *What two round spheres share (§86) extends to every odd sphere
+  $S^{2m+1} \subset E^{2m+2}$: an exact $(m + 2)$-term expansion, the one-sphere entropy with Giombi–Klebanov's
+  alternating sign, the Casimir energies $\tfrac1{240}$, $-\tfrac{31}{60480}$, $\tfrac{289}{3628800}$,
+  $-\tfrac{317}{22809600}$ for $S^3$ to $S^9$, a weight-$(2j + 2)$ Eisenstein duality tower with closed-form remainders,
+  completed-Mellin symmetry and Ramanujan's formulas for every $\zeta(2j + 1)$ (row 164 at $j = 1$). The curved
+  $\tau^{-(d-2)}$ pole of the cylinder's mutual information carries $(3 - d)\int R$, so it vanishes on every closed
+  three-manifold, as Theorem 112.7's coefficient does on every leaf.* (`test_3058`; `test_687` P4 for the Casimir
+  energies and the $S^9$ coefficient.)
 
 ---
 
@@ -8439,7 +8565,9 @@ form (§87.3).
   native measure has precision $2\sigma a^2\sqrt{D_0}$, the square root of the stage operator**:
   Branson's order-one conformally covariant operator on $S^3$. This is the standard fact that a
   free field restricted to a hypersurface has the two-sided Dirichlet-to-Neumann map as its
-  precision, here on the leaf. It ties row 20 to row 26 (`test_309` P3).
+  precision, here on the leaf. It ties row 20 to row 26 (`test_309` P3). On every closed leaf, round or not, the square
+  of the half-sum has the conformal Laplacian's first heat coefficient, and the leaf's shape enters nowhere
+  (Theorem 112.7).
 - [E4] **With the BPST stiffness** $k = \sigma + dI$, $I = 192s^4/(r^2+s^2)^4$ and Proposition 40.4's
   $d = b_0/128\pi^2$, the equal-leaf covariance is $C_\ell = 1/(k(a)a^2[w_- - w_+])$, with $w_\pm$ from a
   Riccati equation that reduces to Route 2 at $d = 0$.
