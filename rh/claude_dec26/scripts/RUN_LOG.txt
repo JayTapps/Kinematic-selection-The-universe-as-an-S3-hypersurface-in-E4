@@ -1,0 +1,17 @@
+[PASS] P1 e^z = 1 only at 2 pi i k  (max off-lattice 6.1e-48)
+[PASS] P1 exp one-to-one on the real axis
+[PASS] P2 Matsubara sum = 1/2w + Planck term  (rel err 2.2e-41)
+[PASS] P3 zeta(s) = 2 sin(pi s/2) * Planck integral  (rel err 1.2e-21)
+[PASS] C1 control: cos in place of sin fails  (smallest rel err 6.75e-01)
+[PASS] P4 Abel-Plana (Hermite) reproduces zeta  (abs err 1.4e-42)
+[PASS] P4 the three terms cancel at the first zero  (|value| 3.5e-41)
+[PASS] P5 Fock states of energy <= ln N are exactly 1..N  (2000 states)
+[PASS] P5 Euler product over the oscillators = zeta(2)  (rel err 3.8e-07)
+[PASS] P5 Euler product over the oscillators = zeta(3)  (rel err 1.0e-12)
+[PASS] P6 Tr (-1)^F e^{-2H} = 1/zeta(2)  (0.607927 vs 0.607927)
+[PASS] P6 fermionic Z(2) = zeta(2)/zeta(4)  (1.519815 vs 1.519818)
+[PASS] P7 zeta: sideways step = i * forward step  (rel mismatch 4.3e-16)
+[PASS] P7 control: conj z is not analytic  (rel mismatch 2.00)
+[PASS] P8 log gains 2 pi i n after n turns
+
+ALL PASS

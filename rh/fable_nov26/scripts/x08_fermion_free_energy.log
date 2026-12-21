@@ -1,0 +1,18 @@
+      F_D(0) = 0.21895948072757623352   known = 0.21895948072757623352
+PASS  A  F_D(0) = ln2/4 + 3 zeta(3)/(8 pi^2)
+PASS  A  = ln2/4 - 3*(cell 26.7's constant)
+PASS  B  dF_D/dnu^2 = (pi/2nu)(nu^2+1/4) tanh(pi nu) at nu = 0.6
+PASS  B  dF_D/dnu^2 = (pi/2nu)(nu^2+1/4) tanh(pi nu) at nu = 1.4
+      nu = 0.4:  direct 0.427289332899479878   formula 0.427289332899479878
+PASS  C  closed form with the Fermi integral at nu = 0.4
+      nu = 1.0:  direct 1.8356165730113408   formula 1.8356165730113408
+PASS  C  closed form with the Fermi integral at nu = 1.0
+      nu = 2.5:  direct 18.3259582530608741   formula 18.3259582530608741
+PASS  C  closed form with the Fermi integral at nu = 2.5
+PASS  D  the whole Fermi integral equals F_D(0)
+      nu = 2.0:  F_D - local = 1.7217959e-5   alternating winding sum = 1.7217959e-5
+PASS  D,E remainder = alternating sum over windings at nu = 2.0
+      nu = 3.0:  F_D - local = 6.678863e-8   alternating winding sum = 6.678863e-8
+PASS  D,E remainder = alternating sum over windings at nu = 3.0
+
+ALL PASS

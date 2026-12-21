@@ -1,0 +1,23 @@
+PASS  A1 count per unit advance = X^4/(16a), one term
+PASS  A1 Route 2's zero-point sum = X^4/(8a), one term
+PASS  A2 count = L^4 a^3/16 + L^2 a/8 + 1/(16a)
+PASS  A2 Route 2's local part = 2 x count, term by term
+PASS  A3 counting alone gives G = 6 pi / Lambda^2
+PASS  A4 the Einstein-Hilbert action per unit advance is half the energy rung (E = 2F)
+PASS  A5 the count is the step-cutoff heat-kernel expansion on the cylinder
+PASS  A5 twice its R^2 term is canon's (1/576 pi^2) int R^2 = 1/(8a)
+      mean of (discrete count - X^4/16) over one unit of X at X = 300: -99.28   (X^2/8 would be 11250)
+PASS  A6 no X^2 term from discreteness (mean below 2% of X^2/8)
+      d_s at s N^2 = 100, 10, 1, 0.1, 0.01: [3.0, 2.997, 1.061, 0.119, 0.012]
+PASS  B  d_s = 3 well above the wall's scale
+PASS  B  d_s -> 0 below it
+      longest stretch with d_s within 0.1 of 2: 0.0 decades of s
+PASS  B  no plateau at 2 (stretch shorter than one decade)
+PASS  C  charge: l(l+2) vanishes on l >= 0 only at l = 0
+PASS  C  mass dipole: l(l+2) - 3 = (l-1)(l+3)
+PASS  C  angular momentum: (n+1)^2 - 4 = (n-1)(n+3)
+PASS  D  Schwinger's exponent pi m^2/eE = m/(2 T_U), T_U = a/2pi
+PASS  D  dW_0/da = W_1 = 8 pi G a T S = 4 pi G a E
+PASS  D  slices of the round S^4 have volume 2 pi^2 l^3 cos^3(theta)
+
+ALL PASS

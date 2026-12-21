@@ -1,0 +1,8 @@
+      delta = 0.2: first zero of the quartet's term at u = 16.3253; pi/delta = 15.708; positive before it: True
+      delta = 2.0: first zero of the quartet's term at u = 2.18377; pi/delta = 1.5708; positive before it: True
+      delta = 5.0: first zero of the quartet's term at u = 0.593688; pi/delta = 0.628319; positive before it: False
+FAIL  T1 the first sign change is at pi/delta to 5%, and the term is positive before it
+      predicted: {(5.0, 0.15): True, (5.0, 0.4): True, (2.0, 0.15): False, (2.0, 0.4): True, (0.2, 0.15): False, (0.2, 0.4): False, (0.2, 1.2): False}
+PASS  T2 'a grid sees the quartet iff it reaches past pi/delta' matches all seven logged outcomes
+
+SOME FAIL

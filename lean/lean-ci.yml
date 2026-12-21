@@ -1,0 +1,147 @@
+# Proposed GitHub Actions workflow for KS Lean 4 formalisation (card G-14 / C-02).
+# Claude installs this file into `.github/workflows/lean-ci.yml` after review (Gemini never edits `.github/**`).
+#
+# Enforces every gate of `working docs/current/ai_system_24nov26/LEAN_PLAN.md`:
+#   0. Monthly Actions-minutes cap: stops cleanly at 1,800 of the repo's 2,000 min/month budget.
+#   1. Fetch Mathlib cache + restore `.lake` cache + `lake build` + bundled `leanchecker` (`leanprover/lean-action@v1.7.1`).
+#   2. Build & verify `Audit.lean` (`#print axioms` strictly within {propext, Classical.choice, Quot.sound}).
+#   3. Static integrity check (`lean/scripts/static_check.py`) forbidding sorry/axiom/native_decide/implemented_by/extern/unsafe/macros/elabs/weakening set_option.
+#   4. Comparator + kernel replay (`lean/scripts/run_comparator.py`: `lake comparator` per challenge, `lake check`, `leanchecker`, `lean4export` replay).
+#   5. Build `Mutants/` and confirm every mutant compiles cleanly with zero `sorry`.
+
+name: lean-ci
+
+on:
+  push:
+    paths:
+      - "lean/**"
+      - ".github/workflows/lean-ci.yml"
+  pull_request:
+    paths:
+      - "lean/**"
+      - ".github/workflows/lean-ci.yml"
+  workflow_dispatch:
+    inputs:
+      paranoid:
+        description: "Also run all 5 bundled external kernels via --paranoid (slower)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: lean-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-lean:
+    name: Verify KS Lean 4 (v4.36.0 / Physlib)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    steps:
+      - name: Monthly Actions-minutes budget gate (cap 1,800 / 2,000 min)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          MINUTES_CAP: "1800"
+        run: |
+          python3 - <<'EOF'
+          import datetime, json, math, os, sys, urllib.request
+
+          repo = os.environ["REPO"]
+          token = os.environ["GH_TOKEN"]
+          cap = int(os.environ["MINUTES_CAP"])
+          now = datetime.datetime.now(datetime.timezone.utc)
+          month_start = now.strftime("%Y-%m-01")
+          headers = {
+              "Authorization": f"Bearer {token}",
+              "Accept": "application/vnd.github+json",
+              "X-GitHub-Api-Version": "2022-11-28",
+              "User-Agent": "ks-lean-ci-budget-gate",
+          }
+
+          def api_get(url):
+              req = urllib.request.Request(url, headers=headers)
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  return json.loads(resp.read().decode("utf-8"))
+
+          total_billable_ms = 0
+          run_count = 0
+          page = 1
+          while page <= 20:
+              url = f"https://api.github.com/repos/{repo}/actions/runs?created=%3E%3D{month_start}&per_page=100&page={page}"
+              data = api_get(url)
+              runs = data.get("workflow_runs") or []
+              if not runs:
+                  break
+              for r in runs:
+                  run_count += 1
+                  rid = r.get("id")
+                  if not rid:
+                      continue
+                  try:
+                      timing = api_get(f"https://api.github.com/repos/{repo}/actions/runs/{rid}/timing")
+                      bill = timing.get("billable") or {}
+                      # Weight standard GitHub runner multipliers (UBUNTU=1x, WINDOWS=2x, MACOS=10x)
+                      ms = (
+                          int((bill.get("UBUNTU") or {}).get("total_ms", 0))
+                          + 2 * int((bill.get("WINDOWS") or {}).get("total_ms", 0))
+                          + 10 * int((bill.get("MACOS") or {}).get("total_ms", 0))
+                      )
+                      if ms == 0 and timing.get("run_duration_ms"):
+                          ms = int(timing["run_duration_ms"])
+                      total_billable_ms += ms
+                  except Exception:
+                      pass
+              if len(runs) < 100:
+                  break
+              page += 1
+
+          used_min = math.ceil(total_billable_ms / 60000.0)
+          print(f"[budget-gate] {repo} Actions minutes since {month_start}: {used_min} min across {run_count} run(s) (cap={cap} min)")
+          if used_min >= cap:
+              print(f"::error::Monthly Actions budget cap reached ({used_min} >= {cap} min). Stopping Lean CI to preserve business headroom.")
+              sys.exit(1)
+          print(f"[PASS] Actions budget ok ({used_min}/{cap} min used).")
+          EOF
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Lean, restore Mathlib & .lake caches, build, and run leanchecker
+        uses: leanprover/lean-action@v1.7.1
+        with:
+          lake-package-directory: lean
+          auto-config: false
+          use-github-cache: true
+          use-mathlib-cache: true
+          build: true
+          leanchecker: true
+          leanchecker-args: "KS Audit Mutants"
+
+      - name: Axiom audit (Audit.lean -> standard axioms only)
+        run: python3 lean/scripts/check_axioms.py --lean-dir lean
+
+      - name: Static check (forbid sorry, axiom, native_decide, implemented_by, extern, unsafe, macros/elabs, weakening set_option)
+        run: python3 lean/scripts/static_check.py --lean-dir lean
+
+      - name: Install bubblewrap for sandboxed lake comparator and lake check
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
+      - name: Comparator and kernel replay (lake comparator, lake check, leanchecker, leanexport)
+        run: |
+          EXTRA_ARGS=""
+          if [ "${{ inputs.paranoid }}" = "true" ]; then
+            EXTRA_ARGS="--paranoid"
+          fi
+          python3 lean/scripts/run_comparator.py --lean-dir lean --modules KS Audit Mutants $EXTRA_ARGS
+
+      - name: Build Mutants suite
+        working-directory: lean
+        run: lake build Mutants

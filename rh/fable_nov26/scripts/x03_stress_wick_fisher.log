@@ -1,0 +1,21 @@
+PASS  A  the metric check: hinv*h = 1 at the point
+      div T1 = [0, 0, 0]
+      div K  = [0.561406, 0.695055, 0.00139577]
+PASS  A  div T1 = 0 on the graph hypersurface (to 1e-30)
+PASS  A  control: div K is not zero
+PASS  A  K is not umbilic at the point (the check is not trivial)
+PASS  B  K - (tr K) h = sigma - ((d-1)/d) theta h at d = 2
+PASS  B  K - (tr K) h = sigma - ((d-1)/d) theta h at d = 3
+PASS  B  zeta(d=2) = -1/(16 pi G), Damour's horizon value
+PASS  B  zeta(d=3) = -1/(12 pi G) on the 3-leaf
+PASS  B  eta*theta/s = 1/(4 pi) with s = theta/(4G)
+PASS  C  K_E = -tan(th)/l and K_L = tanh(t)/l
+PASS  C  K_E at th = i t equals -i K_L
+PASS  C  Gauss on S^4: 6/(l cos th)^2 = 6/l^2 + (K^2 - K.K)
+PASS  C  Gauss on dS_4: 6/(l cosh t)^2 = 6/l^2 - (K^2 - K.K)
+PASS  C  on the stack, int tr K dV = (dln a/ds) * W1
+PASS  C  equal to W1 on the rigid stack a = e^s
+PASS  D  Fisher information of a Gaussian with respect to ln(scale) is 2
+PASS  D  4 Var(D) = 2 for D = (xp+px)/2 in the oscillator ground state
+
+ALL PASS

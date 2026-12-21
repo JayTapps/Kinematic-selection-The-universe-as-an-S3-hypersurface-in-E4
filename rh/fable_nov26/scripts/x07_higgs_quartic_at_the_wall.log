@@ -1,0 +1,24 @@
+      at M_Pl, central Buttazzo inputs:
+        g1      run +0.6153   Buttazzo (three-loop) +0.6154   diff -0.0001
+        g2      run +0.5054   Buttazzo (three-loop) +0.5055   diff -0.0001
+        g3      run +0.4873   Buttazzo (three-loop) +0.4873   diff +0.0000
+        y_t     run +0.3831   Buttazzo (three-loop) +0.3825   diff +0.0006
+        lambda  run -0.0151   Buttazzo (three-loop) -0.0143   diff -0.0008
+PASS  V1 the two-loop run reproduces Buttazzo's couplings at M_Pl to 0.004
+      d lambda(M_Pl)/d M_t = -0.0065 per GeV   (Buttazzo's fit: -0.0066)
+PASS  V2 the slope in M_t matches their fit to 15%
+
+      wall: Lambda = sqrt(6 pi) M_Pl = 5.301e+19 GeV   (ln(Lambda/M_Pl) = 1.468)
+      constant shift applied to lambda to match three loops at M_Pl: +0.0008
+
+      inputs: M_t = 172.57 +- 0.29, M_h = 125.2 +- 0.11, alpha_3(M_Z) = 0.118 +- 0.0009
+      lambda(wall)        = -0.0099
+      beta_lambda(wall)   = +2.25e-04   (per unit ln mu)
+      lambda's minimum    = -0.0105 at mu = 3.6e+17 GeV;  beta_lambda = 0 at 3.7e+17 GeV
+      lambda crosses zero at mu = 5.0e+10 GeV
+      errors on lambda(wall): M_t -0.0019, M_h +0.0003, alpha_3 +0.0024, theory ~0.002; total 0.0036
+      so lambda(wall) = -0.0099 +- 0.0036: 2.7 sigma from zero
+      lambda(wall) = 0 at M_t = 171.02 GeV   (Buttazzo's stability bound: M_t < 171.53 +- 0.42)
+      at that M_t: beta_lambda(wall) = +1.86e-04, lambda's minimum = -0.0005 at 4.9e+17 GeV
+
+VALIDATION PASSED

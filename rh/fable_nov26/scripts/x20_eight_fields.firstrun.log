@@ -1,0 +1,20 @@
+      Mellin transform of the sawtooth at s = 0.6: 3.25079696645;  -zeta(s)/s = 3.25443574704
+FAIL  N1 the sawtooth's Mellin transform is -zeta(s)/s
+      2 + gamma - ln 4 pi = 0.04619141793;  2 xi'/xi(1) = 0.04619141793;  300 zeros + tail = 0.046198174
+PASS  N2 the criterion's constant = 2 xi'/xi(1) = the zeros' Schwinger function at k = 1/2
+      A(2/3): formula 0.882207, direct 0.882207
+      A(3/5): formula 0.820669, direct 0.820669
+      A(1/4): formula 0.464403, direct 0.464403
+PASS  N3 the sawtooth's autocorrelation formula against direct integration
+      N = 10: d_N^2 = 0.023772;  d_N^2 ln N = 0.05474   (2 + gamma - ln 4 pi = 0.04619)
+      N = 30: d_N^2 = 0.014530;  d_N^2 ln N = 0.04942   (2 + gamma - ln 4 pi = 0.04619)
+      N = 60: d_N^2 = 0.011471;  d_N^2 ln N = 0.04697   (2 + gamma - ln 4 pi = 0.04619)
+      N = 120: d_N^2 = 0.009726;  d_N^2 ln N = 0.04656   (2 + gamma - ln 4 pi = 0.04619)
+PASS  N4 d_N^2 decreases, and d_N^2 ln N is between 0.03 and 0.15 at N = 60, 120
+PASS  G1 the Alexandrov-Fenchel form: 4 - n^2 on the sphere (one positive level, one null); 4 + p^2 > 0 turned
+PASS  Q1 the total two-leaf correlator is 1/(8 sinh^2(tau/2))
+PASS  H1 around the full turn a zero's mode picks up -e^(-2 pi gamma); a level's mode returns
+      zeros of K_iw(0.2) in w: [1.4436 2.494  3.4203];  sqrt of Dirichlet eigenvalues: [1.4436 2.494  3.4203]
+PASS  L1 the zeros of K_iw(x) are the spectrum of the Liouville wall with a hard wall at ln x
+
+SOME FAIL

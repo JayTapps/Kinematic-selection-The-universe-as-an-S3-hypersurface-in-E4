@@ -1,0 +1,25 @@
+PASS  A1 chi -> n chi sends sin(m chi) to sin(n m chi) (m = 3, n = 5)
+PASS  A2 'wind n times and advance by ln n' leaves the age u - ln m unchanged
+PASS  A2 the advance alone changes the age
+      W(d) from zeros : ['0.0188116', '-0.0147239', '0.0115891', '-0.00782718', '-0.000568745'] ...
+      W(d) from primes: ['0.0188094', '-0.0147243', '0.0115891', '-0.00782718', '-0.000568745'] ...   max difference 2.18e-6
+FAIL  B1 Bombieri's explicit formula reproduces the sum over zeros at all 12 separations
+      eigenvalues of W (primes and wall only): min -2.317e-06, max 1.247e-01
+FAIL  B2 Weil's form is positive semidefinite on the test space
+PASS  B3 the pole part is a b^T + b a^T: one positive, one negative eigenvalue, the rest zero
+      comb-plus-wall form P: 2 positive, 10 negative eigenvalues
+      eigenvalues of P: [-3.1908e-01 -1.2374e-01 -7.6975e-02 -8.7407e-03 -7.5514e-03 -4.7777e-05
+ -3.7697e-05 -1.4513e-05 -1.2423e-05 -6.3750e-06  7.6282e-07  1.8222e+00]
+FAIL  B4 the comb-plus-wall form has exactly one positive eigenvalue (Lorentzian)
+PASS  B5 the leaf's Alexandrov-Fenchel form 4 - n^2: one positive direction, four null, the rest negative
+      L = 20: eigenvalues in [-6.19e-16, 1.0000000000], tr K = 20.0000000000, tr K(1-K) = 0.64955 (formula 0.64955)
+PASS  C1 0 <= K <= 1 at L = 20
+PASS  C2 tr K = L exactly at L = 20
+PASS  C3 number variance = (ln(2 pi L) + gamma + 1)/pi^2 at L = 20 (1%)
+      L = 40: eigenvalues in [-6.63e-16, 1.0000000000], tr K = 40.0000000000, tr K(1-K) = 0.71978 (formula 0.71978)
+PASS  C1 0 <= K <= 1 at L = 40
+PASS  C2 tr K = L exactly at L = 40
+PASS  C3 number variance = (ln(2 pi L) + gamma + 1)/pi^2 at L = 40 (1%)
+
+SOME FAIL
+exit 0

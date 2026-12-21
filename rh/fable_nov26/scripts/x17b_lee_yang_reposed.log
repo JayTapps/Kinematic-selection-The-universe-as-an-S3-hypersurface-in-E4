@@ -1,0 +1,13 @@
+PASS  B2 one clock per level: E[((pi/2) S1)^(s/2)] = (2^(1-s) - 1)/(1 - s) 2 xi(s) at s = 2, 4, 6
+      mesh: 16704 points to y = 230; last value 4.6e-134
+      Lambda(2.0) = 1.89857001286164e-10;  residue sum 1.89857001286164e-10
+      Lambda(3.0) = 1.37983934516675e-16;  residue sum 1.37983934516675e-16
+      |term_8/term_1| at u = 0.3: 8.69e+4; at u = 1.0: 0.000116; slope of ln|1/Xi'|: 0.712 (pi/4 = 0.7854)
+PASS  C1b residue sum matches at u = 2, 3; it diverges below pi/4 and the growth rate is pi/4
+      zeta, spacing 1.2 (window 12): strictly totally positive to order 11: True; Lambda(12) = 7.8006e-72
+PASS  C2b the true Lambda is strictly totally positive on the window of 12
+      quartet 0.2 off the line, spacing 1.2: totally positive: True; fails at order None; first negative value at u = None
+FAIL  C3b a quartet 0.2 off the line fails total positivity on the window of 12
+
+SOME FAIL
+exit 0

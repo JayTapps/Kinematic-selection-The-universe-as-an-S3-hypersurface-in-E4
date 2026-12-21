@@ -1,0 +1,49 @@
+rows parsed: 37  cells: 296
+canon-tagged cells: 10
+col 1: E=22  O=0  M=1  X=0  ?=14  -=0
+col 2: E=9  O=6  M=0  X=11  ?=11  -=0
+col 3: E=8  O=8  M=1  X=5  ?=14  -=1
+col 4: E=16  O=4  M=3  X=0  ?=14  -=0
+col 5: E=16  O=3  M=9  X=2  ?=6  -=1
+col 6: E=11  O=6  M=1  X=4  ?=14  -=1
+col 7: E=17  O=1  M=6  X=4  ?=8  -=1
+col 8: E=10  O=1  M=18  X=3  ?=5  -=0
+
+grid (rows 1..N, columns 1..8):
+ 1 E O X O E ? O ?   the plane of the advance
+ 2 ? O ? E M ? E M   one orientation, one reflection
+ 3 E X O E O ? M O   the wall
+ 4 E X O ? M ? E E   the lift
+ 5 ? E ? ? ? E M M   the nodes and the Jacobian
+ 6 ? X ? O O ? ? E   Frobenius and the slip
+ 7 E X ? E E E X ?   the Paneitz kernel and the well
+ 8 ? ? E ? ? E E M   ignitions minus the continuum
+ 9 E E ? E E E E M   the Steiner ladder
+10 ? ? O ? M X ? E   $n = 3$ and the chiral split
+11 E X O E E ? E E   smooth background and corrugations
+12 E X O E O X X M   $\ell = 1$
+13 ? E ? E E O ? M   the Flamm throat
+14 E ? E ? ? ? E ?   the degenerate seam
+15 E X ? E E ? E M   the tension $\sigma$
+16 ? O ? E E ? E M   the closed leaf
+17 E ? E E E X ? X   the stiffness kernel
+18 ? ? X O ? E X E   the four-dimensional 2-form
+19 E ? E ? E ? E M   instantons and Chern–Simons levels
+20 E E ? E M E ? M   the measure
+21 E E E E M X E E   the Gauss map and its degree
+22 E O O O X O E M   reflection positivity
+23 ? ? ? M M ? ? M   spin and statistics
+24 E O ? ? E O ? ?   the first leaves
+25 E X O E M O X ?   horizons
+26 E ? M ? E O E M   the stage operator and its heat trace
+27 ? O O ? M M M M   Bernoulli numbers
+28 E X E E E ? E M   the closed-leaf Gauss law
+29 E X X ? E O E X   curvature as a boundary term
+30 E ? ? E M ? ? M   the charged throat
+31 E E ? M E - - E   the realizability operator
+32 M E ? ? E E M X   the exact radial graph
+33 ? ? E ? ? E E E   support coordinates
+34 ? E X ? E E M E   the shell family
+35 E X X M X E E E   placement
+36 ? E - E - E E M   absolute curvature
+37 ? ? E ? ? ? M M   restricted parallel spinors

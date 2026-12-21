@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leafgeom"
+version = "0.1.0"
+description = "Hypersurfaces of Euclidean four-space: realizability from the metric, curvatures, integral geometry, in one call"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "J. Thrussell"}]
+requires-python = ">=3.9"
+dependencies = ["sympy>=1.10", "numpy>=1.22"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Scientific/Engineering :: Mathematics", "Topic :: Scientific/Engineering :: Physics", "License :: OSI Approved :: MIT License"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+gui = ["streamlit", "matplotlib"]
+
+[project.scripts]
+leafgeom = "leafgeom.__main__:main"
+
+[tool.setuptools]
+packages = ["leafgeom"]

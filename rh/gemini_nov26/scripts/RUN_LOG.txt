@@ -1,0 +1,84 @@
+Run log: rh/gemini_nov26/scripts (Gemini's test_641-650, from branch gemini-extensions-19nov26).
+Run 25 November 2026, each script on its own with python3 -I from an empty directory. Python 3.13.18.
+
+== test_641_weil_sharp_wall_slater.py   exit 0   3 s
+[PASS] P0 [C1] Weil explicit-formula Gaussian calibration: W_spec=0.106133126608, diff_freq=7.35e-17, diff_pos=9.36e-14
+[PASS] P1 [C2] Two-step sharp-wall probe G2 > 0: X=10: det=5.880e-03, min_eig=4.1528e-02; X=50: det=3.678e-03, min_eig=4.0549e-02; X=200: det=1.487e-03, min_eig=1.8709e-02
+[PASS] P2 [C2] Inter-ignition shell matrix W_m > 0: m=4: min_eig=1.819e-02, logdet=-10.46; m=8: min_eig=4.057e-03, logdet=-23.02; m=12: min_eig=1.503e-03, logdet=-36.16; m=16: min_eig=7.516e-04, logdet=-49.62; m=20: min_eig=4.255e-04, logdet=-63.53
+[PASS] P3 [C2] Cauchy-Binet / Slater determinant identity: m=2: det=4.9014e-12, rel_err=4.94e-15; m=3: det=1.9550e-21, rel_err=5.95e-12; m=4: det=3.4534e-31, rel_err=8.71e-11
+[PASS] P4 [C3] Off-line zero falsification & kinematic tightening: ctrl=0.0e+00; m20(d=0.35 add)=-3.814e-03, (d=0.45 split)=-1.504e-03; m25(true)=+6.633e-04, (d=0.20 add)=-6.244e-03, (d=0.35 split)=-8.825e-02
+
+ALL CHECKS PASSED (5/5).
+
+== test_642_weil_phi1_schauder.py   exit 0   5 s
+[PASS] P1 [C2] Exact Phi_1 Mellin & closed-form H_0 identities: sym_diff=0, d2_err=0.00e+00, max_mellin_err=4.00e-17, max_conv_err=6.22e-25
+[PASS] P2 [C2] Arithmetic (+PNT tail) vs Spectral M_jk match: max|M_a - M_s|=3.55e-11, M(1,1)=6.078701060263e-06
+[PASS] P3 [C3] Spectral positivity & truncation-floor diagnostic: spec_min={2: '4.17e-07', 4: '1.29e-11', 6: '4.52e-15', 8: '7.22e-18'}; arith_min(2,4,6)=(+4.17e-07, +9.80e-12, -9.50e-12)
+[PASS] P4 [C3] Synthetic off-line zero detection on M_m: m=4 (d=1e-02): min_eig=-2.39e-10; m=6 (d=1e-04): min_eig=-2.94e-15; m=8 (d=1e-04): min_eig=-7.44e-14
+
+ALL CHECKS PASSED (4/4).
+
+== test_643_causal_ceiling_rh.py   exit 0   2 s
+[PASS] P1 [C2] Pre-ignition causal ceiling C(L) < 1: 2L=0.50: |P_ign|=0.0e+00, n+=1, C=0.960270; 2L=0.68: |P_ign|=0.0e+00, n+=1, C=0.995662
+[PASS] P2 [C2] Pair ceiling breach at 2L~0.89 & prime clamping C_tot(L) < 1: 2L=0.85: C_pair=0.996755; 2L=0.90: C_pair=1.001234>1 (n+=1), C_tot=0.997034<1; 2L=1.4: n+(Pp)=2, C_tot=0.997911; 2L=2.0: n+(Pp)=2, C_tot=0.999243; 2L=3.0: n+(Pp)=3, C_tot=0.999678; 2L=4.0: n+(Pp)=4, C_tot=0.999789; 2L=5.0: n+(Pp)=5, C_tot=0.999797
+[PASS] P3 [C3] Shifted-wall sqrt(n^2-1) breaches ceiling: 2L=3.00: n+=4, minW=-1.947e-01, C=inf
+[PASS] P4 [C3] Synthetic off-line zero punches through ceiling C > 1: ctrl=0.0e+00; delta=0.30: n+(P_fake)=2, minW=-1.361e-01, C_fake=inf
+[PASS] P5 [C2] Cayley-Pick passivity |S(s)| < 1 & Pick >= 0 (with off-line breach): max|S|=0.990699<1, min_eig(Pick)=+1.04e-16, off-line min_eig=-5.212e-02
+
+ALL CHECKS PASSED (5/5).
+
+== test_644_preignition_boost_spectrum.py   exit 0   10 s
+[PASS] P1 [C2] Zero-prime pre-ignition boost spectrum (2L=0.68): #pp=0, n-W=0, n-K=0, g1=14.182412 (true 14.134725, rel_err=0.337%)
+[PASS] P2 [C2] Prime-by-prime locking to machine precision: 2L=0.95(1pp): e1=1.4e-04, e2=1.8e-02; 2L=1.25(2pp): e1=1.3e-08, e2=6.1e-06; 2L=2.25(7pp): e1=2.6e-12, e2=1.4e-12; 2L=3.0(12pp): e1=1.3e-13, e2=3.2e-14
+[PASS] P3 [C3] Pure-pairs odd-first tachyon birth (ln 2 < r_odd < r_even): r_odd=0.75133 (e^2L=2.1198), r_even=0.84863; at 2L=0.80: n-W=0, n-K=1, min_lam=-630.2; at 2L=1.00: n-W=1, #cplx=2
+[PASS] P4 [C3] Gravity-wall sqrt(n^2-1) breaks spectrum (tachyons & complex modes): 2L=1.00: n-W=1, min_lam=-1.040; 2L=2.25: n-W=4, #cplx=6
+
+ALL CHECKS PASSED (4/4).
+
+== test_645_semilocal_baton_handoff.py   exit 0   24 s
+[PASS] P1 [C2] Ordered baton hand-off & shrinking overshoot: S=[]->p=2: dL_odd=+0.05727, dL_even=+0.12726; S=[2]->p=3: dL_odd=+0.02490, dL_even=+0.04575; S=[2, 3]->p=5: dL_odd=+0.01284, dL_even=+0.02396
+[PASS] P2 [C2] Missing-prime negative-autocorrelation rescue: p=2: W(-1.04e-03->+2.01e-03), K(-3.3->+2.1); p=3: W(-3.07e-03->+3.89e-03), K(-10.6->+6.3); p=5: W(-2.20e-02->+1.58e-02), K(-47.7->+22.9); p=7: W(-5.03e-02->+3.32e-02), K(-111.2->+36.7)
+[PASS] P3 [C3] Single-prime irreplaceability (all 8 primes <= 19): -p=2: minW=-8.386e-01, minK=-403.4; -p=7: minW=-1.103e+00, minK=-481.7; -p=13: minW=-8.448e-01, minK=-288.4; -p=19: minW=-7.068e-04, minK=-26.5
+
+ALL CHECKS PASSED (3/3).
+
+== test_646_unitary_cmv_verblunsky_rh.py   exit 0   17 s
+[PASS] P1 [C2] Caratheodory-Li c_k = 1/2 Delta^2(lambda_k^Li) & Szego ratio: |c0 - C1/2|=0.0, max_d2_err=2.0e-179, max_szego_err=1.45e-180
+[PASS] P2 [C2] S4 Prop 3.1 / Heine-Szego U(N) Haar Slater determinant identity: max relative error (N=2,3,4) = 8.941e-172
+[PASS] P3 [C2] Verblunsky ceiling |alpha_k|<1 & Unitary CMV zero extraction: all|a|<1=True, alt=True, ||U30^T U30-I||=2.2e-16, N=30 errs(g1..5)=['1.0e-13', '1.8e-13', '5.6e-13', '2.0e-08', '2.6e-06']
+[PASS] P4 [C3] Falsification showdown: KS single-clock & S4 Verblunsky vs Li: 1-clock |a0|=1.866>1; d=0.05: S4 breaches N=8 (Li >0 thru n=34); d=0.01: S4 breaches N=10 (Li >0 thru n=34); d=1e-4: S4 breaches N=14 (Li >0 thru n=34)
+
+ALL CHECKS PASSED (4/4).
+
+== test_647_krein_string_cauer_lc_rh.py   exit 0   4 s
+[PASS] P1 [C2] OS symmetry at s=1/2 & exact S^3 leaf Krein string: even_err=1.63e-155, max_leaf_err=2.42e-121
+[PASS] P2 [C2] Passive Cauer LC / Krein string positivity (40 params): all_pos=True, a_j in [14.361, 173.16]
+[PASS] P3 [C2] 1D Markov Jacobi J_20 zeros & simple-zero multiplicities: errs(g1..6)=['0.0e+00', '0.0e+00', '3.6e-15', '1.1e-14', '7.1e-15', '1.8e-10'], max|mult(1..5)-1|=5.77e-15
+[PASS] P4 [C2] Weyl-Titchmarsh resolvent & Schoenberg Markov exit-law match: max_rel_err(m(k^2))=1.70e-16, max_rel_err(xi(1/2)/xi(1/2+k))=1.21e-13
+[PASS] P5 [C3] Falsification showdown: KS single-clock & Krein/Cauer vs Newman: 1-clock a_5=-3.75<0; d=0.05: a_8=-84.2<0 (n=5); d=0.01: a_10=-7.57<0 (n=6); d=1e-4: a_14=-0.645<0 (n=8); d=1e-6: a_17=-16.4<0 (n=9)
+
+ALL CHECKS PASSED (5/5).
+
+== test_648_bohm_nodes_and_gue.py   exit 0   6 s
+[PASS] P1 [C2] Sturm-Liouville / Bohm nodal count & interlacing on J_20: nodes(k=1..12)=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], strict_interlacing=True
+[PASS] P2 [C2] Frequency-space zero-node pinning & standing-wave nodes: max_offdiag_node=3.78e-12, pos_nodes(0,L)=[5, 7, 9, 10, 11, 13], max_hw_diff=2
+[PASS] P3 [C2] 53-zero extraction & GUE repulsion from 12 prime powers: #pp=12, matched=53 (e25=2.59e-10, e40=1.35e-05), <r>=0.62145 (true 0.62155), s_min=0.387, f(<0.3)=0.0, Var=0.1120
+[PASS] P4 [C3] Clock-I & Poisson controls cleanly separated from KS Clock II: Clock-I: <r>=1.000, Var=0.0e+00 | Poisson: <r>=0.3825 (ex 0.3863), Var=1.027, f(<0.3)=26.5%
+
+ALL CHECKS PASSED (4/4).
+
+== test_649_polya_backbone_krein_string.py   exit 0   14 s
+[PASS] P1 [C2] 60-parameter zeta Cauer LC positivity (360 digits) & Z > pi: all60_pos=True, a_j in [14.361, 247.576], Z15=3.2397 (>pi), Z29=3.7207
+[PASS] P2 [C3] KS bare n=1 cusp kernel matches a_0..a_4 then explodes at a_6: max_rel_err(a_0..a_4)=2.50%, a_6(n=1)=-2596.71 (vs zeta 38.04)
+[PASS] P3 [C2] Polya Liouville-Morse smooth backbone tracks zeta Cauer ladder: all24_Polya_pos=True, ripple delta_k (k=2..23) in [-8.29%, +12.70%], max_Z_rel(j=1..11)=5.82%
+
+ALL CHECKS PASSED (3/3) in 13.9s.
+
+== test_650_prime_ripple_rigidity.py   exit 0   13 s
+[PASS] P1 [C2] 60-param prime ripple vs Polya (360d): shrinking RMS & impedance lock: I0_err=2.9e-362, range=[-8.99%, +12.70%], band_RMS=(6.29%>4.26%>3.84%), corr_eo=+0.589, rms_dZ=2.29%
+[PASS] P2 [C2] Smooth RvM zero-bias ladder (k=0..29): d0=-0.94%, d1=-4.44%, range=[-8.74%, +8.62%], RMS=4.59%
+[PASS] P3 [C2] Ensemble rigidity showdown (zeta vs GUE vs Poisson): RMS(k=2..29): zeta=4.67% << GUE=12.15% << Poisson=26.85%
+[PASS] P4 [C3] Toda-lattice off-line soliton defect (delta=1e-4): pre_max=12.7%, spike(k=13..16)=(+183.4%, -101.5%, -244.4%, +8.4%)
+
+ALL CHECKS PASSED (4/4) in 12.6s.
+

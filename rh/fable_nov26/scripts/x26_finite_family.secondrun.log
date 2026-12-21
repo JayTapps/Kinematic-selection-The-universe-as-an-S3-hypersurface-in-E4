@@ -1,0 +1,22 @@
+      mesh: 7680 points to r = 80
+      P(Phi, f_j) against 2 A(Phi) A(f_j): largest difference 3.12e-25
+FAIL  K1 P(Phi, f) = 2 A(Phi) A(f) on all nine profiles, from pairs and ignitions alone
+      P(Phi, Phi) = 0.5
+PASS  K2 P(Phi, Phi) = 2 A(Phi)^2 = 1/2
+      P alone, even profiles: eigenvalues ['-4.96', '-0.155', '-0.0357', '-0.000146', '-4.56e-6', '-5.09e-11', '1.73e-6', '1.5', '20.1']
+      P = 2 A A^T - W(zeros): largest difference 5.71
+FAIL  K3 P alone on the even profiles: exactly one positive eigenvalue, eight negative
+      ignitions on the wall's spectrum: eigenvalues ['-4.83', '-0.288', '-0.261', '-0.139', '0.00693', '0.138', '0.251', '1.52', '20.1']
+PASS  K4 with the wall's spectrum, P alone has at least two positive eigenvalues
+      Pick matrix of xi'/xi on 18 points: smallest eigenvalue 1.65e-29, largest 14.6
+PASS  L1 the Pick matrix is positive semidefinite: the Cayley transform of xi'/xi is a contraction on the grid
+      quartet 0.2 off the line: smallest eigenvalue on all 18 points -38.0; on the six far points alone -0.00116 (largest 1.44)
+PASS  L2 with a quartet off the line the Pick matrix has a negative eigenvalue
+      |E(x+iy)|^2 - |E(x-iy)|^2 = -0.00016053827;  -4y(Xi'^2 - Xi Xi'') = -0.00016053747
+PASS  M1 for E = Xi - i Xi' the boundary slope is MINUS the Laguerre expression
+      lowest eigenvalue 1.565e-11; shares of zeros 1..6: ['3.66e-8', '1.95e-6', '3.21e-6', '0.737', '0.263', '7.71e-6']; fifth zero's weight 7.11e-12
+PASS  M2 x22's smallest eigenvalue is set by the family: four zeros cancelled, the fifth's weight left
+      best L2 approximation of Phi by x22's nine Gaussians: relative error 0.2186
+PASS  M3 x22's nine Gaussians do not approximate Phi (relative error above 0.05)
+
+SOME FAIL

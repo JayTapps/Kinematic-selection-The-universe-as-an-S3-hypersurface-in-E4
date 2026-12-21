@@ -1,0 +1,17 @@
+PASS  C1 one field: first order the lift, second order dh x dh; second variation at fixed volume is the dent operator
+PASS  C2 helicity-s modes per chirality at level n: n^2 - s^2, the eigenvalue of D_0 - s^2
+      first failure of multiplicativity: s = 1 at (2, 3), s = 2 at (3, 4)
+PASS  C3 only the scalar ladder's count is multiplicative
+      separation 0.0: digamma side -0.0244309701024304273;  pair-kernel side -0.0244309701024304273
+      separation 0.375: digamma side 0.180982611426791734;  pair-kernel side 0.180982611426791734
+PASS  H1 the heat-trace part of the form is the kernel K(v) = e^(-v/2)/(1 - e^(-2v)), subtracted at zero separation
+FAIL  H2 K = half-density x trace of the squared angular transfer = its trace over half-turn-even modes
+      tilt k = 0: Fisher (ln xi)'' = 0.046209986;  the first zero's own term 0.01001
+      tilt k = 5: Fisher (ln xi)'' = 0.041409769;  the first zero's own term 0.006918
+      tilt k = 20: Fisher (ln xi)'' = 0.02060957;  the first zero's own term -0.001113
+      tilt k = 40: Fisher (ln xi)'' = 0.01140494;  the first zero's own term -0.0008645
+PASS  F1 Fisher metric of the tilt family is positive at every real tilt, past where the first zero's term turns negative
+      Laguerre expression x e^(pi E/2) on 0 <= E <= 60: smallest value 0.01142
+PASS  F2 on the turned axis the same positivity is Laguerre's inequality: holds on 0 <= E <= 60
+
+SOME FAIL

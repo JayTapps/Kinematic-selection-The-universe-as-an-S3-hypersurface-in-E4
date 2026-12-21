@@ -1,0 +1,8 @@
+PASS  W1 |Gamma(1 + ik)|^2 = pi k/sinh(pi k)
+PASS  W2 the law of ln(e/e') is (1/4) sech^2(u/2)
+      mass of g on u < 0: 0.6321205588;  1 - 1/e = 0.6321205588
+PASS  W3 the one-clock profile is two-sided: mass 1 - 1/e on u < 0
+PASS  W4 one pair of clocks per level at rate n gives the same law
+PASS  W5 the trivial zeros are the even exponents, where the half turn is trivial
+
+ALL PASS

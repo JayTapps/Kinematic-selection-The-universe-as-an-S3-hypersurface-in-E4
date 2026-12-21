@@ -1,0 +1,21 @@
+PASS  A1 E[e^(k theta)] on the full turn = sinh(pi k)/(pi k) = prod (1 + k^2/n^2); zero at k = i n
+PASS  A2 the leaf's Schoenberg function is (1/4) sech^2(u/2)
+PASS  A3 [sech^2] on an 11-point grid is strictly totally positive
+PASS  B1 E[R^2], E[R^4], E[R^6] are those of two exponential clocks per level at rate 2 n^2
+      E[R^2], E[R^4], E[R^6] = pi**2/6 , pi**4/30 , pi**6/126
+      mesh: 4992 points to y = 260; last value of xi(1/2)/xi(1/2+y): 5.53e-158
+      Lambda(0.3) = 0.674914239178;  eight-zero residue sum -289552.790313
+      Lambda(1.0) = 0.000245157853995;  eight-zero residue sum 0.000245153195625
+FAIL  C1 Lambda from the Euclidean axis = the sum over zeros (1e-12 at u = 1; 1e-5 at u = 0.3 with eight zeros)
+      zeta, spacing 0.15: strictly totally positive to order 11: True
+      zeta, spacing 0.4: strictly totally positive to order 11: True
+PASS  C2 [Lambda((i-j)h)] is strictly totally positive on both 11-point grids
+      quartet 0.2 off the line: lowest failing order at h = 0.15, 0.4: [None, None]
+      quartet 2.0 off the line: lowest failing order at h = 0.15, 0.4: [None, 1]
+      quartet 5.0 off the line: lowest failing order at h = 0.15, 0.4: [1, 1]
+PASS  C3 a quartet 5 off the line fails total positivity within order 11 at one of the spacings
+      (-1)^(n+1) kappa_2n, n = 1..8: ['0.04621', '0.00044607', '3.4602e-5', '6.6834e-6', '2.3323e-6', '1.2675e-6', '9.8428e-7', '1.0321e-6']
+PASS  D1 the cumulants of the advance variable alternate in sign to order 16
+PASS  D2 kappa_6 = 2 * 5! * sum over zeros of gamma^-6
+
+SOME FAIL

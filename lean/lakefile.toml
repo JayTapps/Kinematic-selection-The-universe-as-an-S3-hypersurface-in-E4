@@ -1,0 +1,26 @@
+name = "KS"
+
+# Enable Lake's artifact cache (matches Physlib) so CI and Colab fetch prebuilt oleans.
+enableArtifactCache = true
+restoreAllArtifacts = true
+
+defaultTargets = ["KS", "Mutants", "Audit"]
+
+# Depend on Physlib and inherit its pinned Mathlib (v4.36.0) and Batteries/Aesop/Qq pins
+# so the whole formalisation shares one consistent toolchain and library version.
+[[require]]
+name = "Physlib"
+git = "https://github.com/leanprover-community/physlib.git"
+rev = "1c3c16e796fb270aa85cdd488b19d3a086299a46"
+
+[[lean_lib]]
+name = "KS"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Mutants"
+
+[[lean_lib]]
+name = "Audit"

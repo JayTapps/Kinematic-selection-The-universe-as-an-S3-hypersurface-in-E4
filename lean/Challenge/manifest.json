@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  },
+  "challenges": [
+    {
+      "id": "T0-MA-2.3",
+      "status": "draft",
+      "challenge_module": "Challenge.MAAdjugate",
+      "solution_module": "KS.MA.Adjugate",
+      "theorem_names": [
+        "KS.Challenge.ma_det_adjugate",
+        "KS.Challenge.ma_adjugate_adjugate"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T1-MA-2.4",
+      "status": "draft",
+      "challenge_module": "Challenge.MAAdjugateDiff",
+      "solution_module": "KS.MA.AdjugateDiff",
+      "theorem_names": [
+        "KS.Challenge.ma_hasDerivAt_adjugate",
+        "KS.Challenge.ma_dAdjugate_injective",
+        "KS.Challenge.ma_dAdjugate_singular"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T1-MA-ThmA1",
+      "status": "draft",
+      "challenge_module": "Challenge.MATheoremA1",
+      "solution_module": "KS.MA.TheoremA",
+      "theorem_names": [
+        "KS.Challenge.ma_gate",
+        "KS.Challenge.ma_det_smul_one",
+        "KS.Challenge.ma_hyperbolic_fails_gate"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T1-MA-ThmA2",
+      "status": "draft",
+      "challenge_module": "Challenge.MATheoremA2",
+      "solution_module": "KS.MA.TheoremA",
+      "theorem_names": [
+        "KS.Challenge.ma_adjugate_Ktilde"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T1-MA-ThmA3",
+      "status": "draft",
+      "challenge_module": "Challenge.MATheoremA3",
+      "solution_module": "KS.MA.TheoremA",
+      "theorem_names": [
+        "KS.Challenge.ma_branch",
+        "KS.Challenge.ma_adjugate_eq_iff"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T1-MA-ThmA5",
+      "status": "draft",
+      "challenge_module": "Challenge.MATheoremA5",
+      "solution_module": "KS.MA.TheoremA",
+      "theorem_names": [
+        "KS.Challenge.ma_posDef_iff_Ktilde",
+        "KS.Challenge.ma_adjugate_posDef_iff",
+        "KS.Challenge.ma_not_negDef"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T1-MA-ThmA5Sig",
+      "status": "draft",
+      "challenge_module": "Challenge.MATheoremA5Sig",
+      "solution_module": "KS.MA.TheoremA5Sig",
+      "theorem_names": [
+        "KS.Challenge.ma_indefinite_signature_M",
+        "KS.Challenge.ma_indefinite_signature_Ktilde"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T3-MA-Lem41",
+      "status": "draft",
+      "challenge_module": "Challenge.MALemma41",
+      "solution_module": "KS.MA.Symbol",
+      "theorem_names": [
+        "KS.Challenge.ma_lemma41_sigma2DM",
+        "KS.Challenge.ma_lemma41_sigma2DM_gauge",
+        "KS.Challenge.ma_lemma41_adj2_involutive",
+        "KS.Challenge.ma_lemma41_dAdjPoly",
+        "KS.Challenge.ma_lemma41_dAdj_outer",
+        "KS.Challenge.ma_lemma41_codSymbol_ker"
+      ],
+      "definition_names": [
+        "KS.Defs.sigma2DM",
+        "KS.Defs.adj2",
+        "KS.Defs.projPerp",
+        "KS.Defs.symProd",
+        "KS.Defs.dAdjPoly",
+        "KS.Defs.outer3",
+        "KS.Defs.compQ",
+        "KS.Defs.codSymbol"
+      ]
+    },
+    {
+      "id": "T3-MA-ThmB",
+      "status": "draft",
+      "challenge_module": "Challenge.MATheoremB",
+      "solution_module": "KS.MA.Symbol",
+      "theorem_names": [
+        "KS.Challenge.ma_theoremB_rank",
+        "KS.Challenge.ma_theoremB_ker",
+        "KS.Challenge.ma_theoremB_TT_injective_iff",
+        "KS.Challenge.ma_theoremB_umbilic_iff"
+      ],
+      "definition_names": [
+        "KS.Defs.symbolFLin",
+        "KS.Defs.gaugeSubspace",
+        "KS.Defs.compQ",
+        "KS.Defs.TTAt",
+        "KS.Defs.firstNewton",
+        "KS.Defs.projPerp"
+      ]
+    },
+    {
+      "id": "T3-MA-Cor42",
+      "status": "draft",
+      "challenge_module": "Challenge.MACor42",
+      "solution_module": "KS.MA.Symbol",
+      "theorem_names": [
+        "KS.Challenge.ma_cor42_ker_immersions",
+        "KS.Challenge.ma_cor42_sliceS",
+        "KS.Challenge.ma_cor42_TT_compl_iff",
+        "KS.Challenge.ma_cor42_TT_char_iff",
+        "KS.Challenge.ma_cor42_convex_TT_admissible"
+      ],
+      "definition_names": [
+        "KS.Defs.symbolFLin",
+        "KS.Defs.gaugeSubspace",
+        "KS.Defs.sliceS",
+        "KS.Defs.compQ",
+        "KS.Defs.TTAt",
+        "KS.Defs.firstNewton"
+      ]
+    },
+    {
+      "id": "T3-MA-Lem73",
+      "status": "draft",
+      "challenge_module": "Challenge.MALemma73",
+      "solution_module": "KS.MA.Shells",
+      "theorem_names": [
+        "KS.Challenge.ma_lemma73_unit_normal",
+        "KS.Challenge.ma_lemma73_chart_flow"
+      ],
+      "definition_names": [
+        "KS.Defs.mobiusE",
+        "KS.Defs.mobiusN",
+        "KS.Defs.chartW"
+      ]
+    },
+    {
+      "id": "T3-MA-Prop76",
+      "status": "draft",
+      "challenge_module": "Challenge.MAProp76",
+      "solution_module": "KS.MA.Shells",
+      "theorem_names": [
+        "KS.Challenge.ma_prop76_hyperboloid",
+        "KS.Challenge.ma_prop76_metric",
+        "KS.Challenge.ma_prop76_conformal_factor",
+        "KS.Challenge.ma_prop76_timelike_curve",
+        "KS.Challenge.ma_prop76_nesting_iff"
+      ],
+      "definition_names": [
+        "KS.Defs.lorentzV",
+        "KS.Defs.lorentzQ",
+        "KS.Defs.lorentzB",
+        "KS.Defs.lorentzN",
+        "KS.Defs.mobiusE",
+        "KS.Defs.chartW"
+      ]
+    },
+    {
+      "id": "T1-MA-Prop8.1",
+      "status": "draft",
+      "challenge_module": "Challenge.MAProp81",
+      "solution_module": "KS.MA.PolyForms",
+      "theorem_names": [
+        "KS.Challenge.ma_prop81_polyT_eq",
+        "KS.Challenge.ma_prop81_polyR_eq",
+        "KS.Challenge.ma_prop81_equiv_on_U",
+        "KS.Challenge.ma_prop81_trace_zero",
+        "KS.Challenge.ma_prop81_cyclic_identity",
+        "KS.Challenge.ma_prop81_dualW"
+      ],
+      "definition_names": [
+        "KS.Defs.polyT",
+        "KS.Defs.polyR",
+        "KS.Defs.codKTilde",
+        "KS.Defs.divFreeM",
+        "KS.Defs.polyP",
+        "KS.Defs.dualW"
+      ]
+    },
+    {
+      "id": "T3-MA-Prop82",
+      "status": "draft",
+      "challenge_module": "Challenge.MAProp82",
+      "solution_module": "KS.MA.PolyForms",
+      "theorem_names": [
+        "KS.Challenge.ma_prop82_rank_adjugate",
+        "KS.Challenge.ma_prop82_rank2_not_adjugate",
+        "KS.Challenge.ma_prop82_rank_le_one_silent",
+        "KS.Challenge.ma_prop82_rank2_condition"
+      ],
+      "definition_names": [
+        "KS.Defs.polyP",
+        "KS.Defs.dDetM",
+        "KS.Defs.polyT",
+        "KS.Defs.polyR",
+        "KS.Defs.outer3"
+      ]
+    },
+    {
+      "id": "T3-MA-Thm86",
+      "status": "draft",
+      "challenge_module": "Challenge.MATheorem86",
+      "solution_module": "KS.MA.PolyForms",
+      "theorem_names": [
+        "KS.Challenge.ma_theorem86_rivertz_span_W"
+      ],
+      "definition_names": [
+        "KS.Defs.CurvJet3",
+        "KS.Defs.jetW",
+        "KS.Defs.relabelJet",
+        "KS.Defs.rivertzR1",
+        "KS.Defs.rivertzR2",
+        "KS.Challenge.spanW",
+        "KS.Challenge.spanRivertz"
+      ]
+    },
+    {
+      "id": "T3-MA-Thm91",
+      "status": "draft",
+      "challenge_module": "Challenge.MATheorem91",
+      "solution_module": "KS.MA.Chiral",
+      "theorem_names": [
+        "KS.Challenge.ma_theorem91_chiral_ideals",
+        "KS.Challenge.ma_theorem91_chiral_flatness"
+      ],
+      "definition_names": [
+        "KS.Defs.isSO4",
+        "KS.Defs.comm4",
+        "KS.Defs.projPlus",
+        "KS.Defs.projMinus",
+        "KS.Defs.adaptedOmega",
+        "KS.Defs.chiralAPlus",
+        "KS.Defs.chiralAMinus",
+        "KS.Defs.curv2Form",
+        "KS.Defs.so4Block",
+        "KS.Defs.gaussResidual",
+        "KS.Defs.codazziResidual"
+      ]
+    },
+    {
+      "id": "T3-MA-Cor92",
+      "status": "draft",
+      "challenge_module": "Challenge.MACor92",
+      "solution_module": "KS.MA.Chiral",
+      "theorem_names": [
+        "KS.Challenge.ma_cor92_equal_and_opposite"
+      ],
+      "definition_names": [
+        "KS.Defs.chiralAPlus",
+        "KS.Defs.chiralAMinus",
+        "KS.Defs.curv2Form",
+        "KS.Defs.gaussResidual",
+        "KS.Defs.codazziResidual",
+        "KS.Defs.su2Label"
+      ]
+    },
+    {
+      "id": "T3-MA-Prop93",
+      "status": "draft",
+      "challenge_module": "Challenge.MAProp93",
+      "solution_module": "KS.MA.Chiral",
+      "theorem_names": [
+        "KS.Challenge.ma_prop93_normal_flip_swaps_chiral"
+      ],
+      "definition_names": [
+        "KS.Defs.normalFlipR",
+        "KS.Defs.adaptedOmega",
+        "KS.Defs.chiralAPlus",
+        "KS.Defs.chiralAMinus",
+        "KS.Defs.su2Label"
+      ]
+    },
+    {
+      "id": "T3-MA-ThmC23",
+      "status": "draft",
+      "challenge_module": "Challenge.MATheoremC23",
+      "solution_module": "KS.MA.SymbolProlong",
+      "theorem_names": [
+        "KS.Challenge.ma_theoremC2_rank5",
+        "KS.Challenge.ma_theoremC3_ker_eq_immersions",
+        "KS.Challenge.ma_theoremC3_cartan_test"
+      ],
+      "definition_names": [
+        "KS.Defs.tauQ",
+        "KS.Defs.algebraicNull4",
+        "KS.Defs.symbolKerQ",
+        "KS.Defs.immersionSpaceQ",
+        "KS.Defs.symbolKerFlag"
+      ]
+    },
+    {
+      "id": "T3-MA-Prop71",
+      "status": "draft",
+      "challenge_module": "Challenge.MAProp71",
+      "solution_module": "KS.MA.Shells",
+      "theorem_names": [
+        "KS.Challenge.ma_prop71_prefactor_identity",
+        "KS.Challenge.ma_prop71_stationary_iff",
+        "KS.Challenge.ma_prop71_constant_ratio_family"
+      ],
+      "definition_names": [
+        "KS.Defs.shellQ",
+        "KS.Defs.shellP",
+        "KS.Defs.kappaSph",
+        "KS.Defs.kappaMer",
+        "KS.Defs.shellPrefactorD"
+      ]
+    },
+    {
+      "id": "T3-MA-Thm78",
+      "status": "draft",
+      "challenge_module": "Challenge.MATheorem78",
+      "solution_module": "KS.MA.Shells",
+      "theorem_names": [
+        "KS.Challenge.ma_theorem78_round_shell_metric",
+        "KS.Challenge.ma_theorem78_not_in_hyperplane",
+        "KS.Challenge.ma_theorem78_curve_unit_speed",
+        "KS.Challenge.ma_theorem78_metric_ru"
+      ],
+      "definition_names": [
+        "KS.Defs.embed78"
+      ]
+    }
+  ]
+}

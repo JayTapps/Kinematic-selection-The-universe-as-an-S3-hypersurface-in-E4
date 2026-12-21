@@ -1,0 +1,11 @@
+      round ball: [-1.0002+0.j     -1.    +0.0002j -1.    -0.0002j -0.9998+0.j    ]
+      l = 2, eps = 0.02: convex True; zeros [-1.07961+0.j      -0.9763 +0.01579j -0.9763 -0.01579j -0.96779+0.j     ]; I = -1.818e-05, J = 9.970e-09, I^3 - 27 J^2 = -8.696e-15; all real: False
+      l = 2, eps = 0.05: convex True; zeros [-1.19903+0.j      -0.94075+0.03948j -0.94075-0.03948j -0.91948+0.j     ]; I = -7.103e-04, J = 2.434e-06, I^3 - 27 J^2 = -5.183e-10; all real: False
+      l = 2, eps = 0.1: convex True; zeros [-1.39806+0.j      -0.88149+0.07897j -0.88149-0.07897j -0.83896+0.j     ]; I = -1.136e-02, J = 1.558e-04, I^3 - 27 J^2 = -2.123e-06; all real: False
+      l = 3, eps = 0.02: convex True; zeros [-1.11015+0.j      -1.     +0.05032j -1.     -0.05032j -0.88985+0.j     ]; I = -5.611e-04, J = 6.399e-06, I^3 - 27 J^2 = -1.282e-09; all real: False
+      l = 3, eps = 0.05: convex True; zeros [-1.27536+0.j     -1.     +0.1258j -1.     -0.1258j -0.72464+0.j    ]; I = -2.192e-02, J = 1.562e-03, I^3 - 27 J^2 = -7.643e-05; all real: False
+      l = 3, eps = 0.1: convex False; zeros [-1.55073+0.j     -1.     +0.2516j -1.     -0.2516j -0.44927+0.j    ]; I = -3.507e-01, J = 9.998e-02, I^3 - 27 J^2 = -3.130e-01; all real: False
+PASS  Z1 round ball: fourfold zero at -R; zeros move only by the shift along the advance
+PASS  Z2 (expectation) the zonal deformations do not have four real zeros
+
+ALL PASS

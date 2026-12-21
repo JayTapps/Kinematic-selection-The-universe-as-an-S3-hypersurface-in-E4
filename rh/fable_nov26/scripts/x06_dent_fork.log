@@ -1,0 +1,7 @@
+PASS  A  the entangling phase is the two-lift form between the bodies: ent = +(t/hbar) B(d1,d2)
+PASS  B  density-sourced dents give no entangling phase
+      phases: same-side 0.352, nearest 0.791, farthest 0.226 rad
+      relative: nearest +0.439, farthest -0.126; entangling combination -0.314 rad
+PASS  C  the relative phases are about +0.44 and -0.12 rad
+
+ALL PASS

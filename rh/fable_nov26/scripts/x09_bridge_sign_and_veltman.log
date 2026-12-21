@@ -1,0 +1,16 @@
+PASS  A  fh solves the forward heat equation
+PASS  A  f solves the backward heat equation (pinned pair)
+PASS  A1 continuity (pinned pair)
+PASS  A2 Hamilton-Jacobi with Q_E = +2D^2 (sqrt rho)''/sqrt rho (pinned pair)
+PASS  A2 control: Bohm's sign fails (pinned pair)
+PASS  A  f solves the backward heat equation (kernel x plane wave)
+PASS  A1 continuity (kernel x plane wave)
+PASS  A2 Hamilton-Jacobi with Q_E = +2D^2 (sqrt rho)''/sqrt rho (kernel x plane wave)
+PASS  A2 control: Bohm's sign fails (kernel x plane wave)
+      Veltman combination at M_t   : -3.424
+      at M_Pl                      : -0.185
+      at the wall (5.3e19 GeV)     : -0.152
+      it vanishes at mu = 7.7e+22 GeV  (1461.7 times the wall)
+      so the cutoff term in the Higgs mass^2 at the wall is about -0.0010 * Lambda^2 (times an O(1) shape factor)
+
+ALL PASS

@@ -1,0 +1,18 @@
+      u = 0.7:  I - u/240 = 0.37920843681130121   tower form = 0.37920843681130121
+PASS  A  shared information = sum over the gap's harmonics of one-leaf free energies, u = 0.7
+PASS  A2 the sigma_3 remainder of 86.4 = -sum_k R1(pi k/u), u = 0.7
+      u = 1.0:  I - u/240 = 0.120066161077268574   tower form = 0.120066161077268574
+PASS  A  shared information = sum over the gap's harmonics of one-leaf free energies, u = 1.0
+PASS  A2 the sigma_3 remainder of 86.4 = -sum_k R1(pi k/u), u = 1.0
+      u = 2.0:  I - u/240 = 0.00160900367904252001   tower form = 0.00160900367904252001
+PASS  A  shared information = sum over the gap's harmonics of one-leaf free energies, u = 2.0
+PASS  A2 the sigma_3 remainder of 86.4 = -sum_k R1(pi k/u), u = 2.0
+PASS  A  the Stefan-Boltzmann term is the volume rung summed over harmonics: (pi^4/6) zeta(-3) = pi^4/720
+PASS  B  the correlation multiplies along the advance: r13 = r12 r23
+PASS  B  partial correlation of the outer leaves given the middle one is zero, so I(A;C|B) = 0
+PASS  B2 forward factor x backward factor reproduces the conditional variance
+PASS  B2 and the conditional mean
+PASS  B2 the variance is 2 sinh(n d1) sinh(n d2)/sinh(n(d1+d2))
+PASS  B2 it vanishes at either end
+
+ALL PASS

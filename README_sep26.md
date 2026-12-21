@@ -393,11 +393,11 @@ kinematic-selection-archive/
 │   ├── graph/                            the octality matrix as a graph, with a README
 │   ├── per paper/                        one zip bundle per paper
 │   └── pre sep 2026 scripts_superseded/  the scripts written before September 2026; retired/ holds the retired ones
-├── working docs/
+├── working docs/                         (not deposited)
 │   ├── current/                          the live working record, led by the session log
 │   ├── superseded/                       earlier findings and plans
 │   └── superseded_working files/         the earlier anchors and derivations
-├── verification_NEED_SEP_AUDIT/          audits, code audits, red-team passes and dispositions, by date
+├── verification_NEED_SEP_AUDIT/          audits, code audits, red-team passes and dispositions, by date (not deposited)
 ├── figures/                              the paper figures (fig_ks1_* … fig_ks6_*) and test_49's plot
 ├── software/                             leafgeom, with its README
 ├── zenodo/, .github/                     Zenodo publishing: inventory, plans and workflows (not deposited)

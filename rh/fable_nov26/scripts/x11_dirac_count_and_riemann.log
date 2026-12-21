@@ -1,0 +1,28 @@
+      Dirac heat trace - two terms = 1.4694e-39
+PASS  A1 the heat trace of D^2 on S^3 is two terms exactly
+PASS  A2 Dirac count = Y^4/(4a) - Y^2/(4a)
+PASS  A2 = (Lambda^4/8 pi^2) W_0 - (Lambda^2/24 pi^2) W_2
+PASS  A3 four components: G = 3 pi/Lambda^2
+PASS  A3 two components (one chirality): G = 6 pi/Lambda^2
+PASS  A4 with a mass the count is the same polynomial in Y^2 - nu^2
+PASS  A5 first harmonic: there-and-back distance a*2u = 2 pi/M; mirror at pi/M
+      bosonic count - (sqrt(pi)/4) X^3 at X = 5: 0.0
+PASS  B1 the count is one term exactly
+PASS  B1 each pole of Gamma(s/2) sits on a trivial zero of zeta(s-2)
+PASS  B2 sieve sanity: mu(1..10) = 1,-1,-1,0,-1,1,-1,0,0,1
+      X = 30.0: direct -66.4514606119  zeros 0.759576392719  double poles -67.2110370046  |diff|/X^2.5 = 2.24e-19
+PASS  B2 the signed count = sum over Riemann's zeros + double-pole terms, X = 30.0
+      X = 60.0: direct -95.0460339966  zeros -5.3862200094  double poles -89.6598139872  |diff|/X^2.5 = 4.4e-23
+PASS  B2 the signed count = sum over Riemann's zeros + double-pole terms, X = 60.0
+      X = 120.0: direct -79.8299583359  zeros 32.4974848764  double poles -112.327443212  |diff|/X^2.5 = 8.53e-27
+PASS  B2 the signed count = sum over Riemann's zeros + double-pole terms, X = 120.0
+      first tone: amplitude 0.0002069 x X^(5/2), frequency in ln X = 14.134725
+      sharp wall: max |sum mu(n) n^2| / X^(5/2) for 10 <= X <= 2e6 = 0.4867 (at X = 221)
+PASS  B3 the sharp signed count stays below X^(5/2) up to 2e6
+      Mellin of shared information at s = 1.3+0.7i: (-0.0265273404967 - 0.0119020316297j)  closed form: (-0.0265273404967 - 0.0119020316297j)
+PASS  B4 Mellin transform of what two leaves share = Gamma(s) 2^(-s-1) zeta(s+1) zeta(s-2)
+      at s = 5/2 + i*gamma_1: 1.08e-30   one unit off the zero: 1.91e-9
+PASS  B4 it vanishes at s = 5/2 + i gamma_1 (and not one unit away)
+
+ALL PASS
+exit 0

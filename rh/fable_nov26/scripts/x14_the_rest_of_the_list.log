@@ -1,0 +1,34 @@
+PASS  A1 space-form Steiner chain, pointwise, any principal curvatures, k = 0..3
+PASS  A2 geodesic spheres of S^4, H^4, E^4 obey it
+PASS  A3 W_3 is constant for c = 0 and not for c = +1, -1
+PASS  A4 curvature x intrinsic radius = cos r, cosh r, 1
+PASS  A5 flat: first-law temperature = kappa/2 pi = 1/(2 pi a)
+PASS  A5 S^4: it is neither cot r/2 pi nor 1/(2 pi sin r), and vanishes at tan^2 r = 1/2
+      S^4 first-law temperature: (3*cos(r)**2 - 2)/(pi*(3*sin(2*r)/2 - tan(r)))
+      H^4 first-law temperature: (3*cosh(2*r) - 1)/(pi*(3*sinh(2*r) - 2*tanh(r)))   ->  1/pi as r -> oo
+      zero-point/count for d = 1..4: [1, pi/2, 2, 3*pi/4]
+PASS  B1 the ratio is 1, pi/2, 2, 3 pi/4
+PASS  B1 direct sums at d = 3, X = 400: ratio 2.0104
+PASS  B1 direct sums at d = 2, X = 400: ratio 1.5769
+PASS  B2 the d-dimensional ladder has E/F = d - 1
+PASS  B3 the two ratios agree at d = 3 only (d = 2..12)
+PASS  C1 S = (pi/4)(Lambda a)^2 and E = Lambda^2 a/4
+PASS  C2 S/((pi/2) sum n) -> 1 and E/((1/2a) sum n) -> 1, each with relative error 1/N
+PASS  D1 Cole-Hopf with a lapse: the lapse is the potential
+PASS  D2 V = m c^2 + m Phi
+PASS  E1 dim of harmonic polynomials of degree l on E^4 is (l+1)^2
+PASS  E2 radial part: (d^2/dr^2 + (3/r) d/dr) r^l = l(l+2) r^(l-2)
+PASS  E3 sum n^2 q^n = q (1 - q^2)/(1 - q)^4
+PASS  F1 (l+1)^2 - 2 - 2 = (l-1)(l+3)
+PASS  G1 balance point a^2 = 31 G/(360 pi), Lambda a = sqrt(31/60) < 1
+      balance point 0.1656 sqrt(G);  cutoff leaf 1/Lambda = 0.2303 sqrt(G)
+PASS  H1 the tension rung integrates to tension x enclosed four-volume
+PASS  H2 the energy rung integrates to S/2 pi
+PASS  I1 M-dependent part of the count: (1/8 pi^2)[M^4 + (R/6) M^2 - 2 Lambda^2 M^2]
+PASS  I2 the a_4 trace contains 2 M^4 + (1/3) R M^2; against 2 (dM)^2 that is xi = 1/6
+PASS  I3 the step's f_0 = 1 in CCM's relation gives g^2 = 4.93 > 10 x 0.43
+PASS  J1 x02's closed form = minus ADLS eq. (50) = the direct zeta determinant, at nu = 0.3, 1, 2.5
+PASS  J2 dF/d(nu^2) = -(pi/4) nu coth(pi nu)  (KPS eq. 91)
+PASS  J3 dF_D/d(nu^2) = (4 nu^2 + 1) pi tanh(pi nu)/(8 nu)  (KPS eq. 99)
+
+ALL PASS

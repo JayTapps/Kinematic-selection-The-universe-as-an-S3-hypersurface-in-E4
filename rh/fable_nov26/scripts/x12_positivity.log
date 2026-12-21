@@ -1,0 +1,25 @@
+      signed count on 20 <= X <= 400: 2 sign changes
+PASS  1  the signed count is not a positive object (it changes sign)
+PASS  2a pi k coth(pi k) - 1 = sum_n 2k^2/(k^2+n^2)
+PASS  2a h_leaf(k)/k has positive real part on Re k > 0 (four points)
+      k = 2.0: xi'/xi = 0.0918342715   sum over zeros = 0.09186261287
+PASS  2b xi'/xi(1/2+k) = sum over zeros of 2k/(k^2+gamma^2), k = 2.0
+      k = (1.0 + 3.0j): xi'/xi = (0.04823738125 + 0.1399618639j)   sum over zeros = (0.04825155776 + 0.1400043818j)
+PASS  2b xi'/xi(1/2+k) = sum over zeros of 2k/(k^2+gamma^2), k = (1.0 + 3.0j)
+      Re xi'/xi(1/2+k) at eight points of Re k > 0: ['0.01414', '0.05437', '0.002312', '0.2798', '2.294', '4.968', '0.1367', '2.096']
+PASS  2b Lagarias: Re xi'/xi > 0 at eight points right of the line (necessary, consistent)
+PASS  3  the Kuiper density integrates to one
+      s = 2.0: E[R^s] = 1.6449340668482   2 (pi/2)^(s/2) xi(s) = 1.6449340668482
+PASS  3a E[R^s] = 2 (pi/2)^(s/2) xi(s), s = 2.0
+      s = -1.3: E[R^s] = 0.79880600243778   2 (pi/2)^(s/2) xi(s) = 0.79880600243778
+PASS  3a E[R^s] = 2 (pi/2)^(s/2) xi(s), s = -1.3
+      s = (0.5 + 3.0j): E[R^s] = (0.70340228714869 + 0.56576575773113j)   2 (pi/2)^(s/2) xi(s) = (0.70340228714869 + 0.56576575773113j)
+PASS  3a E[R^s] = 2 (pi/2)^(s/2) xi(s), s = (0.5 + 3.0j)
+      |E[R^rho_1]| = 1.98e-28
+PASS  3b the width's moment function vanishes at the first Riemann zero
+PASS  3d E[Y^s] = E[Y^(1-s)] (the functional equation as a symmetry of the width's law)
+      Monte Carlo (24000 profiles): E[R] = 1.2098 (sqrt(pi/2) = 1.2533),  E[R^2] = 1.5379 (pi^2/6 = 1.6449)
+FAIL  3c the zonal Gaussian profile's relief has E[R] = sqrt(pi/2) and E[R^2] = pi^2/6 (to 1.5%)
+
+SOME FAIL
+exit 0

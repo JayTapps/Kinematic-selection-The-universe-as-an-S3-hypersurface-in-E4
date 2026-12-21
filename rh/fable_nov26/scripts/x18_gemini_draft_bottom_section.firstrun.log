@@ -1,0 +1,19 @@
+PASS  I.1  the epsilon-epsilon contraction identity for Codazzi-type tensors
+PASS  I.2a support-function forms of W_2, W_1 and the Alexandrov-Fenchel deficit (zonal l = 2, 3)
+PASS  II.4 W_1 = int sigma_2 s dV on the same bodies
+PASS  I.2b I, J and V_3^2 - V_2 V_4 are constant along the advance; I = J = 0 on a round ball
+      Ktilde - [Schouten + g/2 + t^2 Q]: largest coefficient at t^0, t^1, t^2 = [0, 0, 0]
+PASS  I.3  at t^0 and t^1: Ktilde = Schouten + g/2 on the conformal ray
+PASS  I.3  at t^2: the correction is adj_gamma(L_f) - (1/2) sigma_2(L_f) gamma  (eq. I.6)
+PASS  I.4  det > 0 and sigma_2 >= 0 force the first Newton tensor definite (no counterexample in 2e5 draws)
+PASS  I.7  x^2 + y^2 + (z - ia)^2 = (r - i a cos th)^2, and Re 1/(r - i a cos th) = r/Sigma
+PASS  I.8  P = (4 pi G/c^2)(rho - rho_bar/3); a flat curve is P = 0 (arithmetic only; P's meaning is canon's)
+FAIL  II.1 sum_{n>=3} 2(n^2-4) n^-s = 2 zeta(s-2) - 8 zeta(s) + 6; value 10 at s = 0
+PASS  II.3 the gradient-squared coefficient is (n-1) p [2 - (n-2) p]: zero iff (n-2) p = 2
+PASS  E2.1 H = g + i omega: eigenvalues (1 - |w|, 1, 1 + |w|) and det H = det g (1 - |w|^2)
+PASS  E3.1 the completed square; with canon's two round-leaf coefficients l_s^2 = 31 G/(360 pi)
+      canon's coefficients read this way: kappa2 = 1/(2*pi*G) , kappa4 = 31/(720*pi**2)
+      Koide at delta = 2/9: m_mu/m_e = 206.7703, m_tau/m_e = 3477.47
+PASS  E3.4 the two mass ratios at delta = 2/9, and 90 degrees of allowed angle in three windows
+
+SOME FAIL

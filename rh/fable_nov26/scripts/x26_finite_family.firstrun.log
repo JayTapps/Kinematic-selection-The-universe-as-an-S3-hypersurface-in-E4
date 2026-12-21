@@ -1,0 +1,13 @@
+      mesh: 7680 points to r = 80
+Traceback (most recent call last):
+  File "/home/claude/ks_running_nov26/scripts/x26_finite_family.py", line 94, in <module>
+    A_Phi = xi(mp.mpf(0))                                                       # Phi's transform at r = i/2 is xi(0) = 1/2
+  File "/home/claude/ks_running_nov26/scripts/x26_finite_family.py", line 57, in <lambda>
+    xi = lambda z: z*(z - 1)/2*mp.power(mp.pi, -z/2)*mp.gamma(z/2)*mp.zeta(z)
+                                                     ~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/ctx_mp_python.py", line 1000, in f
+    return ctx.make_mpf(mpf_f(x._mpf_, prec, rounding))
+                        ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/libmp/gammazeta.py", line 1712, in mpf_gamma
+    raise ValueError("gamma function pole")
+ValueError: gamma function pole

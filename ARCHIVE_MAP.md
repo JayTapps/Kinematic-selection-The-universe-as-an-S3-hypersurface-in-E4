@@ -33,14 +33,15 @@ derivation/                     the master derivation, the synthesis, the deriva
 papers/                         physics papers/  maths papers/
 scripts/                        main suite/  referee_tests/  libraries/  per paper/  graph/
                                 pre sep 2026 scripts_superseded/
-working docs/                   current/  superseded/  superseded_working files/
-verification_NEED_SEP_AUDIT/    pre aug 2026/  aug 2026/  sep 2026 full corpus double audit/
+working docs/                   current/  superseded/  superseded_working files/ (not deposited)
+verification_NEED_SEP_AUDIT/    pre aug 2026/  aug 2026/  sep 2026 full corpus double audit/ (not deposited)
 figures/
 software/                       leafgeom/
+lean/                           the Lean 4 statements, proofs and statement audit
 build/                          PDF build tooling and the documents' checks
 zenodo/, .github/               Zenodo publishing (not deposited)
 aixiv/                          aiXiv submissions: each paper's LaTeX and form text, the log (not deposited)
-rh/                             everything on the Riemann hypothesis, kept apart from canon (not deposited)
+rh/                             everything on the Riemann hypothesis, kept apart from canon
 lab/, .agents/                  the AI system's jobs and Gemini's skills (not deposited)
 ```
 
@@ -262,10 +263,11 @@ open or lead row of the ledger. `build_pdfs.sh` and `ks_pandoc_template.tex` at 
 
 The public archive is built from this repository and published by the `zenodo-archive-release` workflow
 (`.github/zenodo/archive_release.py` and `.json`). The root documents the `.json` names go up as files, and each
-top-level folder as a zip: `derivation`, `figures`, `papers`, `scripts`, `software`, `verification_NEED_SEP_AUDIT`
-and `working docs`. Left out: the working files at the root (the handoff, `PROJECT_CANON.txt`,
-`WORKING_METHODOLOGY.md`), the build tooling, the intake folders of other models' material, and the Zenodo plumbing
-(`zenodo/`, `.github/`). Every record's keywords and links are set from `.github/zenodo/metadata_plan.json`, all by
+top-level folder as a zip: `derivation`, `figures`, `lean`, `papers`, `rh`, `scripts` and `software`. Left out:
+`working docs`, `verification_NEED_SEP_AUDIT`, `lab`, the pre-September scripts, every `HANDOFF.md`, the working
+files at the root (the handoff, `PROJECT_CANON.txt`, `WORKING_METHODOLOGY.md`), the build tooling and the publishing
+plumbing (`zenodo/`, `aixiv/`, `hexagon/`, `.github/`). The public repository is built from the same list, so it
+holds the same files. Every record's keywords and links are set from `.github/zenodo/metadata_plan.json`, all by
 concept DOI.
 
 Version 5.4 was the first deposit built this way. Versions up to 5.1 used numbered folders, which have never existed

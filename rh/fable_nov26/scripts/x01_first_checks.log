@@ -1,0 +1,18 @@
+PASS  P1 Gauss count factors as n(n-3)(n+1)(n+2)/12
+      n: excess = {2: -2, 3: 0, 4: 10, 5: 35, 6: 84}
+PASS  P1 sign pattern: <0 at n=2, =0 at n=3, >0 for n=4,5,6
+PASS  P2 first law dE = T dS along the advance
+PASS  P2 E = 2TS (Smarr; Padmanabhan's equipartition form)
+PASS  P2 S = pi E a, i.e. half of Bekenstein's 2 pi E R
+PASS  P3 Steiner step dW0/da = W1
+PASS  P3 dV4/da = W0 (the rung below the ladder)
+PASS  P3 stationary radius a = 3 sigma/eps, i.e. eps = sigma*H with H = 3/a
+PASS  P4 D = K*E generates the dilation (dE/dt, dK/dt) = (E, -K)
+PASS  P4 at t = i*pi/2 the dilation sends (E, K) to (iE, -iK)
+PASS  P4 it is a quarter turn: four applications give the identity
+      F = 0.063807054776198210592   known = 0.063807054776198210592
+PASS  P5 F(S^3, xi=1/8) = ln2/8 - 3 zeta(3)/(16 pi^2)
+PASS  P5 cell 26.7's constant is zeta'(-2)/2
+PASS  P5 in the archive's constants: F = ln2/8 + (3/2)*(one-leaf constant)
+
+ALL PASS

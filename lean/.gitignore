@@ -1,0 +1,11 @@
+# Lake packages, build artifacts, and temporary verifier workspaces
+.lake/
+build/
+_lean4export/
+_nanoda_lib/
+_nanoda_export.txt
+_nanoda_config.json
+*.olean
+*.ilean
+*.trace
+*.log

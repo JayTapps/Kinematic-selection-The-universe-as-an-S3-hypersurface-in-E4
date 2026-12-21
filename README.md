@@ -25,6 +25,9 @@ also deposited at Zenodo, and its DOI is in the table below and in its folder's 
 | [`RETRACTIONS_sep26.md`](RETRACTIONS_sep26.md) | the ideas that failed, recorded as they were made |
 | [`TEST_INDEX_sep26.md`](TEST_INDEX_sep26.md) | where each test is and what it checks; the tests are in [`scripts/`](scripts) |
 | [`INDEX_FOR_AI.md`](INDEX_FOR_AI.md) | one file with every paper's title, folder, DOI and abstract |
+| [`lean/`](lean) | the Lean 4 statements, proofs and statement audit (`lean/AUDIT.md`) |
+| [`rh/`](rh) | the Riemann hypothesis layer: the routes, the positivity tests and their scripts |
+| [`software/`](software) | leafgeom, with its README |
 | [`AI_DISCLOSURE.txt`](AI_DISCLOSURE.txt) | how AI tools were used |
 
 Every script prints `[PASS]` or `[FAIL]` against its stated criteria and exits 0 only when all pass; run it with
@@ -68,5 +71,5 @@ Each folder holds the paper (`paper/<ID>.md` and its PDF), its verification scri
 | [G2](papers/physics/G2) | The price of a shared bit is the energy of a hypersurface: Euclidean tensor prices and the Steiner ladder in four dimensions | [10.5281/zenodo.25300589](https://doi.org/10.5281/zenodo.25300589) |
 | [S6](papers/physics/S6) | One sphere in thirteen fields: Branson's operators, three involutions, and the coincidences of three dimensions in four | [10.5281/zenodo.25304500](https://doi.org/10.5281/zenodo.25304500) |
 
-Earlier papers (2026, Papers I–XI and the first maths papers), superseded by these, remain in the Zenodo archive; `KS_supersession_manifest_sep26.md` maps them.
+Earlier papers (2026, Papers I–XI and the first maths papers), superseded by these, are kept in `papers/physics/` and `papers/maths/` beside them, as in the Zenodo archive; `KS_supersession_manifest_sep26.md` maps them.
 

@@ -1,0 +1,9 @@
+      s = 5.5: (ln xi)'' = 0.04140976863929;  continuum -0.049382716 + pairs 0.076334963 + ignitions 0.014457522 = 0.04140976863929
+      s = 20.5: (ln xi)'' = 0.020609569798906;  continuum -0.0026298488 + pairs 0.023239094 + ignitions 3.2419358e-7 = 0.020609569798906
+PASS  V1 the second variation under a lift = transform of v x (pairs + ignitions), minus the continuum
+      first variation: lhs -0.42867012701904;  -(pairs + ignitions) -0.42867012700655  (ignition tail ~ 1.2e-11)
+PASS  V2 the first variation, pair kernel integrated numerically: mu(dv)/v is the lift's Levy measure
+PASS  V3 the pair kernel is canon's two-leaf formula at level one: -I_1'(v), a unit oscillator's Bose energy at 2v
+PASS  V4 integrated pair term = (1/2) ln[(B^2-1)/B^2] = wall step minus conformal step = the trivial zeros' sum
+
+ALL PASS

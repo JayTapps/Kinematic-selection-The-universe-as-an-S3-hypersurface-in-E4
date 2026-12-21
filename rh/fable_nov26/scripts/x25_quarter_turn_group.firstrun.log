@@ -1,0 +1,7 @@
+PASS  Q1 the Fourier transform is the quarter turn: F h_n = (-i)^n h_n; half turn = parity; full turn = 1
+PASS  Q2 the ignition comb is fixed by the quarter turn (Poisson summation)
+      M[Ff](s)/M[f](1-s) = (0.432385591259 + 1.18451628564j);  pi^(1/2-s) Gamma(s/2)/Gamma((1-s)/2) = (0.432385591307 + 1.18451628565j)
+FAIL  Q3 the quarter turn reverses the advance: s -> 1 - s, with the Gamma ratio
+PASS  Q4 the quarter turn is the inversion tau -> -1/tau, fixed point tau = i
+
+SOME FAIL
