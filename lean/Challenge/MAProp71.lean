@@ -68,9 +68,7 @@ example :
   intro s hs
   have hsin : 0 < Real.sin s := Real.sin_pos_of_pos_of_lt_pi hs.1 hs.2
   have hsq : Real.sin s ^ 2 + Real.cos s ^ 2 = 1 := Real.sin_sq_add_cos_sq s
-  have hdsin : deriv Real.sin = Real.cos := by
-    ext x
-    exact Real.deriv_sin
+  have hdsin : deriv Real.sin = Real.cos := Real.deriv_sin
   have hdcos : deriv Real.cos s = -Real.sin s := Real.deriv_cos
   refine ⟨by norm_num, hsin, ?_, ?_⟩
   · unfold shellQ
@@ -86,6 +84,7 @@ example :
     rw [hdsin, hdcos, deriv_const]
     have hval : ((0 : ℝ) * Real.cos s - 1 * -Real.sin s) / ((1 : ℝ) ^ 3 * Real.sin s) = 1 := by
       field_simp [hsin.ne']
+      ring
     rw [hval]
     norm_num
 
