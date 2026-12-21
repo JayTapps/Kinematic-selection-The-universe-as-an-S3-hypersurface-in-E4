@@ -4946,7 +4946,7 @@ rows 22, 69 and 118 move with them.*
 - The conformal Fisher ladder $d^2/(d+1)$ characterises $d = 3$ three ways; the spectral cutoff's bathtub minimum is
   $\tfrac94$ at $d = 3$, rational only there for $2 \le d \le 25$; the $d$-leg resistor ratio's extremum is $d^2/(d+1)$
   at equal arms, and it crosses the complete-graph tensor ladder $d^2/4$ only at $d = 3$ (§69.3) (M5 Theorems 2.1, 3.1,
-  3.2, 4.1, 4.2; `test_606`, `test_651`, `test_312`, `test_659`, `test_3046`, `test_688`). The price
+  3.2, 4.1, 4.2; `test_606`, `test_651`, `test_312`, `test_659`, `test_3046`, `test_688`, `test_3093`). The price
   of one bit shared across the leaf is its energy (Proposition 34f.8, row 184).
 - Kubota's projection constants in $E^4$ are exact for $q = 3, 2, 1$; a signed Kubota theorem holds on non-convex
   hypersurfaces, with its fold excesses and convexity rigidity, and the Newton-flux integrands separate the branches of
@@ -7667,12 +7667,12 @@ The classical sector is GR's (§84), so memory and ringdown are GR's, and they a
 | 64 | whether the advance's angular transfer (the four-ball's Poisson kernel) carries material density | open | — |
 | 65 | whole-leaf branch weights for absolute curvature (row 36) | open | — |
 | 72 | the slip's helicity $\int A\cdot B$ as a Chern–Simons level (Moffatt; the Hopf rotation as a Beltrami field) | lead | the homogeneous Hopf slip: helicity $4\pi^2\Omega^2$, its leaf Berger with $\lambda^2 = 1 + \Omega^2$, realizable only at $\Omega = 0$, so no leaf carries it (§40a.8, `test_3025` P7) |
-| 130 | the conformal Fisher coefficient $d^2/(d+1)$ is $\sigma$'s 9/4 only in $E^4$; one leaf, one number | derived | the conformal Fisher ladder $d^2/(d+1)$ (§69.3); Route 2 in every dimension and the bathtub principle (§71.2–§71.3); the tilt's information read two ways (§71.4); the $d$-leg star's length less its effective resistance, crossing the complete-graph tensor ladder $d^2/4$ only at $d = 3$ (§69.3, `test_651`, `test_688`) |
+| 130 | the conformal Fisher coefficient $d^2/(d+1)$ is $\sigma$'s 9/4 only in $E^4$; one leaf, one number | derived | the conformal Fisher ladder $d^2/(d+1)$ (§69.3); Route 2 in every dimension and the bathtub principle (§71.2–§71.3); the tilt's information read two ways (§71.4); the $d$-leg star's length less its effective resistance, crossing the complete-graph tensor ladder $d^2/4$ only at $d = 3$ (§69.3, `test_651`, `test_688`, `test_3093`) |
 | 131 | the octality matrix: thirty-seven objects in thirteen fields; every cell of rows 1–30 in fields 1–8 read; four cells of rows 31–37 there have no reading; fields 9–13 (twistors, optimal transport, contact geometry, quantum information, elasticity): 114 cells checked by name, 3 proved, 32 stated, 21 leads, 15 without a reading | derived | the stage operator $\sqrt{D_0}$ under every row (§78.1); the cells rederived from KS's own objects (§65–§67); the matrix as a graph (§86); fields 9–13 by `test_3071`, `test_3072`, `test_3073`, `test_685` |
 | 164 | cell 35.8 at the self-dual point: $E_4(i)$'s lemniscatic values, $\sum\sigma_3(m)(1/m + 1/2\pi m^2)e^{-2\pi m} = \pi/1440$, and $\pi^{-s}\mathcal M[\mathcal E](s) = \tfrac18(s^2 - 1)\Lambda(2 + s)\Lambda(2 - s)$ | derived | Ramanujan's self-dual identity; $\sum\sigma_3(m)m^{-w} = \zeta(w)\zeta(w - 3)$; duplication and the functional equation |
 | 167 | the stack is Markov along the advance | derived | cell 35.3; §78.3 |
 | 171 | Pólya's kernel is the one positive direction of the pairs-and-ignitions form | derived | §69.4; the leaf's form $4 - n^2$ |
-| 184 | the price of a shared bit is the ladder energy: OpenAI's tensor price of one bit shared across a convex leaf, the first intrinsic volume of its hull, is $E = \int T\,dS = \tfrac1{4\pi}\int\sigma_2\,dV$ with coefficient one; it sees only the $\ell = 0$ part of the support function, $E = \tfrac{3\pi}2\bar h$; $dE = T\,dS$ along the advance and $TE = \tfrac34$; on a time-symmetric leaf it is $2GM$. At $d = 3$ their exponent $9/4$ is $\sigma$ and the conformal Fisher coefficient, and the tripod rate is the star's length less its effective resistance | derived | Hadwiger's degree-one valuation; Minkowski's formula; Gauss; Proposition 34f.1; the tripod principle (OpenAI 2026); the conformal Fisher ladder (§69.3); on $d$ legs Zhou's quadratic mass, ratio $d^2/4$, crossing it only at $d = 3$ (`test_688`) |
+| 184 | the price of a shared bit is the ladder energy: OpenAI's tensor price of one bit shared across a convex leaf, the first intrinsic volume of its hull, is $E = \int T\,dS = \tfrac1{4\pi}\int\sigma_2\,dV$ with coefficient one; it sees only the $\ell = 0$ part of the support function, $E = \tfrac{3\pi}2\bar h$; $dE = T\,dS$ along the advance and $TE = \tfrac34$; on a time-symmetric leaf it is $2GM$. At $d = 3$ their exponent $9/4$ is $\sigma$ and the conformal Fisher coefficient, and the tripod rate is the star's length less its effective resistance | derived | Hadwiger's degree-one valuation; Minkowski's formula; Gauss; Proposition 34f.1; the tripod principle (OpenAI 2026); the conformal Fisher ladder (§69.3); on $d$ legs Zhou's quadratic mass, ratio $d^2/4$, crossing it only at $d = 3$ (`test_688`, `test_3093`) |
 
 ## §77. Poincaré, the leaf in $E^4$, and the Möbius group — Holds (`test_632`)
 *Each statement is classical mathematics or a reading of canon, and the joining is KS's. §77.6 (a)–(c) are checked in
@@ -8824,13 +8824,19 @@ and it is the leaf's conformal coefficient $d^2/(d+1)$, in $E^4$ only. The ident
 through the corrugation and through the leaf's measure (§71.4); on one leaf the native measure is conformally
 invariant, as $E^4$ requires (`test_312`).
 
-**The tripod route** (`test_651`, `test_688`). The tripod principle behind the matrix-multiplication exponent (OpenAI
+**The tripod route** (`test_651`, `test_688`, `test_3093`). The tripod principle behind the matrix-multiplication exponent (OpenAI
 2026) gives three sites at pairwise distances $a_i + a_j$ the common-label rate
 $D_*(a) = \sum a_i - (\sum a_i^{-1})^{-1}$. On $d$ sites at the tips of a star the sharp rate is Zhou's quadratic mass,
 $Q_d^*(a) = \max_{p\in\Delta_d}4\sum_ia_ip_i(1 - p_i)$, attained by one compatible system on every real tree (Zhou 2026;
 Grenfell 2026). Where every $a_i > (d - 2)R_{\rm eff}$ it is $L - (d - 2)^2R_{\rm eff}$, with $L = \sum a_i$ and
 $R_{\rm eff} = (\sum a_i^{-1})^{-1}$, and a shorter arm drops out. It is $D_*$ at $d = 3$ and only there: at $d = 2$ it is
-the wire, $L$, and for $d \ge 4$ it is below $L - R_{\rm eff}$. With a wire between every pair of tips the wires total
+the wire, $L$, and for $d \ge 4$ it is below $L - R_{\rm eff}$. The reason is Thomson's principle on the star. With
+$q_i = 1 - 2p_i$, Zhou's objective is $L - \sum_ia_iq_i^2$: the star's length less the power dissipated by currents $q_i$
+in arms of resistance $a_i$, with the simplex fixing the net current at $\sum_iq_i = d - 2$. The least power for that
+current is $(d - 2)^2R_{\rm eff}$, so $Q_d^* \le L - (d - 2)^2R_{\rm eff}$ on every arm vector, with equality exactly when
+every $a_i \ge (d - 2)R_{\rm eff}$. At $d = 3$ the net current is one, and no arm drops out ($q_i = R_{\rm eff}/a_i < 1$),
+so the quadratic mass is the star's length less its effective resistance on every arm vector; for $d \ge 4$ it falls
+short of $L - R_{\rm eff}$ by at least $(d - 1)(d - 3)R_{\rm eff}$. With a wire between every pair of tips the wires total
 $(d-1)\sum a_i$, and at equal arms their ratio to $Q_d^*$ is $d^2/4 = (d/2)^2$, the complete-graph tensor exponent (Zhou
 2026; Pokutta 2026). Their ratio to $L - R_{\rm eff}$, the star's length less its effective resistance, is $d^2/(d+1)$ at
 equal arms and below it at every other arm vector (AM–HM): the conformal Fisher ladder, $\tfrac43$, $\tfrac94$,

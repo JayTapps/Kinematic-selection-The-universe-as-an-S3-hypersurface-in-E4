@@ -749,6 +749,15 @@ use them, each with a `RUN_LOG.txt` beside its `scripts/`; 622–640 are in `scr
 | `test_3058_odd_spheres_eisenstein_mutual_info` | gemini | §112.9: odd-sphere multiplicities (P1); the $S^3$–$S^9$ table (P2); the Eisenstein duality (P3); Mellin and Ramanujan for $\zeta(3)$–$\zeta(9)$ (P4); the curved $d = 3$ cancellation (P5); controls C1–C3 |
 | `test_3074_big_witt_ene_product_ks_bridge` | gemini | the Big Witt note: the ring's axioms and ghosts (P1); the eñe square and the two-sided Dirichlet energy (P2); the helicity sectors' ghosts $\sigma_3$, $2(\sigma_3 - \sigma_1)$, $2\sigma_3 - 8\sigma_1 + 6$ (P3); $\sigma_3(m)^2$'s Dirichlet series (P4); the tripod ratio $d^2/(d + 1)$ (P5); controls C1–C3 |
 
+## Test 3093 — the Gemini app's blind check of the tripod route (A-01)
+
+*From the Gemini app's outbox (card A-01, 21 December), in `scripts/gemini/`; its report and run log are in
+`working docs/current/intake_gemini_app/A-01/`.*
+
+| test | where | checks |
+|---|---|---|
+| `test_3093_d_star_blind_check` | gemini | §69.3's tripod route, written before test_688 was read: $Q_d^* = L - (d - 2)^2R_{\rm eff}$ symbolically for unequal arms (d = 2..7), with the exact KKT conditions; the drop-out at $(1, 1, 1, 1/10)$ and the threshold $(1, 1, 1, 1/3)$; $Q_2^* = L$, $Q_3^* = L - R_{\rm eff}$ on every arm vector, $Q_d^* < L - R_{\rm eff}$ for $d \ge 4$; a constrained simplex maximum on 120 random vectors; the wires $(d - 1)L$, the equal-arm ratios $d^2/4$ and $d^2/(d + 1)$, and both as global upper bounds; the single crossing at $d = 3$, at 9/4. Controls: the resistor formula as $Q_4^*$, the naive interior formula at a drop-out, unequal arms, the ladders off $d = 3$. 15 checks |
+
 ## Tests 3071–3073 — the matrix's columns 9–13
 
 *From branch `gemini/matrix-cols-9-13-16dec26` and Jay Thrussell's attachment of 16 December, in `scripts/gemini/`, reviewed in `working docs/current/matrix_cols_9_to_13_16dec26/REVIEW_16dec26.md`. All three exit 0 under `python3 -I` (17, 25 and 27 `[PASS]`, no `[FAIL]`). Their check names are the tags in the matrix's cells: `[T3071:P5]`, `[T3072:B1a]`, `[T3073:P3a]`; `test_685` checks the rest.*
