@@ -122,8 +122,9 @@ Gravity in KS is one Euclidean action, one wall and the reconstruction, with no 
   the observed expansion, which with $w = -1$ never turns over (`test_622`, `test_612`).
 - **The tension** [113]. $\sigma = 9/4$ and $G\Lambda^2 = 6\pi$, from the causal ceiling and the step (Theorem 34j.3),
   by the rungs of the ladder, the equal-time correlator and the Fisher coefficient (`test_258`, `test_306`). The
-  conformal Fisher coefficient $d^2/(d+1)$ is $9/4$ only in $E^4$ [130], matching OpenAI's $d$-leg tripod rate at
-  every $d$ (`test_651`, lead [184]).
+  conformal Fisher coefficient $d^2/(d+1)$ is $9/4$ only in $E^4$ [130]. It meets the complete-graph tensor ladder
+  $d^2/4$ only at $d = 3$, so OpenAI's exponent $\omega = 9/4$ is $\sigma$, and the price of one bit shared across the
+  leaf is its energy (`test_651`, `test_688`, [184]).
 - **The flat ambient** [143]. Only in $E^4$ is the advance a change of scale, with leaves similar, curvature times
   radius $= 1$, $W_3$ constant, and the first law's temperature geometric (`test_633`).
 
