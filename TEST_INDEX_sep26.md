@@ -759,6 +759,18 @@ whose Remarks 4.3, 3.1b and 5.1a cite it for the Thomson reason; its report and 
 |---|---|---|
 | `test_3093_d_star_blind_check` | gemini | §69.3's tripod route, written before test_688 was read: $Q_d^* = L - (d - 2)^2R_{\rm eff}$ symbolically for unequal arms (d = 2..7), with the exact KKT conditions; the drop-out at $(1, 1, 1, 1/10)$ and the threshold $(1, 1, 1, 1/3)$; $Q_2^* = L$, $Q_3^* = L - R_{\rm eff}$ on every arm vector, $Q_d^* < L - R_{\rm eff}$ for $d \ge 4$; a constrained simplex maximum on 120 random vectors; the wires $(d - 1)L$, the equal-arm ratios $d^2/4$ and $d^2/(d + 1)$, and both as global upper bounds; the single crossing at $d = 3$, at 9/4. Controls: the resistor formula as $Q_4^*$, the naive interior formula at a drop-out, unequal arms, the ladders off $d = 3$. 15 checks |
 
+## Tests 3100–3102 — the downstream sweep to 21 December canon (G-35)
+
+*From branch `gemini/downstream-sweep-21dec26` (merged 22 December, f074d0f); its handoff is
+`working docs/current/downstream_dec26/G-35/HANDOFF.md`. 3100 is in `scripts/gemini/`; 3101 and 3102 are in the G2
+and S6 bundles. All three pass under `python3 -I`.*
+
+| test | where | checks |
+|---|---|---|
+| `test_3100_atlas_p16_integrity` | gemini | the matrix's catalogue P16 and the 13-column atlas: both copies byte for byte identical (P1); the atlas's data is `graph_13col.json`, 481 cells, 462 filled, 19 blank (P2); no row reference past 37 and no split ledger rows (P3); no theorem numbers read as cells (P4); no false hubs (P5); the dark theme's five new field colours (P6); the 21 December fixes present (P7); controls: the validators catch injected row, cell and hub errors that the builder strips (C1–C3). 10 checks |
+| `test_3101_g2_v2_checks` | G2 bundle | G2 version 1.2: $W_{n-2} = (n - 1)\kappa_{n-1}V_1$, with $GE/V_1 = \tfrac14, 1, \tfrac{3\pi}4, \tfrac{4\pi}3$ at $n = 3, 4, 5, 6$, so that $GE = V_1$ and $W_{n-2} = \tfrac12\int R\,dV$ hold together only at $n = 4$ (P1); the Bochner identity on the unit $S^3$ for Corollary 3.3(e) (P2); §5's Green function $G_n(0, 0) \to d_1d_2/(d_1 + d_2)$ and the conditional variance $2nG_n$ (P3); §2.2's area-law ratios on the round $S^3(a)$ (P4); the tips' Kirchhoff index $(d - 1)L$ against the full star's (P5); controls: other ambient dimensions, and the variance's limit (C1–C2). 7 checks |
+| `test_3102_s6_v2_checks` | S6 bundle | S6 version 1.1: the probability measure in (5.2)'s Fisher identity, $9\delta_{ij}$ (P1); the Skyrme density exchange with its Jacobian $(\det L_h)^{-1}$ (P2); the two-level truncation's Choi eigenvalues (P3); the three $(d/2)^2$ ladders meeting $d^2/(d + 1)$ at $d = 3$ (P4); $W(F_4)$'s 1,152 elements and its Reynolds projector on rank-4 tensors (P5); controls: the Jacobian omitted, a backward advance, the raw volume measure, the hypercubic group (C1–C2). 7 checks |
+
 ## Tests 3071–3073 — the matrix's columns 9–13
 
 *From branch `gemini/matrix-cols-9-13-16dec26` and Jay Thrussell's attachment of 16 December, in `scripts/gemini/`, reviewed in `working docs/current/matrix_cols_9_to_13_16dec26/REVIEW_16dec26.md`. All three exit 0 under `python3 -I` (17, 25 and 27 `[PASS]`, no `[FAIL]`). Their check names are the tags in the matrix's cells: `[T3071:P5]`, `[T3072:B1a]`, `[T3073:P3a]`; `test_685` checks the rest.*

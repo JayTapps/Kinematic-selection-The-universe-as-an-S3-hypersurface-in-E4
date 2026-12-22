@@ -136,6 +136,11 @@ which is why the bivector methods degenerate there.
 > Gauss does not obstruct and the obstruction moves to Codazzi. The criterion has
 > content exactly where the classical machinery does not reach.** *Remark 34.2b.*
 
+**And three in four is where the leaf's shape drops out of the ambient field.** The trace of a free field of
+$E^{n+1}$ on a closed hypersurface has precision twice the half-sum of its two Dirichlet-to-Neumann maps, and the first
+heat coefficient of that half-sum's square carries the factor $n - 3$. So on every closed leaf of $E^4$ it is the
+conformal Laplacian's coefficient, and the leaf's extrinsic shape enters nowhere. *Theorem 112.7.*
+
 ## The branch
 
 The sign is a real ambiguity and it is avoidable. Set

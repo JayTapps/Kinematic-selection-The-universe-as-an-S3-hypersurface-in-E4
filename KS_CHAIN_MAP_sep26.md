@@ -528,6 +528,7 @@ why it holds together, with the catalogue of every cell and the atlas as its sup
 | $DF_\gamma$ | the Cotton operator | pointwise (`test_625`) | C3 ↔ C6 |
 | node reading | closed-leaf Diósi–Penrose & conditional wavefunction | $E_G = \tfrac12(E - 2TS)[\Delta\zeta] = (G/3\pi a)\,\mathcal C_2[\Delta\zeta]$ (`test_3023`, `test_655`) | C12 ↔ C1b |
 | self-dual interleaf | completed zeta | $\pi^{-s}\mathcal M[\mathcal E](s) = \tfrac18(s^2 - 1)\Lambda(2 + s)\Lambda(2 - s)$ (`test_3019`, `test_660`) | C13 ↔ C5 |
+| the leaf's Dirichlet-to-Neumann half-sum | the ambient free field's trace | precision $2\mathcal B_\Sigma$; its first heat coefficient carries $n - 3$, so on every closed leaf of $E^4$ it is the conformal Laplacian's and the shape enters nowhere (Theorem 112.7, `test_3052`, `test_687`) | C5 ↔ C3 |
 
 The internal links weigh most: they cannot be explained by having read the same textbooks.
 
@@ -558,7 +559,7 @@ The internal links weigh most: they cannot be explained by having read the same 
 | **M19** | the quantum potential on embedded hypersurfaces | no | Q1 |
 | **M20** | the Einstein–Rosen bridge as one leaf and the Page curve | yes | W7 |
 | **M21** | the price of a shared bit is the energy of a convex hypersurface | no | G2 |
-| **M22** | one sphere in thirteen fields: Branson's operators, three involutions, three in four | partly | S6 |
+| **M22** | one sphere in thirteen fields: Branson's operators, three involutions, three in four (with Theorem 112.7: the half-sum's heat coefficient carries $n - 3$) | partly | S6 |
 
 ---
 
