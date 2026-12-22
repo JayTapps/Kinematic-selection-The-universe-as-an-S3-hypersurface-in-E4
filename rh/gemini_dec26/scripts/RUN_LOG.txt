@@ -1,0 +1,118 @@
+RUN_LOG — rh/gemini_dec26/scripts (Gemini web app, December 2026), run by Claude on 22 December 2026
+Each script run with `python3 -I <script>` from a separate empty folder (Python 3, NumPy 2.5).
+explore_boost_250_gue_r2_berry_delta3_verify.py: np.trapz -> np.trapezoid (NumPy 2's name), one line; nothing else changed.
+
+Nine scripts, 58 checks, all PASS, all exit 0.
+
+====================================================================================================
+explore_boost_250_gue_r2_berry_delta3_verify.py
+====================================================================================================
+[PASS] P1_boost_250_consecutive_zeros :: 2L=4.8 (41 prime powers, kept 275/380): |err(g1)|=6.77e-07, max|err(g50..g250)|=1.22e-09 (|err(g250)|=1.09e-10)
+[PASS] P2_unfolding_and_gue_nearest_neighbor :: mean(s)=0.99967, Var(s)=0.13275, <r>=0.61841, frac(s<0.25)=0.00% (s_min=0.2911)
+[PASS] P3_montgomery_odlyzko_pair_correlation_R2 :: R2[0..0.25]=0.0000, R2[0.25..0.5]=0.2092; RMSE vs GUE=0.0957 vs Poisson=0.3731 (3.90x closer to GUE)
+[PASS] P4_delta3_crystal_and_short_range_gue :: crystal Delta_3(10)=0.08316 (exact 0.08333); boost/GUE at L=1,2,4: (0.852, 0.876, 0.847)
+[PASS] P5_berry_delta3_saturation_plateau :: L=10->30: boost=0.13613->0.13921 (+2.26% plateau) vs GUE=0.18495->0.26051 (+40.9%); boost/GUE(30)=0.534
+[PASS] C1_poisson_and_zero_prime_negative_controls :: Poisson: R2[0..0.25]=0.863, RMSE_vs_1=0.123, Delta_3(30)=1.659; 0-prime W_c min_ev=-1.691
+
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+====================================================================================================
+explore_cauer_140_prime_spectroscopy_verify.py
+====================================================================================================
+[PASS] P1_140_rung_precision_and_positivity :: 140/140 zeta & Polya > 0; k=139 rel_diffs: zeta=1.97e-582, Polya=3.71e-532
+[PASS] P2_seven_band_monotonic_decay_and_impedance_lock :: 7 bands=[6.29, 4.26, 3.84, 3.57, 3.14, 2.97, 2.45]%; final Z_lock=0.82% (overall 1.80%, corr=+0.5909)
+[PASS] P3_asymptotic_power_law_discrimination :: k^(-0.3371) rel_RMSE=5.26% vs 1/ln(k)=8.39%, 1/sqrt(k)=17.20%, 1/sqrt(ln k)=19.26%
+[PASS] P4_wkb_band_edge_prime_peaks_2_3_4_5 :: top 4 peaks om=[0.69302, 1.10543, 1.39767, 1.62248] (SNR=[10.53, 4.57, 4.24, 3.73]) vs ln(2,3,4,5), max_rel_err=0.82%
+[PASS] P5_explicit_formula_prime_harmonic_reconstruction :: R^2(4 prime powers <=5)=0.6291, R^2(12 prime powers <=19)=0.6659
+[PASS] C1_shifted_frequency_negative_control :: shifted (+0.13) control R^2: 4-freq=0.0395 (15.9x drop), 12-freq=0.0832 (8.0x drop)
+
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+====================================================================================================
+explore_degree2_cauer_bsd_artin_verify.py
+====================================================================================================
+[PASS] P1_ramanujan_delta_60_cauer_and_polya :: mod_err=5.58e-258; 60/60 >0; max_zero_err=2.79e-09; mid/hi RMS=(3.09%, 3.62%); Toda k*=13
+[PASS] P2_elliptic_11a1_rank0_cauer :: N=11 rank 0: mod_err=0.0, c_0=0.133992, 30/30 >0, gamma_1=6.3626139
+[PASS] P3_elliptic_37a1_rank1_bsd_pole :: N=37 rank 1 (w=-1): mod_err=2.87e-151, c_0(odd)=0.296239, 30/30 reduced >0, gamma_1=5.0031700
+[PASS] P4_elliptic_389a1_rank2_bsd_pole :: N=389 rank 2 (w=+1): mod_err=2.2e-42, |c_0|=9.17e-56 (==0!), c_1=2.38351, 30/30 reduced >0, gamma_1=2.8760991
+[PASS] P5_nonabelian_Q8_artin_Kplus_Kminus :: N=2304: fe=(K+: 6.57e-56, K-: 7.47e-52); 20/20 >0 both; g1=(1.50455, 1.61258); Toda k*=(8, 9)
+[PASS] C1_negative_controls :: bad a_11=-1 mod_err=1.51e-6 & breaks Cauer (min_a=-217.7); wrong Q_8 N=1152 fe_err=0.0206; unstripped 389a1 |1/c_0|=1.09e+55
+
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+====================================================================================================
+explore_embedding_weil_davenport_heilbronn_verify.py
+====================================================================================================
+[PASS] P1_testA_euclidean_E4_simplex_embedding_zeta :: 2L=1.6,2.5,4.0 & N=3..45: all Gram PD (min_ev=1.0561e-02); E^4 4-simplex Vol^2(2L=4.0)=3.0770e-08; max|Vol^2_CM-Vol^2_Gram|/Vol^2=1.39e-15
+[PASS] P2_testA_E4_tear_controls_0prime_and_offline :: 0-prime E^4 4-simplex: Vol^2(0.80)=+2.92e-08 -> Vol^2(0.90)=-1.48e-08 (2L=4.0: 7 neg evals); off-line min_ev(d=0.5,0.3)=(-3.99e-03, -5.30e-03)
+[PASS] P3_davenport_heilbronn_genuine_toda_soliton :: FE err=9.3e-901; rho_DH=(0.8085171825 + 85.69934849j) (res=4.19e-36); Toda soliton ONLY at k=[148, 149]: a_148=-184.10, a_149=-9.56, heals k=150..159
+[PASS] P4_testB_M1_convex_E4_hypersurface_of_zeta :: strictly in U_+(S^3); radii (A(0)=1.3377, B(L)=0.4398); J/(2pi^2)=1.000000000000004, [M1] deficit=6.77e-33
+[PASS] P5_testB_M1_non_embeddable_Uplus_deficit_control :: strictly in U_+(S^3), A'^2+B'^2!=1: J/(2pi^2)=0.49728211 < 1, [M1] deficit=9.923253, |(2pi^2-J)-def|=1.18e-11
+[PASS] P6_testB_verblunsky_E4_tangent_ceiling :: true zeta: 22/22 real (min rho^2=2.721e-04); off-line delta=1e-4 tears out of E^4 at k=13 (alpha=+1.003555, rho^2=-7.123e-03)
+
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+====================================================================================================
+explore_rh_programmes_comparison_verify.py
+====================================================================================================
+[PASS] P1_weil_const_connes_collapse_vs_ks_boost :: c_err=2.11e-14; 2L=0.68 overlaps=(P:0.9569, boost:0.9626); 2L=2.20 Connes_min=-7.68e-14 vs boost max_g_err=3.19e-07
+[PASS] P2_andrade_perron_vs_connes_kerA :: 2L=1.60: n_+(P)=1 (top=3.3148); ker(A) vs -P_neg rel_diffs=(1.49e-04, 5.67e-08)
+[PASS] P3_suzuki_screw_from_S3_I1 :: pairs 1st-int=0; Q_suz=0.000026016159146, W_zeros=0.000026016158267, W_geom=0.000026016159066 (rel_errs=3.38e-08, 3.07e-09)
+[PASS] P4_chamseddine_connes_two_term_S3 :: B^2 rem=5.86e-82, D^2 rem=1.17e-81; G=6*pi/Lambda**2; Higgs xi=1/6
+[PASS] P5_bpy_spindle_relief_and_levy_khintchine :: 2*xi(2k) == E[(sqrt(2/pi)R)^(2k)] exact for k=1,2,3; Clock-I/pairs Levy-Khintchine err=3.73e-33
+[PASS] P6_nyman_beurling_C1_and_li_second_diff :: |c_0 - C_1/2|=9.45e-48; max|2c_k - Delta^2 lambda_k^Li| (k=1..8)=1.16e-43
+[PASS] C1_negative_controls :: 0-prime 2L=0.85 breaches: odd_min=-0.1212, even_min=-0.0017; 1-clock BPY off-line zero |f_1(1+2pi i/ln2)|=1.59e-68
+
+SUMMARY: ALL CHECKS PASSED (7/7)
+
+====================================================================================================
+explore_sn10_dtn_network_rates_verify.py
+====================================================================================================
+[PASS] P1_continuum_dtn_closed_forms :: d=1..5: E_{B_d} & E_in exact through r^20; E_{B_d}=2r^2+O(r^4) (1*g_H), E_in=(d+1)r^2+O(r^4)
+[PASS] P2_B2_fem_O_h2_convergence :: rel_errs=['1.207e-02', '2.952e-03', '7.345e-04'], O(h^2) orders=(2.03, 2.01)
+[PASS] P3_B3_fv_interior_and_doubled_B2_convergence :: Lambda_in err=9.33e-05 (ord=2.00); B_2 err=1.04e-04 (ord=2.00)
+[PASS] P4_hilbert_simplex_and_variational_identities :: d=3..6 non-star K_(d+4): max identity err=4.44e-16, acute M>0, Renyi-2 variational max verified
+[PASS] P5_hub_clique_exact_crosstalk_law :: d=3..6: Kf_B/D_* = d^2/(d*alpha + d + 1) strictly drops with alpha, while P_0 M P_0 = (1+d*alpha)^-1 P_0 => R_Gauss(Y) invariant
+[PASS] P6_op1a_sharp_d4_crossover_refutation :: R_Gauss(2)=1, R_Gauss(3)=2, R_Gauss(4)=3.288536 > 3.2, R_Gauss(5)=4.851305 > 4.1667; Wheel W_4 Kf_B/D_*=2.1443
+[PASS] C1_negative_controls :: non-M-matrix PD M>0 gives Kf_B/D_* = 45/17 > 9/4; Lambda_in/B_d Hessian ratio = (d+1)/2 != 1 for d>=2
+
+SUMMARY: ALL CHECKS PASSED (7/7)
+
+====================================================================================================
+explore_sn13_sn11_verify.py
+====================================================================================================
+[PASS] P1_sn13_n4_uniqueness_and_codim2_null_ray :: tr proportional to (n-4); shift-inv at n=4; all-n null ray diag(0,0,b,...,b)=0; widens to (a,a,b,b) uniquely at n=4
+[PASS] P2_sn13_const_curv_rigidity_U_and_warped :: n=4 U => flat R^{2,2} only; n=5 even c0 non-const; (1,n-1) killed on H^n, S^n, R^n for all n>=4
+[PASS] P3_sn13_all_n_Hn_codim2_rational_survival :: S_alpha^(n)(L_f)=0 identically on H^n (n=3,4,5,6) at E=0; arbitrary E survives uniquely at n=4
+[PASS] P4_sn13_weyl_benenti_hierarchy_g_vs_dual :: g: deg<=1 W=R=0, deg<=2 W=0; dual \tilde{g}: deg<=4 flat, deg=5 Einstein Ric=-3/4 c5, deg=6 W=0 R=-9/2 sum x, deg=7 W!=0
+[PASS] P5_sn11_lovelock_Os2_expansion_n357 :: K^(n)_end(1/2 I + sE + s^2 Q) = I + sE + s^2(Q + K_2^(n)(E)) exact for n=3, 5, 7
+[PASS] P6_sn11_flat_pencil_grothendieck_defect_commutator :: sum(eq_i)=0 for n=3,5,7; Grothendieck defect = 2*a1/(l2-l1); [e1,e2] rank=4, obs=0
+[PASS] P7_sn11_ferus_rank1_and_multiplicity_strata :: all-n K_2^(n)(psi I + alpha v otimes v) = -psi L + psi^2/2 I; S^5 cone=0; (2,1,1,1),(3,1,1),(2,2,1)->0, (4,1) free
+[PASS] P8_sn11_S5_quadric_cubic_rigidity_and_controls :: quadric rank=9/10 (1D null=ones -> zonal/const); 6-axis cubic rank=15/15; controls z=(0,0), nz=(26,35)
+
+SUMMARY: ALL CHECKS PASSED (8/8)
+
+====================================================================================================
+explore_three_way_operator_comparison_verify.py
+====================================================================================================
+[PASS] P1_suzuki_mercer_cauer_trace_theorem :: 2L=1.60: Mercer=0.0737764493 vs 4L/a_0 - (2/L)sum(1-cos(2gL))/g^4=0.0737764734 (rel_err=3.27e-07)
+[PASS] P2_suzuki_even_odd_trace_convergence :: M=400+tail: even=0.03704081 (exact 0.03704070, err=3.05e-06); odd=0.03673685 (exact 0.03673578, err=2.92e-05)
+[PASS] P3_three_way_head_to_head_at_2L_2_20 :: 2L=2.20: Connes_min=-2.15e-13, Suzuki=(max=1.1236e-02, min=-7.80e-14), KS_boost max4_err=8.38e-12 (g1_err=1.61e-12)
+[PASS] P4_suzuki_drift_vs_ks_zero_lock :: Suzuki 1/sqrt(mu_max)=[16.24, 10.94, 9.43, 8.04] (drifts O(1/sqrt(L)) below g1) vs KS g1_err(1.6,2.2,3.0)=['1.62e-08', '1.61e-12', '1.82e-11']
+[PASS] P5_eigenvector_orthogonality_and_pole_anatomy :: 2L=0.68: |<eta_C,v_KS1>|=0.9700; 2L>=1.60: |<eta_C,v_KS1>|=['1.5e-16', '3.5e-18', '9.8e-17']; |<v_S_top,uA>|(2.2,3.0)=(0.817, 0.755)
+[PASS] C1_zero_prime_breaks_all_three_operators :: 0-prime 2L=1.60: Connes_min=-0.364, Suzuki_min=-1.430e-02, KS_kinetic_min=-4.21
+
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+====================================================================================================
+explore_toda_soliton_threshold_verify.py
+====================================================================================================
+[PASS] P1_stieltjes_hankel_identities :: 60/60 base a_k>0; err_even=3.85e-258, err_odd=2.47e-256
+[PASS] P2_heine_prediction_12_decades :: gamma_1 delta=10^-1..10^-12: 12/12 exact matches (k*=8..26)
+[PASS] P3_hankel_single_flip_and_healing :: sgn H_n^(0), H_n^(1) flip + -> - once at n=8 and stay - through n=15; a_k > 0 for all k=16..49
+[PASS] P4_higher_zeros_exact_predictions :: gamma_1,2,3,5 at delta=1e-4: [(1, 14, 14), (2, 21, 21), (3, 25, 25), (5, 34, 34)]
+[PASS] P5_super_exponential_sensitivity :: 2-rung step ratios: early=0.1222, mid=0.06458, late=0.03266; delta_crit(29)=1.261e-15
+[PASS] C1_online_shift_negative_control :: gamma_1 + 0.01: 50/50 a_k > 0, min=14.3797, max|rel|=0.129%
+
+SUMMARY: ALL CHECKS PASSED (6/6)
+

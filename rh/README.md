@@ -15,6 +15,7 @@ public repository (Jay, 21 December).
 | `gemini_nov26/gemini_rh.txt`, `gemini_independent_route_full_paper_draft1.txt` | Gemini's earlier RH parts and its long draft (17 November) |
 | `fable_nov26/NOTES.md`, `NOTE_DRAFT_one_positivity_many_readings.md`, `scripts/` | Fable's running notes of 10–16 November (the Riemann layer is §§9–23), its note skeleton, and `x01`–`x26` with their logs |
 | `claude_dec26/` | Claude's notes from conversations with Jay: the plough (de Bruijn–Newman), and counting and the turn, with `scripts/c01_counting_and_the_turn.py` |
+| `gemini_dec26/` | Jay's December work with the Gemini web app (12–21 December): the manuscript *The Archimedean Geometry of the Riemann Zeta Function on $S^3 \subset E^4$* (v2, 21 December) and its paper plan; the probes behind it (Weil positivity as embedding geometry, five deep RH probes, the RH programmes compared with KS, the 140-rung Cauer prime spectroscopy, the Toda soliton threshold, the 250-zero boost with Berry's $\Delta_3$, the degree-2 Cauer, BSD and Artin ladders, the Davenport–Heilbronn control); the side notes (SN9–SN15, row 78, the Clifford-torus CM bridge, the ABC comparison, three exploration batches); and two reading lists of 16 December (math.DG, math.AG). `scripts/`: nine scripts, 58 checks, all PASS under `python3 -I` with `RUN_LOG.txt` |
 
 ## Where canon touches it
 
