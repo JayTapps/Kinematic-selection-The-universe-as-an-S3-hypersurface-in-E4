@@ -9,7 +9,7 @@
 | path | what |
 |---|---|
 | `paper/G2.pdf`, `paper/G2.md` | the paper and its source |
-| `scripts/` | the verification scripts: tests 651, 683, 684, 688 and 3101 |
+| `scripts/` | the verification scripts: tests 651, 683, 684, 688, 3093 and 3101 |
 | `RUN_LOG.txt` | the output of the final run of every script |
 | `README.md` | this file |
 

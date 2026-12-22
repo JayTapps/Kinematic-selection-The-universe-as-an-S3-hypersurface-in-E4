@@ -751,7 +751,8 @@ use them, each with a `RUN_LOG.txt` beside its `scripts/`; 622–640 are in `scr
 
 ## Test 3093 — the Gemini app's blind check of the tripod route (A-01)
 
-*From the Gemini app's outbox (card A-01, 21 December), in `scripts/gemini/`; its report and run log are in
+*From the Gemini app's outbox (card A-01, 21 December), in `scripts/gemini/`, with copies in the G2, M5 and S1 bundles,
+whose Remarks 4.3, 3.1b and 5.1a cite it for the Thomson reason; its report and run log are in
 `working docs/current/intake_gemini_app/A-01/`.*
 
 | test | where | checks |

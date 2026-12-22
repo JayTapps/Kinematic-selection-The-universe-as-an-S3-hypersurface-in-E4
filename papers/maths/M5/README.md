@@ -18,9 +18,10 @@
 | `scripts/test_683_shared_bit_price_is_the_ladder_energy.py` | $E^4$ Kubota–$V_1$ identity $V_1(\Omega) = W_2/(4\pi) = \tfrac{1}{8\pi}\int R\,dV$, shape independence, $D_* = L - R_{\rm eff}$ (8 checks) |
 | `scripts/test_684_the_price_is_heard.py` | spectral residue $6\pi\,\operatorname{Res}_{1/2}\zeta_g = V_1(\Omega)$ and star resistor network (8 checks total; P1–P2, P4, P6, C2 serve M5) |
 | `scripts/test_688_d_star_tensor_ladder.py` | Zhou's quadratic mass $Q_d^*$, short-arm drop-out, complete-graph tensor ladder $d^2/4$ vs resistor ladder $d^2/(d+1)$ crossing uniquely at $d = 3$ (9 checks) |
+| `scripts/test_3093_d_star_blind_check.py` | Thomson's principle on the star: Zhou's objective $= L - \sum a_iq_i^2$, the bound $Q_d^* \le L - (d-2)^2R_{\rm eff}$ on every arm vector with its drop-out threshold, the regimes $d = 2, 3, \ge 4$; written without sight of `test_688` (15 checks, all serve M5) |
 | `scripts/test_3017_items_6_to_13.py` | exact indicator moment ratio $2M_1/M_0 = 1$ and smooth-cutoff controls (9 checks total; P3, C1 serve M5) |
 | `scripts/test_3046_m5_ladder_bathtub_and_uniqueness.py` | universal general-$d$ Dirichlet–Neumann pullback $\int(\partial_i u_0)B_d(\partial_j u_0)\,d\mu = 2\delta_{ij}$, resistor AM–HM sum-of-squares + controls, general-$d$ bathtub & exact integer $k$-th root rationality scan through $d = 25$, and all-$d$ Cauchy–Schwarz proof of $\rho_{\rm spec}(d) < \sqrt{\pi d/2} < d - 1$ for $d \ge 4$ (7 checks) |
-| `RUN_LOG.txt` | verbatim output of all ten scripts under `python3 -I` (101 checks, all pass) |
+| `RUN_LOG.txt` | verbatim output of all eleven scripts under `python3 -I` (116 checks, all pass) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check (`P1`, `P2`, …) that reproduce it.
