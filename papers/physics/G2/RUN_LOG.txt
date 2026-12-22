@@ -1,19 +1,39 @@
-# G2 run log — final run, 2026-12-21
+# G2 run log — final run, 2026-12-22
 
-Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_3101_g2_v2_checks | 7 | 7 | 0 | 0 | 3 s |
-| test_651_tripod_rate_is_the_fisher_ladder | 8 | 8 | 0 | 0 | 2 s |
-| test_683_shared_bit_price_is_the_ladder_energy | 8 | 8 | 0 | 0 | 101 s |
-| test_684_the_price_is_heard | 8 | 8 | 0 | 0 | 4 s |
-| test_688_d_star_tensor_ladder | 9 | 9 | 0 | 0 | 22 s |
+| test_3093_d_star_blind_check | 15 | 15 | 0 | 0 | 2 s |
+| test_3101_g2_v2_checks | 7 | 7 | 0 | 0 | 1 s |
+| test_651_tripod_rate_is_the_fisher_ladder | 8 | 8 | 0 | 0 | 1 s |
+| test_683_shared_bit_price_is_the_ladder_energy | 8 | 8 | 0 | 0 | 20 s |
+| test_684_the_price_is_heard | 8 | 8 | 0 | 0 | 1 s |
+| test_688_d_star_tensor_ladder | 9 | 9 | 0 | 0 | 5 s |
 
-Total: 40 checks, 0 failures.
+Total: 55 checks, 0 failures.
 
 ```
-################ test_3101_g2_v2_checks.py   (exit 0, 3 s)
+################ test_3093_d_star_blind_check.py   (exit 0, 2 s)
+[PASS] P1 symbolic identity, maximiser sum=1, and Q_d^* = L - (d-2)^2 R_eff (d=2..7) :: exact in sympy
+[PASS] P2a short arm drops out at a=(1,1,1,1/10) -> Q_4^* = 8/3 :: Q_4^*=8/3, p^*=[Fraction(1, 3), Fraction(1, 3), Fraction(1, 3), Fraction(0, 1)], mu_4=14/15
+[PASS] P2b two-arm drop at d=5 and continuous threshold boundary a=(1,1,1,1/3) :: d=5 Q=8/3; boundary L-4R=8/3, Q=8/3
+[PASS] P3a d=2: Q_2^* = L > L - R_eff on 50 exact rational vectors
+[PASS] P3b d=3: Q_3^* = L - R_eff = D_* unconditionally on 50 extreme rational vectors
+[PASS] P3c d=4..7: Q_d^* <= L - (d-2)^2 R_eff < L - R_eff unconditionally (200 rational vectors) :: interior=58, dropped=142
+[PASS] P4 independent SLSQP simplex maximisation matches exact Q_d^* across 120 random vectors :: max_rel_Q_err=3.30e-13, max_p_err=4.29e-07, drop_cases=58
+[PASS] P5a W(a) = (d-1)L symbolically (d=2..7)
+[PASS] P5b equal-arm ratios W/Q_d^* = d^2/4 and W/(L-R_eff) = d^2/(d+1) :: W/Q=d**2/4, W/D=d**2/(d + 1)
+[PASS] P5c global AM-HM bound W/(L-R_eff) <= d^2/(d+1) and W/Q_d^* <= d^2/4 (5000 random vectors) :: max_excess_D=-3.38e-07, max_excess_Q=0.00e+00
+[PASS] P6 two ladders cross only at d=3 (at 9/4), unit-arm D_*=8/3 vs W=6 :: diff=d**2*(d - 3)/(4*(d + 1)), sols=[3], W/D_*=9/4
+[PASS] C1 [control] resistor formula L - R_eff fails as Q_4^* (overestimates in 100/100 cases) :: at (1,1,1,1): L-R_eff=15/4 != Q_4^*=3; overestimates=100/100
+[PASS] C2 [control] naive interior formula fails at (1,1,1,1/10) (infeasible p_4 < 0, overshoots Q_4^*) :: naive=363/130 > exact=8/3, naive_p4=-7/26
+[PASS] C3 [control] unequal arms strictly violate equal-arm ratio equalities
+[PASS] C4 [control] d^2/4 != d^2/(d+1) for d in {2, 4, 5, 6, 7} :: d=2: -1/3, d=4: 4/5, d=5: 25/12, d=6: 27/7, d=7: 49/8
+
+SUMMARY: 0 failures.
+
+################ test_3101_g2_v2_checks.py   (exit 0, 1 s)
 ========================================================================
 test_3101_g2_v2_checks.py
 ========================================================================
@@ -27,7 +47,7 @@ test_3101_g2_v2_checks.py
 ========================================================================
 SUMMARY: 7/7 PASS
 
-################ test_651_tripod_rate_is_the_fisher_ladder.py   (exit 0, 2 s)
+################ test_651_tripod_rate_is_the_fisher_ladder.py   (exit 0, 1 s)
 PASS P1 total wire length = (d-1) * sum(a), d = 2..6
 PASS P2 equal-arm ratio = d^2/(d+1) for all d
 PASS P2 rungs 4/3, 9/4, 16/5 at d = 2, 3, 4 (shells, leaf, instanton)
@@ -38,7 +58,7 @@ PASS P6 d^2/(d+1) = (d/2)^2 only at d = 3 (solutions [3])
 PASS P6 rung(d-1)*rung(d) = d only at d = 3 (solutions [3]); 3/(4/3) = 9/4
 ALL PASS
 
-################ test_683_shared_bit_price_is_the_ladder_energy.py   (exit 0, 101 s)
+################ test_683_shared_bit_price_is_the_ladder_energy.py   (exit 0, 20 s)
 [PASS] P1  sqrt(2pi) E max<g,s> is a segment's length, half a triangle's perimeter, and V_1 = (3/4pi) int h in R^4   (segment 0.9999; triangle 1.4583 vs 1.4587; ellipsoid Gaussian width 5.57462 vs V_1 5.57343)
 [PASS] P2  on the ellipsoid leaf, from its fundamental forms alone: E = W_2/(4 pi) equals V_1, the price of a shared bit   (E = 5.57343468, V_1 = 5.57343468, W_3/2pi^2 = 1.000000000)
 [PASS] P3  shape is free: with l = 2 and l = 3 content at finite amplitude E = 3pi/2 = (3pi/2) hbar; W_1 moves   (E = 4.712388980 (3pi/2 = 4.712388980), hbar = 1.0000000000, W_1 = 59.11276 vs round 59.21763)
@@ -49,7 +69,7 @@ ALL PASS
 [PASS] C2  [control] a Euclidean placement of the three sites gives ratio 2, not 9/4
 OVERALL: PASS
 
-################ test_684_the_price_is_heard.py   (exit 0, 4 s)
+################ test_684_the_price_is_heard.py   (exit 0, 1 s)
 [PASS] P1 unit S^3: Res_{s=1/2} zeta = 1/4 = price/(6 pi); heat trace t^(-1/2) coefficient = price/(6 sqrt(pi))   (exact 1/4, numeric 0.2499999993; coefficient 0.443136 vs 0.443113)
 [PASS] P2 ellipsoids (1,1,1,c): intrinsic (1/8 pi) int R dV = V_1 (support function) = W_2/(4 pi) (principal curvatures)   (c=1.6: 5.5058203386, 5.5058203386, 5.5058203386; c=0.6: 4.2965778339, 4.2965778339, 4.2965778339)
 [PASS] P3 double bubble: price = V_1(hull) = 3 pi/2 + 1; G E = 2 pi - sqrt(3)/4 (additivity, exact) = lim of the rounded bubble's intrinsic (1/8 pi) int R dV   (V1(hull) = 1 + 3*pi/2, V1(lens) = sqrt(3)/4 + pi, GE = -sqrt(3)/4 + 2*pi = 5.850173; rounded: eps=0.01: 5.847169, eps=0.001: 5.849868, eps=0.0001: 5.850142)
@@ -60,8 +80,8 @@ OVERALL: PASS
 [PASS] C2 [control] Euclidean tip distances are not the tips' resistances   (sum sqrt(a_i^2+a_j^2) = 4.3373 vs (d-1) sum a = 6.0000)
 ALL PASS
 
-################ test_688_d_star_tensor_ladder.py   (exit 0, 22 s)
-[PASS] P1 Q_d* (active sets) = numerical simplex maximum  (max deviation 3.35e-08)
+################ test_688_d_star_tensor_ladder.py   (exit 0, 5 s)
+[PASS] P1 Q_d* (active sets) = numerical simplex maximum  (max deviation 2.81e-07)
 [PASS] P2 interior: Q_d* = L - (d-2)^2 R_eff (random vectors; symbolic at equal arms)
 [PASS] P3 d = 3: Q_3* = L - R_eff on every arm vector (OpenAI's tripod rate)
 [PASS] P4 d = 2: Q_2* = L; d >= 4: Q_d* < L - R_eff

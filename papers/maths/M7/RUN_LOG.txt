@@ -1,17 +1,17 @@
-# M7 run log — final run, 2026-12-21
+# M7 run log — final run, 2026-12-22
 
-Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_3048_m7_starshaped_sigma2_landscape | 12 | 12 | 0 | 0 | 12 s |
-| test_3049_m7_exact_hyperboloid_proofs | 9 | 9 | 0 | 0 | 4 s |
-| test_3056_signed_kubota_and_simons_cones | 8 | 8 | 0 | 0 | 12 s |
+| test_3048_m7_starshaped_sigma2_landscape | 12 | 12 | 0 | 0 | 4 s |
+| test_3049_m7_exact_hyperboloid_proofs | 9 | 9 | 0 | 0 | 1 s |
+| test_3056_signed_kubota_and_simons_cones | 8 | 8 | 0 | 0 | 4 s |
 
 Total: 29 checks, 0 failures.
 
 ```
-################ test_3048_m7_starshaped_sigma2_landscape.py   (exit 0, 12 s)
+################ test_3048_m7_starshaped_sigma2_landscape.py   (exit 0, 4 s)
 === test_3048_m7_starshaped_sigma2_landscape.py ===
 [PASS] P1a: Exact SO(3) IBP identity, vanishing boundary term, Poincare+AM-GM 108 pi^4, and iso B=>A  (all 5 symbolic identities identically 0)
 [PASS] P1b: Exact Hopf IBP identity, boundary r(0)+r(pi/2), and hyperboloid sigma_1 D^3 identity  (all 5 symbolic identities identically 0)
@@ -19,8 +19,8 @@ Total: 29 checks, 0 failures.
 [PASS] C1 [control]: Extreme SO(3) non-convexity (min_s1 < -100, min_s2 < -1000) still fails to violate QB,QA >= 1  (worst_s1=-662.8, worst_s2=-11503.1, min_QB=1.27993)
 [PASS] P3a: Regime I single-harmonic -A cos(4a): A=0.40 separates B<1 from A>1; A=0.80 refutes both  (A=0.40:(QB=0.90625, QA=1.26649); A=0.80:(QB=0.54232, QA=0.85816))
 [PASS] P3b: Regime I broad Clifford plateau (A=3.5, w=0.15): real-analytic star-shaped sphere with W_2 < 0  (W_2=-68.0575, |W2-ibp|=4.6e-10, |W3-2pi^2|=4.4e-10)
-[PASS] P4: Regime IIa REFUTATION of Formulation B: real-analytic star-shaped mean-convex sphere (R=10 & R=40)  (R=10:(QB=0.905739, QA=1.3694, min_sup=0.0258, min_s1=0.00354); R=40:(QB=0.838498, QA=1.2657, |W3-2pi^2|=6.8e-14))
-[PASS] P5: Non-star-shaped strictly mean-convex sphere refutes BOTH Formulation B and Formulation A  (QB=0.704027, QA=0.981281, min_s1=0.000093, min_sup=-0.8452, |W2-ibp|/W2=1.5e-16, |W3-2pi^2|=5.0e-14)
+[PASS] P4: Regime IIa REFUTATION of Formulation B: real-analytic star-shaped mean-convex sphere (R=10 & R=40)  (R=10:(QB=0.905739, QA=1.3694, min_sup=0.0258, min_s1=0.00354); R=40:(QB=0.838498, QA=1.2657, |W3-2pi^2|=6.4e-14))
+[PASS] P5: Non-star-shaped strictly mean-convex sphere refutes BOTH Formulation B and Formulation A  (QB=0.704027, QA=0.981281, min_s1=0.000093, min_sup=-0.8452, |W2-ibp|/W2=1.5e-16, |W3-2pi^2|=5.3e-14)
 [PASS] P6: Regime IIb R > 0 folded funnel (eps=0.25): crosses seam (min_kc=-4/9) yet smooth K is strictly 2-convex  (min_kc=-0.444444, min_s2=0.592593, min_s1(K)=2.222222, min_T1=0.888889, QB=1.12548)
 [PASS] C2 [control]: Sign-flipped tilde_K = sgn(det K) K gives false sigma_1(tilde_K) < 0 on U_- funnel (-20/9 at waist)  (waist_s1(tilde_K)=-2.222222, min_s1(tilde_K)=-2.6271 vs min_s1(K)=2.222222)
 [PASS] P7: Local quadratic stability (zonal, Hopf, cubic at A=0.03) & non-symmetric 4D Regime IIa benchmark (A=1.0)  (local_QBs=(1.001192, 1.005907, 1.000056); cubic_1.0:(min_s1=0.347, min_s2=-0.130, QB=1.06389, QA=1.12965))
@@ -28,7 +28,7 @@ Total: 29 checks, 0 failures.
 
 SUMMARY: 12 PASS, 0 FAIL
 
-################ test_3049_m7_exact_hyperboloid_proofs.py   (exit 0, 4 s)
+################ test_3049_m7_exact_hyperboloid_proofs.py   (exit 0, 1 s)
 === test_3049_m7_exact_hyperboloid_proofs.py ===
 [PASS] P1 [symbolic/Sturm]: Regime IIa hyperboloid (23/20, 2/5, 9/10) has sigma_1 > 0 for ALL t >= 1, <X,nu> > 0, sigma_2(1) < 0  (deg(P)=7, roots_on_[0,oo)=0, h'(1)=12167/5600=2.1727, sigma_2(1)=-104910400/148035889=-0.7087)
 [PASS] P2 [symbolic/Sturm]: Non-star-shaped hyperboloid (201/200, 5, 12) has sigma_1 > 0 for ALL t >= 1, C_inf < 0, sigma_2(1) < 0  (deg(P)=7, roots_on_[0,oo)=0, C_inf=-444411/40000=-11.1103, h'(1)=121203/40000=3.0301, sigma_2(1)=-8096240000/14690167209=-0.5511)
@@ -42,7 +42,7 @@ SUMMARY: 12 PASS, 0 FAIL
 
 SUMMARY: 9 PASS, 0 FAIL
 
-################ test_3056_signed_kubota_and_simons_cones.py   (exit 0, 12 s)
+################ test_3056_signed_kubota_and_simons_cones.py   (exit 0, 4 s)
 === test_3056_signed_kubota_and_simons_cones.py ===
 [PASS] P1_theorem_1_1_generating_function_and_newton_schur :: n=2 symbolic (r=0..1); n=3 symbolic (r=0..2); n=4 symbolic (r=0..3); n=5 exact rational
 [PASS] P2_theorem_2_1_stokes_bridge_signed_kubota_dumbbell_and_parity :: rotational primitive exact (n=2..5); dumbbell bulge kw=12*sqrt(5)/5, waist kw=-2, fold excess=2*C(n-1,r)*om_{n-1}; S^n Kubota exact (n=2..6)

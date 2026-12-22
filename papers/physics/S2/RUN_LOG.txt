@@ -1,18 +1,18 @@
-# S2 run log — final run, 2026-12-21
+# S2 run log — final run, 2026-12-22
 
-Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_3058_odd_spheres_eisenstein_mutual_info | 8 | 8 | 0 | 0 | 2 s |
-| test_607_two_spheres_share | 11 | 11 | 0 | 0 | 6 s |
-| test_660_the_gap_harmonics | 11 | 11 | 0 | 0 | 5 s |
-| test_687_further_explore_independent_checks | 6 | 6 | 0 | 0 | 9 s |
+| test_3058_odd_spheres_eisenstein_mutual_info | 8 | 8 | 0 | 0 | 1 s |
+| test_607_two_spheres_share | 11 | 11 | 0 | 0 | 2 s |
+| test_660_the_gap_harmonics | 11 | 11 | 0 | 0 | 2 s |
+| test_687_further_explore_independent_checks | 6 | 6 | 0 | 0 | 3 s |
 
 Total: 36 checks, 0 failures.
 
 ```
-################ test_3058_odd_spheres_eisenstein_mutual_info.py   (exit 0, 2 s)
+################ test_3058_odd_spheres_eisenstein_mutual_info.py   (exit 0, 1 s)
 === test_3058_odd_spheres_eisenstein_mutual_info.py ===
 [PASS] P1_theorem_1_1_zero_padding_and_harmonic_multiplicities :: S^3: ok; S^5: ok; S^7: ok; S^9: ok
 [PASS] P2_theorem_2_1_exact_table_S3_to_S9_and_giombi_klebanov_sign :: all poles, H_sphere (S^9 zeta(7)/pi^6 = +1/512 exact), E_Cas (S^9 = -317/22809600), & (-1)^m sign exact for m=1..4
@@ -24,7 +24,7 @@ Total: 36 checks, 0 failures.
 [PASS] C3_control_minimal_coupling_breaks_d3_cancellation :: a2(xi=1/6)=0 vs a2(xi=0)=1/6 != 0 at d=3
 Summary: 8/8 checks passed.
 
-################ test_607_two_spheres_share.py   (exit 0, 6 s)
+################ test_607_two_spheres_share.py   (exit 0, 2 s)
 P1  [numeric] concentric spheres: correlation (a/b)^(l+1) per degree
   [PASS] correlation = (a/b)^(l+1), l = 0..6  -- max dev 7.67e-31
 P2  [numeric] Gaussian pair: I = -(1/2) ln(1 - c^2)
@@ -32,7 +32,7 @@ P2  [numeric] Gaussian pair: I = -(1/2) ln(1 - c^2)
 P3  [numeric] non-concentric spheres: Moebius invariance and canonical correlations e^{-n tau}
   [PASS] (a) |phi(x) - phi(y)|^2 = Omega(x) Omega(y) |x - y|^2 for an inversion  -- max rel dev 4.0e-15
   [PASS] (b) inversion about a limit point gives a concentric pair with ratio e^tau  -- centres -0.361548071829, -0.361548071829; ln ratio 0.687055690197, tau 0.687055690197
-  [PASS] (c) zonal canonical correlations = e^{-n tau}, n = 1..5  -- sv [0.5030550406 0.2530643739 0.1273053089 0.0640415773 0.0322164383], target [0.5030550406 0.2530643739 0.1273053089 0.0640415773 0.0322164383], dev 7.1e-15
+  [PASS] (c) zonal canonical correlations = e^{-n tau}, n = 1..5  -- sv [0.5030550406 0.2530643739 0.1273053089 0.0640415773 0.0322164383], target [0.5030550406 0.2530643739 0.1273053089 0.0640415773 0.0322164383], dev 7.2e-15
   [PASS] (d) at fixed radii tau decreases as the centres separate (concentric shares least)
 P4  [numeric] Mellin transform and the three-term expansion
   [PASS] (a) Mellin transform = (1/2) Gamma(s) 2^{-s} zeta(s+1) zeta(s-2) at s = 5, 8
@@ -43,10 +43,10 @@ P6  [numeric] the Casimir term completes the partition function
   [PASS] zeta(-3)/2 = 1/240; (1/2) ln Z(2u) = I - u/240 = pi^4/720u^3 - zeta(3)/8pi^2 + R(u)
 P7  [numeric] E_4 slope, the u <-> pi^2/u duality, Ramanujan's zeta(3) formula
   [PASS] I' = (1 - E_4)/240; duality at u = 0.7, 1.9; Ramanujan at a = 1.1  -- Ramanujan lhs - rhs = 7.78e-62
-run time 5.2 s
+run time 1.5 s
 test_607: ALL PASS
 
-################ test_660_the_gap_harmonics.py   (exit 0, 5 s)
+################ test_660_the_gap_harmonics.py   (exit 0, 2 s)
       u = 0.7: I - u/240 = 0.37920843681130121;  harmonics = 0.37920843681130121
       u = 1.0: I - u/240 = 0.120066161077268574;  harmonics = 0.120066161077268574
       u = 2.0: I - u/240 = 0.00160900367904252001;  harmonics = 0.00160900367904252001
@@ -64,7 +64,7 @@ PASS  P7 it vanishes at either end
 
 ALL PASS
 
-################ test_687_further_explore_independent_checks.py   (exit 0, 9 s)
+################ test_687_further_explore_independent_checks.py   (exit 0, 3 s)
 [PASS] P1 Doran leaf: d(phi~) is an eigen-1-form of M; d/d(phi~) is not an eigenvector  (M^ph_r=0, M^ph_x=0, M^ph_ph-lam=0, M^r_ph=0.0018121201, M^x_ph=-0.0036895780)
 [PASS] P2 DtN half-sum: R/6 - <q0> = (n-3)[|K^tf|^2/(4(n+2)) - R/(12n)] on ten cylinders; zero at n = 3  (S^1xR^1:-1/32, S^1xR^2:0, S^2xR^1:0, S^1xR^3:1/32, S^2xR^2:0, S^3xR^1:-3/32, S^2xR^3:2/105, S^3xR^2:-4/35, S^4xR^1:-12/35, S^3xR^0:0)
 [PASS] P3 Sol embeds in AdS_4(-1): <X,X> = -1, induced metric Sol, unit timelike normal, K = +-diag(sqrt2 e^-z, -sqrt2 e^z, 0)  (K diag = [-sqrt(2)*exp(-z), sqrt(2)*exp(z), 0])

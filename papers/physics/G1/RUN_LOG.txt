@@ -1,25 +1,25 @@
-# G1 run log — final run, 2026-12-21
+# G1 run log — final run, 2026-12-22
 
-Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_3001_item1_J_gradient | 7 | 7 | 0 | 0 | 4 s |
+| test_3001_item1_J_gradient | 7 | 7 | 0 | 0 | 1 s |
 | test_3019_ext6_cubic_AF_and_mellin | 7 | 7 | 0 | 0 | 1 s |
-| test_3020_ext7_noether_ladder | 14 | 14 | 0 | 0 | 7 s |
+| test_3020_ext7_noether_ladder | 14 | 14 | 0 | 0 | 2 s |
 | test_3021_ext8_unruh_rindler | 10 | 10 | 0 | 0 | 1 s |
-| test_310_closing_the_matrix | 24 | 24 | 0 | 0 | 15 s |
-| test_324_atlas_worked_connections | 8 | 8 | 0 | 0 | 49 s |
-| test_605_ladder_thermodynamics | 21 | 21 | 0 | 0 | 18 s |
-| test_661_the_steiner_quartic | 6 | 6 | 0 | 0 | 24 s |
-| test_668_skyrme_gauss_map | 5 | 5 | 0 | 0 | 79 s |
-| test_683_shared_bit_price_is_the_ladder_energy | 8 | 8 | 0 | 0 | 68 s |
-| test_684_the_price_is_heard | 8 | 8 | 0 | 0 | 3 s |
+| test_310_closing_the_matrix | 24 | 24 | 0 | 0 | 4 s |
+| test_324_atlas_worked_connections | 8 | 8 | 0 | 0 | 12 s |
+| test_605_ladder_thermodynamics | 21 | 21 | 0 | 0 | 7 s |
+| test_661_the_steiner_quartic | 6 | 6 | 0 | 0 | 8 s |
+| test_668_skyrme_gauss_map | 5 | 5 | 0 | 0 | 20 s |
+| test_683_shared_bit_price_is_the_ladder_energy | 8 | 8 | 0 | 0 | 19 s |
+| test_684_the_price_is_heard | 8 | 8 | 0 | 0 | 1 s |
 
 Total: 118 checks, 0 failures.
 
 ```
-################ test_3001_item1_J_gradient.py   (exit 0, 4 s)
+################ test_3001_item1_J_gradient.py   (exit 0, 1 s)
 [PASS] P1 [exact]: det(M) * det(g) == det(-G_{ab}) to jet degree D-2 on generic curved g_arb   (det(-G)(0)=116978915323/859963392000, diff(0)=0)
 [PASS] P2 [exact]: anisotropic metric g_aniso has M(0)=diag(1,4,9), det M(0)=36, and nabla J(0) != 0   (M_diag=[Fraction(1, 1), Fraction(4, 1), Fraction(9, 1)], detM(0)=36, gradJ_00=-42297247/12441600)
 [PASS] P3 [exact]: d/dtau(sqrt(det M) sqrt(det g)) == -(1/2) K~^{ab} delta G_{ab}(h) sqrt(det g) at y=0   (lhs=93/40, rhs=93/40, diff=0)
@@ -41,7 +41,7 @@ ALL PASS
 
 ALL PASS
 
-################ test_3020_ext7_noether_ladder.py   (exit 0, 7 s)
+################ test_3020_ext7_noether_ladder.py   (exit 0, 2 s)
 [PASS] P1 Noether I: 16 translation laws, 3 scaling laws, invariant I_2 and I_3, depressed Steiner cubic, u_crit^2 > 0   (I_2=1447/9600, I_3/27=16057/3456000, u_crit^2=1447/86400 (u_crit=0.129413))
 [PASS] P2 Zonal quadrupole +/- (x0^2 - 1/4): C_3/(2pi^2)=+/-5/64, I_2=15/16, w_0(u_crit) flips sign   (c3=+/-5/64, i2=15/16, w0(u_crit)=(+0.010886, -0.145364))
 [PASS] C1 [control] Perturbed combination w_2^2 - 2 w_1 w_3 is not invariant across delta in {0, 1/2, 3, -1/3}   (distinct values=4/4: [Fraction(174247, 14400), Fraction(271447, 14400)]...)
@@ -73,7 +73,7 @@ ALL PASS
 
 ALL PASS
 
-################ test_310_closing_the_matrix.py   (exit 0, 15 s)
+################ test_310_closing_the_matrix.py   (exit 0, 4 s)
 P1  cell 17.8: matter moves the spectral zeta only through the leaf-mean pressure
   [PASS] sum_mu dY dY over level n = (lambda n^2/6 pi^2) h, at random points, n = 2, 3, 4
   [PASS] sum_mu Y^2 = n^2/2 pi^2 (the addition theorem at coincident points)
@@ -110,7 +110,7 @@ P9  cell 3.4: no pointwise cap on guidance
 
 test_310: ALL PASS
 
-################ test_324_atlas_worked_connections.py   (exit 0, 49 s)
+################ test_324_atlas_worked_connections.py   (exit 0, 12 s)
 P1  32.8: the temperature is the reciprocal of a spectral residue
   [PASS] Res_{3/2} = V/4pi^2, Res_{1/2} = int R/48pi^2 on a computed non-round spectrum; R = 2 sigma_2; 1/(8 pi Res_{1/2}) = the ladder's T  -- eps = 0.1: a0/V - 1 = -3.8e-13, a1/(int R/6) - 1 = 1.6e-10, |R - 2 sigma_2| = 1.2e-32, T_spec = 0.1655839, T_ladder = 0.1655839; round residues 0.50000000, 0.25000000
 P2  34.4: a shellwise density has an angular quantum potential when the shells' centres drift
@@ -130,7 +130,7 @@ P8  36.4: a fold of the Gauss observation is not a node of the leaf's state
 
 test_324: ALL PASS
 
-################ test_605_ladder_thermodynamics.py   (exit 0, 18 s)
+################ test_605_ladder_thermodynamics.py   (exit 0, 7 s)
 P1  [exact] Gauss, GHY and Myers densities in a flat ambient
   [PASS] (a) R = 2 sigma_2
   [PASS] (b) K = sigma_1
@@ -161,10 +161,10 @@ P8  [exact + numeric] E^2 - 3S/2G is the AF deficit over 16 pi^2 G^2, constant a
   [PASS] E^2 - 3S/2G = AF/(16 pi^2 G^2); = 4t^2/G^2 for ball + segment; constant along the ellipsoid's flow  -- ball+segment: 4*t**2/G**2; ellipsoid (G = 1): 2.5617361267, spread 2.1e-13
 P9  [exact + numeric] the second Alexandrov-Fenchel inequality: S^2 >= (3 pi/4G) V E and E^3/V >= 27 pi/16G^3
   [PASS] S^2 - (3pi/4G) V E = (W1^2 - 3 W0 W2)/16G^2; E^3/V >= 27 pi/16G^3, equality on round, strict off it  -- ellipsoid E^3/V = 6.582762 against 27 pi/16 = 5.301438
-run time 17.5 s
+run time 6.1 s
 test_605: ALL PASS
 
-################ test_661_the_steiner_quartic.py   (exit 0, 24 s)
+################ test_661_the_steiner_quartic.py   (exit 0, 8 s)
       round leaf: [-1.0002+0.j     -1.    +0.0002j -1.    -0.0002j -0.9998+0.j    ]
       l = 2, eps = 0.02: convex True; zeros [-1.07961+0.j      -0.9763 +0.01579j -0.9763 -0.01579j -0.96779+0.j     ]; Newton gaps ['1.44e-02', '1.53e-02', '1.62e-02']
       l = 2, eps = 0.05: convex True; zeros [-1.19903+0.j      -0.94075+0.03948j -0.94075-0.03948j -0.91948+0.j     ]; Newton gaps ['7.41e-02', '8.67e-02', '1.01e-01']
@@ -182,7 +182,7 @@ PASS  P6 control, two dimensions: real zeros <=> isoperimetric inequality, true 
 
 ALL PASS
 
-################ test_668_skyrme_gauss_map.py   (exit 0, 79 s)
+################ test_668_skyrme_gauss_map.py   (exit 0, 20 s)
 PASS  P1 sigma_1(K^2) = |K|^2, sigma_2(K^2) = |adj K|^2 = tr M^2, sigma_3(K^2) = det M
       ellipsoid: int det K dV / 2 pi^2 = 1.0000000000
 PASS  P2 the Gauss map's strain is K^2 (finite differences on an ellipsoid of E^4); its degree is 1
@@ -194,7 +194,7 @@ PASS  P5 canon's round-leaf coefficients: l^2 = 31 G/360 pi, Lambda l = sqrt(31/
 
 ALL PASS
 
-################ test_683_shared_bit_price_is_the_ladder_energy.py   (exit 0, 68 s)
+################ test_683_shared_bit_price_is_the_ladder_energy.py   (exit 0, 19 s)
 [PASS] P1  sqrt(2pi) E max<g,s> is a segment's length, half a triangle's perimeter, and V_1 = (3/4pi) int h in R^4   (segment 0.9999; triangle 1.4583 vs 1.4587; ellipsoid Gaussian width 5.57462 vs V_1 5.57343)
 [PASS] P2  on the ellipsoid leaf, from its fundamental forms alone: E = W_2/(4 pi) equals V_1, the price of a shared bit   (E = 5.57343468, V_1 = 5.57343468, W_3/2pi^2 = 1.000000000)
 [PASS] P3  shape is free: with l = 2 and l = 3 content at finite amplitude E = 3pi/2 = (3pi/2) hbar; W_1 moves   (E = 4.712388980 (3pi/2 = 4.712388980), hbar = 1.0000000000, W_1 = 59.11276 vs round 59.21763)
@@ -205,7 +205,7 @@ ALL PASS
 [PASS] C2  [control] a Euclidean placement of the three sites gives ratio 2, not 9/4
 OVERALL: PASS
 
-################ test_684_the_price_is_heard.py   (exit 0, 3 s)
+################ test_684_the_price_is_heard.py   (exit 0, 1 s)
 [PASS] P1 unit S^3: Res_{s=1/2} zeta = 1/4 = price/(6 pi); heat trace t^(-1/2) coefficient = price/(6 sqrt(pi))   (exact 1/4, numeric 0.2499999993; coefficient 0.443136 vs 0.443113)
 [PASS] P2 ellipsoids (1,1,1,c): intrinsic (1/8 pi) int R dV = V_1 (support function) = W_2/(4 pi) (principal curvatures)   (c=1.6: 5.5058203386, 5.5058203386, 5.5058203386; c=0.6: 4.2965778339, 4.2965778339, 4.2965778339)
 [PASS] P3 double bubble: price = V_1(hull) = 3 pi/2 + 1; G E = 2 pi - sqrt(3)/4 (additivity, exact) = lim of the rounded bubble's intrinsic (1/8 pi) int R dV   (V1(hull) = 1 + 3*pi/2, V1(lens) = sqrt(3)/4 + pi, GE = -sqrt(3)/4 + 2*pi = 5.850173; rounded: eps=0.01: 5.847169, eps=0.001: 5.849868, eps=0.0001: 5.850142)
