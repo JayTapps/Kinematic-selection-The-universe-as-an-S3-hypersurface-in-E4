@@ -494,21 +494,18 @@ suite, and `KS_supersession_manifest_sep26.md` names the live file for every rol
 
 ## Deposits
 
-All at Zenodo. A concept DOI resolves to the current version. The sixteen physics papers of November 2026 (R1–W7)
-are at their versions of 9 December (1.3 for R3, G1, S1, S2, S4, W1 and W2; 1.4 for W4–W7, S5 and W3; 1.2 for R1, R2 and Q1): each leads with its own DOI, cites its
-companions by key and DOI, and carries in its own bundle every test it cites; W4 adds reflection positivity for
-every mass (Proposition 3.5, `test_652`). Each has its verification scripts and run log. W8 (9 December, version 1.0)
-completes the series: collapse as the conditional wavefunction on one leaf, with tests 618, 655 and 3023.
-G2 (16 December, version 1.1) is a short note: the price of one bit shared across a convex hypersurface in
-OpenAI's Euclidean tensor geometry is the energy of its Steiner first law, $GE$, with coefficient one, and it is
-heard in the hypersurface's Laplace spectrum; tests 651, 683 and 684 (version 1.1).
-S6 (16 December, version 1.0.1, 10.5281/zenodo.25309365) explains the octality matrix: one operator ($B$ and Branson's $P_1$, $P_3$ as the
-restricted ambient Green functions), three involutions, and the facts special to three dimensions in four; its
-supplement is the catalogue of all 481 cells and the atlas; tests 685, 686 and 3071–3073.
-R1–W8, G2 and S6 are also on aiXiv (aixiv.online), R2 as 2611.01891, the next fifteen as 2611.01894–2611.01908, W8 as
-2612.03222, G2 as 2612.06085 and S6 as 2612.06100 (each paper's ID is in `aixiv/published.json` and the paper plan);
-every paper is also on alphaXiv (`alphaxiv/pdf_ids.json`) and Hexagon (`hexagon/published.json`; S6 is hexagon:2612.03137). The ten maths papers M1–M10 (9 December, version 1.0)
-extend MA and MB; their bundles are in `papers/maths/M1/` to `papers/maths/M10/`.
+All at Zenodo. A concept DOI resolves to the current version. On 22 December the 31 deposited papers are at: 1.0 W8; 1.1 S6, M3, M8, M9; 1.2 R1, R2, Q1, G2, M1, M2, M6, M7; 1.3 S4, W1, W2, M4, M5, M10; 1.4 R3, G1, S1, S2, S5, W3, W4, W6; 1.5 W5, W7; MA 6.2 and MB 5.2. Each paper leads with its own DOI,
+cites its companions by key and DOI, and carries in its own bundle every test it cites, with its run log. The sixteen
+physics papers of November 2026 (R1–W7) are the first series; W4 adds reflection positivity for every mass
+(Proposition 3.5, `test_652`). W8 completes the series: collapse as the conditional wavefunction on one leaf, with tests
+618, 655 and 3023. G2 is a short note: the price of one bit shared across a convex hypersurface in OpenAI's Euclidean
+tensor geometry is the energy of its Steiner first law, $GE$, with coefficient one, heard in the hypersurface's Laplace
+spectrum; version 1.2 separates the resistor ladder $d^2/(d+1)$ from the tensor ladder $d^2/4$, which cross only at
+$d = 3$. S6 explains the octality matrix: one operator ($B$ and Branson's $P_1$, $P_3$ as the restricted ambient Green
+functions), three involutions, and the facts special to three dimensions in four; its supplement is the catalogue of
+all 481 cells and the atlas. The ten maths papers M1–M10 extend MA and MB. Every one of the 31 is also on aiXiv
+(aixiv.online), Hexagon and alphaXiv, and in the public repository's `papers/physics/` or `papers/maths/`; each paper's
+places are listed in `links/links.json` and on its page at research.jtapps.co.uk.
 
 | item | DOI |
 |---|---|
@@ -555,8 +552,8 @@ extend MA and MB; their bundles are in `papers/maths/M1/` to `papers/maths/M10/`
 | Paper 9 — the quermassintegral ladder and the parts of the gravitational action (replaced by G1) | [10.5281/zenodo.22844252](https://doi.org/10.5281/zenodo.22844252) |
 | Paper 10 — the thermodynamics of the quermassintegral ladder (replaced by G1) | [10.5281/zenodo.22844277](https://doi.org/10.5281/zenodo.22844277) |
 | Paper 11 — the Euclidean measure: tension, the causal ceiling, reconstruction | [10.5281/zenodo.22844308](https://doi.org/10.5281/zenodo.22844308) |
-| Master derivation — the complete mathematical derivation, with the status ledger (concept; current version 4.3, [10.5281/zenodo.25309846](https://doi.org/10.5281/zenodo.25309846)) | [10.5281/zenodo.22260676](https://doi.org/10.5281/zenodo.22260676) |
-| Synthesis — the framework stated, with the complete derivation (concept; current version 3.3, [10.5281/zenodo.25309851](https://doi.org/10.5281/zenodo.25309851)) | [10.5281/zenodo.22844356](https://doi.org/10.5281/zenodo.22844356) |
+| Master derivation — the complete mathematical derivation, with the status ledger (concept; current version 4.4, [10.5281/zenodo.25536457](https://doi.org/10.5281/zenodo.25536457)) | [10.5281/zenodo.22260676](https://doi.org/10.5281/zenodo.22260676) |
+| Synthesis — the framework stated, with the complete derivation (concept; current version 3.4, [10.5281/zenodo.25536510](https://doi.org/10.5281/zenodo.25536510)) | [10.5281/zenodo.22844356](https://doi.org/10.5281/zenodo.22844356) |
 | Mathematics paper 1 — the Einstein adjugate and the Codazzi obstruction (replaced by MA) | [10.5281/zenodo.21978286](https://doi.org/10.5281/zenodo.21978286) |
 | Mathematics paper 2 — meagerness of the realizable set (replaced by MA and MB) | [10.5281/zenodo.22171949](https://doi.org/10.5281/zenodo.22171949) |
 | Mathematics paper 3 — an exclusion atlas for the Thurston geometries (replaced by MB) | [10.5281/zenodo.22172083](https://doi.org/10.5281/zenodo.22172083) |

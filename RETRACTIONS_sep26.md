@@ -22,18 +22,14 @@ entry. A new route is judged on its own proof.
 
 ## Deposits
 
-All at Zenodo. A concept DOI resolves to the current version. The sixteen physics papers of November 2026 (R1–W7)
-are at version 1.1 (18 November: the disclosure names the independent reviews, and R2's Corollary 3.3 is
-stated in its local form), and S5 and W3–W7 at version 1.2 (19 November: the derivation's arguments that answer
-aiXiv's checks written into the text), each with its verification scripts and run log; W8 is held.
-All sixteen are also on aiXiv (aixiv.online), R2 as 2611.01891 and the other fifteen as 2611.01894–2611.01908
-(each paper's ID is in `aixiv/published.json` and the paper plan).
+All at Zenodo. A concept DOI resolves to the current version. Every deposited paper's current version, version DOI,
+public-repository folder and aiXiv, Hexagon and alphaXiv IDs are in `links/links.json`; the table gives the concept DOIs.
 
 | item | DOI |
 |---|---|
 | **Archive** (concept) | [10.5281/zenodo.21264118](https://doi.org/10.5281/zenodo.21264118) |
-| **MA** — Riemannian three-manifolds as hypersurfaces of Euclidean four-space: the realizability operator, its symbol, and its linearisation at the round sphere (concept; current version 6.1, [10.5281/zenodo.24723795](https://doi.org/10.5281/zenodo.24723795)) | [10.5281/zenodo.23765514](https://doi.org/10.5281/zenodo.23765514) |
-| **MB** — Closed three-manifolds as hypersurfaces of Euclidean four-space: compactness, the homogeneous geometries, and total absolute curvature (concept; current version 5.1, [10.5281/zenodo.24723797](https://doi.org/10.5281/zenodo.24723797)) | [10.5281/zenodo.23805266](https://doi.org/10.5281/zenodo.23805266) |
+| **MA** — Riemannian three-manifolds as hypersurfaces of Euclidean four-space: the realizability operator, its symbol, and its linearisation at the round sphere (concept; current version 6.2, [10.5281/zenodo.25019708](https://doi.org/10.5281/zenodo.25019708)) | [10.5281/zenodo.23765514](https://doi.org/10.5281/zenodo.23765514) |
+| **MB** — Closed three-manifolds as hypersurfaces of Euclidean four-space: compactness, the homogeneous geometries, and total absolute curvature (concept; current version 5.2, [10.5281/zenodo.25019711](https://doi.org/10.5281/zenodo.25019711)) | [10.5281/zenodo.23805266](https://doi.org/10.5281/zenodo.23805266) |
 | **R1** — Szekeres's dipole function is a Doppler factor: the shells of a quasi-spherical Szekeres slice as observers in velocity space | [10.5281/zenodo.24322815](https://doi.org/10.5281/zenodo.24322815) |
 | **R2** — Clocks inside a star: the tilt of the Flamm embedding times the focusing of radial light | [10.5281/zenodo.24322811](https://doi.org/10.5281/zenodo.24322811) |
 | **R3** — Free fall around a slowly rotating star: the meridional drift at second order measures the departure from Kerr, and the frame-dragging weight is the inverse focusing of radial light | [10.5281/zenodo.24322819](https://doi.org/10.5281/zenodo.24322819) |
@@ -61,8 +57,8 @@ All sixteen are also on aiXiv (aixiv.online), R2 as 2611.01891 and the other fif
 | Paper 9 — the quermassintegral ladder and the parts of the gravitational action (replaced by G1) | [10.5281/zenodo.22844252](https://doi.org/10.5281/zenodo.22844252) |
 | Paper 10 — the thermodynamics of the quermassintegral ladder (replaced by G1) | [10.5281/zenodo.22844277](https://doi.org/10.5281/zenodo.22844277) |
 | Paper 11 — the Euclidean measure: tension, the causal ceiling, reconstruction | [10.5281/zenodo.22844308](https://doi.org/10.5281/zenodo.22844308) |
-| Master derivation — the complete mathematical derivation, with the status ledger (concept; current version 4.0, [10.5281/zenodo.24326317](https://doi.org/10.5281/zenodo.24326317)) | [10.5281/zenodo.22260676](https://doi.org/10.5281/zenodo.22260676) |
-| Synthesis — the framework stated, with the complete derivation (concept; current version 3.0, [10.5281/zenodo.24326319](https://doi.org/10.5281/zenodo.24326319)) | [10.5281/zenodo.22844356](https://doi.org/10.5281/zenodo.22844356) |
+| Master derivation — the complete mathematical derivation, with the status ledger (concept; current version 4.4, [10.5281/zenodo.25536457](https://doi.org/10.5281/zenodo.25536457)) | [10.5281/zenodo.22260676](https://doi.org/10.5281/zenodo.22260676) |
+| Synthesis — the framework stated, with the complete derivation (concept; current version 3.4, [10.5281/zenodo.25536510](https://doi.org/10.5281/zenodo.25536510)) | [10.5281/zenodo.22844356](https://doi.org/10.5281/zenodo.22844356) |
 | Mathematics paper 1 — the Einstein adjugate and the Codazzi obstruction (replaced by MA) | [10.5281/zenodo.21978286](https://doi.org/10.5281/zenodo.21978286) |
 | Mathematics paper 2 — meagerness of the realizable set (replaced by MA and MB) | [10.5281/zenodo.22171949](https://doi.org/10.5281/zenodo.22171949) |
 | Mathematics paper 3 — an exclusion atlas for the Thurston geometries (replaced by MB) | [10.5281/zenodo.22172083](https://doi.org/10.5281/zenodo.22172083) |
