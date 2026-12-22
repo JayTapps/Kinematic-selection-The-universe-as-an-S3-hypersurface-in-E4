@@ -2420,9 +2420,41 @@ spin, and Smarr's value leaves no mark. On the bridge the base is Flamm's curved
 function, and Smarr's spin is where the leaf itself changes. Its throat is Smarr's surface; a totally geodesic
 surface's Gauss curvature is the normal eigenvalue of $\mathbb M$; and the poles carry no scalar curvature, so there
 $\det\mathbb M = K_S^3/4$. The horizon surface alone embeds in $E^4$ at every spin (Frolov 2006); what Smarr's sign
-marks in $E^4$ is the Gauss gate of the leaf whose throat it is. Whether the corrugation stays under Condition 18.1
-beyond $O(a^2)$ at a near-extremal horizon, in the bridge's polar cap and on the infalling leaf at $r_+$, is ledger
-row 80's open part (§72).
+marks in $E^4$ is the Gauss gate of the leaf whose throat it is. On the infalling leaf the corrugation stays under
+Condition 18.1 at every spin below $a = M$ (Proposition 32.8); in the bridge's polar cap above $(\sqrt3/2)M$, beyond
+$O(a^2)$, it is ledger row 80's open part (§72).
+
+**Proposition 32.8 (the infalling leaf under the ceiling at every spin).** *Pull the flat base back by the radial map
+and the twist*
+$$d\tilde r = \frac{dr}{\sqrt{1 + b^2}},\quad \tilde r(r_+) = r_+, \qquad d\tilde\phi = d\hat\phi + w\,dr, \qquad
+b^2 = \frac{2Ma^2}{r(r^2 + a^2)},\quad w = \frac{r\,b}{(r^2 + a^2)(1 + b^2)},$$
+*the base being flat space in oblate spheroidal coordinates $(\tilde r, \theta, \hat\phi)$; $w \to a\sqrt{2M}\,r^{-5/2}$
+is Corollary 32.5's pure-gauge twist. Then Proposition 32.2's leaf is strictly short over the base on $r \ge r_+$ at
+every spin. On the $(r, \tilde\phi)$ block, with $\kappa^2 = r^2\sin^2\theta/\Sigma \in [0, 1]$,*
+$$\det\big(g_{\rm base}^{-1}h\big) = 1 + b^2, \qquad (\lambda_1 - 1)(\lambda_2 - 1) = \frac{b^4\kappa^2(1 - \kappa^2)}{1 + b^2} \ge 0,$$
+*so both eigenvalues are at least 1 and the trace excess lies in $[0, b^2]$. The corrugation's slope $s$,
+$s^2 = \mathrm{tr}(g_{\rm base}^{-1}h) - 3$, satisfies*
+$$s \le \frac{a}{r_+} = \frac{a}{M + \sqrt{M^2 - a^2}} < 1 \qquad (0 \le a < M),$$
+*with equality at the horizon's equator, where $b^2(r_+) = a^2/r_+^2$ and the deficit is rank one and azimuthal. So on
+the infalling leaf the corrugation stays inside Condition 18.1 at every sub-extremal spin, at $1/\sqrt3$ at Smarr's
+spin, and reaches the ceiling only at $a = M$.* (Gemini's `test_3064` P1–P3, over a round $S^3(a_c)$ of radius
+$10^5M$; `test_689` independently over the flat base, $r_+ \le r \le 60M$ at eight spins to $a = 0.999M$: smallest
+eigenvalue 1, $s \le a/r_+$ attained at the horizon's equator, the block identities to 50 digits; controls: without the
+twist the leaf is not short, and Theorem 112.2's uniformly scaled base needs $s = 1.81$ at $a = 0.9M$, against $0.63$.)
+
+The slope over the adapted base is Proposition 112.1's shear bound $\beta \le a/r_+$. The twist takes the frame
+dragging and the radial map the radial compression; what is left for the corrugation is the shear, largest at the
+horizon's equator. Over the round $S^3(a_c)$ leaf of a closed universe the base's curvature shortens it further
+($\operatorname{sinc}(\rho/a_c) \le 1$) and adds $O(r^2/a_c^2)$ to the slope (`test_3064` P2–P3).
+
+**Remark 32.9 (a rotating star over the same base).** *For a star of mass $M$, spin $\chi = J/M^2$, radius $R$ and
+quadrupole $Q = -\bar q\chi^2M^3$ ($\bar q \ge 1$), take the same base with the polar compression absorbed at the surface,
+$\tilde r(R) = R\sqrt{1 + cK(R)}$, $c = \tfrac54(\bar q - 1)\chi^2$. The exterior is strictly short, its corrugation
+carries the whole quadrupole ($\det\mathbb M = Q^3\det\mathbb M_{\rm closed} < 0$, Proposition 33.4), and the drift
+reads the excess $Q - Q_{\rm Kerr}$ (Theorem 33.2). At $R = 5.5M$, $\chi = 0.4$ the slope is $0.04$–$0.27$ for
+$\bar q = 1$–$8$.* (`test_3064` P4, C3.) Over this base, Condition 18.1 bounds a compact body's excess quadrupole:
+the slope reaches 1 at $R = 2.47M$–$3.69M$ for the four neutron-star models of `test_3067` P3–P4 (Gemini's Step 4,
+Theorem 3, in `working docs/current/kerr_pappas_14dec26/`).
 
 ---
 
@@ -2482,6 +2514,47 @@ match, control.)
 So far from any rotating body the leaf's curvature reads the whole quadrupole, whatever carries it, as the multipole
 moments fix the far field in general relativity; the drift of Theorem 33.2 reads the excess $Q - Q_{\rm Kerr}$, the part
 that tells a star from a black hole.
+
+**Proposition 33.5 (every multipole on the free-fall leaf).** *In the weak-field exterior of a body with mass multipoles
+$M_\ell$ and spin multipoles $S_\ell$:*
+1. *A mass multipole keeps $h_{rr} = 1$ and enters the leaf through the free-fall slip
+   $h_{r\theta} = \tfrac{2}{2\ell - 1}M_\ell\,\partial_\theta P_\ell/r^\ell$, with scalar curvature*
+   $$R^{(M_\ell)} = \frac{6\ell(\ell - 1)}{2\ell - 1}\,\frac{M_\ell P_\ell(\cos\theta)}{r^{\ell + 3}}$$
+   *for every $\ell$ ($\ell = 2$: Proposition 33.4's $4QP_2/r^5$; $\ell = 4$: $\tfrac{72}{7}M_4P_4/r^7$), because the angular
+   part gives $-2\ell(\ell - 1)$ and the slip $2\ell(\ell - 1)(\ell + 1)\cdot\tfrac{2}{2\ell - 1}$, and
+   $-(2\ell - 1) + 2(\ell + 1) = 3$. Its $\mathbb M$ is block-diagonal in $(r, \theta)\oplus(\phi)$ and its Cotton–York tensor
+   off-diagonal in $(r\phi, \theta\phi)$. Unlike $\ell = 2$, the hexadecapole's $\det\mathbb M$ changes sign, at
+   $\sin^2\theta_* = (8 - 2\sqrt2)/7$ ($\theta_* \approx 59.3^\circ$).*
+2. *The spin dipole is pure gauge (Corollary 32.5). Every higher spin multipole $S_\ell$, $\ell = 3, 5, \ldots$, enters
+   through $h_{r\phi} = \tfrac2\ell\sqrt{2M}\,S_\ell\sin^2\theta\,P_\ell'(\cos\theta)/r^{\ell + 1/2}$ and is not gauge: the leaf
+   stays scalar-flat with an off-diagonal $\mathbb M$,*
+   $$M_{\hat r\hat\phi}^{(S_\ell)} = -\frac{(\ell + 2)(\ell - 1)}{\ell}\,P_\ell^1\,\frac{\sqrt{2M}\,S_\ell}{r^{\ell + 7/2}}, \qquad
+   M_{\hat\theta\hat\phi}^{(S_\ell)} = -\frac{2\ell + 1}{2\ell}\,P_\ell^2\,\frac{\sqrt{2M}\,S_\ell}{r^{\ell + 7/2}},$$
+   *and a block-diagonal Cotton–York tensor. So mass and spin multipoles exchange the Einstein and Cotton–York blocks,
+   and $S_3$ reaches the leaf at $r^{-13/2}$, ahead of $M_4$ at $r^{-7}$, though it cannot enter the dust drift
+   linearly.*
+
+(Gemini's `test_3067` P1–P2, C1–C2, by the linearised curvature; `test_690` independently, by the full Ricci scalar
+of the perturbed metric: $\ell = 1, 2, 3, 4, 6$, the spin dipole's Ricci tensor zero and $S_3$'s not; control: without
+the slip $\ell = 4$ gives $-24$, not $\tfrac{72}7$.) In York's split on the round leaf the quadrupole order $J^2$ lights
+the polar TT modes and the order $J^3$, through $3Qa - 5S_3$, the axial ones (the Pappas note's `test_3069` P5).
+
+**Remark 33.6 (Codazzi's obstruction and the seam on a rotating body's leaf).** *With
+$\mathbb M = QA_5/r^5 + M\Delta M_2A_6/r^6$ (Proposition 33.4 and the excess quadrupole $\Delta M_2 = Q - Q_{\rm Kerr}$),
+the dual of MA Proposition 8.1's root-free Rivertz tensor lives in the $(r\phi, \theta\phi)$ block: at $r^{-16}$ it reads
+the total $Q^3$,*
+$$W^{(16)}_{r\phi} = \frac{Q^3}{r^{16}}\,x\sin\theta\,(24\sin^4\theta - 95\sin^2\theta + 92), \qquad
+W^{(16)}_{\theta\phi} = \frac{3Q^3}{2r^{16}}\sin^2\theta\,(\sin^2\theta - 2)(12\sin^2\theta - 23),$$
+*and at $r^{-17}$ it vanishes for Kerr and reads $MQ^2\Delta M_2$, with $W^{(17)}_{\theta\phi}/W^{(16)}_{\theta\phi} =
+\tfrac{992}{55}\,M\Delta M_2/(Qr)$ on the equator. On a closed leaf of radius $R_0$, at leading order $\mathbb M_{\rm bg} + \mathbb M_{\rm rot}$ with
+$\mathbb M_{\rm bg} = R_0^{-2}I$ is positive outside*
+$$r_{\rm seam}(\theta) = \Big[\big(2\cos^2\theta + \sqrt{7\cos^2\theta + 9}\big)\,\lvert Q\rvert R_0^2\Big]^{1/5}$$
+*for an oblate body, and reaches $\det\mathbb M = 0$ there with rank 2, first at the poles, $(6\lvert Q\rvert R_0^2)^{1/5}$, and
+last on the equator, $(3\lvert Q\rvert R_0^2)^{1/5}$; by MA Proposition 8.2(1) no realizable metric has a rank-2 zero, so a
+smooth realization cannot reach the seam and the corrugation starts outside $(6\lvert Q\rvert R_0^2)^{1/5}$.* (Gemini's `test_3070` P2, P4, C2–C3.) On Kerr's equator
+$\mathbb M = (Ma^2/r^5)\,\mathrm{diag}(3, -3, 1)$ at every $r$ (Theorem 32.4a at $x = 0$); as mathematics on MA's
+Lorentzian branch this puts Kerr's equator on the TT-characteristic wall, which a star's $\Delta M_2 < 0$ leaves
+(`test_3070` P1). The leaf itself is in $E^4$, where this content is the corrugation (Theorem 32.4a).
 
 **Proposition 33.3 (inside the star: the frame-dragging weight is the inverse focusing).** *For a static star,
 $ds^2 = -e^\nu dt^2 + e^\lambda dr^2 + r^2d\Omega^2$, the lapse factorises as $N = N_{\rm tilt}F$, with
@@ -4988,8 +5061,9 @@ the ledger gives them.*
   ($c_{\max} \ge \varphi^{-1}$ for every $a \le M$), the scaled flat map $c\,x_0$ is strictly short on $r \ge r_+$, and
   $h - c^2h_0$ splits into three positive rank-one primitives, so the exterior is a $C^{1,\alpha}$ corrugation of $E^4$
   ($\alpha < 1/7$, Cao–Hirsch–Inauen 2025) at every spin up to extremality.* This is Corollary 32.6's corrugation made
-  explicit. For this flat background the stretch ratio reaches 2 at $a/M \approx 0.6213$; whether an adapted smooth
-  background keeps the slope inside Condition 18.1 to $a = M$ is row 80's open part.
+  explicit. For this uniformly scaled background the stretch ratio reaches 2 at $a/M \approx 0.6213$; over the
+  adapted background of Proposition 32.8 (a radial map and the pure-gauge twist) the slope stays below
+  $a/r_+ < 1$ at every spin below $a = M$.
 - **Proposition 112.3 (both signs of the quadrupole; Piece 0, Proposition 2.2).** *Oblate exteriors ($Q < 0$, Kerr) fail
   the Gauss gate (Theorem 32.4a); prolate Hartle–Thorne exteriors ($Q > 0$) pass it and fail Codazzi at
   $O(r^{-7/2})$.* So no $C^2$ realization exists for either sign of $Q \ne 0$, and Proposition 33.4's far-leaf quadrupole
@@ -9505,8 +9579,8 @@ These are definite; the data decide them.
   kernel's cap (ledger row 66);
 - the ceiling at a near-extremal Kerr horizon: at $O(a^2)$ the corrugation on the bridge carries
   $a^2M(8M - 3r)P_2/r^4$ of the radial metric, $a^2/8M^2$ at the throat (Proposition 32.7); whether it stays under
-  Condition 18.1 beyond that order, in the bridge's polar cap above $(\sqrt3/2)M$ and on the infalling leaf at $r_+$,
-  up to $a = M$ (ledger row 80);
+  Condition 18.1 beyond that order in the bridge's polar cap above $(\sqrt3/2)M$, up to $a = M$ (ledger row 80; on
+  the infalling leaf it stays below $a/r_+$ at every spin, Proposition 32.8);
 - a binary black hole as one leaf, a closed $S^3$ with two throats of Brill–Lindquist type (ledger row 71).
 
 **Mathematics of the realizable set.**

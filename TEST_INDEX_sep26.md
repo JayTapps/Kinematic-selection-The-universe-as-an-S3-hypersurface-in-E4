@@ -648,6 +648,8 @@ use them, each with a `RUN_LOG.txt` beside its `scripts/`; 622–640 are in `scr
 | `test_686_three_in_four` | main suite | paper S6, why three in four: Gauss's count $n(n+1)/2 = n^2(n^2-1)/12$ only at $n = 3$, and there $\mathrm{adj}\,M/\sqrt{\det M}$ recovers $K$ (P1); $G = -T_2(K)$ in every dimension, $\mathrm{adj}\,K = -G$ only at $n = 3$ (P2); $\sigma_2(K)\,dV = \sigma_{n-2}(K^{-1})\,d\nu$, additive in the support function only at $n = 3$ (P3); $\mathfrak{so}(n)$'s adjoint commutant is two-dimensional only at $n = 4$, the self-dual and anti-self-dual halves commute and close, the 2-form star is scale-free only at $D = 4$ (P4); $\Delta^2\ln r = -2(D-2)(D-4)/r^4$ and $-\ln r/8\pi^2$ is $\Delta^2$'s Green function at $D = 4$ (P5); the Hurwitz units form a group and $(1 + i)$ carries them onto $D_4$'s 24 roots (P6); $d^2/(d+1) = (d/2)^2$ only at $d = 3$ (P7); the Dirichlet-to-Neumann half-sum on $S^d$ is $B_d$ in every dimension (P8); controls at $n = 4$ and $D = 3, 5$ (C1–C2); 10 checks |
 | `test_687_further_explore_independent_checks` | main suite | §112, Claude's own routes to four of the extensions' claims: Kerr's Doran leaf has $d\tilde\phi$ as an eigen-1-form of $\mathbb M$ and $\partial_{\tilde\phi}$ is not an eigenvector (P1, Theorem 32.4a's wording); the Dirichlet-to-Neumann half-sum's first heat coefficient $(n - 3)[\lvert K^{\rm tf}\rvert^2/4(n + 2) - R/12n]$ on ten cylinders by Debye's expansions (P2, Theorem 112.7); Sol in $\mathrm{AdS}_4(-1)$ (P3); the odd-sphere Casimir energies and the $S^9$ $\zeta(7)$ coefficient (P4); controls C1–C2 |
 | `test_688_d_star_tensor_ladder` | main suite | §69.3, rows 130, 184, 195: the $d$-star shared-label rate is Zhou's quadratic mass, $L - (d-2)^2R_{\rm eff}$ in the interior with short arms dropping out, OpenAI's $D_* = L - R_{\rm eff}$ only at $d = 3$; complete-graph ratio $d^2/4$ against the resistor ladder $d^2/(d+1)$, crossing only at $d = 3$ (7 checks, 2 controls) |
+| `test_689_kerr_doran_ceiling_adapted_base` | main suite | §32, Proposition 32.8, rows 12, 80: Claude's blind check of Gemini's Step 1 (test_3064) from the derivation alone. The $(r, \tilde\phi)$ block of Proposition 32.2's leaf over the adapted flat base, $\det = 1 + b^2$ and $(\lambda_1 - 1)(\lambda_2 - 1) = b^4\kappa^2(1 - \kappa^2)/(1 + b^2)$ to 50 digits at 200 points (P1); the full leaf strictly short over the base on $r_+ \le r \le 60M$ at eight spins to $0.999M$, the slope $s \le a/r_+$ attained at the horizon's equator (P2); $b^2(r_+) = a^2/r_+^2$, $s = 1/\sqrt3$ at Smarr's spin and 1 only at $a = M$ (P3); controls: no twist, not short (C1); Theorem 112.2's uniformly scaled base, $s = 1.81$ against $0.63$ at $a = 0.9M$ (C2) |
+| `test_690_freefall_leaf_multipole_tower` | main suite | §33, Proposition 33.5, row 176: Claude's blind check of Gemini's Step 4 (test_3067) by the full Ricci scalar of the perturbed leaf. $R^{(M_\ell)} = 6\ell(\ell - 1)M_\ell P_\ell/(2\ell - 1)r^{\ell + 3}$ for $\ell = 1, 2, 3, 4, 6$ (P1); the spin dipole's Ricci tensor zero, $S_3$ scalar-flat with nonzero Ricci (P2); without the slip $\ell = 4$ gives $-24$, not $\tfrac{72}7$ (C1) |
 
 ## Tests 3001–3033 — Gemini's extensions
 
@@ -785,8 +787,9 @@ and S6 bundles. All three pass under `python3 -I`.*
 
 *From branch `gemini/kerr-pappas-hierarchy-14dec26` (merged 22 December), in `scripts/gemini/`, with copies in
 `working docs/current/kerr_pappas_14dec26/` and its `ks_maths_addendum/`; reviewed in that folder's `REVIEW_22dec26.md`.
-All three exit 0 under `python3 -I` (7, 7 and 7 `[PASS]`). The pure-GR half (3065, 3066, 3068, 3069) is in the Pappas
-note's bundle above.*
+All three exit 0 under `python3 -I` (7, 7 and 7 `[PASS]`). In canon: Proposition 32.8 and Remark 32.9 (3064, with
+`test_689`), Proposition 33.5 (3067, with `test_690`) and Remark 33.6 (3070). The pure-GR half (3065, 3066, 3068,
+3069) is in the Pappas note's bundle above.*
 
 | test | where | checks |
 |---|---|---|

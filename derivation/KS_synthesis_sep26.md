@@ -660,8 +660,12 @@ threading theorem of §8, so Condition (A) still holds.
 horizon and is outside the Gauss gate at every spin, so all of its spin is corrugation. The bridge, the Boyer–Lindquist
 slice, has Smarr's horizon as a totally geodesic throat, with $\det\mathbb M = K_S^3/4$ at its poles: **Smarr's spin
 $(\sqrt3/2)M$ is where the bridge's throat leaves the $E^4$ Gauss gate.** At $O(a^2)$ about Flamm one function is left
-for the corrugation, $a^2M(8M - 3r)P_2/r^4$. *Proposition 32.7, row 80, `test_679`; row 80's open part is the ceiling beyond
-$O(a^2)$ near extremality.*
+for the corrugation, $a^2M(8M - 3r)P_2/r^4$. *Proposition 32.7, row 80, `test_679`.* **On the infalling leaf the corrugation stays under the ceiling at every spin
+below $a = M$:** over a flat base pulled back by a radial map and the pure-gauge twist its slope is at most $a/r_+$, the
+shear bound of Proposition 112.1, reaching 1 only at the extremal horizon's equator *(Proposition 32.8, rows 12 and 80,
+`test_3064`, `test_689`)*; row 80's open part is the bridge's polar cap beyond $O(a^2)$. Every multipole reaches the
+free-fall leaf, the mass multipoles through the slip with $R = 6\ell(\ell - 1)M_\ell P_\ell/(2\ell - 1)r^{\ell + 3}$ and
+the spin multipoles beyond the dipole as a scalar-flat twist-shear *(Proposition 33.5, row 176, `test_690`)*.
 
 ## The shell family and the canal tie
 
