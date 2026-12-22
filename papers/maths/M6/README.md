@@ -11,18 +11,19 @@
 |---|---|
 | `paper/M6.pdf`, `paper/M6.md` | the paper and its source |
 | `scripts/test_3047_m6_signed_kubota_R4.py` | symbolic Schur-complement & Reilly–Newton identities (`P1a`), exact $S^2_x$ averages (`P1b`), exact 4D capsule Steiner expansion & all 7 $\mathbb R^4$ Kubota formulas for $q = 3, 2, 1$ (`P2a`–`P2b`), triaxial 4D ellipsoid benchmark (`P3`), folded radial graph $r(\chi) = 1 + 0.40\cos(2\chi)$ pointwise Stokes bridge in 3-component & 1-component cusped regimes (`P4-setup`, `P4a`), $S^3$-averaged signed Kubota for $W_0$–$W_3$ including 1D signed slice breadth (`P4b`), exact fold excesses (`P4c`), intrinsic $\mathcal U$-branch transformation (`P5`), and three failing unsigned/branchless controls (`C1`–`C3`) (13 checks) |
-| `RUN_LOG.txt` | verbatim output of `test_3047` under `python3 -I` (13 checks, all pass) |
+| `scripts/test_3056_signed_kubota_and_simons_cones.py` | all-dimension $E^{n+1}$ generating-function Newton–Schur identity, signed Kubota, fold excess $2\binom{n-1}{r}\omega_{n-1}$, branch-sign parity & dumbbell control (8 checks total; `P1`, `P2`, `C1` serve M6 while `P3`–`P5`, `C2`–`C3` serve M7) |
+| `RUN_LOG.txt` | verbatim output of both scripts under `python3 -I` (21 checks, all pass) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check (`P1a`, `P1b`, …) that reproduce it.
 
 ## Running
 
-Python 3.10 or later with `sympy`, `numpy`, and `scipy`. The run log was produced with Python 3.13.18, SymPy 1.14.0, NumPy 2.5.3, and SciPy 1.18.1 under `python3 -I`:
+Python 3.10 or later with `sympy`, `numpy`, and `scipy`:
 
 ```bash
 cd scripts
-python3 -I test_3047_m6_signed_kubota_R4.py
+for t in test_*.py; do python3 -I "$t" || echo "FAILED: $t"; done
 ```
 
 The script registers its claims (`P1a`, `P1b`, …) and negative controls (`C1`–`C3`) in its docstring before computing, prints `[PASS]` or `[FAIL]` for each check, and exits non-zero if any fails. Total runtime is about 7.3 seconds.

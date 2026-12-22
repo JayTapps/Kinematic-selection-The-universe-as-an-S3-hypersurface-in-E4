@@ -1,18 +1,20 @@
-# W5 run log — final run, 2026-12-08
+# W5 run log — final run, 2026-12-21
 
 Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_322_ks_cosmology_refit | 6 | 6 | 0 | 0 | 66 s |
+| test_322_ks_cosmology_refit | 6 | 6 | 0 | 0 | 68 s |
 | test_613_closed_leaf_cosmology | 9 | 9 | 0 | 0 | 5 s |
 | test_653_the_tension_does_not_gravitate | 12 | 12 | 0 | 0 | 5 s |
-| test_670_bunch_davies_is_the_measures_vacuum | 7 | 7 | 0 | 0 | 94 s |
+| test_670_bunch_davies_is_the_measures_vacuum | 7 | 7 | 0 | 0 | 97 s |
+| test_678_row47_drifting_throat_os | 7 | 7 | 0 | 0 | 156 s |
+| test_681_row73_fnl_from_the_lift | 7 | 7 | 0 | 0 | 7 s |
 
-Total: 34 checks, 0 failures.
+Total: 48 checks, 0 failures.
 
 ```
-################ test_322_ks_cosmology_refit.py   (exit 0, 66 s)
+################ test_322_ks_cosmology_refit.py   (exit 0, 68 s)
 P1  the pipeline
   [PASS] r_d ~ 147 Mpc, z_* ~ 1090; flat LCDM fit to DESI+CMB in range  -- r_d = 147.06, z_* = 1091.9; Omega_m = 0.3031, H0 = 68.66, chi2 = 13.63
 P2  DESI's preference for w0waCDM
@@ -44,7 +46,7 @@ P8  [exact] the selection rule: two corrugations reach TT level L only from l1 +
   [PASS] min l1 + l2 = L + 2 for L = 2..60, so n1 + n2 >= L + 4 > sqrt(L(L + 2))  -- L = 2, 3, 10, 60: 4, 5, 12, 62
 P9  [exact] no elementary axion: eps F F is odd under the reflection, and the coupling is a phase
   [PASS] eps F F odd under x4 -> -x4; the reflected two-point kernel is positive; the coupling is the phase i  -- eps F F = 8*(F01*F23 - F02*F13 + F03*F12)
-run time 3.9 s
+run time 4.1 s
 test_613: ALL PASS
 
 ################ test_653_the_tension_does_not_gravitate.py   (exit 0, 5 s)
@@ -63,7 +65,7 @@ test_613: ALL PASS
 
 12/12 checks passed
 
-################ test_670_bunch_davies_is_the_measures_vacuum.py   (exit 0, 94 s)
+################ test_670_bunch_davies_is_the_measures_vacuum.py   (exit 0, 97 s)
 [PASS] P1 G_E solves the S^4 equation off the diagonal (5 masses, 4 points each)   (max residual 3.87e-41)
 [PASS] P2 G_E -> 1/(4 pi^2 s^2) at short distance   (max |ratio - 1| 5.46e-9)
 [PASS] P3 G_E finite at the antipode Z = -1   (0.357569, 0.0139702, 0.00633257, 0.000786165, 2.18523e-5)
@@ -72,4 +74,24 @@ test_613: ALL PASS
 [PASS] P6 alpha-vacua solve the equation off the diagonal but diverge at the antipode (a != 0); BD does not   (max residual 1.07e-40)
 [PASS] P7 M^2 l^2 = 2 (m = 0, xi = 1/6): G_E = 1/(8 pi^2 l^2 (1 - Z)), the conformal vacuum   (max dev 1.14e-39)
 ALL PASS
+
+################ test_678_row47_drifting_throat_os.py   (exit 0, 156 s)
+[PASS] P1  z = sech^nu: z''/z = nu^2 - nu(nu+1)sech^2; H_n sech^nu = (n^2 - 1) sech^nu   (eigenvalue n**2 - 1)
+[PASS] P2  sigma = iT gives the closed-slicing MS equation with z = sec^nu T; late time Hankel index 3/2 + delta; n_s - 1 = -2 delta   (n_s - 1 = -2*delta)
+[PASS] P3  G_n(0,0; delta) Gamma closed form against own ODE integration; delta = 0 gives n/(2(n^2-1))   (max rel err 1.84e-31)
+[PASS] P4  even wells: reflected block rank one and PSD at every delta   (worst min eig/max = -1.1e-16)
+[PASS] P5  monotonic drift: first-order change of the reflected block antisymmetric (sym ~ eps^2, antisym ~ eps); G(sigma*,sigma*) even in eps   (sym ratio 4.00, antisym ratio 2.00, |G(e)-G(-e)|/G = 2.5e-15)
+[PASS] P6  any perturbation: block rank one, reflection form negative only at second order (|u_L - u_R|^2)   (s2/s1 <= 1.5e-16; drift ratio 3.98, not-odd ratio 3.99; drift at eps = 0.05: -1.41e-06)
+[PASS] C1  [control] reflecting about a leaf one e-fold off the throat breaks positivity at zeroth order   (min eig/max = -2.77e-03)
+OVERALL: PASS
+
+################ test_681_row73_fnl_from_the_lift.py   (exit 0, 7 s)
+[PASS] P1  the lift r = a e^zeta and the de Sitter slice t = tau + zeta/H: the same graph, the advance's square turned
+[PASS] P2  the in-in integrals with Bunch-Davies modes give Maldacena's bracket; the tau -> 0 divergences cancel   (1/tau0, log, gamma coefficients: 0, 0, 0; B/Maldacena = 1)
+[PASS] P3  squeezed (5/12)(1 - n_s); equilateral +(25/36) eps; folded +(1/12) eps   (squeezed 5*epsilon/2 - 5*eta_V/6, equilateral 115*epsilon/36 - 5*eta_V/6, folded 31*epsilon/12 - 5*eta_V/6)
+[PASS] P4  f_NL^local = 0.0146 at n_s = 0.9649; Starobinsky at N = 55: 0.0158, 0.0159, 0.0158; inside Planck 2018 IX   (0.0146; 0.01577, 0.01594, 0.01579)
+[PASS] P5  KS's own corrections (tension's Born-Infeld form, the wall's R/Lambda^2) enter at (H/Lambda)^2 < 4e-10   ((H/Lambda)^2 < 4.0e-10, ratio to f_NL^equil 2.5e-08)
+[PASS] C1  [control] without vertex 3 the squeezed limit holds but the equilateral moves; without vertex 2 the squeezed breaks   (equilateral shift -10*epsilon/27, squeezed shift without vertex 2 -5*epsilon/8)
+[PASS] C2  [control] a non-Bunch-Davies admixture grows as 1/(k1 + k2 - k3) toward the folded shape; Bunch-Davies has none   (|I| = 10, 100, 1000)
+OVERALL: PASS
 ```

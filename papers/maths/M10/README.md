@@ -13,7 +13,8 @@
 | `scripts/test_355_J_stationary_quartic_sign_isolated_onset.py` | isolated Morse onset integral (`P3`) and smooth embedded $S^2\times S^1$ circle-tube & scope examples (`P4`) (4 checks total; P3–P4 serve M10) |
 | `scripts/test_666_R_nonnegative_TT_elliptic.py` | symbolic & $2\times 10^5$-draw proof of $R \ge 0 \implies T_1$ definite ($2$-convex & $TT$-elliptic), exact $c < \min(a,b)$ boundary controls, and spherical $R \ge 0$ profiles (4 checks) |
 | `scripts/test_3039_ext_e_posR_spinors_seams_folds.py` | $R \ge 0$ & complete Flamm $J = 2\pi^2$, off-shell chiral spinor Weitzenböck identity on non-homogeneous $O(2)\times O(2)$ metrics, frame-independent $1$-jet fold-seam recovery & tight $S^2\times S^1$ tube ($J = 4\pi^2$), Codazzi-constrained codim-$6$ jet count, exact $A_{2m-1}$ onset hierarchy & 3D quadrature, and 4 failing controls (13 checks) |
-| `RUN_LOG.txt` | verbatim output of all three scripts under `python3 -I` (21 checks, all pass) |
+| `scripts/test_3057_witten_spinors_and_grassmannian_skyrmions.py` | chiral Witten boundary-mass identity $4\pi(m_{\rm ADM} - 2c^2)$, exact all-$r$ Flamm parallel spinor $\psi_{\rm par}$, Codazzi curvature, and Brill–Witten / $\|DF(h^{TT})\|^2$ split (8 checks total; `P1`–`P3`, `C1` serve M10 while `P4`–`P5`, `C2`–`C3` serve M1) |
+| `RUN_LOG.txt` | verbatim output of all four scripts under `python3 -I` (29 checks, all pass) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check (`P1`, `P2`, …) that reproduce it.

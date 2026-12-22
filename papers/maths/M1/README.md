@@ -18,7 +18,9 @@
 | `scripts/test_3037_ext_d1_global_j_flow_ym.py` | global $O(2)\times O(2)$ bound $J \le 2\pi^2$ & exact deficit identity, absence of $\mathcal U_-$ in $[\gamma]$ & 150-draw conformal sampling (13 checks total; P1a–P1c, P2a–P2b, C1c serve M1 while P3–P4, C1a–C1b serve M8) |
 | `scripts/test_3040_ext_f_odd_dims_helicity_regge.py` | explicit $2\times 2$ $\mathfrak{su}(2)$ chiral Chern–Simons sum/difference identities on Bianchi IX and exact Berger chiral helicity $H(g_r) = -64\pi^2 r^2(r^2-1)^2/(4-3r^2)$ (12 checks total; P2a–P2b, C1b serve M1 while P1 serves M4 and P3 is discrete Regge) |
 | `scripts/test_3044_m1_topological_floors_and_tubes.py` | direct $E^4$ embedding verification of the three fundamental tubes ($S^2\times D^2$, $S^1\times D^3$, $T^2\times D^2$), general surface tubes $F_h\times S^1$ & tight saturation, torsion-cancelling space-curve tubes (ellipse vs $(2,3)$-torus trefoil), parallel-motion conservation & focal times, separated topological floor table, symbolic Milnor Koszul $M = -G$ & AF deficit square, controls (12 checks) |
-| `RUN_LOG.txt` | verbatim output of all eight scripts under `python3 -I` (74 checks, all pass) |
+| `scripts/test_3051_lovelock_einstein_volume_odd_n.py` | odd-dimensional Lovelock–Einstein volume $J^{(2m+1)}$: off-shell first variation, $S^5$ determinant, normal-variation square, Lovelock flow $n = 3$ uniqueness, and Lovelock–Skyrme Bogomol'nyi bound (8 checks) |
+| `scripts/test_3057_witten_spinors_and_grassmannian_skyrmions.py` | Grassmannian Skyrmions in arbitrary codimension, Böttcher–Wenzel $\sigma_2(D) \ge |G|^2$, Bogomol'nyi bound & BPS spectrum (8 checks total; P4–P5, C2–C3 serve M1 while P1–P3, C1 serve M10) |
+| `RUN_LOG.txt` | verbatim output of all ten scripts under `python3 -I` (90 checks, all pass) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check (`P1`, `P2`, …) that reproduce it.

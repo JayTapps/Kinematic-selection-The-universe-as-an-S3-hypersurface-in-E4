@@ -1,16 +1,30 @@
-# S2 run log — final run, 2026-12-08
+# S2 run log — final run, 2026-12-21
 
-Python 3.12.16, numpy 2.5.5, sympy 1.14.0, mpmath 1.3.0.
+Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_607_two_spheres_share | 11 | 11 | 0 | 0 | 5 s |
+| test_3058_odd_spheres_eisenstein_mutual_info | 8 | 8 | 0 | 0 | 2 s |
+| test_607_two_spheres_share | 11 | 11 | 0 | 0 | 6 s |
 | test_660_the_gap_harmonics | 11 | 11 | 0 | 0 | 5 s |
+| test_687_further_explore_independent_checks | 6 | 6 | 0 | 0 | 9 s |
 
-Total: 22 checks, 0 failures.
+Total: 36 checks, 0 failures.
 
 ```
-################ test_607_two_spheres_share.py   (exit 0, 5 s)
+################ test_3058_odd_spheres_eisenstein_mutual_info.py   (exit 0, 2 s)
+=== test_3058_odd_spheres_eisenstein_mutual_info.py ===
+[PASS] P1_theorem_1_1_zero_padding_and_harmonic_multiplicities :: S^3: ok; S^5: ok; S^7: ok; S^9: ok
+[PASS] P2_theorem_2_1_exact_table_S3_to_S9_and_giombi_klebanov_sign :: all poles, H_sphere (S^9 zeta(7)/pi^6 = +1/512 exact), E_Cas (S^9 = -317/22809600), & (-1)^m sign exact for m=1..4
+[PASS] P3_theorem_3_1_eisenstein_duality_and_closed_form_remainders :: max|J-exp|=2.66e-46, max|E_dual|=2.49e-60, E_6(i)=E_10(i)=0, max|I^(2m+1)-exp|=1.32e-50 (S^3..S^9)
+[PASS] P4_theorem_3_1_mellin_rodrigues_and_ramanujan_zeta_3_5_7_9 :: Rodrigues exact N=1..6; Mellin (3.4) & Ramanujan (3.5) j=1..4 exact; max err zeta(3,5,7,9)=4.67e-61
+[PASS] P5_theorem_4_1_curved_heat_kernel_and_d3_cancellation :: S^3: sub=0; S^5: sub=-pi**4/8640; S^7: sub=-pi**6/181440; S^9: sub=-pi**8/4838400
+[PASS] C1_control_rejects_raw_line_65_S9_zeta7_typo :: raw 7/3840 vs exact 1/512 shifts H_sphere^(9) by 1.3657e-7 != 0
+[PASS] C2_control_flipped_eisenstein_parity_and_missing_S5_prime :: wrong E_6 parity err=0.773; dropping pi*S'_5(pi) err=0.01178
+[PASS] C3_control_minimal_coupling_breaks_d3_cancellation :: a2(xi=1/6)=0 vs a2(xi=0)=1/6 != 0 at d=3
+Summary: 8/8 checks passed.
+
+################ test_607_two_spheres_share.py   (exit 0, 6 s)
 P1  [numeric] concentric spheres: correlation (a/b)^(l+1) per degree
   [PASS] correlation = (a/b)^(l+1), l = 0..6  -- max dev 7.67e-31
 P2  [numeric] Gaussian pair: I = -(1/2) ln(1 - c^2)
@@ -48,5 +62,14 @@ PASS  P6 and the conditional mean
 PASS  P7 the variance is 2 sinh(n d1) sinh(n d2)/sinh(n(d1 + d2))
 PASS  P7 it vanishes at either end
 
+ALL PASS
+
+################ test_687_further_explore_independent_checks.py   (exit 0, 9 s)
+[PASS] P1 Doran leaf: d(phi~) is an eigen-1-form of M; d/d(phi~) is not an eigenvector  (M^ph_r=0, M^ph_x=0, M^ph_ph-lam=0, M^r_ph=0.0018121201, M^x_ph=-0.0036895780)
+[PASS] P2 DtN half-sum: R/6 - <q0> = (n-3)[|K^tf|^2/(4(n+2)) - R/(12n)] on ten cylinders; zero at n = 3  (S^1xR^1:-1/32, S^1xR^2:0, S^2xR^1:0, S^1xR^3:1/32, S^2xR^2:0, S^3xR^1:-3/32, S^2xR^3:2/105, S^3xR^2:-4/35, S^4xR^1:-12/35, S^3xR^0:0)
+[PASS] P3 Sol embeds in AdS_4(-1): <X,X> = -1, induced metric Sol, unit timelike normal, K = +-diag(sqrt2 e^-z, -sqrt2 e^z, 0)  (K diag = [-sqrt(2)*exp(-z), sqrt(2)*exp(z), 0])
+[PASS] C2 control: flipping the normal's last component breaks normality
+[PASS] P4 odd-sphere Casimir energies 1/240, -31/60480, 289/3628800, -317/22809600; S^9 zeta(7)/pi^6 coefficient 1/512  (E=[1/240, -31/60480, 289/3628800, -317/22809600], coef=1/512)
+[PASS] C1 control: dropping |K^tf|^2 from the prediction fails on a cylinder
 ALL PASS
 ```

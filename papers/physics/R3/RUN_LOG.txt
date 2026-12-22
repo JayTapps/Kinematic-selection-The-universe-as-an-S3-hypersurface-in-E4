@@ -1,16 +1,18 @@
-# R3 run log — final run, 2026-12-08
+# R3 run log — final run, 2026-12-21
 
 Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
 | test_3016_ext5_kerr_BL_and_HT | 10 | 10 | 0 | 0 | 2 s |
-| test_604_kerr_free_fall_no_drift | 6 | 6 | 0 | 0 | 7 s |
+| test_3050_kerr_doran_slice_E4 | 11 | 11 | 0 | 0 | 74 s |
+| test_604_kerr_free_fall_no_drift | 6 | 6 | 0 | 0 | 8 s |
 | test_619_hartle_thorne_drift | 5 | 5 | 0 | 0 | 11 s |
 | test_620_hartle_j_is_inverse_focusing | 4 | 4 | 0 | 0 | 3 s |
-| test_621_exact_kerr_leaf | 16 | 16 | 0 | 0 | 35 s |
+| test_621_exact_kerr_leaf | 16 | 16 | 0 | 0 | 40 s |
+| test_679_row80_kerr_leaves_at_fast_horizons | 9 | 9 | 0 | 0 | 396 s |
 
-Total: 41 checks, 0 failures.
+Total: 61 checks, 0 failures.
 
 ```
 ################ test_3016_ext5_kerr_BL_and_HT.py   (exit 0, 2 s)
@@ -27,7 +29,22 @@ Total: 41 checks, 0 failures.
 
 ALL PASS
 
-################ test_604_kerr_free_fall_no_drift.py   (exit 0, 7 s)
+################ test_3050_kerr_doran_slice_E4.py   (exit 0, 74 s)
+[PASS] P1 [exact]: Prop 1.1 shear form, det=1, eigenvalues, exterior monotonicity, beta_max=a/r_+<=1, extremal phi^{+-2}   (all algebraic identities vanish identically)
+[PASS] P2 [exact]: Thm 2.1 Cartan M in (e_1,e_2,e_3) (corrected M_12), det M < 0, P_Kerr==B_3015 >= 9 r^2(r^2+a^2), extremal diag(3,-3,1)/M^2   (all 6 M components, trace, det, P_Kerr==B, SOS bound, extremal value verified identically)
+[PASS] P3 [exact]: Prop 2.2 O(a^2) M^{(2)}, Minkowski R^{3,1} Codazzi (11 sqrt(M) a / (2 r^{7/2}), /6) & prolate HT E^4 failure   (Cod_rphph=11*sqrt(M)*a/(2*r**(7/2)), Cod_rthth=11*sqrt(M)*a/(6*r**(7/2)))
+[PASS] P4 [exact]: Prop 3.1 O(a^1) twist removal, M=0 oblate gauge, h_2^{phys}, div, and delta R = -4 M a^2 P_2 / r^5   (all O(a^0), O(a^1), O(a^2) identities verified identically)
+[PASS] P5 [exact]: Thm 3.2 T_harm=+K(X_harm) (R=0, Y=0, Ric=-Hess(2P_2/r^3)!=0), York split, axial Y^{(2)} independent of r_0   (York reconstruction, TT constraints, and axial Cotton-York tensor match identically)
+[PASS] P6 [exact]: Prop 4.1 kernel K in [phi^{-2} sigma, phi^2 sigma] & Thm 4.2 3-primitive Cholesky (4.4), c_max(a) series   (K eigenvalues, Cholesky identity, c_max >= phi^{-1}, and O(a^3) series verified identically)
+[PASS] P7 [exact]: Row 80 Smarr 2D horizon K_Gauss(pole) flips at a=(sqrt(3)/2)M while 3D Doran beta_max, K, c_max stay smooth/positive to a=M   (at Smarr spin: beta_max=sqrt(3)/3, c_max=-sqrt(3)/6 + sqrt(39)/6)
+[PASS] C1 [control]: Caught raw-draft errors fail (negated M_12, negated -K(X_harm), and P_2' read as dP_2/dx)   (all 3 caught errors rejected as nonzero residuals)
+[PASS] C2 [control]: Schwarzschild a=0 vanishes identically; flipped O(a^1) twist leaves nonzero O(a^1) h_{r phi}   (flipped-twist O(a^1) h_{r phi} = -2*sqrt(2)*sqrt(M)*sin(theta)/r**(3/2))
+[PASS] C3 [control]: Radial X_2 shift breaks div(h_2^{TT})=0 (with div=0); meridional shift breaks both div(X_2)=-3 zeta_2 and div(h_2^{TT})=0   (div_r=0, div_th=(9*M*a**2*sin(theta)**2 - 6*M*a**2)/(10*r**3))
+[PASS] C4 [control]: c=13/20 > phi^{-1} fails shortness at extremal horizon; c=3/5 < phi^{-1} passes exterior yet fails inside (r=M/2)   (coeff3(c=13/20,b=1)=-14239/92400, coeff3(c=3/5,b=1)=31/400, coeff3(c=3/5,r=M/2)=-29/25)
+
+ALL PASS
+
+################ test_604_kerr_free_fall_no_drift.py   (exit 0, 8 s)
 P1  [OS] control: the Kerr inverse metric; Painleve-Gullstrand at a = 0
   [PASS] g g^-1 = 1 exactly; a = 0: W'^2 = (1 - f)/f^2
 P2  [OS] Kerr, E = 1, L = 0: the equation separates with no theta dependence
@@ -39,7 +56,7 @@ P4  [OS] the truncated metric is not Kerr at O(a^2)
   [PASS] Kerr - truncated = O(a^2), nonzero in g_tt, g_rr, g_thth, g_phph  -- g_tt: -2*M*cos(theta)**2/r**3; g_rr: (-2*M*cos(theta)**2 + r*cos(theta)**2 - r)/(r*(-2*M + r)**2); g_thth: cos(theta)**2; g_phph: (2*M*sin(theta)**2 + r)*sin(theta)**2/r
 P5  [OS] Kerr's O(a^2) terms cancel the theta-dependent source
   [PASS] the O(a^0..a^2) parts of rho^2 (g^ab dS dS + 1) with W = W0(r) are theta-free
-run time 6.0 s
+run time 7.4 s
 test_604: ALL PASS
 
 ################ test_619_hartle_thorne_drift.py   (exit 0, 11 s)
@@ -53,7 +70,7 @@ P4  [exact] the congruence is future-directed and ingoing
   [PASS] u_t = -1 (E = 1); u^t = 1/f > 0; u^r = -f W0' < 0  -- u^t = r/(-2*M + r), u^r = -sqrt(2)*sqrt(M)/sqrt(r)
 P5  [exact] the amplitude: the far field is the excess mass quadrupole's Newtonian potential
   [PASS] r^3 (-f c A) -> +2 (Q - Q_Kerr) = -2 x (Newtonian dPhi coefficient)  -- r^3 A/M^3 -> 8/5; far-field coefficient 2*DeltaQ
-run time 9.9 s
+run time 9.8 s
 test_619: ALL PASS
 
 ################ test_620_hartle_j_is_inverse_focusing.py   (exit 0, 3 s)
@@ -65,10 +82,10 @@ P3  [numeric] uniform star: 1/(N sqrt g_rr) = R2's F
   [PASS] 1/(N sqrt g_rr) = 1/F at r/R = 0..1 (i.e. j = 1/F)  -- max dev 8.9e-16
 P4  [exact] vacuum: omega = 2GJ/r^3
   [PASS] (r^4 bar-omega')' = 0 with omega = 2GJ/r^3; r^4 omega' = -6GJ
-run time 2.0 s
+run time 2.1 s
 test_620: ALL PASS
 
-################ test_621_exact_kerr_leaf.py   (exit 0, 35 s)
+################ test_621_exact_kerr_leaf.py   (exit 0, 40 s)
 ==========================================================================
 P1  Hamilton-Jacobi, exact at every spin
 ==========================================================================
@@ -105,4 +122,16 @@ P6  not conformally flat: the Cotton tensor
 [PASS] P6b control: at M = 0 (flat oblate spheroidal) R = 0 and every Cotton component is 0
 
 ALL PASS
+
+################ test_679_row80_kerr_leaves_at_fast_horizons.py   (exit 0, 396 s)
+[PASS] P1  the infalling leaf's section r = r_+ is Smarr's horizon metric at every spin
+[PASS] P2  the infalling leaf at r_+: R, det M match Theorems 32.3, 32.4a, and det M < 0 at every spin   (worst relative difference 2.5e-31)
+[PASS] P3  the bridge's throat is totally geodesic, and its plane's sectional curvature is Smarr's K_S   (K_S = -(a2 + r_p**2)*(3*a2*x**2 - r_p**2)/(a2*x**2 + r_p**2)**3)
+[PASS] P4  at the throat M = diag(K_S, R/2 - K_S/2, -K_S/2), det M = (K_S^2/4)(K_S - R), det M(pole) = K_S^3/4   (det M(pole) = -(3*a2 - r_p**2)**3/(4*(a2 + r_p**2)**6); equator: K_S - R > 0 for a < M, = 0 at a = M)
+[PASS] P5  the bridge is inside the Gauss gate everywhere for a <= (sqrt3/2)M; above, a polar cap of the throat leaves it   (cap reaches |x| down to 0.993 (a=0.8665), 0.930 (a=0.87), 0.629 (a=0.9), 0.324 (a=0.95), 0.107 (a=0.99); min R = -1.7e-12)
+[PASS] P6  Kerr = Flamm + spin at O(a^2): relabelling and lift take three l = 2 components; one function is left   (content/g_rhorho = -M*(-8*M + 3*r)/r**4: 1/(8*M**2) at the throat, -3*M/r^3 far out)
+[PASS] C1  [control] a target made of a lift and a relabelling leaves no content
+[PASS] C2  [control] adding an angular trace-free l = 2 piece leaves content   (content 4*(12*M**2*rho**2 - 4*M**2 + 22*M*rho**4 + 8*M*rho**2 + 2*M + 12*rho**6 + 13*rho**4 + 5*rho**2)/(3*(2*M + rho**2)**2*(rho**2 + 1)**3))
+[PASS] C3  [control] without the lift the l = 2 trace is not absorbed (a flat base cannot do what Flamm's does)   (trace left over: -2*M*(4*M + rho**2)/(2*M + rho**2)**2)
+OVERALL: PASS
 ```

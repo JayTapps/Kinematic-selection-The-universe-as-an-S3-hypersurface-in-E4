@@ -1,19 +1,22 @@
-# S6 run log — final run, 2026-12-16
+# S6 run log — final run, 2026-12-21
 
-Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_3071_matrix_cols_9_to_13_expansion | 17 | 17 | 0 | 0 | 8 s |
-| test_3072_matrix_cols_9_13_baseline | 25 | 25 | 0 | 0 | 4 s |
-| test_3073_twistors_soap_bubbles | 27 | 27 | 0 | 0 | 7 s |
-| test_685_matrix_cols_9_13_remaining_cells | 6 | 6 | 0 | 0 | 2 s |
-| test_686_three_in_four | 10 | 10 | 0 | 0 | 1 s |
+| test_3071_matrix_cols_9_to_13_expansion | 17 | 17 | 0 | 0 | 34 s |
+| test_3072_matrix_cols_9_13_baseline | 25 | 25 | 0 | 0 | 18 s |
+| test_3073_twistors_soap_bubbles | 27 | 27 | 0 | 0 | 26 s |
+| test_3102_s6_v2_checks | 7 | 7 | 0 | 0 | 4 s |
+| test_685_matrix_cols_9_13_remaining_cells | 6 | 6 | 0 | 0 | 5 s |
+| test_686_three_in_four | 10 | 10 | 0 | 0 | 8 s |
+| test_687_further_explore_independent_checks | 6 | 6 | 0 | 0 | 14 s |
+| test_688_d_star_tensor_ladder | 9 | 9 | 0 | 0 | 21 s |
 
-Total: 85 checks, 0 failures.
+Total: 107 checks, 0 failures.
 
 ```
-################ test_3071_matrix_cols_9_to_13_expansion.py   (exit 0, 8 s)
+################ test_3071_matrix_cols_9_to_13_expansion.py   (exit 0, 34 s)
 ================================================================================
 TEST 3071: COLUMNS 9-13 EXPANSION CELLS (EXACT SYMBOLIC & 55-DIGIT MPMATH)
 ================================================================================
@@ -38,7 +41,7 @@ TEST 3071: COLUMNS 9-13 EXPANSION CELLS (EXACT SYMBOLIC & 55-DIGIT MPMATH)
 SUMMARY: 17/17 PASS, 0 FAIL
 ================================================================================
 
-################ test_3072_matrix_cols_9_13_baseline.py   (exit 0, 4 s)
+################ test_3072_matrix_cols_9_13_baseline.py   (exit 0, 18 s)
 ==============================================================================
 VERIFICATION SUITE: WILD MIRRORS + COLUMNS 9-13 CELL EXPLORATION
 ==============================================================================
@@ -71,7 +74,7 @@ VERIFICATION SUITE: WILD MIRRORS + COLUMNS 9-13 CELL EXPLORATION
 SUMMARY: 25/25 PASS, 0 FAIL
 ==============================================================================
 
-################ test_3073_twistors_soap_bubbles.py   (exit 0, 7 s)
+################ test_3073_twistors_soap_bubbles.py   (exit 0, 26 s)
 ==============================================================================
 VERIFICATION SUITE: TWISTORS, CORRUGATED CR MATRICES, SOAP BUBBLES,
 HURWITZ D4 FOAM, ALL-HELICITY E4/E2 INFORMATION, EIBI-NMG, FLAMM & KERR
@@ -107,7 +110,21 @@ HURWITZ D4 FOAM, ALL-HELICITY E4/E2 INFORMATION, EIBI-NMG, FLAMM & KERR
 SUMMARY: 27/27 PASS, 0 FAIL
 ==============================================================================
 
-################ test_685_matrix_cols_9_13_remaining_cells.py   (exit 0, 2 s)
+################ test_3102_s6_v2_checks.py   (exit 0, 4 s)
+========================================================================
+test_3102_s6_v2_checks.py
+========================================================================
+  [PASS] P1: (9/2) int du P_1 du dmu = 9 (vs volume measure 18*pi**2); -Delta_TT + 3 = n**2
+  [PASS] P2: density ids=(0,0), S^3(a): int|K|^2=6*pi**2*a, int|adj K|^2=6*pi**2/a, int|L_h|^2 dnu=6*pi**2*a**2
+  [PASS] P3: Choi charpoly exact=True, load sigma*delta H = 9*pi*G*a*drho
+  [PASS] P4: HCR limits d=2..6: {2: '1', 3: '9/4', 4: '4', 5: '25/4', 6: '9'}; d^2/4 == d^2/(d+1) crossings=[3]
+  [PASS] P5: |W(F_4)|=1152, dim((R^4)^4)^G=3 (O(4)=3), dim((R^4)^6)^G=16 (O(4)=15), dim(Sym^6)^G=2 (O(4)=1) => unique rank-6 anisotropy is totally symmetric
+  [PASS] C1: S^3(2) int|adj K|^2 - int|L_h|^2 dnu = -21*pi**2 != 0; eta=3/2 min Choi eig = -1/2
+  [PASS] C2: volume-measure P1=18*pi**2 != 9; |B_4|=384, dim((R^4)^4)^B_4=4 > 3 (anisotropic)
+========================================================================
+SUMMARY: 7/7 PASS
+
+################ test_685_matrix_cols_9_13_remaining_cells.py   (exit 0, 5 s)
 [PASS] P1 cell 24.12: nine modes at n = 3 share -(9/2) ln(1 - e^(-6u)) = (9/2) ln(1/6u) + O(u)   (limit of the difference 0)
 [PASS] P2 cell 13.12: tanh r = e^(-4 pi M omega) at beta = 8 pi M; pure at zero slope   (tanh r = exp(-4*pi*M*omega), w(0) = 0, tr rho^2 = 1)
 [PASS] P3 cells 31.9, 31.11: a Levi-flat direction exists iff the TT symbol has a characteristic covector   (2000/2000 agree; 485 definite T_1 with neither)
@@ -116,7 +133,7 @@ SUMMARY: 27/27 PASS, 0 FAIL
 [PASS] C1 [control] the draft's ln(1/2u) leaves a constant -(9/2) ln 3   (offset log(sqrt(3)/243))
 ALL PASS
 
-################ test_686_three_in_four.py   (exit 0, 1 s)
+################ test_686_three_in_four.py   (exit 0, 8 s)
 [PASS] P1 n(n+1)/2 = n^2(n^2-1)/12 only at n = 3; there adj(M)/sqrt(det M) = sign(det K) K with M = -G   (equal at [3]; max deviation 5.0e-14)
 [PASS] P2 G = -T_2(K) for n = 2..6; adj K = -G only at n = 3   (n=2: |G+T2| 9e-16, |adjK+G| 2.7e+00; n=3: |G+T2| 4e-15, |adjK+G| 8.9e-16; n=4: |G+T2| 1e-14, |adjK+G| 1.6e+01; n=5: |G+T2| 2e-14, |adjK+G| 3.6e+01; n=6: |G+T2| 2e-14, |adjK+G| 8.9e+01)
 [PASS] P3 sigma_2(K) dV = sigma_(n-2)(K^-1) dnu (n = 3..6); e_(n-2) additive only at n = 3   (pointwise max rel. dev 5.3e-16; additive at [3])
@@ -128,4 +145,25 @@ ALL PASS
 [PASS] C1 [control] at n = 4: counts 10 vs 20, adj K != -G, e_2 not additive   (|adj K + G| = 1.70)
 [PASS] C2 [control] Delta ln r = 2/r^2 in four dimensions; the 2-form star scales at D = 3, 5   (Delta ln r = 2/r**2)
 ALL PASS
+
+################ test_687_further_explore_independent_checks.py   (exit 0, 14 s)
+[PASS] P1 Doran leaf: d(phi~) is an eigen-1-form of M; d/d(phi~) is not an eigenvector  (M^ph_r=0, M^ph_x=0, M^ph_ph-lam=0, M^r_ph=0.0018121201, M^x_ph=-0.0036895780)
+[PASS] P2 DtN half-sum: R/6 - <q0> = (n-3)[|K^tf|^2/(4(n+2)) - R/(12n)] on ten cylinders; zero at n = 3  (S^1xR^1:-1/32, S^1xR^2:0, S^2xR^1:0, S^1xR^3:1/32, S^2xR^2:0, S^3xR^1:-3/32, S^2xR^3:2/105, S^3xR^2:-4/35, S^4xR^1:-12/35, S^3xR^0:0)
+[PASS] P3 Sol embeds in AdS_4(-1): <X,X> = -1, induced metric Sol, unit timelike normal, K = +-diag(sqrt2 e^-z, -sqrt2 e^z, 0)  (K diag = [-sqrt(2)*exp(-z), sqrt(2)*exp(z), 0])
+[PASS] C2 control: flipping the normal's last component breaks normality
+[PASS] P4 odd-sphere Casimir energies 1/240, -31/60480, 289/3628800, -317/22809600; S^9 zeta(7)/pi^6 coefficient 1/512  (E=[1/240, -31/60480, 289/3628800, -317/22809600], coef=1/512)
+[PASS] C1 control: dropping |K^tf|^2 from the prediction fails on a cylinder
+ALL PASS
+
+################ test_688_d_star_tensor_ladder.py   (exit 0, 21 s)
+[PASS] P1 Q_d* (active sets) = numerical simplex maximum  (max deviation 3.35e-08)
+[PASS] P2 interior: Q_d* = L - (d-2)^2 R_eff (random vectors; symbolic at equal arms)
+[PASS] P3 d = 3: Q_3* = L - R_eff on every arm vector (OpenAI's tripod rate)
+[PASS] P4 d = 2: Q_2* = L; d >= 4: Q_d* < L - R_eff
+[PASS] P5 drop-out at (1, 1, 1, 1/10): Q_4* = 8/3, the three-arm value  (2 R_eff = 0.1538, Q_4* = 2.666667)
+[PASS] P6 equal arms: wires/Q_d* = d^2/4, wires/(L - R_eff) = d^2/(d+1), d = 2..12
+[PASS] P7 d^2/4 = d^2/(d+1) only at d = 3, value 9/4
+[PASS] C1 control: the resistor formula misses d^2/4 at d = 4  (12/(L-R) = 3.2000)
+[PASS] C2 control: L - (d-2) R_eff fails at d = 5
+9/9 checks passed
 ```

@@ -15,14 +15,15 @@
 | `scripts/test_625_dF_equals_dC.py` | exact rational dual-number verification of $DF_\gamma(H) = DC_\gamma(H)$ pointwise on all $\operatorname{Sym}^2 T^*S^3$ + conformal/Lie controls (2 checks) |
 | `scripts/test_627_zeta_tt_count.py` | Gilkey–Lichnerowicz York–Hodge mode-count table ($TT = +10$, $\operatorname{im}\mathcal K = -5 - 5$, Obata scalar shape $= -5$, full bundles $= 0$, odd-power control) (5 checks) |
 | `scripts/test_629_branson_intertwiner.py` | $SU(2)$ Peter–Weyl $\operatorname{curl}$ spectrum ($\pm n$, mult $n^2-4$, $\operatorname{curl}^2 = -\Delta+3$) and exact rational Möbius dilation covariance of $DC_\gamma$ (imports `test_625_dF_equals_dC.py`) (2 checks) |
-| `scripts/test_631_gemini_extensions_two.py` | vanishing $\zeta$-trace $\operatorname{Tr}_\zeta(\mathcal Q_{TT}) = 0$ and sector balance $\zeta_{TT}(0) + 2\zeta_{\mathrm{scal}, n\ge 3}(0) = 0$ (7 checks total; P4 serves M4) |
+| `scripts/test_631_gemini_extensions_two.py` | vanishing $\zeta$-trace $\operatorname{Tr}_\zeta(\mathcal Q_{TT}) = 0$ and sector balance $\zeta_{TT}(0) + 2\zeta_{\mathrm{scal}, n\ge 3}(0) = 0$ (1 check: P4) |
 | `scripts/test_662_lift_and_corrugation.py` | $SO(4)$ helicity-$s$ count $n^2 - s^2$ per chirality and Weyl character check (5 checks total; P3–P5 serve M4) |
 | `scripts/test_672_ext_theorem38_zeta_tt_odd_spheres.py` | independent Rubin–Ordóñez (1984) verification of $\zeta_{TT}^{(n)}(0) = \dim SO(n+1, 1) = 10, 21, 36, 55$ for $n = 3, 5, 7, 9$ + two controls (7 checks) |
 | `scripts/test_3017_items_6_to_13.py` | exact level-by-level spin-2/spin-0 trace swap $\operatorname{Tr}_{TT,n}(\mathcal Q_{TT}) = -\tfrac{1}{8}\operatorname{Tr}_{\mathrm{scal},n}((B^2-1)(B^2-4))$ for $1 \le n \le 24$ (9 checks total; P4 serves M4) |
 | `scripts/test_3018_smarr_measure_bridge.py` | four-way shell trace identity ($n(n^2 - 4)$ for $3 \le n \le 19$), closed-form walled quartic sum, and failing multiplicity/factor controls (7 checks total; P3–P4, C3 serve M4) |
 | `scripts/test_3040_ext_f_odd_dims_helicity_regge.py` | odd-sphere Lovelock variation $\delta\mathbb M^{(n)} = \tfrac{1}{n-2}\delta(-G)$, $DF^{(n)}_\gamma = DC_\gamma$, gaps $288, 120, \tfrac{2688}{25}$, $SO(n+1)$ Weyl dimensions & $\zeta_{TT}^{(n)}(0) = 10, 21, 36, 55, 78$ ($n=3,5,7,9,11$), controls (12 checks total; P1a–P1c, C1a serve M4) |
 | `scripts/test_3045_m4_exact_determinants_and_duality.py` | exact symbolic + 50-digit closed forms for $\ln\det_\zeta$ of $P_1, P_3, \tfrac{1}{2}P_3^2, \tfrac{1}{16}P_1P_3$ on $TT(S^3)$, $(B^2-4)$ on scalar shape modes, and $DF^{(5)*}_\gamma DF^{(5)}_\gamma|_{TT}$ on $S^5$; universal odd-power cancellation & zero multiplicative anomaly + controls (5 checks) |
-| `RUN_LOG.txt` | verbatim output of all twelve scripts under `python3 -I` (64 checks, all pass) |
+| `scripts/test_3052_calabi_bgg_and_dtn_symbol.py` | curved Calabi–BGG exactness on strictly convex realizable $S^3$, Gauss-map pullback, Kontsevich–Vishik odd-class symbols $\Pi_0$–$\Pi_{-3}$ giving $\zeta_{\mathcal S(g_0)}(0) = 10$ across the convex cone (7 checks total; P1–P2, C1–C2 serve M4) |
+| `RUN_LOG.txt` | verbatim output of all thirteen scripts under `python3 -I` (71 checks, all pass) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check (`P1`, `P2`, …) that reproduce it.

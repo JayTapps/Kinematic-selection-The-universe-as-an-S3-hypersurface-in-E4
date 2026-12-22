@@ -138,11 +138,11 @@ The rational sequence $\operatorname{rung}(d) := \frac{d^2}{d+1}$ ($d = 1, 2, 3,
 
 First, on the unit sphere $S^d \subset E^{d+1}$ ($d \ge 2$), we pair the Möbius Jacobian (spherical Cauchy) Fisher metric $g_F = \frac{d^2}{d+1}g_{\mathbb H^{d+1}}$ on the Poincaré ball $B^{d+1}$ (McCullagh 1996; Kato and McCullagh 2020) with the two-sided ambient Dirichlet-to-Neumann half-sum $B_d = \tfrac{1}{2}(\Lambda_{\rm in} + \Lambda_{\rm out}) = \sqrt{-\Delta_{S^d} + (\frac{d-1}{2})^2}$. At the origin $b = 0$, the pullback $\int_{S^d}(\partial_i u_0)\,B_d\,(\partial_j u_0)\,d\mu = 2\delta_{ij}$ is independent of $d$, yielding $g_F(0)_{ij} = \frac{2d^2}{d+1}\int_{S^d}(\partial_i u_0)B_d(\partial_j u_0)\,d\mu$; on $S^3$, we record the exact intra-shell quadrupole Fisher law $\tfrac{2}{3}n^2$ and the conformal invariance and diagonal KL concentration of the restricted $4$D harmonic Green kernel $(4\pi^2|x - y|^2)^{-1}$.
 
-Second, extending the three-leg tripod rate of OpenAI Math (2026) to $d \ge 2$ positive arm lengths $a = (a_1, \dots, a_d) \in \mathbb R_{>0}^d$ with complete-graph pairwise wire length $W(a) = \sum_{i < j}(a_i + a_j) = (d - 1)\sum_{i=1}^d a_i$ and harmonic-defect rate $D_*(a) = \sum_{i=1}^d a_i - (\sum_{i=1}^d a_i^{-1})^{-1}$, we prove by the arithmetic–harmonic mean inequality that
+Second, on a $d$-star ($d \ge 2$) with positive arm lengths $a = (a_1, \dots, a_d) \in \mathbb R_{>0}^d$, pairwise tip distances $a_i + a_j$, complete-graph pairwise wire length $W(a) = \sum_{i < j}(a_i + a_j) = (d - 1)\sum_{i=1}^d a_i$, and resistor / harmonic-defect functional $D_*(a) = L - R_{\rm eff} = \sum_{i=1}^d a_i - (\sum_{i=1}^d a_i^{-1})^{-1}$ (extending the $d = 3$ tripod functional of OpenAI Math 2026), we prove by the arithmetic–harmonic mean inequality that
 $$\frac{W(a)}{D_*(a)} \;\le\; \frac{d^2}{d + 1} \qquad \forall\,a \in \mathbb R_{>0}^d,$$
-with equality if and only if $a_1 = \cdots = a_d$ (reproducing the entire conformal Fisher ladder). Among all positive $d > 0$, $d = 3$ is the unique solution of both the half-mean-curvature square law $\operatorname{rung}(d) = (d/2)^2$ and the consecutive-rung product law $\operatorname{rung}(d - 1)\,\operatorname{rung}(d) = d$ ($\tfrac{4}{3}\cdot\tfrac{9}{4} = 3$).
+with equality if and only if $a_1 = \cdots = a_d$ (reproducing the entire conformal Fisher ladder). In the asymptotic spectrum of tensors, however, the sharp $d$-site shared-label lower bound on the $d$-star is Zhou's quadratic mass $Q_d^*(a) = \max_{p \in \Delta_d} 4\sum_{i=1}^d a_i p_i(1 - p_i)$, which equals $L - (d - 2)^2 R_{\rm eff}$ when every $a_i > (d - 2)R_{\rm eff}$ (short arms drop out otherwise) and has equal-arm complete-graph exponent $\tau(K_d) = d^2/4$ (Zhou 2026; Pokutta 2026; Grenfell 2026). Thus $Q_d^*(a) = L - R_{\rm eff}$ identically at $d = 3$ only, and among all $d > 0$, $d = 3$ is the unique crossing of the conformal Fisher / resistor ladder $\operatorname{rung}(d) = \frac{d^2}{d+1}$ with the complete-graph tensor and half-mean-curvature-squared ladder $(d/2)^2$, as well as the unique solution of the consecutive-rung product law $\operatorname{rung}(d - 1)\,\operatorname{rung}(d) = d$ ($\tfrac{4}{3}\cdot\tfrac{9}{4} = 3$).
 
-Third, for spectral cutoff traces on $S^d(a)$ weighted by profiles $0 \le \varphi \le 1$ (smooth for the pointwise expansion, measurable for the moment functionals), we derive the two-term Weyl–Seeley moment coefficients $c_0(d), c_2(d)$ and prove via the bathtub principle that the dimensionless ratio $\mathcal I_d[\varphi] = c_0(N_d c_2)^{-(d+1)/(d-1)}$ is uniquely minimised in every dimension $d \ge 2$ by the indicator cutoff $\varphi = \mathbf 1_{[0, 1]}$ (satisfying $2M_1/M_0 = 1$ at $d = 3$). Under the sphere-area normalisation $N_d = S_{d-1}$, $\mathcal I_d[\mathbf 1_{[0,1]}]$ is provably transcendental for every integer $d \ge 2$ except $d = 3$ (where it equals $\tfrac{9}{4} = \operatorname{rung}(3)$); under $N_d = 4\pi$, it is transcendental for every even $d$ and rational uniquely at $d = 3$ across all $2 \le d \le 25$. On the cylinder $\mathbb R \times S^d(a)$, the sharp-cutoff ratio between the half-trace sum and the Weyl mode count simplifies identically to $\rho_{\rm spec}(d) = \sqrt{\pi}\,\Gamma(\frac{d+1}{2})/\Gamma(\frac{d}{2})$, and Cauchy–Schwarz on the Gamma integral proves $\rho_{\rm spec}(d) < \sqrt{\pi d/2} < d - 1$ for all $d \ge 4$, showing unconditionally that $\rho_{\rm spec}(d)$ coincides with the Euler–Legendre scaling ratio $d - 1$ if and only if $d = 3$. Finally, we pair the two Fisher readings of an $\ell = 1$ normal displacement of $S^d(a) \subset E^{d+1}$ and record as an open problem the structural bridge between the $d$-leg tripod rate, asymptotic tensor spectra, and Kubota's mean-width integral in $E^4$.
+Third, for spectral cutoff traces on $S^d(a)$ weighted by profiles $0 \le \varphi \le 1$ (smooth for the pointwise expansion, measurable for the moment functionals), we derive the two-term Weyl–Seeley moment coefficients $c_0(d), c_2(d)$ and prove via the bathtub principle that the dimensionless ratio $\mathcal I_d[\varphi] = c_0(N_d c_2)^{-(d+1)/(d-1)}$ is uniquely minimised in every dimension $d \ge 2$ by the indicator cutoff $\varphi = \mathbf 1_{[0, 1]}$ (satisfying $2M_1/M_0 = 1$ at $d = 3$). Under the sphere-area normalisation $N_d = S_{d-1}$, $\mathcal I_d[\mathbf 1_{[0,1]}]$ is provably transcendental for every integer $d \ge 2$ except $d = 3$ (where it equals $\tfrac{9}{4} = \operatorname{rung}(3)$); under $N_d = 4\pi$, it is transcendental for every even $d$ and rational uniquely at $d = 3$ across all $2 \le d \le 25$. On the cylinder $\mathbb R \times S^d(a)$, the sharp-cutoff ratio between the half-trace sum and the Weyl mode count simplifies identically to $\rho_{\rm spec}(d) = \sqrt{\pi}\,\Gamma(\frac{d+1}{2})/\Gamma(\frac{d}{2})$, and Cauchy–Schwarz on the Gamma integral proves $\rho_{\rm spec}(d) < \sqrt{\pi d/2} < d - 1$ for all $d \ge 4$, showing unconditionally that $\rho_{\rm spec}(d)$ coincides with the Euler–Legendre scaling ratio $d - 1$ if and only if $d = 3$. Finally, we pair the two Fisher readings of an $\ell = 1$ normal displacement of $S^d(a) \subset E^{d+1}$ and record the $E^4$ identification of the shared-bit mean-width price $V_1(\Omega)$ with $W_2(\partial\Omega)/(4\pi) = \tfrac{1}{8\pi}\int_{\partial\Omega} R\,dV$ (companion [G2]).
 
 ## M6: Kubota's integral-geometric formulas on hypersurfaces of Euclidean four-space: exact projection constants, the signed non-convex extension, fold excesses, and intrinsic branch signs
 
@@ -673,21 +673,25 @@ $E = W_2/4\pi G$, where $W_k = \int_\Sigma\sigma_k\,dV$ are its curvature integr
 temperature is $T = 1/2\pi\bar h$, with $\bar h$ the mean support function.
 
 We show that the two meet exactly. The price of one bit shared among the points of $\Sigma$ is $GE$, with coefficient
-one, because Steiner's formula gives $W_2 = 4\pi V_1$. The price therefore depends on $\Sigma$ only through $\bar h$,
+one, because Steiner's formula gives $W_2 = 4\pi V_1$. In ambient dimension $n \ge 3$, $GE/V_1 = (n-2)(n-1)\kappa_{n-1}/8\pi$
+equals $1$ and $W_{n-2}$ equals $\frac12\int_\Sigma R\,dV$ only at $n = 4$. The price therefore depends on $\Sigma$ only through $\bar h$,
 grows at the rate $3\pi/2$ along the normal flow, obeys $d(GE) = G\,T\,dS$, and satisfies
 $T\times\text{price} = 3/4$, so the energy is a function of the temperature alone, $E = 3/4GT$, with negative heat
 capacity for every convex $\Sigma$. If $\Sigma$ is a spatial slice of a solution of Einstein's equations at a moment of time
 symmetry, Gauss's equation and the Hamiltonian constraint turn the price into $2GM$, with $M$ the proper mass: one bit
-shared across the slice costs its Schwarzschild radius. Gauss's equation makes the price intrinsic,
+shared across the slice costs the Schwarzschild radius $2GM$ associated to its proper mass $M$. Gauss's equation makes the price intrinsic,
 $\frac1{8\pi}\int_\Sigma R\,dV$, so it can be heard: it is $6\sqrt\pi$ times the $t^{-1/2}$ coefficient of the heat
 trace of $\Sigma$'s Laplacian, and convex hypersurfaces with the same spectrum have the same price. Convexity is needed:
-on the equal double bubble the price, which sees only the convex hull, falls below $GE$. The same tensor geometry gives the exponent $9/4$ of matrix
-multiplication from a tripod's shared-label rate $D_* = \sum a_i - (\sum a_i^{-1})^{-1}$ (OpenAI 2026b). We note that
-$D_*$ is the tripod's length less its effective resistance from centre to tips, which is the conditional variance of a
-Gaussian free field's centre given the tips, that the pairwise wire lengths are the tip-to-tip resistances of the
-same network, and that the $d$-leg ratio $d^2/(d+1)$ is the Fisher information in scale
-of the conformal family on $\mathbb R^d$ [M5]. The identities are checked numerically on non-round hypersurfaces from
-their fundamental forms and intrinsic metrics alone.
+on the equal double bubble the price, which sees only the convex hull, falls below $GE$. In the same tensor geometry, a
+tripod's shared-label rate $D_* = \sum a_i - (\sum a_i^{-1})^{-1}$ gives the exponent $9/4$ of matrix multiplication
+(OpenAI 2026b). We note that $D_*$ is the tripod's length less its effective resistance from centre to tips, which is
+the conditional variance of a Gaussian free field's centre given the tips, and that the pairwise wire lengths are the
+tip-to-tip resistances of the same network. On $d$ arms, two ladders part: the resistor formula $L - R_{\rm eff}$
+yields the ratio $d^2/(d+1)$, which is the Fisher information in scale of the conformal family on $\mathbb R^d$ [M5],
+while the sharp $d$-star shared-label rate is Zhou's quadratic mass $Q_d^*(a) = \max_{p\in\Delta_d} 4\sum_i a_i p_i(1-p_i)$
+($= L - (d-2)^2 R_{\rm eff}$ when all arms are active), yielding the complete-graph tensor ratio $d^2/4$ (Zhou 2026;
+Pokutta 2026; Grenfell 2026). The two ladders intersect uniquely at $d = 3$, at $9/4$. The identities are checked
+numerically on non-round hypersurfaces from their fundamental forms and intrinsic metrics alone.
 
 ## S6: One sphere in thirteen fields: Branson's operators, three involutions, and the coincidences of three dimensions in four
 
@@ -711,7 +715,9 @@ hypersurface's energy and entropy; and the modular exchange $\tau \leftrightarro
 Third, the dimension: a three-dimensional hypersurface in four dimensions is where Gauss's equation has as many
 equations as unknowns, where the Einstein tensor is the adjugate of the shape operator, where total scalar curvature is
 linear in the support function, where $\mathfrak{so}(4)$ splits into two copies of $\mathfrak{so}(3)$, where $\Delta^2$
-has a logarithmic kernel and the 2-form star is scale-free, where the conformal Fisher coefficient $d^2/(d+1)$ equals
-the square of the sphere's half mean curvature, $(d/2)^2$, and where the Hurwitz lattice lives. We check each coincidence, and say which
-facts the matrix uses that hold in every dimension.
+has a logarithmic kernel and the 2-form star is scale-free, where the conformal Fisher coefficient $d^2/(d+1)$ meets
+three $(d/2)^2$ ladders — the square of the sphere's half mean curvature, the sharp spherical Heisenberg–Cramér–Rao
+bound and the complete-graph tensor exponent — where the Dirichlet-to-Neumann half-sum's first heat coefficient vanishes
+for every shape, and where the Hurwitz lattice lives. We check each coincidence, and say which facts the matrix uses
+that hold in every dimension.
 

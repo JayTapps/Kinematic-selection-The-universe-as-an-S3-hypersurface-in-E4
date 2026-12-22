@@ -16,7 +16,8 @@
 | `scripts/test_3035_ext_a1_cubics_rank1_rigidity.py` | flat vs $S^3$ cubic $x_0 x_1 x_2$ 3-jet obstruction, zonal linearisation & $\ell \ge 2$ obstruction, non-zonal cone affine modes & 2D Bochner identity, shift & $\sigma_2(S)$ identities, complete $\mathcal H_3(S^3)$ classification (Cases 1–3, 0/1/2-jets, rotated zonal control) (15 checks) |
 | `scripts/test_3036_ext_a2_pythagorean_flat_h3_step7.py` | flat Lorentzian metric $P(L)$, $O(2)\times O(2)$ family, Pythagorean orthogonal coordinates (partial-fraction trio, 3 curl–Lamé identities, 6 straightened characteristics), Flat-Surface Distance Theorem on $S^3$, conformal Schouten PDE & global $H^3$ solution, global $(X, V, w, \varphi)$ lock, weighted-curvature identity, Combescure/mixed-volume shift identity, experimental BFGS scan on $\mathcal H_2\oplus\mathcal H_3$ with rank-1 barrier (12 checks) |
 | `scripts/test_3043_m2_ferus_ambient_lame_and_h3.py` | exact ambient $\mathbb R^4$ Schwarz obstruction & closed-form Ferus potentials for all three rank-1 families including tangent developables, exact $e_k(\ln H_i^2) = 2a_{ki}$ Lamé 1-form closedness, $O(2)\times O(2)$ multi-valued $X$ & eigenvalue gaps, full 2-parameter global $H^3$ family $f_{A,B}$, global Ferus–Steiner cubic pairing, controls (9 checks) |
-| `RUN_LOG.txt` | verbatim output of all six scripts under `python3 -I` (57 checks, all pass) |
+| `scripts/test_3055_darboux_egorov_all_n.py` | Darboux–Egorov in every dimension $n \ge 3$: alternating flat signature, Pythagorean law, closed-Lamé rank $n - 2$, uniqueness of $S_2(L)$ at $n = 3$, finite-$\pi_1$ obstruction, and Dubrovin pencil (8 checks) |
+| `RUN_LOG.txt` | verbatim output of all seven scripts under `python3 -I` (65 checks, all pass) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check (`P1`, `P2`, …) that reproduce it.

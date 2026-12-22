@@ -12,7 +12,8 @@
 | `paper/M7.pdf`, `paper/M7.md` | the paper and its source |
 | `scripts/test_3048_m7_starshaped_sigma2_landscape.py` | exact symbolic $SO(3)$ & Hopf IBP, Poincaré + AM–GM, 4D isoperimetric, and hyperboloid curvature identities (`P1a`–`P1b`), six extreme non-convex $SO(3)$ rigidity graphs (`P2`, `C1`), Regime I Hopf counterexamples (`P3a`–`P3b`), finite-$(R, p)$ Regime IIa & non-star-shaped mean-convex spheres (`P4`, `P5`, `C3`), Regime IIb $R_g > 0$ folded funnel & sign-flipped $\tilde K$ control (`P6`, `C2`), and local stability + 4D cubic benchmark (`P7`) (12 checks) |
 | `scripts/test_3049_m7_exact_hyperboloid_proofs.py` | exact Sturm real-root isolation certifying global $\sigma_1(\mathcal H) > 0$ on $t \ge 1$ for both rational hyperboloids (`P1`, `P2`), coordinate-free $\mathbb R^4$ log-sum-exp smoothing curvature identity & Hopf corner-ridge sum (`P3`), exact rational asymptotic cone+cap quotients at $c = 1, \tfrac{23}{20}, \tfrac{201}{200}$ (`P4`), exact Regime IIb algebraic / MCF-gradient / waist-curvature identities (`P5`), the threshold slope $c_A$ (exact) and barrier slope $c_{\min}$ (numerical) of Remark 4.2 and Open Problem 1 (`P6`), and three failing controls (`C1`–`C3`) (9 checks) |
-| `RUN_LOG.txt` | verbatim output of both scripts under `python3 -I` (21 checks, all pass) |
+| `scripts/test_3056_signed_kubota_and_simons_cones.py` | smoothed $SO(p)\times SO(q)$ hyperboloid $m$-convexity interpolation, waist ladder, and star-shaped $(n - 2)$-convex counterexamples in $E^4$ through $E^8$ (8 checks total; `P3`–`P5`, `C2`–`C3` serve M7 while `P1`–`P2`, `C1` serve M6) |
+| `RUN_LOG.txt` | verbatim output of all three scripts under `python3 -I` (29 checks, all pass) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check (`P1`, `P2`, …) that reproduce it.

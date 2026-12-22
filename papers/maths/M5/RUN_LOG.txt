@@ -1,18 +1,21 @@
-# M5 run log — final run, 2026-12-10
+# M5 run log — final run, 2026-12-21
 
-Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
 | test_3017_items_6_to_13 | 9 | 9 | 0 | 0 | 1 s |
-| test_3046_m5_ladder_bathtub_and_uniqueness | 7 | 7 | 0 | 0 | 1 s |
-| test_311_native_17.8_shape_fisher_polya | 15 | 15 | 0 | 0 | 1 s |
-| test_312_conformal_fisher_and_sigma | 15 | 15 | 0 | 0 | 2 s |
-| test_606_one_operator | 9 | 9 | 0 | 0 | 1 s |
+| test_3046_m5_ladder_bathtub_and_uniqueness | 7 | 7 | 0 | 0 | 2 s |
+| test_311_native_17.8_shape_fisher_polya | 15 | 15 | 0 | 0 | 4 s |
+| test_312_conformal_fisher_and_sigma | 15 | 15 | 0 | 0 | 4 s |
+| test_606_one_operator | 9 | 9 | 0 | 0 | 3 s |
 | test_651_tripod_rate_is_the_fisher_ladder | 8 | 8 | 0 | 0 | 1 s |
-| test_659_the_count_gives_G | 13 | 13 | 0 | 0 | 1 s |
+| test_659_the_count_gives_G | 13 | 13 | 0 | 0 | 2 s |
+| test_683_shared_bit_price_is_the_ladder_energy | 8 | 8 | 0 | 0 | 74 s |
+| test_684_the_price_is_heard | 8 | 8 | 0 | 0 | 3 s |
+| test_688_d_star_tensor_ladder | 9 | 9 | 0 | 0 | 16 s |
 
-Total: 76 checks, 0 failures.
+Total: 101 checks, 0 failures.
 
 ```
 ################ test_3017_items_6_to_13.py   (exit 0, 1 s)
@@ -28,7 +31,7 @@ Total: 76 checks, 0 failures.
 
 ALL PASS
 
-################ test_3046_m5_ladder_bathtub_and_uniqueness.py   (exit 0, 1 s)
+################ test_3046_m5_ladder_bathtub_and_uniqueness.py   (exit 0, 2 s)
 [PASS] P1 General-d Dirichlet-Neumann pullback int (d_i u_0) B_d (d_j u_0) d mu = 2 delta_{ij} (d=2..12) & prefactor 2d^2/(d+1) = d^2/2 iff d=3   (int du B_d du=2, g_F/g_H=d**2/(d + 1), prefactor=2*d**2/(d + 1), sol=[3])
 [PASS] P2 Tripod AM-HM sum-of-squares identity (d=2..5) & three unique algebraic characterisations of d = 3   (rungs=[4/3, 9/4, 16/5, 25/6], sols=([3], [3], [3]))
 [PASS] P3 General-d bathtub minimality (d=2..7) & exact rationality of I_d[1_{[0,1]}] ONLY at d = 3 across 2 <= d <= 25   (rat_4pi=[3] (d=3: 9/4), rat_S=[3] (d=3: 9/4))
@@ -40,7 +43,7 @@ ALL PASS
 SUMMARY: 7/7 checks passed.
 ALL PASS
 
-################ test_311_native_17.8_shape_fisher_polya.py   (exit 0, 1 s)
+################ test_311_native_17.8_shape_fisher_polya.py   (exit 0, 4 s)
 P1  the radial Green-function shift
   [PASS] chi_n = (A + B)/2 sigma + (A - B)/(2 sigma n^2) from the radial Green function, n = 2..6
   [PASS] isotropic tensor (A = B): chi_n is the same at every level, a pure rescaling (numerical)  -- chi = 0.133333333333
@@ -63,7 +66,7 @@ P4  Polya's kernel in the radial variable, with two slips in the proposal correc
 
 test_311: ALL PASS
 
-################ test_312_conformal_fisher_and_sigma.py   (exit 0, 2 s)
+################ test_312_conformal_fisher_and_sigma.py   (exit 0, 4 s)
 P1  the weighted mode sum on the S^d family
   [PASS] mode sums give c0 and c2 for d = 2..5 and two weight shapes  -- worst 8.3e-05
   [PASS] sigma = c0 Lambda^(d+1): every weight, every d  -- worst 2.1e-05
@@ -88,7 +91,7 @@ P6  the tilt's two informations
 
 test_312: ALL PASS
 
-################ test_606_one_operator.py   (exit 0, 1 s)
+################ test_606_one_operator.py   (exit 0, 3 s)
 P1  [exact] two-sided Dirichlet-to-Neumann map of the unit S^3 in R^4
   [PASS] harmonic; DtN_in = l, DtN_out = l + 2, half-sum = l + 1 = B  -- in l, out l + 2
 P2  [numeric] restrictions of R^4's Green functions of Delta and Delta^2
@@ -104,7 +107,7 @@ P6  [exact + numeric] Fisher metric of the conformal family: (9/4) g_H; d^2/(d+1
   [PASS] b = 0: g_F = 9 delta = (9/4) g_H = (9/2) int du P_1 du d mu (exact)
   [PASS] b = (0.3, 0.2, 0, 0): g_F = (9/4) g_H, all components  -- max dev 4.17e-12
   [PASS] S^d base-point constant d^2/(d+1), d = 1..5; equals (d/2)^2 only at d = 3  -- constants [1/2, 4/3, 9/4, 16/5, 25/6]
-run time 0.9 s
+run time 2.3 s
 test_606: ALL PASS
 
 ################ test_651_tripod_rate_is_the_fisher_ladder.py   (exit 0, 1 s)
@@ -118,7 +121,7 @@ PASS P6 d^2/(d+1) = (d/2)^2 only at d = 3 (solutions [3])
 PASS P6 rung(d-1)*rung(d) = d only at d = 3 (solutions [3]); 3/(4/3) = 9/4
 ALL PASS
 
-################ test_659_the_count_gives_G.py   (exit 0, 1 s)
+################ test_659_the_count_gives_G.py   (exit 0, 2 s)
 PASS  P1 count per unit length = X^4/(16a), one term
 PASS  P1 the zero-point sum = X^4/(8a), one term
 PASS  P2 count = Lambda^4 a^3/16 + Lambda^2 a/8 + 1/(16a)
@@ -138,4 +141,38 @@ PASS  P8 the d-dimensional ladder has E/F = d - 1
 PASS  P8 the two ratios agree at d = 3 only (d = 2..12)
 
 ALL PASS
+
+################ test_683_shared_bit_price_is_the_ladder_energy.py   (exit 0, 74 s)
+[PASS] P1  sqrt(2pi) E max<g,s> is a segment's length, half a triangle's perimeter, and V_1 = (3/4pi) int h in R^4   (segment 0.9999; triangle 1.4583 vs 1.4587; ellipsoid Gaussian width 5.57462 vs V_1 5.57343)
+[PASS] P2  on the ellipsoid leaf, from its fundamental forms alone: E = W_2/(4 pi) equals V_1, the price of a shared bit   (E = 5.57343468, V_1 = 5.57343468, W_3/2pi^2 = 1.000000000)
+[PASS] P3  shape is free: with l = 2 and l = 3 content at finite amplitude E = 3pi/2 = (3pi/2) hbar; W_1 moves   (E = 4.712388980 (3pi/2 = 4.712388980), hbar = 1.0000000000, W_1 = 59.11276 vs round 59.21763)
+[PASS] P4  along the advance dE/da = 3pi/2 = V_1(B^4) and dE = T dS; T E = 3/4; W_3 = 2pi^2 (both leaves)   (dE/da 4.7123890, T dS/da 4.7123890, TE 0.7500000000; dE/da 4.7123890, T dS/da 4.7123890, TE 0.7500000000)
+[PASS] P5  time-symmetric leaf: price = (1/8pi) int R dV = 2GM, the Schwarzschild radius of its mass
+[PASS] P6  the exponent: Fisher in scale d^2/(d+1) (4/3, 9/4, 16/5); tripod ratio 9/4; D_* = L - R_eff = L - Var(centre | tips)   (Fisher {2: 4/3, 3: 9/4, 4: 16/5}; ratio 9/4; R_eff = a1*a2*a3/(a1*a2 + a1*a3 + a2*a3))
+[PASS] C1  [control] the ordinary mean width is not the price: E/w = 3pi/4   (E/w = 2.35619449)
+[PASS] C2  [control] a Euclidean placement of the three sites gives ratio 2, not 9/4
+OVERALL: PASS
+
+################ test_684_the_price_is_heard.py   (exit 0, 3 s)
+[PASS] P1 unit S^3: Res_{s=1/2} zeta = 1/4 = price/(6 pi); heat trace t^(-1/2) coefficient = price/(6 sqrt(pi))   (exact 1/4, numeric 0.2499999993; coefficient 0.443136 vs 0.443113)
+[PASS] P2 ellipsoids (1,1,1,c): intrinsic (1/8 pi) int R dV = V_1 (support function) = W_2/(4 pi) (principal curvatures)   (c=1.6: 5.5058203386, 5.5058203386, 5.5058203386; c=0.6: 4.2965778339, 4.2965778339, 4.2965778339)
+[PASS] P3 double bubble: price = V_1(hull) = 3 pi/2 + 1; G E = 2 pi - sqrt(3)/4 (additivity, exact) = lim of the rounded bubble's intrinsic (1/8 pi) int R dV   (V1(hull) = 1 + 3*pi/2, V1(lens) = sqrt(3)/4 + pi, GE = -sqrt(3)/4 + 2*pi = 5.850173; rounded: eps=0.01: 5.847169, eps=0.001: 5.849868, eps=0.0001: 5.850142)
+[PASS] P4 star network: tip-to-tip resistance a_i + a_j; wires = Kirchhoff index of the tips; D_* = series - parallel; equal arms d^2/(d+1)   (d=3: Kf=7.305810=(d-1)sum a, D*=3.251444, equal-arm ratio 2.250000; d=4: Kf=12.026156=(d-1)sum a, D*=3.796971, equal-arm ratio 3.200000; d=5: Kf=13.094045=(d-1)sum a, D*=3.152135, equal-arm ratio 4.166667)
+[PASS] P5 stack (§80.4): middle-leaf variance = 2n x the two-leg Green function with mass n (finite differences); n -> 0 gives d1 d2/(d1+d2)   (n=1: var 0.4965244, 2nG 0.4965244; n=3: var 0.7464845, 2nG 0.7464844; n=7: var 0.9259506, 2nG 0.9259504; n->0: 0.276923077 vs 0.276923077)
+[PASS] P6 every convex leaf: E = 3/(4GT), C = -3/(4GT^2) < 0; S <= 2 price^2/(3G), equality only round   (E(T) = 3/(4*G*T), C = -3/(4*G*T**2); Schwarzschild T x 2GM = 1/(4*pi); c=1.6: S=19.58737 < 2 price^2/3=20.20937; c=0.6: S=12.09027 < 2 price^2/3=12.30705)
+[PASS] C1 [control] double bubble: G E - price = pi/2 - 1 - sqrt(3)/4 != 0   (difference +0.137784)
+[PASS] C2 [control] Euclidean tip distances are not the tips' resistances   (sum sqrt(a_i^2+a_j^2) = 4.3373 vs (d-1) sum a = 6.0000)
+ALL PASS
+
+################ test_688_d_star_tensor_ladder.py   (exit 0, 16 s)
+[PASS] P1 Q_d* (active sets) = numerical simplex maximum  (max deviation 3.35e-08)
+[PASS] P2 interior: Q_d* = L - (d-2)^2 R_eff (random vectors; symbolic at equal arms)
+[PASS] P3 d = 3: Q_3* = L - R_eff on every arm vector (OpenAI's tripod rate)
+[PASS] P4 d = 2: Q_2* = L; d >= 4: Q_d* < L - R_eff
+[PASS] P5 drop-out at (1, 1, 1, 1/10): Q_4* = 8/3, the three-arm value  (2 R_eff = 0.1538, Q_4* = 2.666667)
+[PASS] P6 equal arms: wires/Q_d* = d^2/4, wires/(L - R_eff) = d^2/(d+1), d = 2..12
+[PASS] P7 d^2/4 = d^2/(d+1) only at d = 3, value 9/4
+[PASS] C1 control: the resistor formula misses d^2/4 at d = 4  (12/(L-R) = 3.2000)
+[PASS] C2 control: L - (d-2) R_eff fails at d = 5
+9/9 checks passed
 ```
