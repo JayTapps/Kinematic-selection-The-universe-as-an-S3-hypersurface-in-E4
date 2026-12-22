@@ -4,7 +4,7 @@ Every paper of the archive, with its folder in this repository, its Zenodo conce
 
 ## MA: Riemannian three-manifolds as hypersurfaces of Euclidean four-space: the realizability operator, its symbol, and its linearisation at the round sphere
 
-Folder: `papers/maths/MA/`. Paper: `papers/maths/MA/paper/MA.md`. Concept DOI: 10.5281/zenodo.23765514 (https://doi.org/10.5281/zenodo.23765514).
+Folder: `papers/maths/MA/`. Paper: `papers/maths/MA/paper/MA.md`. Concept DOI: 10.5281/zenodo.23765514 (https://doi.org/10.5281/zenodo.23765514). Also on aiXiv 2612.03510 (https://aixiv.online/abs/2612.03510); Hexagon hexagon:2610.00658 (https://hexagonmath.org/abs/2610.00658); alphaXiv (https://www.alphaxiv.org/abs/2611.riemannian-hypersurface-realizability-operator).
 
 For a Riemannian three-manifold $(\Sigma, g)$ with negative Einstein endomorphism $\mathbb M = -G$, the Gauss
 equation of a hypersurface of $E^4$ reads $\mathbb M = \mathrm{adj}\,K$. On $\{\det\mathbb M > 0\}$ it is solved identically by
@@ -47,7 +47,7 @@ Every displayed result is reproduced by a script; Appendix V indexes them.
 
 ## MB: Closed three-manifolds as hypersurfaces of Euclidean four-space: compactness, the homogeneous geometries, and total absolute curvature
 
-Folder: `papers/maths/MB/`. Paper: `papers/maths/MB/paper/MB.md`. Concept DOI: 10.5281/zenodo.23805266 (https://doi.org/10.5281/zenodo.23805266).
+Folder: `papers/maths/MB/`. Paper: `papers/maths/MB/paper/MB.md`. Concept DOI: 10.5281/zenodo.23805266 (https://doi.org/10.5281/zenodo.23805266). Also on aiXiv 2612.03511 (https://aixiv.online/abs/2612.03511); Hexagon hexagon:2610.00680 (https://hexagonmath.org/abs/2610.00680); alphaXiv (https://www.alphaxiv.org/abs/2611.closed-three-manifolds-hypersurfaces-euclidean-four-space).
 
 Let $(\Sigma, g)$ be a closed Riemannian three-manifold, and let $\mathbb M = -G$ be its negative Einstein endomorphism.
 Where $\det\mathbb M > 0$, the companion paper [MA] reduces realizability as a hypersurface of $E^4$ to one equation,
@@ -83,7 +83,7 @@ Every displayed result is reproduced by a script; Appendix V indexes them.
 
 ## M1: The Einstein volume of three-manifolds: topological floors, global variational bounds, chiral helicity, and the Gauss-map Skyrme bound
 
-Folder: `papers/maths/M1/`. Paper: `papers/maths/M1/paper/M1.md`. Concept DOI: 10.5281/zenodo.25017108 (https://doi.org/10.5281/zenodo.25017108).
+Folder: `papers/maths/M1/`. Paper: `papers/maths/M1/paper/M1.md`. Concept DOI: 10.5281/zenodo.25017108 (https://doi.org/10.5281/zenodo.25017108). Also on aiXiv 2612.03500 (https://aixiv.online/abs/2612.03500); Hexagon hexagon:2612.01108 (https://hexagonmath.org/abs/2612.01108); alphaXiv (https://www.alphaxiv.org/abs/2612.einstein-volume-gauss-map-skyrme-bound).
 
 Let $(\Sigma, g)$ be a closed oriented Riemannian three-manifold with Einstein tensor $G_{ab} = R_{ab} - \tfrac{1}{2} R g_{ab}$, curvature operator $M^a{}_b := -g^{ac} G_{cb}$, and Einstein volume
 $$J(g) := \int_\Sigma \sqrt{\det(-G_{ab})}\,d^3x = \int_\Sigma \sqrt{\det M}\,dV_g$$
@@ -93,7 +93,7 @@ This paper develops four global pillars of $J(g)$ and its Gauss-map realization.
 
 ## M2: The conformal Codazzi equation on three-dimensional space forms: Ferus potentials, triply orthogonal systems, and global rigidity
 
-Folder: `papers/maths/M2/`. Paper: `papers/maths/M2/paper/M2.md`. Concept DOI: 10.5281/zenodo.25017110 (https://doi.org/10.5281/zenodo.25017110).
+Folder: `papers/maths/M2/`. Paper: `papers/maths/M2/paper/M2.md`. Concept DOI: 10.5281/zenodo.25017110 (https://doi.org/10.5281/zenodo.25017110). Also on aiXiv 2612.03501 (https://aixiv.online/abs/2612.03501); Hexagon hexagon:2612.01109 (https://hexagonmath.org/abs/2612.01109); alphaXiv (https://www.alphaxiv.org/abs/2612.conformal-codazzi-ferus-potentials-global-rigidity).
 
 Along a conformal ray $c(t) = e^{2tf}\gamma$ through the unit round three-sphere $(S^3, \gamma)$, the realizability operator satisfies $F(c(t)) = -t^2 DF_\gamma(df\otimes df) + O(t^3)$ and the Einstein volume satisfies $J(c(t)) = 2\pi^2 + t^4 Q(df\otimes df) + O(t^5)$, vanishing iff $(df\otimes df)^{TT} = 0$. By [MB, Proposition 5.14], fourth derivatives cancel identically and $DF_\gamma(df\otimes df) = \mathrm{Cod}_\gamma S_f$, where $L_f = \nabla^2 f + f\gamma$ and $S_f = -\mathrm{adj}_\gamma L_f + \tfrac12\sigma_2(L_f)\gamma$. By [MB, Propositions 5.12 and 5.15], every restriction $f = F|_{S^3}$ with $\mathrm{rank}\,D^2 F \le 1$ on a convex neighbourhood of $S^3 \subset \mathbb R^4$ solves $\mathrm{Cod}_\gamma S_f = 0$ with a double eigenvalue of $L_f$, whereas locally where $L_f$ has three distinct eigenvalues, Cartan–Kähler involutivity produces real-analytic triaxial solutions depending on six functions of one variable ([MB, Theorem 5.17]). Whether every *global* smooth solution on $S^3$ must have a double eigenvalue everywhere is [MB, Open Problem 7]. We develop the structural, local, and global theory of $\mathrm{Cod}_g S(L) = 0$ across three-dimensional space forms.
 
@@ -108,7 +108,7 @@ Every displayed result is reproduced by a script; Appendix V indexes them.
 
 ## M3: The quermassintegral ladder of convex hypersurfaces in Euclidean four-space: exact Alexandrov–Fenchel deficits, the depressed Steiner cubic, and Noether conservation laws
 
-Folder: `papers/maths/M3/`. Paper: `papers/maths/M3/paper/M3.md`. Concept DOI: 10.5281/zenodo.25017112 (https://doi.org/10.5281/zenodo.25017112).
+Folder: `papers/maths/M3/`. Paper: `papers/maths/M3/paper/M3.md`. Concept DOI: 10.5281/zenodo.25017112 (https://doi.org/10.5281/zenodo.25017112). Also on aiXiv 2612.03502 (https://aixiv.online/abs/2612.03502); Hexagon hexagon:2612.01110 (https://hexagonmath.org/abs/2612.01110); alphaXiv (https://www.alphaxiv.org/abs/2612.quermassintegrals-alexandrov-fenchel-steiner-cubic).
 
 Let $\Omega \subset E^4$ be a smooth strictly convex body with boundary $\Sigma = \partial\Omega$, support function $h : S^3 \to \mathbb R$, reverse Weingarten operator $L_h = \nabla^2 h + h\gamma > 0$ on the unit $3$-sphere $(S^3, \gamma)$, and surface quermassintegrals $W_k(\Sigma) = \int_\Sigma \sigma_k(K)\,dV_g = \int_{S^3}\sigma_{3-k}(L_h)\,d\nu$ ($k = 0, 1, 2, 3$). Because $W_2 = 3\int_{S^3} h\,d\nu$ is *linear* in $h$ in ambient dimension four while $W_3 \equiv 2\pi^2$ is constant, the quermassintegral ladder acquires a rigid algebraic and spectral structure at every finite amplitude.
 
@@ -116,7 +116,7 @@ We establish five main results. First, writing $h = a(1 + \zeta)$ with mean supp
 
 ## M4: The linearised realizability operator at the round odd sphere is Branson's intertwiner: Cotton–York duality, $\zeta_{TT}^{(n)}(0) = \dim SO(n+1, 1)$, exact functional determinants, and spin-2/spin-0 trace duality
 
-Folder: `papers/maths/M4/`. Paper: `papers/maths/M4/paper/M4.md`. Concept DOI: 10.5281/zenodo.25017114 (https://doi.org/10.5281/zenodo.25017114).
+Folder: `papers/maths/M4/`. Paper: `papers/maths/M4/paper/M4.md`. Concept DOI: 10.5281/zenodo.25017114 (https://doi.org/10.5281/zenodo.25017114). Also on aiXiv 2612.03503 (https://aixiv.online/abs/2612.03503); Hexagon hexagon:2612.01111 (https://hexagonmath.org/abs/2612.01111); alphaXiv (https://www.alphaxiv.org/abs/2612.branson-intertwiner-cotton-york-spectral-geometry).
 
 Let $(S^n, \gamma)$ be the unit round sphere of odd dimension $n = 2m + 1 \ge 3$, and let $F^{(n)}(g) = \operatorname{Cod}_g(\tilde K^{(n)}(g))$ be the third-order Riemannian realizability operator defined on $\{\det\mathbb M^{(n)} > 0\}$ by the degree-$m$ Lovelock adjugate $\mathbb M^{(n)}$ and $\tilde K^{(n)} = (\det\mathbb M^{(n)})^{1/(n-1)}(\mathbb M^{(n)})^{-1}$ (for $n = 3$, $\mathbb M^{(3)} = -G$, the negative Einstein tensor). We establish five theorems governing the spectral geometry of $DF^{(n)}_\gamma$ and the transverse-traceless ($TT$) second variation of total absolute curvature $J(g) = \int_{S^3}\sqrt{\det(-G)}\,dV_g$.
 
@@ -132,7 +132,7 @@ Fifth, answering the linearisation question of [MA, Open Problem 5] at every rou
 
 ## M5: The conformal Fisher ladder $d^2/(d+1)$: spherical Cauchy families, $d$-leg tripod extrema, spectral bathtub inequalities, and characterisations of dimension three
 
-Folder: `papers/maths/M5/`. Paper: `papers/maths/M5/paper/M5.md`. Concept DOI: 10.5281/zenodo.25017116 (https://doi.org/10.5281/zenodo.25017116).
+Folder: `papers/maths/M5/`. Paper: `papers/maths/M5/paper/M5.md`. Concept DOI: 10.5281/zenodo.25017116 (https://doi.org/10.5281/zenodo.25017116). Also on aiXiv 2612.03504 (https://aixiv.online/abs/2612.03504); Hexagon hexagon:2612.01112 (https://hexagonmath.org/abs/2612.01112); alphaXiv (https://www.alphaxiv.org/abs/2612.conformal-fisher-ladder-spherical-cauchy).
 
 The rational sequence $\operatorname{rung}(d) := \frac{d^2}{d+1}$ ($d = 1, 2, 3, 4, \dots \mapsto \tfrac{1}{2}, \tfrac{4}{3}, \tfrac{9}{4}, \tfrac{16}{5}, \dots$) arises independently in three distinct mathematical domains: the information geometry of Möbius-invariant spherical Cauchy families on $S^d \subset E^{d+1}$, extremal harmonic-defect ratios on complete $d$-vertex graphs, and spectral-cutoff variational problems on round spheres and cylinders. We unify these appearances in a standalone pure-mathematics framework and isolate the exact algebraic and analytic mechanisms that single out dimension $d = 3$.
 
@@ -146,7 +146,7 @@ Third, for spectral cutoff traces on $S^d(a)$ weighted by profiles $0 \le \varph
 
 ## M6: Kubota's integral-geometric formulas on hypersurfaces of Euclidean four-space: exact projection constants, the signed non-convex extension, fold excesses, and intrinsic branch signs
 
-Folder: `papers/maths/M6/`. Paper: `papers/maths/M6/paper/M6.md`. Concept DOI: 10.5281/zenodo.25017118 (https://doi.org/10.5281/zenodo.25017118).
+Folder: `papers/maths/M6/`. Paper: `papers/maths/M6/paper/M6.md`. Concept DOI: 10.5281/zenodo.25017118 (https://doi.org/10.5281/zenodo.25017118). Also on aiXiv 2612.03505 (https://aixiv.online/abs/2612.03505); Hexagon hexagon:2612.01174 (https://hexagonmath.org/abs/2612.01174); alphaXiv (https://www.alphaxiv.org/abs/2612.kubota-projection-hypersurfaces-euclidean-four-space).
 
 Let $\Sigma = \partial\Omega \subset E^4$ be a smooth ($C^3$) closed embedded hypersurface bounding a compact domain $\Omega \subset E^4$, oriented by its outward unit normal $\nu : \Sigma \to S^3$ with shape operator $K = d\nu$ and unnormalized quermassintegrals $W_k(\Sigma) := \int_\Sigma \sigma_k(K)\,dV_g$ ($k = 0, 1, 2, 3$). In ambient dimension four, $W_0 = \mathrm{Vol}_3(\Sigma)$, $W_1 = \int_\Sigma \mathrm{tr}(K)\,dV_g$, $W_2 = \tfrac{1}{2}\int_\Sigma R_g\,dV_g$, and $W_3 = \int_\Sigma \det(K)\,dV_g = 2\pi^2\chi(\Omega)$. We give a self-contained differential-geometric treatment of Kubota's projection formulas on $\Sigma$ without convexity assumptions.
 
@@ -162,7 +162,7 @@ Every displayed identity and example is reproduced by `test_3047`; Appendix V in
 
 ## M7: The total scalar curvature quermassintegral inequalities on non-convex hypersurfaces of Euclidean four-space
 
-Folder: `papers/maths/M7/`. Paper: `papers/maths/M7/paper/M7.md`. Concept DOI: 10.5281/zenodo.25017120 (https://doi.org/10.5281/zenodo.25017120).
+Folder: `papers/maths/M7/`. Paper: `papers/maths/M7/paper/M7.md`. Concept DOI: 10.5281/zenodo.25017120 (https://doi.org/10.5281/zenodo.25017120). Also on aiXiv 2612.03506 (https://aixiv.online/abs/2612.03506); Hexagon hexagon:2612.01175 (https://hexagonmath.org/abs/2612.01175); alphaXiv (https://www.alphaxiv.org/abs/2612.scalar-curvature-quermassintegral-inequalities).
 
 Let $\Sigma = \partial\Omega \subset E^4$ be a smooth closed embedded hypersurface bounding a compact domain $\Omega \subset E^4$, oriented by its outward unit normal $\nu$, with shape operator $K = d\nu$, elementary symmetric curvatures $\sigma_1 = \operatorname{tr}(K)$, $\sigma_2 = \tfrac{1}{2}R_g$, and $\sigma_3 = \det(K)$, hypersurface three-volume $W_0(\Sigma) = \operatorname{Vol}_3(\Sigma)$, total scalar curvature $W_2(\Sigma) = \int_\Sigma \sigma_2(K)\,dV_g = \tfrac{1}{2}\int_\Sigma R_g\,dV_g$, and enclosed four-volume $V(\Omega) = \operatorname{Vol}_4(\Omega)$. We investigate the two scale-free quermassintegral inequalities normalized to $1$ on round three-spheres $S^3(a)$:
 $$Q_B(\Sigma) \;:=\; \frac{W_2(\Sigma)^3}{108\,\pi^4\,W_0(\Sigma)} \;\ge\; 1 \qquad (\text{Formulation B}), \qquad\qquad Q_A(\Sigma) \;:=\; \frac{W_2(\Sigma)^4}{2592\,\pi^6\,V(\Omega)} \;\ge\; 1 \qquad (\text{Formulation A}),$$
@@ -178,7 +178,7 @@ Every exact algebraic identity, Sturm certificate, rational asymptote, and numer
 
 ## M8: Local geometry of the realizable set, variational stability of the Einstein volume, and the DeWitt cone on three-manifolds
 
-Folder: `papers/maths/M8/`. Paper: `papers/maths/M8/paper/M8.md`. Concept DOI: 10.5281/zenodo.25017122 (https://doi.org/10.5281/zenodo.25017122).
+Folder: `papers/maths/M8/`. Paper: `papers/maths/M8/paper/M8.md`. Concept DOI: 10.5281/zenodo.25017122 (https://doi.org/10.5281/zenodo.25017122). Also on aiXiv 2612.03507 (https://aixiv.online/abs/2612.03507); Hexagon hexagon:2612.01176 (https://hexagonmath.org/abs/2612.01176); alphaXiv (https://www.alphaxiv.org/abs/2612.realizable-set-einstein-volume-dewitt-cone).
 
 Let $(\Sigma, g)$ be a closed orientable Riemannian three-manifold with negative Einstein endomorphism $\mathbb M = -G$, nondegenerate domain $\mathcal U = \{\det\mathbb M > 0\} = \mathcal U_+ \cup \mathcal U_-$ (with convex branch $\mathcal U_+ = \{\mathbb M > 0\}$ and indefinite branch $\mathcal U_-$), algebraic Gauss solution $\tilde K(g) = \sqrt{\det\mathbb M}\,\mathbb M^{-1}$, realizability operator $F(g) = \mathrm{Cod}_g(\tilde K(g))$, dual tensor $Y_{dc}(g) = \tfrac12\epsilon_d{}^{ab}F_{abc}(g)$, and Einstein volume $J(g) = \int_\Sigma\sqrt{\det(-G_{ab})}\,d^3x$. We establish six groups of results.
 
@@ -195,7 +195,7 @@ Every displayed result is reproduced by a script; Appendix V indexes them.
 
 ## M9: Three-manifolds as hypersurfaces of four-dimensional space forms: the shifted Einstein adjugate, unimodular Lie groups, and the eight Thurston geometries
 
-Folder: `papers/maths/M9/`. Paper: `papers/maths/M9/paper/M9.md`. Concept DOI: 10.5281/zenodo.25017124 (https://doi.org/10.5281/zenodo.25017124).
+Folder: `papers/maths/M9/`. Paper: `papers/maths/M9/paper/M9.md`. Concept DOI: 10.5281/zenodo.25017124 (https://doi.org/10.5281/zenodo.25017124). Also on aiXiv 2612.03508 (https://aixiv.online/abs/2612.03508); Hexagon hexagon:2612.01177 (https://hexagonmath.org/abs/2612.01177); alphaXiv (https://www.alphaxiv.org/abs/2612.shifted-einstein-adjugate-thurston-geometries).
 
 Let $(\Sigma, g)$ be a Riemannian three-manifold with negative Einstein endomorphism $\mathbb M = -G$. For a hypersurface
 of a four-dimensional space form $M^4(\kappa)$ of constant sectional curvature $\kappa \in \mathbb R$, the Gauss equation
@@ -252,7 +252,7 @@ Every displayed result is reproduced by a script; Appendix V indexes them.
 
 ## M10: Degenerate and folded realizations in Euclidean four-space: nonnegative scalar curvature and 2-convexity, the chiral spinor Weitzenböck identity, 1-jet fold-seam recovery, and the $A_{2m-1}$ fold-birth hierarchy
 
-Folder: `papers/maths/M10/`. Paper: `papers/maths/M10/paper/M10.md`. Concept DOI: 10.5281/zenodo.25017126 (https://doi.org/10.5281/zenodo.25017126).
+Folder: `papers/maths/M10/`. Paper: `papers/maths/M10/paper/M10.md`. Concept DOI: 10.5281/zenodo.25017126 (https://doi.org/10.5281/zenodo.25017126). Also on aiXiv 2612.03509 (https://aixiv.online/abs/2612.03509); Hexagon hexagon:2612.01178 (https://hexagonmath.org/abs/2612.01178); alphaXiv (https://www.alphaxiv.org/abs/2612.folded-realizations-four-space-fold-seams).
 
 Let $(\Sigma^3, g)$ be an oriented Riemannian three-manifold in the non-degenerate open set $\mathcal U(\Sigma) = \{g : \det(-G_g) > 0\}$, which splits into the definite convex cone $\mathcal U_+$ (signature $(+,+,+)$ for $\mathbb M = -g^{-1}G_g$) and the indefinite branch $\mathcal U_-$ (signature $(+,-,-)$), separated by the degenerate hypersurface $\{\det\mathbb M = 0\}$. While companion paper [M8] develops the local Banach chart and variational stability on $\mathcal U_+$ and constructs the uniformly elliptic $K$-adapted slice on $\mathcal U_+ \cup \mathcal U_-$, this paper investigates the geometry *across* and *beyond* the convex cone: nonnegative scalar curvature on $\mathcal U_-$, chiral spinors on arbitrary metrics in $\mathcal U$, smooth fold seams where $\det\mathbb M$ vanishes, and the singularity theory of fold birth exiting $\mathcal U_+$.
 
@@ -270,7 +270,7 @@ recovering $\delta^{5/2}$ ($m = 1$), the codimension-$2$ quartic pitchfork $\del
 
 ## R1: Szekeres's dipole function is a Doppler factor: the shells of a quasi-spherical Szekeres slice as observers in velocity space
 
-Folder: `papers/physics/R1/`. Paper: `papers/physics/R1/paper/R1.md`. Concept DOI: 10.5281/zenodo.24322815 (https://doi.org/10.5281/zenodo.24322815).
+Folder: `papers/physics/R1/`. Paper: `papers/physics/R1/paper/R1.md`. Concept DOI: 10.5281/zenodo.24322815 (https://doi.org/10.5281/zenodo.24322815). Also on aiXiv 2611.01895 (https://aixiv.online/abs/2611.01895); Hexagon hexagon:2611.01407 (https://hexagonmath.org/abs/2611.01407); alphaXiv (https://www.alphaxiv.org/abs/2612.szekeres-dipole-doppler-factor).
 
 In the quasi-spherical Szekeres models each shell of a constant-time slice carries Möbius data $(P, Q, S)$, and the
 function $E = [(p - P)^2 + (q - Q)^2 + S^2]/2S$ sets both its angular metric and the dipole that displaces it from its
@@ -286,7 +286,7 @@ functions is a change of reference observer.
 
 ## R2: Clocks inside a star: the tilt of the Flamm embedding times the focusing of radial light
 
-Folder: `papers/physics/R2/`. Paper: `papers/physics/R2/paper/R2.md`. Concept DOI: 10.5281/zenodo.24322811 (https://doi.org/10.5281/zenodo.24322811).
+Folder: `papers/physics/R2/`. Paper: `papers/physics/R2/paper/R2.md`. Concept DOI: 10.5281/zenodo.24322811 (https://doi.org/10.5281/zenodo.24322811). Also on aiXiv 2611.01891 (https://aixiv.online/abs/2611.01891); Hexagon hexagon:2612.00015 (https://hexagonmath.org/abs/2612.00015); alphaXiv (https://www.alphaxiv.org/abs/2612.flamm-embedding-stellar-clocks).
 
 In a static, spherically symmetric star the rate of a clock at radius $r$ is the lapse $N(r)$. Writing $N$ as
 $\sqrt{1 - 2Gm(r)/r}$ times a redshift factor is standard; we show that each of the two factors can be read from a
@@ -306,7 +306,7 @@ form, is worked as a non-uniform example.
 
 ## R3: Free fall around a slowly rotating star: the meridional drift at second order measures the departure from Kerr, and the frame-dragging weight is the inverse focusing of radial light
 
-Folder: `papers/physics/R3/`. Paper: `papers/physics/R3/paper/R3.md`. Concept DOI: 10.5281/zenodo.24322819 (https://doi.org/10.5281/zenodo.24322819).
+Folder: `papers/physics/R3/`. Paper: `papers/physics/R3/paper/R3.md`. Concept DOI: 10.5281/zenodo.24322819 (https://doi.org/10.5281/zenodo.24322819). Also on aiXiv 2611.01897 (https://aixiv.online/abs/2611.01897); Hexagon hexagon:2611.01412 (https://hexagonmath.org/abs/2611.01412); alphaXiv (https://www.alphaxiv.org/abs/2612.rotating-star-meridional-drift-kerr).
 
 Take dust falling freely from rest at infinity with zero angular momentum around a rotating body. We ask when its
 congruence acquires a meridional component, $u_\theta \ne 0$, at second order in the angular momentum $J$.
@@ -331,7 +331,7 @@ slows the clocks.
 
 ## G1: Thermodynamics of a convex hypersurface in flat four-space: Steiner's chain as a first law, and Smarr's relation as the Alexandrov–Fenchel equality
 
-Folder: `papers/physics/G1/`. Paper: `papers/physics/G1/paper/G1.md`. Concept DOI: 10.5281/zenodo.24322813 (https://doi.org/10.5281/zenodo.24322813).
+Folder: `papers/physics/G1/`. Paper: `papers/physics/G1/paper/G1.md`. Concept DOI: 10.5281/zenodo.24322813 (https://doi.org/10.5281/zenodo.24322813). Also on aiXiv 2611.01894 (https://aixiv.online/abs/2611.01894); Hexagon hexagon:2611.01398 (https://hexagonmath.org/abs/2611.01398); alphaXiv (https://www.alphaxiv.org/abs/2612.convex-hypersurface-thermodynamics-steiner-smarr).
 
 A closed convex hypersurface $\Sigma$ in $\mathbb R^4$ has four curvature integrals $W_k = \int_\Sigma\sigma_k\,dV$,
 $k = 0, \ldots, 3$, the coefficients of Steiner's polynomial. We show that one such hypersurface carries both a
@@ -355,7 +355,7 @@ removes.
 
 ## S1: The round three-sphere in flat four-space: one operator fixes its Jacobi operator, Branson's conformal powers, the trace of the ambient free field and the Fisher metric of its conformal family
 
-Folder: `papers/physics/S1/`. Paper: `papers/physics/S1/paper/S1.md`. Concept DOI: 10.5281/zenodo.24322817 (https://doi.org/10.5281/zenodo.24322817).
+Folder: `papers/physics/S1/`. Paper: `papers/physics/S1/paper/S1.md`. Concept DOI: 10.5281/zenodo.24322817 (https://doi.org/10.5281/zenodo.24322817). Also on aiXiv 2611.01896 (https://aixiv.online/abs/2611.01896); Hexagon hexagon:2611.01397 (https://hexagonmath.org/abs/2611.01397); alphaXiv (https://www.alphaxiv.org/abs/2612.round-sphere-conformal-operators-fisher-metric).
 
 On the unit three-sphere $S^3 \subset \mathbb R^4$ let $B = \sqrt{-\Delta + 1}$, with eigenvalue $\ell + 1$ on harmonics
 of degree $\ell$. We show that $B$ is set by the sphere's position in flat four-space, and that it then fixes several
@@ -373,7 +373,7 @@ is $d^2/(d + 1)$.
 
 ## S2: What two round spheres share: the free field of flat four-space gives half a thermal partition function, whose three terms are Stefan–Boltzmann, the entropy of one sphere and the Casimir energy
 
-Folder: `papers/physics/S2/`. Paper: `papers/physics/S2/paper/S2.md`. Concept DOI: 10.5281/zenodo.24322823 (https://doi.org/10.5281/zenodo.24322823).
+Folder: `papers/physics/S2/`. Paper: `papers/physics/S2/paper/S2.md`. Concept DOI: 10.5281/zenodo.24322823 (https://doi.org/10.5281/zenodo.24322823). Also on aiXiv 2611.01898 (https://aixiv.online/abs/2611.01898); Hexagon hexagon:2611.01401 (https://hexagonmath.org/abs/2611.01401); alphaXiv (https://www.alphaxiv.org/abs/2612.sphere-mutual-information-thermal-partition).
 
 Take the Euclidean free massless scalar on $\mathbb R^4$ and two nested round three-spheres — geometrically a nested
 pair in $\mathbb R^4$, and physically two positions of one advancing hypersurface (leaf) in its history. We compute the
@@ -394,7 +394,7 @@ far separations, $\tau \leftrightarrow \pi^2/\tau$, and integrated twice it is R
 
 ## S4: One logarithm in flat four-space: the biharmonic propagator on a round three-sphere is a log-correlated field, Dyson's circular ensemble, free fermions, Voiculescu's free entropy and Haldane's lowest Landau level
 
-Folder: `papers/physics/S4/`. Paper: `papers/physics/S4/paper/S4.md`. Concept DOI: 10.5281/zenodo.24322825 (https://doi.org/10.5281/zenodo.24322825).
+Folder: `papers/physics/S4/`. Paper: `papers/physics/S4/paper/S4.md`. Concept DOI: 10.5281/zenodo.24322825 (https://doi.org/10.5281/zenodo.24322825). Also on aiXiv 2611.01899 (https://aixiv.online/abs/2611.01899); Hexagon hexagon:2611.01399 (https://hexagonmath.org/abs/2611.01399); alphaXiv (https://www.alphaxiv.org/abs/2612.biharmonic-propagator-log-correlations).
 
 In four dimensions $\Delta^2$ plays the part that $\Delta$ plays in two: it is conformally covariant, and its
 fundamental solution is a logarithm, $G = -\tfrac1{8\pi^2}\ln|x|$. We follow this one kernel from flat $\mathbb R^4$
@@ -411,7 +411,7 @@ in a magnetic field.
 
 ## S5: Nodes, density and potential on a closed three-sphere: the Poisson equation of a closed universe as a collective field
 
-Folder: `papers/physics/S5/`. Paper: `papers/physics/S5/paper/S5.md`. Concept DOI: 10.5281/zenodo.24322827 (https://doi.org/10.5281/zenodo.24322827).
+Folder: `papers/physics/S5/`. Paper: `papers/physics/S5/paper/S5.md`. Concept DOI: 10.5281/zenodo.24322827 (https://doi.org/10.5281/zenodo.24322827). Also on aiXiv 2611.01900 (https://aixiv.online/abs/2611.01900); Hexagon hexagon:2612.00017 (https://hexagonmath.org/abs/2612.00017); alphaXiv (https://www.alphaxiv.org/abs/2612.closed-sphere-poisson-collective-field).
 
 On a closed spatial three-sphere of radius $a$ the Newtonian potential obeys the closed-universe Poisson equation
 $(-\Delta - 3)\zeta = 4\pi Ga^2\,\delta\rho$. Its multiplier on degree-$\ell$ harmonics is $(\ell - 1)(\ell + 3)$, so the
@@ -428,7 +428,7 @@ change of variables from particles to density. Particle, density and potential a
 
 ## Q1: Bohm's quantum potential on an embedded hypersurface: one Jacobian, three consequences, and why a fold is not a node
 
-Folder: `papers/physics/Q1/`. Paper: `papers/physics/Q1/paper/Q1.md`. Concept DOI: 10.5281/zenodo.24322829 (https://doi.org/10.5281/zenodo.24322829).
+Folder: `papers/physics/Q1/`. Paper: `papers/physics/Q1/paper/Q1.md`. Concept DOI: 10.5281/zenodo.24322829 (https://doi.org/10.5281/zenodo.24322829). Also on aiXiv 2611.01901 (https://aixiv.online/abs/2611.01901); Hexagon hexagon:2611.01408 (https://hexagonmath.org/abs/2611.01408); alphaXiv (https://www.alphaxiv.org/abs/2612.bohm-quantum-potential-hypersurface).
 
 Bohm's quantum potential $Q = -\tfrac{\hbar^2}{2m}\Delta\sqrt\rho/\sqrt\rho$ is usually read off Schrödinger's equation. It
 also arises without one, as the Jacobian of the change of variables from particle positions to their density, the
@@ -448,7 +448,7 @@ embedding, with no transverse-traceless deformation.
 
 ## W1: Induced gravity from one field and one wall: Newton's constant, the tension and the least stiffness on a stack of round three-spheres
 
-Folder: `papers/physics/W1/`. Paper: `papers/physics/W1/paper/W1.md`. Concept DOI: 10.5281/zenodo.24322831 (https://doi.org/10.5281/zenodo.24322831).
+Folder: `papers/physics/W1/`. Paper: `papers/physics/W1/paper/W1.md`. Concept DOI: 10.5281/zenodo.24322831 (https://doi.org/10.5281/zenodo.24322831). Also on aiXiv 2611.01902 (https://aixiv.online/abs/2611.01902); Hexagon hexagon:2611.01410 (https://hexagonmath.org/abs/2611.01410); alphaXiv (https://www.alphaxiv.org/abs/2612.induced-gravity-least-stiffness).
 
 Sakharov's induced gravity obtains Newton's constant from the vacuum fluctuations of matter, but the answer depends
 on the regulator, and the regulator is usually a free choice. We work in a setting where it is not. Flat Euclidean
@@ -476,7 +476,7 @@ $2(m^2 - 1)$ cancels the curvature shift in the wall. The gravity sector has no 
 
 ## W2: The Weyl curvature hypothesis from a wall: the first leaves of the universe have no shape to have
 
-Folder: `papers/physics/W2/`. Paper: `papers/physics/W2/paper/W2.md`. Concept DOI: 10.5281/zenodo.24322841 (https://doi.org/10.5281/zenodo.24322841).
+Folder: `papers/physics/W2/`. Paper: `papers/physics/W2/paper/W2.md`. Concept DOI: 10.5281/zenodo.24322841 (https://doi.org/10.5281/zenodo.24322841). Also on aiXiv 2611.01907 (https://aixiv.online/abs/2611.01907); Hexagon hexagon:2612.00018 (https://hexagonmath.org/abs/2612.00018); alphaXiv (https://www.alphaxiv.org/abs/2612.weyl-curvature-hypothesis-wall).
 
 Penrose proposed that the initial singularity has zero Weyl curvature, and that this low gravitational entropy is the
 origin of the second law. We show that in a flat four-space base the condition is not imposed but forced. In the base
@@ -494,7 +494,7 @@ the count of shape modes grows as $(\Lambda a)^3/3$, and with it the room for We
 
 ## W3: No remnants: the end of evaporation at a causal ceiling, and what follows for cobordism, global symmetries and weak gravity
 
-Folder: `papers/physics/W3/`. Paper: `papers/physics/W3/paper/W3.md`. Concept DOI: 10.5281/zenodo.24322843 (https://doi.org/10.5281/zenodo.24322843).
+Folder: `papers/physics/W3/`. Paper: `papers/physics/W3/paper/W3.md`. Concept DOI: 10.5281/zenodo.24322843 (https://doi.org/10.5281/zenodo.24322843). Also on aiXiv 2611.01908 (https://aixiv.online/abs/2611.01908); Hexagon hexagon:2612.00019 (https://hexagonmath.org/abs/2612.00019); alphaXiv (https://www.alphaxiv.org/abs/2612.evaporation-causal-ceiling-weak-gravity).
 
 In a flat four-space base with induced gravity, $G\Lambda^2 = 6\pi$, a black hole's spatial slice is one smooth
 embedded leaf, and the surface gravity is the curvature of the leaf's profile at its throat, $1/4GM$. As the hole
@@ -515,7 +515,7 @@ to store information. Three swampland statements follow:
 
 ## W4: Time from reconstruction: a timeless flat four-space, one advancing hypersurface, and the Lorentzian world it reconstructs
 
-Folder: `papers/physics/W4/`. Paper: `papers/physics/W4/paper/W4.md`. Concept DOI: 10.5281/zenodo.24322833 (https://doi.org/10.5281/zenodo.24322833).
+Folder: `papers/physics/W4/`. Paper: `papers/physics/W4/paper/W4.md`. Concept DOI: 10.5281/zenodo.24322833 (https://doi.org/10.5281/zenodo.24322833). Also on aiXiv 2611.01903 (https://aixiv.online/abs/2611.01903); Hexagon hexagon:2611.01400 (https://hexagonmath.org/abs/2611.01400); alphaXiv (https://www.alphaxiv.org/abs/2612.euclidean-four-space-lorentzian-reconstruction).
 
 We take space to be flat Euclidean four-space with no time in it, and matter to lie on its own proper-time level sets,
 which are hypersurfaces of it. There is one leaf, and the stack is its history. We show that this one statement supplies
@@ -546,7 +546,7 @@ concentric spheres, which gives the six-dimensional symmetry of closed Friedmann
 
 ## W5: A closed universe with a tension: what a flat four-space base excludes in cosmology, and where the data stand in November 2026
 
-Folder: `papers/physics/W5/`. Paper: `papers/physics/W5/paper/W5.md`. Concept DOI: 10.5281/zenodo.24322835 (https://doi.org/10.5281/zenodo.24322835).
+Folder: `papers/physics/W5/`. Paper: `papers/physics/W5/paper/W5.md`. Concept DOI: 10.5281/zenodo.24322835 (https://doi.org/10.5281/zenodo.24322835). Also on aiXiv 2611.01904 (https://aixiv.online/abs/2611.01904); Hexagon hexagon:2612.00020 (https://hexagonmath.org/abs/2612.00020); alphaXiv (https://www.alphaxiv.org/abs/2612.closed-universe-flat-four-space-cosmology).
 
 In a picture where space is flat Euclidean four-space and the universe's matter occupies one advancing round
 three-sphere (whose history is the stack), cosmology is not fitted but restricted. The restrictions are:
@@ -583,7 +583,7 @@ $B$-mode at Starobinsky's level, and any non-Bunch–Davies primordial state.
 
 ## W6: Censorship from a causal ceiling: no singularity forms, and the maximal density is visible only below one cutoff length
 
-Folder: `papers/physics/W6/`. Paper: `papers/physics/W6/paper/W6.md`. Concept DOI: 10.5281/zenodo.24322839 (https://doi.org/10.5281/zenodo.24322839).
+Folder: `papers/physics/W6/`. Paper: `papers/physics/W6/paper/W6.md`. Concept DOI: 10.5281/zenodo.24322839 (https://doi.org/10.5281/zenodo.24322839). Also on aiXiv 2611.01906 (https://aixiv.online/abs/2611.01906); Hexagon hexagon:2612.00164 (https://hexagonmath.org/abs/2612.00164); alphaXiv (https://www.alphaxiv.org/abs/2612.causal-ceiling-singularity-censorship).
 
 In a base where gravity is induced by one field with stiffness $\sigma$ and a ceiling on its slope, the field's kernel
 $K = \sigma\delta + T$ must stay positive for the measure to exist. That caps every energy density below $\sigma$, and
@@ -605,7 +605,7 @@ everything that is both dense and large.
 
 ## W7: The Einstein–Rosen bridge as one smooth leaf: one entropy, two saddles, and no pinch-off in a flat four-space base
 
-Folder: `papers/physics/W7/`. Paper: `papers/physics/W7/paper/W7.md`. Concept DOI: 10.5281/zenodo.24322837 (https://doi.org/10.5281/zenodo.24322837).
+Folder: `papers/physics/W7/`. Paper: `papers/physics/W7/paper/W7.md`. Concept DOI: 10.5281/zenodo.24322837 (https://doi.org/10.5281/zenodo.24322837). Also on aiXiv 2611.01905 (https://aixiv.online/abs/2611.01905); Hexagon hexagon:2611.01411 (https://hexagonmath.org/abs/2611.01411); alphaXiv (https://www.alphaxiv.org/abs/2612.einstein-rosen-bridge-smooth-leaf).
 
 In a base where space is flat Euclidean four-space and matter occupies one advancing hypersurface (a leaf), with
 gravity induced by one field's fluctuations and Lorentzian physics only through Osterwalder–Schrader reconstruction,
@@ -631,7 +631,7 @@ the eternal Schwarzschild geometry has a simple form.
 
 ## W8: Collapse without spontaneous radiation: the conditional wavefunction on one leaf, the Diósi–Penrose energy as two lifts, and the quantum Jeans scale on a closed universe
 
-Folder: `papers/physics/W8/`. Paper: `papers/physics/W8/paper/W8.md`. Concept DOI: 10.5281/zenodo.25023874 (https://doi.org/10.5281/zenodo.25023874).
+Folder: `papers/physics/W8/`. Paper: `papers/physics/W8/paper/W8.md`. Concept DOI: 10.5281/zenodo.25023874 (https://doi.org/10.5281/zenodo.25023874). Also on aiXiv 2612.03222 (https://aixiv.online/abs/2612.03222); Hexagon hexagon:2612.00962 (https://hexagonmath.org/abs/2612.00962); alphaXiv (https://www.alphaxiv.org/abs/2612.conditional-wavefunction-diosi-penrose-quantum-jeans).
 
 Gravity-related collapse models assign the Diósi–Penrose energy $E_G = \frac1{8\pi G}\int|\nabla(\Phi_A - \Phi_B)|^2\,dV$
 a dynamical role: it sets the decay rate of a superposition of distinct mass distributions. In their spontaneous form,
@@ -662,7 +662,7 @@ and only if $\rho_0 < 4\hbar^2/\pi Gm^2a^4$.
 
 ## G2: The price of a shared bit is the energy of a hypersurface: Euclidean tensor prices and the Steiner ladder in four dimensions
 
-Folder: `papers/physics/G2/`. Paper: `papers/physics/G2/paper/G2.md`. Concept DOI: 10.5281/zenodo.25300589 (https://doi.org/10.5281/zenodo.25300589).
+Folder: `papers/physics/G2/`. Paper: `papers/physics/G2/paper/G2.md`. Concept DOI: 10.5281/zenodo.25300589 (https://doi.org/10.5281/zenodo.25300589). Also on aiXiv 2612.06085 (https://aixiv.online/abs/2612.06085); Hexagon hexagon:2612.03025 (https://hexagonmath.org/abs/2612.03025); alphaXiv (https://www.alphaxiv.org/abs/2612.shared-bit-price-hypersurface-energy).
 
 A recent construction in Strassen's asymptotic spectrum of tensors assigns prices to tensors whose indices are placed
 at points of a Euclidean space (OpenAI 2026a). A wire between two points costs their distance, and a label with $q$
@@ -697,7 +697,7 @@ numerically on non-round hypersurfaces from their fundamental forms and intrinsi
 
 ## S6: One sphere in thirteen fields: Branson's operators, three involutions, and the coincidences of three dimensions in four
 
-Folder: `papers/physics/S6/`. Paper: `papers/physics/S6/paper/S6.md`. Concept DOI: 10.5281/zenodo.25304500 (https://doi.org/10.5281/zenodo.25304500).
+Folder: `papers/physics/S6/`. Paper: `papers/physics/S6/paper/S6.md`. Concept DOI: 10.5281/zenodo.25304500 (https://doi.org/10.5281/zenodo.25304500). Also on aiXiv 2612.06100 (https://aixiv.online/abs/2612.06100); Hexagon hexagon:2612.03137 (https://hexagonmath.org/abs/2612.03137); alphaXiv (https://www.alphaxiv.org/abs/2612.one-sphere-thirteen-fields-branson-operators).
 
 A closed hypersurface in flat four-space, and above all the round three-sphere, can be read in many fields at once:
 Riemannian geometry and general relativity, quantum field theory, Bohmian mechanics, Liouville theory and log-gases,
