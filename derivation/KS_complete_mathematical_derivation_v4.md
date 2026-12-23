@@ -4724,8 +4724,10 @@ checks, all pass.*
   row 34; MA Theorem 8.6).
 
 ### §92.4 Scope [M]
-- **The count of ten.** $\zeta(0) = 10$ holds for multipliers with an expansion in **even** powers of $1/n$. For
-  $\lambda_n = n^3(1 + a/n)$ it is $10 + 8a/3 - 2a^3/9$ (`test_333`). Why ten: §79.1 and `test_627`.
+- **The count of ten.** $\zeta(0) = 10$ holds for multipliers with an expansion in **even** powers of $1/n$, and for
+  every multiplier $\zeta_{TT,\lambda}(0) = 10 + (8c_1 - 2c_3)/p$, with $c_j$ the coefficients of $\ln(\lambda_n/cn^p)$
+  (M4 Theorem 3.1(2); `test_691`): only the $n^{-1}$ and $n^{-3}$ coefficients move it. For $\lambda_n = n^3(1 + a/n)$
+  it is $10 + 8a/3 - 2a^3/9$ (`test_333`). Why ten: §79.1 and `test_627`.
 - **The tilt.** Its $\ell = 1$ part is $2\alpha\Phi\,b\cdot\hat n$, so it needs $\alpha \not\equiv 0$. The regular form is
   $\delta A/A_0 = \Phi(\Phi'\vec W + \alpha b)\cdot\hat n/A_0^2$. The tilt realizes the $\ell = 1$ direction exactly. The drift
   realizes it plus an off-diagonal $\ell = 1$ term in shell coordinates, with $\beta = -\tan r$ on the round base
