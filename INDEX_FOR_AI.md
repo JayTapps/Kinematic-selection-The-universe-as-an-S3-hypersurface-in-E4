@@ -663,6 +663,31 @@ from the node-to-density Jacobian and local gravity, a self-gravitating quantum 
 $\omega_\ell^2 = \hbar^2\lambda_\ell^2/4m^2a^4 - 4\pi G\rho_0$, and the lowest physical mode, $\ell = 2$, is stable if
 and only if $\rho_0 < 4\hbar^2/\pi Gm^2a^4$.
 
+## N1: One positivity on a stack of three-spheres: the Riemann hypothesis read in flat four-space
+
+Folder: `papers/maths/N1/`. Paper: `papers/maths/N1/paper/N1.md`. Concept DOI: 10.5281/zenodo.25570491 (https://doi.org/10.5281/zenodo.25570491).
+
+The Riemann hypothesis is proved (Alpöge, with Claude, November 2026, certified in Lean). This paper is an
+exploration of what the theorem looks like from one geometric object: the stack of concentric round three-spheres in
+flat four-space, with its conformal operator $B = \sqrt{-\Delta + 1}$, its levels $n$, its inversion, and the
+logarithm of the radius as the direction of advance. Every part of Riemann's and Weil's explicit formula has a place on
+the stack. The primes are the steps between the radii at which the levels light up, the Gamma factor is what two spheres
+share through their lowest level, the functional equation is the inversion, and the trivial zeros are the sphere's
+curvature.
+
+The form built from the Gamma factor and the primes alone has one positive direction, which is Pólya's kernel, and is
+negative on everything else. This is the Alexandrov–Fenchel inequality with Pólya's kernel as the round sphere, and it
+is Weil's positivity. Turned through a right angle it is reflection positivity, so the Osterwalder–Schrader
+reconstruction runs, and the energies it returns are the heights of the zeros. Computed from $\xi$ to the right of the
+line, with no zero supplied, the first comes out as $14.13472514\ldots$, correct to $7\times10^{-19}$. One count lies
+under every version, Bombieri's for Weil's form: in Weil's form, the reflection form and the Stieltjes ladder, the
+number of wrong signs is exactly the number of quartets of zeros off the line. For $\zeta$ that number is zero.
+
+We work out the same positivity as a ladder, on a circle, as a curve in Hilbert space and on a finite window. We show
+what one zero off the line would do, using the Davenport–Heilbronn function as a real case, and how far the geometry and
+a few primes go numerically: 41 prime powers give the first 250 zeros. We also separate what the spheres hold from what
+the two proofs take from global arithmetic.
+
 ## G2: The price of a shared bit is the energy of a hypersurface: Euclidean tensor prices and the Steiner ladder in four dimensions
 
 Folder: `papers/physics/G2/`. Paper: `papers/physics/G2/paper/G2.md`. Concept DOI: 10.5281/zenodo.25300589 (https://doi.org/10.5281/zenodo.25300589). Also on aiXiv 2612.06085 (https://aixiv.online/abs/2612.06085); Hexagon hexagon:2612.03025 (https://hexagonmath.org/abs/2612.03025); alphaXiv (https://www.alphaxiv.org/abs/2612.shared-bit-price-hypersurface-energy).

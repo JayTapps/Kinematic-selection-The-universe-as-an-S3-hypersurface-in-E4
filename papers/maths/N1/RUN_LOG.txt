@@ -1,0 +1,385 @@
+# N1 run log — final run, 2026-12-23
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| c01_counting_and_the_turn | 15 | 15 | 0 | 0 | 1 s |
+| c02_rh_folder_check | 15 | 15 | 0 | 0 | 68 s |
+| c03_index_and_reconstruction | 13 | 13 | 0 | 0 | 40 s |
+| explore_boost_250_gue_r2_berry_delta3_verify | 6 | 6 | 0 | 0 | 8 s |
+| explore_cauer_140_prime_spectroscopy_verify | 6 | 6 | 0 | 0 | 26 s |
+| explore_degree2_cauer_bsd_artin_verify | 6 | 6 | 0 | 0 | 31 s |
+| explore_embedding_weil_davenport_heilbronn_verify | 6 | 6 | 0 | 0 | 20 s |
+| explore_three_way_operator_comparison_verify | 6 | 6 | 0 | 0 | 14 s |
+| explore_toda_soliton_threshold_verify | 6 | 6 | 0 | 0 | 18 s |
+| test_287_rh_structure_on_the_stack | 11 | 11 | 0 | 0 | 5 s |
+| test_288_lift_counterterm_carries_the_zeros | 4 | 4 | 0 | 0 | 3 s |
+| test_304_explicit_formula_on_the_stack | 15 | 15 | 0 | 0 | 140 s |
+| test_641_weil_sharp_wall_slater | 5 | 5 | 0 | 0 | 6 s |
+| test_642_weil_phi1_schauder | 4 | 4 | 0 | 0 | 10 s |
+| test_643_causal_ceiling_rh | 5 | 5 | 0 | 0 | 4 s |
+| test_644_preignition_boost_spectrum | 4 | 4 | 0 | 0 | 17 s |
+| test_645_semilocal_baton_handoff | 3 | 3 | 0 | 0 | 40 s |
+| test_646_unitary_cmv_verblunsky_rh | 4 | 4 | 0 | 0 | 31 s |
+| test_647_krein_string_cauer_lc_rh | 5 | 5 | 0 | 0 | 8 s |
+| test_648_bohm_nodes_and_gue | 4 | 4 | 0 | 0 | 13 s |
+| test_649_polya_backbone_krein_string | 3 | 3 | 0 | 0 | 28 s |
+| test_650_prime_ripple_rigidity | 4 | 4 | 0 | 0 | 26 s |
+| test_663_the_lift_levy_measure | 7 | 7 | 0 | 0 | 17 s |
+| test_664_polya_kernel_positive_direction | 3 | 3 | 0 | 0 | 126 s |
+| test_699_bare_spectrum_breaks_the_signature | 5 | 5 | 0 | 0 | 100 s |
+| x20_eight_fields | 8 | 8 | 0 | 0 | 54 s |
+| x22_one_time_direction | 6 | 6 | 0 | 0 | 430 s |
+| x26_finite_family | 9 | 9 | 0 | 0 | 130 s |
+
+Total: 188 checks, 0 failures.
+
+```
+################ c01_counting_and_the_turn.py   (exit 0, 1 s)
+[PASS] P1 e^z = 1 only at 2 pi i k  (max off-lattice 6.1e-48)
+[PASS] P1 exp one-to-one on the real axis
+[PASS] P2 Matsubara sum = 1/2w + Planck term  (rel err 2.2e-41)
+[PASS] P3 zeta(s) = 2 sin(pi s/2) * Planck integral  (rel err 1.2e-21)
+[PASS] C1 control: cos in place of sin fails  (smallest rel err 6.75e-01)
+[PASS] P4 Abel-Plana (Hermite) reproduces zeta  (abs err 1.4e-42)
+[PASS] P4 the three terms cancel at the first zero  (|value| 3.5e-41)
+[PASS] P5 Fock states of energy <= ln N are exactly 1..N  (2000 states)
+[PASS] P5 Euler product over the oscillators = zeta(2)  (rel err 3.8e-07)
+[PASS] P5 Euler product over the oscillators = zeta(3)  (rel err 1.0e-12)
+[PASS] P6 Tr (-1)^F e^{-2H} = 1/zeta(2)  (0.607927 vs 0.607927)
+[PASS] P6 fermionic Z(2) = zeta(2)/zeta(4)  (1.519815 vs 1.519818)
+[PASS] P7 zeta: sideways step = i * forward step  (rel mismatch 4.3e-16)
+[PASS] P7 control: conj z is not analytic  (rel mismatch 2.00)
+[PASS] P8 log gains 2 pi i n after n turns
+
+ALL PASS
+
+################ c02_rh_folder_check.py   (exit 0, 68 s)
+PASS  P1 top coefficient of ln det_zeta B on S^(2m+1) is (-1)^(m-1)/(2 pi)^(2m) (not 1/(2^(2m-1) pi^(2m)))   [[1/(4*pi**2), -1/(16*pi**4), 1/(64*pi**6)]]
+PASS  C2 control: the printed coefficient fails at m = 1
+PASS  P2 1/240 + 1/8 = 31/240 and int v^3/(e^(2 pi v) - 1) dv = 1/240
+PASS  P3 W_p(f) = f^p mod p for p = 2, 3, 5, 7; fails for n = 4, 6
+PASS  P4 pi u/sinh(pi u) is the Levy-Khintchine exponential of the pairs measure
+PASS  P5 A(Phi) = xi(1) = 1/2, Phi's transform is xi(1/2 + i z) and vanishes at gamma_1 (unconditional)   [A = 0.5, at gamma_1 -8.93e-29]
+PASS  C3 control: with the manuscript's psi~ = 2 e^(u/2) sum ..., A(Phi) = 1, not 1/2   [1.0]
+PASS  P6 Theorem F(3)'s convex leaf exists for any decreasing F (1/(1+k^2), e^(-k^2): J/2pi^2 = 1); F_zeta decreases without RH (each quartet above height 1 adds a positive term)   [J/2pi^2 = 1.00000, 1.00000]
+PASS  C1 control: a quartet at height 0.3 with delta = 0.45 makes the contribution negative near k = 0
+PASS  P7 five points of any Euclidean space span at most R^4; 45 points on the screw line span 44 dimensions   [rank 44, min eig 9.35e-03]
+PASS  P8 Heine's identity holds for an arbitrary measure (Haar only when the measure is uniform)
+PASS  P9 Gram -(p-1)^2, Lefschetz p + 1: Weil's bound with genus 0, nothing to bound
+PASS  P10 Hankel determinant = 0- + 1- + 2-site sectors exactly; the 2-site sector is (w/2)^2 (x+ - x-)^2 times a positive Hankel determinant, and (x+ - x-)^2 < 0
+PASS  P11 the trace law is Fubini on G; a_0 = 2/(ln xi)''(1/2) = 43.2807   [43.2806880748]
+PASS  P12 a zero of order r at the centre gives r/(2 lambda): the order of vanishing
+OVERALL: PASS
+
+################ c03_index_and_reconstruction.py   (exit 0, 40 s)
+PASS  P1 kappa planted quartets give exactly kappa negative even rungs and kappa negative odd rungs (52 rungs)   [0: [] []; 1: [8] [7]; 2: [8, 14] [7, 15]; 3: [8, 14, 22] [7, 15, 21]]
+PASS  C1 control: the first zero moved by 0.01 along the line leaves all 52 rungs positive
+PASS  P2 S(tau) computed from xi on the right half-plane equals the zeros' sum e^{-gamma tau}/2 gamma   [largest difference 7.18e-37; S(0.4) = 0.000130269536113]
+PASS  P3 reflection positivity: the Gram matrix S(tau_i + tau_j), from xi alone, is positive definite (6 x 6)   [pivots 0.00013, 1.26e-8, 1.84e-13, 1.09e-18, 5.61e-25, 1.97e-31]
+PASS  P4 the reconstruction: e^{-tau0 H} from S alone has the zeros' heights as H's lowest eigenvalues   [14.13472514, 21.02203964, 25.01085796, 30.43033786; errors 7.2e-19, 6.6e-11, 3.8e-7, 0.0055]
+PASS  C2 control: the leaf's own correlator returns the levels 1, 2, 3   [1.0, 2.0, 3.0]
+PASS  P5 the reflection form with kappa planted quartets has exactly kappa negative squares   [[0, 1, 2, 3]]
+PASS  P6 on odd profiles, pairs plus ignitions = -2 B B^T - W, and has no positive eigenvalue   [largest difference 3.26e-26; eigenvalues -13.4 to -1.95e-17]
+PASS  P7 the circle's Toeplitz form has 2 kappa negative squares   [[0, 2, 4]]
+PASS  P8 the stack's heat trace gives Polya's kernel with no Gaussian in log-scale; H_0(z) = Xi(z/2)/8   [2 x^(3/4) d/dx(x^(3/2) psi') / Phi = 1.0 with Phi = sum(2 pi^2 n^4 e^9u - 3 pi n^2 e^5u)e^..]
+PASS  P9 the leaf's own ladder: a_2j = 2(4j+3)/pi^2, a_2j+1 = (4j+5)/2, exact
+PASS  P10 W_m W_n = W_mn; chi_n W_n(chi_m) = chi_nm; delta_p stays strictly below level p m (p = 3, 5, 7)
+PASS  P11 U_m*, U_n commute iff gcd = 1; the product of (1 - U_p U_p*) and the Moebius sum both leave only k = 1
+OVERALL: PASS
+
+################ explore_boost_250_gue_r2_berry_delta3_verify.py   (exit 0, 8 s)
+[PASS] P1_boost_250_consecutive_zeros :: 2L=4.8 (41 prime powers, kept 275/380): |err(g1)|=6.77e-07, max|err(g50..g250)|=1.22e-09 (|err(g250)|=1.09e-10)
+[PASS] P2_unfolding_and_gue_nearest_neighbor :: mean(s)=0.99967, Var(s)=0.13275, <r>=0.61841, frac(s<0.25)=0.00% (s_min=0.2911)
+[PASS] P3_montgomery_odlyzko_pair_correlation_R2 :: R2[0..0.25]=0.0000, R2[0.25..0.5]=0.2092; RMSE vs GUE=0.0957 vs Poisson=0.3731 (3.90x closer to GUE)
+[PASS] P4_delta3_crystal_and_short_range_gue :: crystal Delta_3(10)=0.08316 (exact 0.08333); boost/GUE at L=1,2,4: (0.852, 0.876, 0.847)
+[PASS] P5_berry_delta3_saturation_plateau :: L=10->30: boost=0.13613->0.13921 (+2.26% plateau) vs GUE=0.18495->0.26051 (+40.9%); boost/GUE(30)=0.534
+[PASS] C1_poisson_and_zero_prime_negative_controls :: Poisson: R2[0..0.25]=0.863, RMSE_vs_1=0.123, Delta_3(30)=1.659; 0-prime W_c min_ev=-1.691
+
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+################ explore_cauer_140_prime_spectroscopy_verify.py   (exit 0, 26 s)
+[PASS] P1_140_rung_precision_and_positivity :: 140/140 zeta & Polya > 0; k=139 rel_diffs: zeta=1.97e-582, Polya=3.71e-532
+[PASS] P2_seven_band_monotonic_decay_and_impedance_lock :: 7 bands=[6.29, 4.26, 3.84, 3.57, 3.14, 2.97, 2.45]%; final Z_lock=0.82% (overall 1.80%, corr=+0.5909)
+[PASS] P3_asymptotic_power_law_discrimination :: k^(-0.3371) rel_RMSE=5.26% vs 1/ln(k)=8.39%, 1/sqrt(k)=17.20%, 1/sqrt(ln k)=19.26%
+[PASS] P4_wkb_band_edge_prime_peaks_2_3_4_5 :: top 4 peaks om=[0.69302, 1.10543, 1.39767, 1.62248] (SNR=[10.53, 4.57, 4.24, 3.73]) vs ln(2,3,4,5), max_rel_err=0.82%
+[PASS] P5_explicit_formula_prime_harmonic_reconstruction :: R^2(4 prime powers <=5)=0.6291, R^2(12 prime powers <=19)=0.6659
+[PASS] C1_shifted_frequency_negative_control :: shifted (+0.13) control R^2: 4-freq=0.0395 (15.9x drop), 12-freq=0.0832 (8.0x drop)
+
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+################ explore_degree2_cauer_bsd_artin_verify.py   (exit 0, 31 s)
+[PASS] P1_ramanujan_delta_60_cauer_and_polya :: mod_err=5.58e-258; 60/60 >0; max_zero_err=2.79e-09; mid/hi RMS=(3.09%, 3.62%); Toda k*=13
+[PASS] P2_elliptic_11a1_rank0_cauer :: N=11 rank 0: mod_err=0.0, c_0=0.133992, 30/30 >0, gamma_1=6.3626139
+[PASS] P3_elliptic_37a1_rank1_bsd_pole :: N=37 rank 1 (w=-1): mod_err=2.87e-151, c_0(odd)=0.296239, 30/30 reduced >0, gamma_1=5.0031700
+[PASS] P4_elliptic_389a1_rank2_bsd_pole :: N=389 rank 2 (w=+1): mod_err=2.2e-42, |c_0|=9.17e-56 (==0!), c_1=2.38351, 30/30 reduced >0, gamma_1=2.8760991
+[PASS] P5_nonabelian_Q8_artin_Kplus_Kminus :: N=2304: fe=(K+: 6.57e-56, K-: 7.47e-52); 20/20 >0 both; g1=(1.50455, 1.61258); Toda k*=(8, 9)
+[PASS] C1_negative_controls :: bad a_11=-1 mod_err=1.51e-6 & breaks Cauer (min_a=-217.7); wrong Q_8 N=1152 fe_err=0.0206; unstripped 389a1 |1/c_0|=1.09e+55
+
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+################ explore_embedding_weil_davenport_heilbronn_verify.py   (exit 0, 20 s)
+[PASS] P1_testA_euclidean_E4_simplex_embedding_zeta :: 2L=1.6,2.5,4.0 & N=3..45: all Gram PD (min_ev=1.0561e-02); E^4 4-simplex Vol^2(2L=4.0)=3.0770e-08; max|Vol^2_CM-Vol^2_Gram|/Vol^2=1.39e-15
+[PASS] P2_testA_E4_tear_controls_0prime_and_offline :: 0-prime E^4 4-simplex: Vol^2(0.80)=+2.92e-08 -> Vol^2(0.90)=-1.48e-08 (2L=4.0: 7 neg evals); off-line min_ev(d=0.5,0.3)=(-3.99e-03, -5.30e-03)
+[PASS] P3_davenport_heilbronn_genuine_toda_soliton :: FE err=9.3e-901; rho_DH=(0.8085171825 + 85.69934849j) (res=4.19e-36); Toda soliton ONLY at k=[148, 149]: a_148=-184.10, a_149=-9.56, heals k=150..159
+[PASS] P4_testB_M1_convex_E4_hypersurface_of_zeta :: strictly in U_+(S^3); radii (A(0)=1.3377, B(L)=0.4398); J/(2pi^2)=1.000000000000004, [M1] deficit=6.77e-33
+[PASS] P5_testB_M1_non_embeddable_Uplus_deficit_control :: strictly in U_+(S^3), A'^2+B'^2!=1: J/(2pi^2)=0.49728211 < 1, [M1] deficit=9.923253, |(2pi^2-J)-def|=1.18e-11
+[PASS] P6_testB_verblunsky_E4_tangent_ceiling :: true zeta: 22/22 real (min rho^2=2.721e-04); off-line delta=1e-4 tears out of E^4 at k=13 (alpha=+1.003555, rho^2=-7.123e-03)
+
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+################ explore_three_way_operator_comparison_verify.py   (exit 0, 14 s)
+[PASS] P1_suzuki_mercer_cauer_trace_theorem :: 2L=1.60: Mercer=0.0737764493 vs 4L/a_0 - (2/L)sum(1-cos(2gL))/g^4=0.0737764734 (rel_err=3.27e-07)
+[PASS] P2_suzuki_even_odd_trace_convergence :: M=400+tail: even=0.03704081 (exact 0.03704070, err=3.05e-06); odd=0.03673685 (exact 0.03673578, err=2.92e-05)
+[PASS] P3_three_way_head_to_head_at_2L_2_20 :: 2L=2.20: Connes_min=-2.15e-13, Suzuki=(max=1.1236e-02, min=-7.80e-14), KS_boost max4_err=8.38e-12 (g1_err=1.61e-12)
+[PASS] P4_suzuki_drift_vs_ks_zero_lock :: Suzuki 1/sqrt(mu_max)=[16.24, 10.94, 9.43, 8.04] (drifts O(1/sqrt(L)) below g1) vs KS g1_err(1.6,2.2,3.0)=['1.62e-08', '1.61e-12', '1.82e-11']
+[PASS] P5_eigenvector_orthogonality_and_pole_anatomy :: 2L=0.68: |<eta_C,v_KS1>|=0.9700; 2L>=1.60: |<eta_C,v_KS1>|=['1.5e-16', '3.5e-18', '9.8e-17']; |<v_S_top,uA>|(2.2,3.0)=(0.817, 0.755)
+[PASS] C1_zero_prime_breaks_all_three_operators :: 0-prime 2L=1.60: Connes_min=-0.364, Suzuki_min=-1.430e-02, KS_kinetic_min=-4.21
+
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+################ explore_toda_soliton_threshold_verify.py   (exit 0, 18 s)
+[PASS] P1_stieltjes_hankel_identities :: 60/60 base a_k>0; err_even=3.85e-258, err_odd=2.47e-256
+[PASS] P2_heine_prediction_12_decades :: gamma_1 delta=10^-1..10^-12: 12/12 exact matches (k*=8..26)
+[PASS] P3_hankel_single_flip_and_healing :: sgn H_n^(0), H_n^(1) flip + -> - once at n=8 and stay - through n=15; a_k > 0 for all k=16..49
+[PASS] P4_higher_zeros_exact_predictions :: gamma_1,2,3,5 at delta=1e-4: [(1, 14, 14), (2, 21, 21), (3, 25, 25), (5, 34, 34)]
+[PASS] P5_super_exponential_sensitivity :: 2-rung step ratios: early=0.1222, mid=0.06458, late=0.03266; delta_crit(29)=1.261e-15
+[PASS] C1_online_shift_negative_control :: gamma_1 + 0.01: 50/50 a_k > 0, min=14.3797, max|rel|=0.129%
+
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+################ test_287_rh_structure_on_the_stack.py   (exit 0, 5 s)
+[PASS] P1 [E4] the inversion is unitary on L^2(da)   (0.25)
+[PASS] P1 [E4] M[U phi]((0.3 + 2.0j)) = l^(2s-1) M[phi](1-s)
+[PASS] P1 [E4] M[U phi]((0.5 + 7.0j)) = l^(2s-1) M[phi](1-s)
+[PASS] P2 [E4] spectral zeta of the conformal leaf at s = 3: sum n^2 n^-2s = zeta(2s-2)   (0.0)
+[PASS] P2 [E4] spectral zeta of the conformal leaf at s = 2.5: sum n^2 n^-2s = zeta(2s-2)   (0.0)
+[PASS] P2 [E4] spectral zeta of the conformal leaf at s = (2.0 + 1.0j): sum n^2 n^-2s = zeta(2s-2)   (0.0)
+[PASS] P3 [E4] w = 2: the step sum zeta(w) equals the prime product (primes < 2e5)   (6.25e-7)
+[PASS] P3 [E4] w = 2: -zeta'/zeta = sum Lambda(n) n^-w   (0.569955993709)
+[PASS] P3 [E4] w = 3: the step sum zeta(w) equals the prime product (primes < 2e5)   (1.18e-12)
+[PASS] P3 [E4] w = 3: -zeta'/zeta = sum Lambda(n) n^-w   (0.164822682146)
+[PASS] P4 [E4] the wall's steps differ from ln n by (1/2) ln(1 - 1/n^2), about -1/(2n^2)   (at n = 10: -0.0050251679)
+
+test_287: ALL PASS
+
+################ test_288_lift_counterterm_carries_the_zeros.py   (exit 0, 3 s)
+[PASS] P1 [E4] P(2) from Moebius matches the prime sum   (0.452247420041065)
+[PASS] P1 [E4] zeta(2) = e^P(2) / det_2(2)
+[PASS] P2 [E4] det_2 stays finite and non-zero at the first zero   (|det_2| = ['0.75297', '0.74853', '0.748485'])
+[PASS] P2 [E4] |zeta| -> 0 and Re P -> -infinity like log of the distance   (Re P = ['-5.12468', '-9.73175', '-14.3369'])
+
+test_288: ALL PASS
+
+################ test_304_explicit_formula_on_the_stack.py   (exit 0, 140 s)
+P1  the zeros see the ignitions (Landau)
+  [PASS] prime powers: sum cos(gamma ln x) within 15% of -(T/2pi) Lambda(x)/sqrt x  -- 2:1.006, 3:0.979, 4:1.006, 5:1.004, 7:0.985, 8:0.896, 9:0.958, 11:0.951, 13:0.955
+  [PASS] non-prime-powers 6, 10, 12: under 15% of the depth at 2  -- 6:2.80, 10:2.31, 12:0.85
+  [PASS] the deepest dips along the advance sit at ln 2, 3, 4, 5, 7, 8, 9, 11, 13  -- 0.693, 1.099, 1.387, 1.610, 1.946, 2.079, 2.197, 2.398, 2.564
+P2  the Gaussian wall is Riemann's theta
+  [PASS] the half-density theta(a)/a is fixed by Prop 44.1's reflection through a = 1/Lambda
+P3  its Mellin transform across the stack is the completed zeta
+  [PASS] int a^(s-2)(theta - 1) da = pi^(-w/2) Gamma(w/2) zeta(w) at w = 1 - s, = its value at s  -- s=-1.0: 0.523598775598; s=-2.5: 0.139686401713; s=-3.5: 0.0909443915824
+P4  the mode count, and the slope wall
+  [PASS] multiplicity n^2: (u-1)/pi times the completed zeta at 2u - 2
+  [PASS] the slope-spectrum wall carries e^(pi y) and its Mellin transform is not the completed zeta  -- 98.32865748 vs 0.191313298
+P5  Riemann's integral: one side of the reflection leaf plus its mirror
+  [PASS] Lambda(s) at s = 2, 3 from the one-sided integral
+  [PASS] on the line it is real (s = 1/2 + 10i), and it vanishes at the first zero  -- (-0.0007574633478 + 0.0j); |Lambda(rho_1)| = 0.0
+P6  xi'/xi is the mean advance
+  [PASS] d/ds ln M(s) = <ln a> under the tilted weight (s = -1.5)  -- 0.974832395171 vs 0.974832395171
+  [PASS] xi'(1/2) = 0: at the reflection's fixed line the mean advance vanishes
+  [PASS] Re xi'/xi > 0 right of the line, < 0 at the mirror points (Lagarias's criterion; low zeros)  -- 9.984, 4.034, 20.0, 1.072
+P7  which positivity
+  [PASS] Lambda(n) >= 0 at every ignition, and -zeta'/zeta(3) = sum Lambda(n) n^-3 (the free positivity)
+  [PASS] after the continuum subtraction the weights Lambda(n) - 1 are negative at n = 6 and at most n  -- 1676 of 1999 negative
+  [PASS] Polya's kernel falls faster than any exponential (ratios over a fixed step -> 0): not a reflection-positive correlator  -- 4.71e-17, 9.56e-128, 1.53e-945
+
+test_304: ALL PASS
+
+################ test_641_weil_sharp_wall_slater.py   (exit 0, 6 s)
+[PASS] P0 [C1] Weil explicit-formula Gaussian calibration: W_spec=0.106133126608, diff_freq=7.35e-17, diff_pos=9.36e-14
+[PASS] P1 [C2] Two-step sharp-wall probe G2 > 0: X=10: det=5.880e-03, min_eig=4.1528e-02; X=50: det=3.678e-03, min_eig=4.0549e-02; X=200: det=1.487e-03, min_eig=1.8709e-02
+[PASS] P2 [C2] Inter-ignition shell matrix W_m > 0: m=4: min_eig=1.819e-02, logdet=-10.46; m=8: min_eig=4.057e-03, logdet=-23.02; m=12: min_eig=1.503e-03, logdet=-36.16; m=16: min_eig=7.516e-04, logdet=-49.62; m=20: min_eig=4.255e-04, logdet=-63.53
+[PASS] P3 [C2] Cauchy-Binet / Slater determinant identity: m=2: det=4.9014e-12, rel_err=4.94e-15; m=3: det=1.9550e-21, rel_err=5.95e-12; m=4: det=3.4534e-31, rel_err=8.71e-11
+[PASS] P4 [C3] Off-line zero falsification & kinematic tightening: ctrl=0.0e+00; m20(d=0.35 add)=-3.814e-03, (d=0.45 split)=-1.504e-03; m25(true)=+6.633e-04, (d=0.20 add)=-6.244e-03, (d=0.35 split)=-8.825e-02
+
+ALL CHECKS PASSED (5/5).
+
+################ test_642_weil_phi1_schauder.py   (exit 0, 10 s)
+[PASS] P1 [C2] Exact Phi_1 Mellin & closed-form H_0 identities: sym_diff=0, d2_err=0.00e+00, max_mellin_err=4.00e-17, max_conv_err=6.22e-25
+[PASS] P2 [C2] Arithmetic (+PNT tail) vs Spectral M_jk match: max|M_a - M_s|=3.55e-11, M(1,1)=6.078701060263e-06
+[PASS] P3 [C3] Spectral positivity & truncation-floor diagnostic: spec_min={2: '4.17e-07', 4: '1.29e-11', 6: '4.52e-15', 8: '7.21e-18'}; arith_min(2,4,6)=(+4.17e-07, +9.80e-12, -9.50e-12)
+[PASS] P4 [C3] Synthetic off-line zero detection on M_m: m=4 (d=1e-02): min_eig=-2.39e-10; m=6 (d=1e-04): min_eig=-2.94e-15; m=8 (d=1e-04): min_eig=-7.44e-14
+
+ALL CHECKS PASSED (4/4).
+
+################ test_643_causal_ceiling_rh.py   (exit 0, 4 s)
+[PASS] P1 [C2] Pre-ignition causal ceiling C(L) < 1: 2L=0.50: |P_ign|=0.0e+00, n+=1, C=0.960270; 2L=0.68: |P_ign|=0.0e+00, n+=1, C=0.995662
+[PASS] P2 [C2] Pair ceiling breach at 2L~0.89 & prime clamping C_tot(L) < 1: 2L=0.85: C_pair=0.996755; 2L=0.90: C_pair=1.001234>1 (n+=1), C_tot=0.997034<1; 2L=1.4: n+(Pp)=2, C_tot=0.997911; 2L=2.0: n+(Pp)=2, C_tot=0.999243; 2L=3.0: n+(Pp)=3, C_tot=0.999678; 2L=4.0: n+(Pp)=4, C_tot=0.999789; 2L=5.0: n+(Pp)=5, C_tot=0.999797
+[PASS] P3 [C3] Shifted-wall sqrt(n^2-1) breaches ceiling: 2L=3.00: n+=4, minW=-1.947e-01, C=inf
+[PASS] P4 [C3] Synthetic off-line zero punches through ceiling C > 1: ctrl=0.0e+00; delta=0.30: n+(P_fake)=2, minW=-1.361e-01, C_fake=inf
+[PASS] P5 [C2] Cayley-Pick passivity |S(s)| < 1 & Pick >= 0 (with off-line breach): max|S|=0.990699<1, min_eig(Pick)=+1.05e-16, off-line min_eig=-5.212e-02
+
+ALL CHECKS PASSED (5/5).
+
+################ test_644_preignition_boost_spectrum.py   (exit 0, 17 s)
+[PASS] P1 [C2] Zero-prime pre-ignition boost spectrum (2L=0.68): #pp=0, n-W=0, n-K=0, g1=14.182412 (true 14.134725, rel_err=0.337%)
+[PASS] P2 [C2] Prime-by-prime locking to machine precision: 2L=0.95(1pp): e1=1.4e-04, e2=1.8e-02; 2L=1.25(2pp): e1=1.3e-08, e2=6.1e-06; 2L=2.25(7pp): e1=2.7e-12, e2=1.4e-12; 2L=3.0(12pp): e1=1.8e-13, e2=3.6e-14
+[PASS] P3 [C3] Pure-pairs odd-first tachyon birth (ln 2 < r_odd < r_even): r_odd=0.75133 (e^2L=2.1198), r_even=0.84863; at 2L=0.80: n-W=0, n-K=1, min_lam=-630.2; at 2L=1.00: n-W=1, #cplx=2
+[PASS] P4 [C3] Gravity-wall sqrt(n^2-1) breaks spectrum (tachyons & complex modes): 2L=1.00: n-W=1, min_lam=-1.040; 2L=2.25: n-W=4, #cplx=6
+
+ALL CHECKS PASSED (4/4).
+
+################ test_645_semilocal_baton_handoff.py   (exit 0, 40 s)
+[PASS] P1 [C2] Ordered baton hand-off & shrinking overshoot: S=[]->p=2: dL_odd=+0.05727, dL_even=+0.12726; S=[2]->p=3: dL_odd=+0.02490, dL_even=+0.04575; S=[2, 3]->p=5: dL_odd=+0.01285, dL_even=+0.02413
+[PASS] P2 [C2] Missing-prime negative-autocorrelation rescue: p=2: W(-1.04e-03->+2.01e-03), K(-3.3->+2.1); p=3: W(-3.07e-03->+3.89e-03), K(-10.6->+6.3); p=5: W(-2.20e-02->+1.58e-02), K(-47.7->+22.9); p=7: W(-5.03e-02->+3.32e-02), K(-111.2->+36.7)
+[PASS] P3 [C3] Single-prime irreplaceability (all 8 primes <= 19): -p=2: minW=-8.386e-01, minK=-403.4; -p=7: minW=-1.103e+00, minK=-481.7; -p=13: minW=-8.448e-01, minK=-288.4; -p=19: minW=-7.068e-04, minK=-26.5
+
+ALL CHECKS PASSED (3/3).
+
+################ test_646_unitary_cmv_verblunsky_rh.py   (exit 0, 31 s)
+[PASS] P1 [C2] Caratheodory-Li c_k = 1/2 Delta^2(lambda_k^Li) & Szego ratio: |c0 - C1/2|=0.0, max_d2_err=2.0e-179, max_szego_err=1.45e-180
+[PASS] P2 [C2] S4 Prop 3.1 / Heine-Szego U(N) Haar Slater determinant identity: max relative error (N=2,3,4) = 8.941e-172
+[PASS] P3 [C2] Verblunsky ceiling |alpha_k|<1 & Unitary CMV zero extraction: all|a|<1=True, alt=True, ||U30^T U30-I||=2.2e-16, N=30 errs(g1..5)=['1.0e-13', '1.9e-13', '5.4e-13', '2.0e-08', '2.6e-06']
+[PASS] P4 [C3] Falsification showdown: KS single-clock & S4 Verblunsky vs Li: 1-clock |a0|=1.866>1; d=0.05: S4 breaches N=8 (Li >0 thru n=34); d=0.01: S4 breaches N=10 (Li >0 thru n=34); d=1e-4: S4 breaches N=14 (Li >0 thru n=34)
+
+ALL CHECKS PASSED (4/4).
+
+################ test_647_krein_string_cauer_lc_rh.py   (exit 0, 8 s)
+[PASS] P1 [C2] OS symmetry at s=1/2 & exact S^3 leaf Krein string: even_err=1.63e-155, max_leaf_err=2.42e-121
+[PASS] P2 [C2] Passive Cauer LC / Krein string positivity (40 params): all_pos=True, a_j in [14.361, 173.16]
+[PASS] P3 [C2] 1D Markov Jacobi J_20 zeros & simple-zero multiplicities: errs(g1..6)=['0.0e+00', '0.0e+00', '3.6e-15', '1.1e-14', '7.1e-15', '1.8e-10'], max|mult(1..5)-1|=5.77e-15
+[PASS] P4 [C2] Weyl-Titchmarsh resolvent & Schoenberg Markov exit-law match: max_rel_err(m(k^2))=1.70e-16, max_rel_err(xi(1/2)/xi(1/2+k))=1.21e-13
+[PASS] P5 [C3] Falsification showdown: KS single-clock & Krein/Cauer vs Newman: 1-clock a_5=-3.75<0; d=0.05: a_8=-84.2<0 (n=5); d=0.01: a_10=-7.57<0 (n=6); d=1e-4: a_14=-0.645<0 (n=8); d=1e-6: a_17=-16.4<0 (n=9)
+
+ALL CHECKS PASSED (5/5).
+
+################ test_648_bohm_nodes_and_gue.py   (exit 0, 13 s)
+[PASS] P1 [C2] Sturm-Liouville / Bohm nodal count & interlacing on J_20: nodes(k=1..12)=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], strict_interlacing=True
+[PASS] P2 [C2] Frequency-space zero-node pinning & standing-wave nodes: max_offdiag_node=3.78e-12, pos_nodes(0,L)=[5, 7, 9, 10, 11, 13], max_hw_diff=2
+[PASS] P3 [C2] 53-zero extraction & GUE repulsion from 12 prime powers: #pp=12, matched=53 (e25=2.59e-10, e40=1.35e-05), <r>=0.62145 (true 0.62155), s_min=0.387, f(<0.3)=0.0, Var=0.1120
+[PASS] P4 [C3] Clock-I & Poisson controls cleanly separated from KS Clock II: Clock-I: <r>=1.000, Var=0.0e+00 | Poisson: <r>=0.3825 (ex 0.3863), Var=1.027, f(<0.3)=26.5%
+
+ALL CHECKS PASSED (4/4).
+
+################ test_649_polya_backbone_krein_string.py   (exit 0, 28 s)
+[PASS] P1 [C2] 60-parameter zeta Cauer LC positivity (360 digits) & Z > pi: all60_pos=True, a_j in [14.361, 247.576], Z15=3.2397 (>pi), Z29=3.7207
+[PASS] P2 [C3] KS bare n=1 cusp kernel matches a_0..a_4 then explodes at a_6: max_rel_err(a_0..a_4)=2.50%, a_6(n=1)=-2596.71 (vs zeta 38.04)
+[PASS] P3 [C2] Polya Liouville-Morse smooth backbone tracks zeta Cauer ladder: all24_Polya_pos=True, ripple delta_k (k=2..23) in [-8.29%, +12.70%], max_Z_rel(j=1..11)=5.82%
+
+ALL CHECKS PASSED (3/3) in 28.1s.
+
+################ test_650_prime_ripple_rigidity.py   (exit 0, 26 s)
+[PASS] P1 [C2] 60-param prime ripple vs Polya (360d): shrinking RMS & impedance lock: I0_err=2.9e-362, range=[-8.99%, +12.70%], band_RMS=(6.29%>4.26%>3.84%), corr_eo=+0.589, rms_dZ=2.29%
+[PASS] P2 [C2] Smooth RvM zero-bias ladder (k=0..29): d0=-0.94%, d1=-4.44%, range=[-8.74%, +8.62%], RMS=4.59%
+[PASS] P3 [C2] Ensemble rigidity showdown (zeta vs GUE vs Poisson): RMS(k=2..29): zeta=4.67% << GUE=12.15% << Poisson=26.85%
+[PASS] P4 [C3] Toda-lattice off-line soliton defect (delta=1e-4): pre_max=12.7%, spike(k=13..16)=(+183.4%, -101.5%, -244.4%, +8.4%)
+
+ALL CHECKS PASSED (4/4) in 25.5s.
+
+################ test_663_the_lift_levy_measure.py   (exit 0, 17 s)
+      s = 5.5: (ln xi)'' = 0.04140976863929;  continuum -0.049382716 + pairs 0.076334963 + ignitions 0.014457522
+      s = 20.5: (ln xi)'' = 0.020609569798906;  continuum -0.0026298488 + pairs 0.023239094 + ignitions 3.2419358e-7
+PASS  P1 (ln xi)'' = transform of v x (pairs + ignitions), minus the continuum
+PASS  P2 the first variation: mu(dv)/v is the lift's Levy measure, pairs plus ignitions
+PASS  P3 the pair kernel is the two-leaf formula at level one: -I_1'(v) = 1/(e^(2v) - 1)
+PASS  P4 -I_1(ln x) = (1/2) ln(1 - x^-2) = slope step minus conformal step = -sum x^(-2k)/2k
+PASS  P5 the trivial zeros' part of -sum x^rho/rho is -(1/2) ln(1 - x^-2), minus P4's function
+PASS  P6 the Gamma part's kernel K(v): half-density x trace of the squared transfer = trace over half-turn-even modes
+PASS  P7 discrete sum minus continuum = Planck-weighted difference on the two quarter-turned axes (Abel-Plana)
+
+ALL PASS
+
+################ test_664_polya_kernel_positive_direction.py   (exit 0, 126 s)
+      mesh: 7680 points to r = 80
+      P(Phi, f_j) against 2 A(Phi) A(f_j): largest difference 1.61e-43
+PASS  P1 P(Phi, f) = 2 A(Phi) A(f) on all nine profiles, from pairs and ignitions alone
+      P(Phi, Phi) = 0.5
+PASS  P2 P(Phi, Phi) = 2 A(Phi)^2 = 1/2
+PASS  P3 P splits: A(f_perp) = 0, P(Phi, f_perp) = 0, P(f,f) = 2A(f)^2 + P(f_perp,f_perp), W(f,f) = -P(f_perp,f_perp)
+
+ALL PASS
+
+################ test_699_bare_spectrum_breaks_the_signature.py   (exit 0, 100 s)
+      mesh: 7680 points to r = 80
+      levels ln n: eigenvalues ['-0.0527', '-0.000256', '-7.29e-6', '-2.43e-9', '-5.53e-11', '-3.35e-15', '-1.61e-16', '-2.4e-19', '23.6']
+      P = 2 A A^T - W(30 zeros): largest difference 8.72e-40
+PASS  P1 on the conformal levels P has exactly one positive eigenvalue, eight negative; P = 2AA^T - W
+      bare spectrum ln sqrt(n^2 - 1): eigenvalues ['-0.263', '-0.205', '-0.131', '-0.0363', '0.0642', '0.142', '0.161', '0.258', '23.7']
+PASS  P2 on the bare spectrum, weights unchanged, P has exactly five positive eigenvalues, four negative
+      ignitions to 16000: counts (1, 8), (5, 4); largest eigenvalue move 0.0; smallest |eigenvalue| on the bare spectrum 0.0363
+PASS  P3 counts unchanged with ignitions to 16000, eigenvalues stable to 1e-20, none near zero
+      second family (sigma 0.2, step 0.3): levels (1, 8), bare (4, 5)
+PASS  P4 second family: one positive eigenvalue on the levels, more than one on the bare spectrum
+      control, every ignition moved by 0.144: counts (4, 5)
+PASS  C1 control: moving the ignitions off ln n by a constant also breaks the signature
+
+OVERALL: PASS
+
+################ x20_eight_fields.py   (exit 0, 54 s)
+      Mellin transform of the sawtooth at s = 0.6: 3.25443574731;  -zeta(s)/s = 3.25443574704
+PASS  N1 the sawtooth's Mellin transform is -zeta(s)/s
+      2 + gamma - ln 4 pi = 0.04619141793;  2 xi'/xi(1) = 0.04619141793;  300 zeros + tail = 0.046198174
+PASS  N2 the criterion's constant = 2 xi'/xi(1) = the zeros' Schwinger function at k = 1/2
+      A(2/3): formula 0.882207, direct 0.882207
+      A(3/5): formula 0.820669, direct 0.820669
+      A(1/4): formula 0.464403, direct 0.464403
+PASS  N3 the sawtooth's autocorrelation formula against direct integration
+      N = 10: d_N^2 = 0.023772;  d_N^2 ln N = 0.05474   (2 + gamma - ln 4 pi = 0.04619)
+      N = 30: d_N^2 = 0.014530;  d_N^2 ln N = 0.04942   (2 + gamma - ln 4 pi = 0.04619)
+      N = 60: d_N^2 = 0.011471;  d_N^2 ln N = 0.04697   (2 + gamma - ln 4 pi = 0.04619)
+      N = 120: d_N^2 = 0.009726;  d_N^2 ln N = 0.04656   (2 + gamma - ln 4 pi = 0.04619)
+PASS  N4 d_N^2 decreases, and d_N^2 ln N is between 0.03 and 0.15 at N = 60, 120
+PASS  G1 the Alexandrov-Fenchel form: 4 - n^2 on the sphere (one positive level, one null); 4 + p^2 > 0 turned
+PASS  Q1 the total two-leaf correlator is 1/(8 sinh^2(tau/2))
+PASS  H1 around the full turn a zero's mode picks up -e^(-2 pi gamma); a level's mode returns
+      zeros of K_iw(0.2) in w: [1.4436 2.494  3.4203];  sqrt of Dirichlet eigenvalues: [1.4436 2.494  3.4203]
+PASS  L1 the zeros of K_iw(x) are the spectrum of the Liouville wall with a hard wall at ln x
+
+ALL PASS
+
+################ x22_one_time_direction.py   (exit 0, 430 s)
+      Abel-Plana, f = e^-x: 0.0819767068693264 = 0.0819767068693264;  f = (x+1)^-s: (0.134534810211 + 0.136609174301j) = (0.134534810211 + 0.136609174301j)
+PASS  A1 ignitions minus continuum = the Planck-weighted difference of the two quarter-turned axes (Abel-Plana)
+      F_3(1): formula 0.5071322079, direct 0.5071322079
+      F_3(2): formula 0.2419481074, direct 0.2419481074
+      F_3(5): formula 0.0824798949, direct 0.0824798949
+PASS  B1 the OS inner product evaluates the wall deficit at the levels: zeta(n) at integer n
+      smallest eigenvalue of the OS Gram matrix: with zeta(n) 2.34e-17; with 1 7.16e-21; with -3 6.10e-18
+PASS  B2 that Gram matrix is positive whatever stands in zeta's place
+      explicit formula, geometric side against the zeros' side: largest difference 1.33e-64
+PASS  E0 the form built from ignitions and heat trace alone equals pole minus zeros
+      eigenvalues of the 11 x 11 form: ['-2.48', '-0.0135', '-0.0132', '-6.47e-5', '-5.04e-5', '-1.89e-6', '-1.88e-8', '-8.08e-11', '-2.22e-11', '-5.17e-12', '5.04']
+      eigenvalues of Weil's form on the nine profiles: ['1.57e-11', '5.56e-11', '1.01e-10', '2.06e-8', '1.9e-6', '5.13e-5', '6.77e-5', '0.0132', '0.0152']
+PASS  L1 (two null rays) + (lift profiles), from ignitions and heat trace alone: exactly one positive direction
+      ignitions moved to the wall's spectrum: positive directions 6; Weil-type form's eigenvalues ['-0.0949', '-0.0903', '-0.0608', '-0.044', '-0.022', '0.0151', '0.0556', '0.0888', '0.11']
+PASS  L2 with the wall's spectrum sqrt(n^2 - 1) in place of n, a second positive direction appears
+
+ALL PASS
+
+################ x26_finite_family.py   (exit 0, 130 s)
+      mesh: 7680 points to r = 80
+      P(Phi, f_j) against 2 A(Phi) A(f_j): largest difference 1.61e-43
+PASS  K1 P(Phi, f) = 2 A(Phi) A(f) on all nine profiles, from pairs and ignitions alone
+      P(Phi, Phi) = 0.5
+PASS  K2 P(Phi, Phi) = 2 A(Phi)^2 = 1/2
+      P alone, even profiles: eigenvalues ['-0.0527', '-0.000256', '-7.29e-6', '-2.43e-9', '-5.53e-11', '-3.35e-15', '-1.61e-16', '-2.4e-19', '23.6']
+      P = 2 A A^T - W(zeros): largest difference 6.05e-44
+PASS  K3 P alone on the even profiles: exactly one positive eigenvalue, eight negative
+      ignitions on the wall's spectrum: eigenvalues ['-0.263', '-0.205', '-0.131', '-0.0363', '0.0642', '0.142', '0.161', '0.258', '23.7']
+PASS  K4 with the wall's spectrum, P alone has at least two positive eigenvalues
+      Pick matrix of xi'/xi on 18 points: smallest eigenvalue 1.65e-29, largest 14.6
+PASS  L1 the Pick matrix is positive semidefinite: the Cayley transform of xi'/xi is a contraction on the grid
+      quartet 0.2 off the line: smallest eigenvalue on all 18 points -38.0; on the six far points alone -0.00116 (largest 1.44)
+PASS  L2 with a quartet off the line the Pick matrix has a negative eigenvalue
+      |E(x+iy)|^2 - |E(x-iy)|^2 = -0.00016053827;  -4y(Xi'^2 - Xi Xi'') = -0.00016053747
+PASS  M1 for E = Xi - i Xi' the boundary slope is MINUS the Laguerre expression
+      lowest eigenvalue 1.565e-11; shares of zeros 1..6: ['3.66e-8', '1.95e-6', '3.21e-6', '0.737', '0.263', '7.71e-6']; fifth zero's weight 7.11e-12
+PASS  M2 x22's smallest eigenvalue is set by the family: four zeros cancelled, the fifth's weight left
+      best L2 approximation of Phi by x22's nine Gaussians: relative error 0.2186
+PASS  M3 x22's nine Gaussians do not approximate Phi (relative error above 0.05)
+
+ALL PASS
+```
