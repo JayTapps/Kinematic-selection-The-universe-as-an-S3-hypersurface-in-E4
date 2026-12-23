@@ -756,3 +756,19 @@ bound and the complete-graph tensor exponent — where the Dirichlet-to-Neumann 
 for every shape, and where the Hurwitz lattice lives. We check each coincidence, and say which facts the matrix uses
 that hold in every dimension.
 
+## S7: As many ways to tilt as to turn: what only three dimensions in four can do
+
+Folder: `papers/physics/S7/`. Paper: `papers/physics/S7/paper/S7.md`. Concept DOI: 10.5281/zenodo.25583135 (https://doi.org/10.5281/zenodo.25583135).
+
+A hypersurface of dimension $n$ in flat $E^{n+1}$ has two kinds of rotation at each point: turns within it, $\binom n2$ of them, and tilts of
+its normal, $n$ of them. The two numbers are equal only at $n = 3$. We show that many facts known separately to be special to three dimensions
+in four are this equality, read in three ways. A direction has one plane across it, so the Einstein tensor is minus the adjugate of the shape
+operator and Gauss's equation has as many equations as unknowns. A plane leaves one direction over, so total scalar curvature is linear in the
+support function, and Einstein's action for a conformally round metric is its mass plus the Fisher information of its scale factor. And four is
+two and two, so $\mathfrak{so}(4)$ splits, the three-sphere is a group, and light has two helicities. We add a theorem that holds in every
+dimension: for a closed hypersurface of $E^{n+1}$, the mean of the interior and exterior Dirichlet-to-Neumann maps has no $t^{-1/2}$ term in the
+heat trace of its square, whatever the shape, because the flat Green function has no logarithm. At $n = 3$ the missing term is the first
+curvature term. In a curved four-manifold, with operator $-\Delta + V$, that term is the integral of $\bar R/6 - V$ over the hypersurface: it does not see
+how the hypersurface is bent, and it vanishes for the conformal Laplacian. Finally we run one theory of induced gravity on a round leaf in $E^{d+1}$, for every $d$, and find that its action and its
+energy give the same Newton constant at $d = 3$ and at no other $d$.
+

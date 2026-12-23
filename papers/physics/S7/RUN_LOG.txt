@@ -1,0 +1,105 @@
+# S7 run log — final run, 2026-12-23
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| s7_checks | 6 | 6 | 0 | 0 | 1 s |
+| test_659_the_count_gives_G | 13 | 13 | 0 | 0 | 1 s |
+| test_686_three_in_four | 10 | 10 | 0 | 0 | 1 s |
+| test_687_further_explore_independent_checks | 6 | 6 | 0 | 0 | 3 s |
+| test_695_one_G_in_any_dimension | 10 | 10 | 0 | 0 | 11 s |
+| test_696_one_G_the_leftover_factor | 7 | 7 | 0 | 0 | 6 s |
+| test_697_three_in_four_one_root | 10 | 10 | 0 | 0 | 5 s |
+
+Total: 62 checks, 0 failures.
+
+```
+################ s7_checks.py   (exit 0, 1 s)
+PASS P1 the coefficient is (Rbar/6 - V)  cylinder 0.4431 = 0.4431, conformal 5e-13, massive -0.3102 = -0.3102, torus -2.784 = -2.784; S^4 equator B = [1. 2. 3. 4. 5. 6.]
+PASS P2 rational only at d = 3  9/4 at d = 3, 20*sqrt(105)/147 at d = 5
+PASS P3 Theorem A by count
+PASS P4 action = mass + Fisher information  to 2e-09
+PASS P5 two commuting halves
+PASS C1 with 1/8 the cylinder fails
+6/6 pass
+
+################ test_659_the_count_gives_G.py   (exit 0, 1 s)
+PASS  P1 count per unit advance = X^4/(16a), one term
+PASS  P1 Route 2's zero-point sum = X^4/(8a), one term
+PASS  P2 count = Lambda^4 a^3/16 + Lambda^2 a/8 + 1/(16a)
+PASS  P2 Route 2's local part = 2 x count, term by term
+PASS  P3 counting the modes under the wall gives G = 6 pi/Lambda^2
+PASS  P4 the Einstein-Hilbert action per unit advance is half the energy rung: E = 2F
+PASS  P5 the count is the step-cutoff heat-kernel expansion on the cylinder
+PASS  P5 twice its R^2 term is (1/576 pi^2) int R^2 = 1/(8a)
+      mean of (discrete count - X^4/16) over one unit of X at X = 300: -99.28  (X^2/8 = 11250)
+PASS  P6 discreteness adds no X^2 term
+      zero-point sum/count at d = 1..4: [1, pi/2, 2, 3*pi/4]
+PASS  P7 the ratio is pi/((d+1) B(d/2, 3/2)) = 1, pi/2, 2, 3 pi/4
+      direct sums, d = 3, X = 400: 2.0104
+      direct sums, d = 2, X = 400: 1.5769
+PASS  P7 direct sums at X = 400 give 2 (d = 3) and pi/2 (d = 2)
+PASS  P8 the d-dimensional ladder has E/F = d - 1
+PASS  P8 the two ratios agree at d = 3 only (d = 2..12)
+
+ALL PASS
+
+################ test_686_three_in_four.py   (exit 0, 1 s)
+[PASS] P1 n(n+1)/2 = n^2(n^2-1)/12 only at n = 3; there adj(M)/sqrt(det M) = sign(det K) K with M = -G   (equal at [3]; max deviation 5.0e-14)
+[PASS] P2 G = -T_2(K) for n = 2..6; adj K = -G only at n = 3   (n=2: |G+T2| 9e-16, |adjK+G| 2.7e+00; n=3: |G+T2| 4e-15, |adjK+G| 8.9e-16; n=4: |G+T2| 1e-14, |adjK+G| 1.6e+01; n=5: |G+T2| 2e-14, |adjK+G| 3.6e+01; n=6: |G+T2| 2e-14, |adjK+G| 8.9e+01)
+[PASS] P3 sigma_2(K) dV = sigma_(n-2)(K^-1) dnu (n = 3..6); e_(n-2) additive only at n = 3   (pointwise max rel. dev 5.3e-16; additive at [3])
+[PASS] P4 so(n) commutant dims {3:1, 4:2, 5:1, 6:1, 7:1}; Lambda^2_+ and Lambda^2_- commute and each closes; the star on 2-forms is scale-free only at D = 4   (commutants {3: 1, 4: 2, 5: 1, 6: 1, 7: 1}; [L+, L-] max 0e+00)
+[PASS] P5 Delta^2 ln r = -2(D-2)(D-4)/r^4; at D = 4 Delta(-ln r/8pi^2) = -1/(4 pi^2 r^2)   (Delta^2 ln r = -2*(D - 4)*(D - 2)/r**4; Delta G = -1/(4*pi**2*r**2))
+[PASS] P6 24 Hurwitz units closed under multiplication; (1+i) x units = the 24 roots of D_4; kissing number 24   (|units| 24, shortest 24)
+[PASS] P7 d^2/(d+1) = (d/2)^2 only at d = 3, value 9/4   (equal at [3])
+[PASS] P8 on S^d the Dirichlet-to-Neumann half-sum is l + (d-1)/2 = B_d, d = 2..7
+[PASS] C1 [control] at n = 4: counts 10 vs 20, adj K != -G, e_2 not additive   (|adj K + G| = 1.70)
+[PASS] C2 [control] Delta ln r = 2/r^2 in four dimensions; the 2-form star scales at D = 3, 5   (Delta ln r = 2/r**2)
+ALL PASS
+
+################ test_687_further_explore_independent_checks.py   (exit 0, 3 s)
+[PASS] P1 Doran leaf: d(phi~) is an eigen-1-form of M; d/d(phi~) is not an eigenvector  (M^ph_r=0, M^ph_x=0, M^ph_ph-lam=0, M^r_ph=0.0018121201, M^x_ph=-0.0036895780)
+[PASS] P2 DtN half-sum: R/6 - <q0> = (n-3)[|K^tf|^2/(4(n+2)) - R/(12n)] on ten cylinders; zero at n = 3  (S^1xR^1:-1/32, S^1xR^2:0, S^2xR^1:0, S^1xR^3:1/32, S^2xR^2:0, S^3xR^1:-3/32, S^2xR^3:2/105, S^3xR^2:-4/35, S^4xR^1:-12/35, S^3xR^0:0)
+[PASS] P3 Sol embeds in AdS_4(-1): <X,X> = -1, induced metric Sol, unit timelike normal, K = +-diag(sqrt2 e^-z, -sqrt2 e^z, 0)  (K diag = [-sqrt(2)*exp(-z), sqrt(2)*exp(z), 0])
+[PASS] C2 control: flipping the normal's last component breaks normality
+[PASS] P4 odd-sphere Casimir energies 1/240, -31/60480, 289/3628800, -317/22809600; S^9 zeta(7)/pi^6 coefficient 1/512  (E=[1/240, -31/60480, 289/3628800, -317/22809600], coef=1/512)
+[PASS] C1 control: dropping |K^tf|^2 from the prediction fails on a cylinder
+ALL PASS
+
+################ test_695_one_G_in_any_dimension.py   (exit 0, 11 s)
+PASS  P1 A : TS = turns : tilts, TS : F = d-2, A : F = planes across a direction; each 1 only at d = 3   [checked d = 3..12]
+PASS  P2 TS : F = d-2 for any area coefficient and any T = tau/a
+PASS  P3 TS = (Gibbons-Hawking-York term)/a in every d
+PASS  P4 the wall's zero-point and count curvature terms, exact ratio and direct sums   [direct/exact d=2: 1.00000, 1.00000; d=3: 1.00000, 1.00000; d=4: 1.00000, 1.00000; d=5: 1.00000, 1.00000; d=6: 1.00000, 1.00000]
+PASS  P5 entropy per mode in the curvature term is (d+1)/(2(d-1)) nats, one nat only at d = 3   [[3/2, 1, 5/6, 3/4, 7/10, 2/3, 9/14]]
+PASS  P6 G_act/G_en = (d-2)(2d-3) r(d)/(2d): 1 at d = 3, increasing, so only there   [d=2..8: 0, 1, 2.945, 5.6, 8.836, 12.57, 16.75]
+PASS  P7 every other reading also gives d = 3 and nothing else   [{'count': [3], 'F = A': [3], 'F = A, count': [3], 'area coefficient free': [3], 'free, count': [3]}]
+PASS  P8 r(d) = 1/<|cos|> over the leaf's directions; the density is flat only at d = 3, so r(3) = 2
+PASS  C1 control: ln Z alone closes in no dimension   [[0.0, 2.0, 7.3631077818510775]]
+PASS  C2 control: d = 4 fails every one
+OVERALL: PASS
+
+################ test_696_one_G_the_leftover_factor.py   (exit 0, 6 s)
+PASS  P1 Z's curvature term is (d-2) shares of R/6 and one of rho^2, over d-1: g(d)   [at d = 3 the two parts are 1/2 and 1/2]
+PASS  P2 g = 1 iff rho^2 = R/6 (d = 3); (2d-3)/d = g/w; the four factors at d = 3 are 1/2, 2, 1, 1   [g - 1 = (d - 3)/(2*d*(d - 1))]
+PASS  P3 on every shape: g(d) R/6 - (d-3)|K_tf|^2/(4(d-1)(d+2)); Einstein-Hilbert alone only at d = 3
+PASS  P4 the normalisation, fixed on round leaves by o03: Z per W_2 = area(S^(d-1)) g(d)/12(2 pi)^d, 1/24 pi^2 at d = 3
+PASS  P4 direct Bessel sums agree on five leaves with K_tf nonzero   [S^1xR^1: +0.031250 against +0.031250; S^1xR^2: -0.000004 against +0.000000; S^1xR^3: -0.010417 against -0.010417; S^1xR^4: -0.014286 against -0.014286; S^2xR^1: +0.333336 against +0.333333]
+PASS  C1 control: at d = 4 the energy sees the tilt though R = 0
+PASS  C2 control: without the shift g(3) = 1/2
+OVERALL: PASS
+
+################ test_697_three_in_four_one_root.py   (exit 0, 5 s)
+[PASS] P1 tilts = turns only at n = 3; Gauss's excess has the same zero; one plane across each direction   ([3], [3])
+[PASS] P2 so(4) = su(2) + su(2) from pairing each turn with a tilt; turned, the tilts are three boosts, [B,B] = -J
+[PASS] P3 |rho|^2 - R/6 = (d-1)(d-3)/12 on S^d: zero exactly at S^1 and S^3   ((d - 3)*(d - 1)/12)
+[PASS] P4 zeta_B has no pole at s = 1: S^p x R^(n-p), n = 3, 5, 7, and round S^2..S^12   (residues {(3, 1): 0, (3, 2): 0, (5, 1): 0, (5, 2): 0, (5, 3): 0, (7, 1): 0, (7, 2): 0, (7, 3): 0}; series against Bessel 4.21e-14)
+[PASS] P5 the first heat coefficient of B^2 is the residue at s = n - 2; at n = 5 it is Theorem 112.7's nonzero value   (1/(560*pi**(5/2)))
+[PASS] P6 the count and the zero-point sum give one G only at d = 3, for every d   ([3]; Gautschi's bound sqrt(pi d/2) < d - 1 from d = 4 on)
+[PASS] P7 I_d^min(4 pi) is irrational for every odd d >= 5: one prime of c_2 to the power -1   (primes {2: 5, 3: 7, 4: 7, 5: 11, 6: 13, 7: 13})
+[PASS] P8 the Einstein-Hilbert rung is mass plus Fisher information of rho^(n-2); that is rho itself only at n = 3
+[PASS] C1 control: sqrt(-Delta) on S^3 keeps a residue at s = 1   (1/2)
+[PASS] C2 control: no pairing at n = 4, 5; the residue at s = n - 2 is nonzero at n = 5   (1/(140*pi**3))
+OVERALL: PASS
+```
