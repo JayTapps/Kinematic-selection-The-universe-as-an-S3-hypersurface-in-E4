@@ -665,7 +665,7 @@ and only if $\rho_0 < 4\hbar^2/\pi Gm^2a^4$.
 
 ## N1: One positivity on a stack of three-spheres: the Riemann hypothesis read in flat four-space
 
-Folder: `papers/maths/N1/`. Paper: `papers/maths/N1/paper/N1.md`. Concept DOI: 10.5281/zenodo.25570491 (https://doi.org/10.5281/zenodo.25570491).
+Folder: `papers/maths/N1/`. Paper: `papers/maths/N1/paper/N1.md`. Concept DOI: 10.5281/zenodo.25570491 (https://doi.org/10.5281/zenodo.25570491). Also on aiXiv 2612.09658 (https://aixiv.online/abs/2612.09658); Hexagon hexagon:2612.06612 (https://hexagonmath.org/abs/2612.06612); alphaXiv (https://www.alphaxiv.org/abs/2612.one-positivity-stack-three-spheres-riemann-hypothesis).
 
 The Riemann hypothesis is proved (Alpöge, with Claude, November 2026, certified in Lean). This paper is an
 exploration of what the theorem looks like from one geometric object: the stack of concentric round three-spheres in

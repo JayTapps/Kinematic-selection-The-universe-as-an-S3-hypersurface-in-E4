@@ -502,7 +502,7 @@ suite, and `KS_supersession_manifest_sep26.md` names the live file for every rol
 
 ## Deposits
 
-All at Zenodo. A concept DOI resolves to the current version. On 23 December the 31 deposited papers are at: 1.0 W8; 1.1 S6; 1.2 M3, M8, M9, R1, R2, Q1, G2, M7; 1.3 M1, M2, M6, S4, W1, W2, M5; 1.4 M10, G1, S5, W3, W4, W6; 1.5 M4, R3, S1, S2, W5, W7; MA 6.2 and MB 5.2. Each paper leads with its own DOI,
+All at Zenodo. A concept DOI resolves to the current version. On 23 December the 32 deposited papers are at: 1.0 W8, N1; 1.1 S6; 1.2 M3, M8, M9, R1, R2, Q1, G2, M7; 1.3 M1, M2, M6, S4, W1, W2, M5; 1.4 M10, G1, S5, W3, W4, W6; 1.5 M4, R3, S1, S2, W5, W7; MA 6.2 and MB 5.2. Each paper leads with its own DOI,
 cites its companions by key and DOI, and carries in its own bundle every test it cites, with its run log. The sixteen
 physics papers of November 2026 (R1–W7) are the first series; W4 adds reflection positivity for every mass
 (Proposition 3.5, `test_652`). W8 completes the series: collapse as the conditional wavefunction on one leaf, with tests
@@ -511,7 +511,7 @@ tensor geometry is the energy of its Steiner first law, $GE$, with coefficient o
 spectrum; version 1.2 separates the resistor ladder $d^2/(d+1)$ from the tensor ladder $d^2/4$, which cross only at
 $d = 3$. S6 explains the octality matrix: one operator ($B$ and Branson's $P_1$, $P_3$ as the restricted ambient Green
 functions), three involutions, and the facts special to three dimensions in four; its supplement is the catalogue of
-all 481 cells and the atlas. The ten maths papers M1–M10 extend MA and MB. Every one of the 31 is also on aiXiv
+all 481 cells and the atlas. The ten maths papers M1–M10 extend MA and MB. N1 reads the Riemann hypothesis on the stack of round three-spheres: Weil's positivity as the Alexandrov–Fenchel inequality with Pólya's kernel as the round sphere, turned into reflection positivity, with the zeros' heights as the reconstruction's energies. Every one of the 32 is also on aiXiv
 (aixiv.online), Hexagon and alphaXiv, and in the public repository's `papers/physics/` or `papers/maths/`; each paper's
 places are listed in `links/links.json` and on its page at research.jtapps.co.uk.
 
@@ -530,6 +530,7 @@ places are listed in `links/links.json` and on its page at research.jtapps.co.uk
 | **M8** — Local geometry of the realizable set, variational stability of the Einstein volume, and the DeWitt cone on three-manifolds | [10.5281/zenodo.25017122](https://doi.org/10.5281/zenodo.25017122) |
 | **M9** — Three-manifolds as hypersurfaces of four-dimensional space forms: the shifted Einstein adjugate, unimodular Lie groups, and the eight Thurston geometries | [10.5281/zenodo.25017124](https://doi.org/10.5281/zenodo.25017124) |
 | **M10** — Degenerate and folded realizations in Euclidean four-space: nonnegative scalar curvature and 2-convexity, the chiral spinor Weitzenböck identity, 1-jet fold-seam recovery, and the $A_{2m-1}$ fold-birth hierarchy | [10.5281/zenodo.25017126](https://doi.org/10.5281/zenodo.25017126) |
+| **N1** — One positivity on a stack of three-spheres: the Riemann hypothesis read in flat four-space | [10.5281/zenodo.25570491](https://doi.org/10.5281/zenodo.25570491) |
 | **R1** — Szekeres's dipole function is a Doppler factor: the shells of a quasi-spherical Szekeres slice as observers in velocity space | [10.5281/zenodo.24322815](https://doi.org/10.5281/zenodo.24322815) |
 | **R2** — Clocks inside a star: the tilt of the Flamm embedding times the focusing of radial light | [10.5281/zenodo.24322811](https://doi.org/10.5281/zenodo.24322811) |
 | **R3** — Free fall around a slowly rotating star: the meridional drift at second order measures the departure from Kerr, and the frame-dragging weight is the inverse focusing of radial light | [10.5281/zenodo.24322819](https://doi.org/10.5281/zenodo.24322819) |
