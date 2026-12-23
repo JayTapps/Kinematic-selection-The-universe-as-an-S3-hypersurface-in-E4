@@ -125,11 +125,11 @@ The programme summary (`PROGRAMME_SUMMARY_sep26.md`) gives them by topic with th
   $S^4$, excluding every $\alpha$-vacuum (row 183); $r \approx 0$; the inflaton and any scalar rolling today hosted.
 - **Matter, quantum and number theory.** Reflection positivity for every mass; fermions with chirality conjugation as
   the OS reflection; the neutrino oscillation phase from the four-speed budget; CPT exact with the wall ($-I_4 \in W(F_4)$,
-  Jost's step for interacting lattice fermions resting on row 163's fermion action); $\bar\theta = 0$ and a fundamental
+  Jost's step for interacting lattice fermions resting on row 163's overlap action); $\bar\theta = 0$ and a fundamental
   axion forbidden (chiral-anomaly axions KSVZ/DFSZ allowed); for all interacting fields (Yang–Mills and QED) the wall is
   the 4D Hurwitz lattice at $1/\Lambda$ with no anisotropic operator through dimension 6 (first Lorentz violation
-  $O((E/\Lambda)^4)$), leaving precision QED unchanged to $O(m^2/\Lambda^2)$ and only the Hurwitz fermion action
-  unsolved (row 163); closed-leaf neutrality forcing $N_cy_Q + y_L = 0$; Schrödinger's equation, the Born rule, the
+  $O((E/\Lambda)^4)$), leaving precision QED unchanged to $O(m^2/\Lambda^2)$, its overlap fermions reflection positive
+  along a Hurwitz unit, and only their gauge-averaged positivity unsolved (row 163); closed-leaf neutrality forcing $N_cy_Q + y_L = 0$; Schrödinger's equation, the Born rule, the
   particle as the node, measurement as the conditional wavefunction with no collapse rate and no spontaneous radiation
   (row 26), Markov screening along the advance (row 167), multi-node superadditivity, no signalling, closed-leaf
   Diósi–Penrose energy and positive BMV entanglement from the leaf's history; Weil's explicit formula, trivial zeros as

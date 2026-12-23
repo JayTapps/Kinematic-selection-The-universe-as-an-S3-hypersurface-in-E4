@@ -55,10 +55,11 @@ These are definite; the data decide them (derivation §72.2).
 ### Matter and fields
 
 - the size of the baryon asymmetry, its sign derived (row 49);
-- a reflection-positive fermion action on the Hurwitz lattice, the wall for interacting fields (row 163). Wilson's term
-  lifts its 71 doublers, but no $W(F_4)$-symmetric Wilson-type action is reflection positive, while Wilson's hypercubic
-  one is (`test_657`). The lead is Kähler–Dirac fermions on its cells, forms that carry the advance's arrow
-  themselves; the other route is chirality from a wall.
+- the Hurwitz lattice's fermions after the gauge average, the wall for interacting fields (row 163). The overlap Dirac
+  fermion on its 24-unit Wilson kernel, with the advance along a Hurwitz unit, is reflection positive for
+  $0 < M_0 < 0.58852587$, free across the leaf zone and in every reflection-symmetric SU(2) background tried
+  (`test_700`). Its action is non-local, so Osterwalder–Seiler's split into halves does not carry the positivity
+  through the gauge average; this item asks for that step. The other route is chirality from a wall.
 
 ### Gravity and black holes
 

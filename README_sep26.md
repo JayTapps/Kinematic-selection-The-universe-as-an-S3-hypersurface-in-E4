@@ -197,7 +197,7 @@ symmetry lives on the stack through the reflection leaf [85]. For fermions the O
 and mass is the unique chirality coupling [86]. $i$ is the quarter turn in the advance–leaf plane [37], and mass is
 reach along the advance [126]; the neutrino oscillation phase is the advance's share of the four-speed budget [161].
 CPT is exact with the wall ($-I_4 \in W(F_4)$ is a rotation of $E^4$), with Jost's step for interacting lattice
-fermions resting on row 163's fermion action [158]. $\bar\theta = 0$ [7]; a fundamental axion is forbidden [8], while
+fermions resting on row 163's overlap action [158]. $\bar\theta = 0$ [7]; a fundamental axion is forbidden [8], while
 a pseudoscalar coupled through a chiral fermion sector's anomaly (KSVZ, DFSZ) is allowed [9]; isotropic birefringence
 is $\beta = 0$ [10]. The closed leaf's gauge gap is $2/a$ [120]; the kernel caps the density below $\sigma$ and gives
 an instanton a size floor [121]; Yang–Mills on every walled leaf is finite and reflection positive, with a unique
@@ -205,8 +205,9 @@ vacuum and a gap [132]. For interacting hosted fields — Yang–Mills and QED a
 ($\mathbb H$, $D_4$, $W(F_4)$) at $1/\Lambda$ (while the corrugation keeps its continuous wall): there is no
 anisotropic operator through dimension 6, so the first Lorentz violation is $O((E/\Lambda)^4)$, scalars and gauge
 fields are reflection positive by site reflection, and precision QED (tree amplitudes, optical theorem, $g - 2$, Lamb
-shift) stays unchanged to $O(m^2/\Lambda^2)$ [162, 163]; a reflection-positive fermion action on the Hurwitz lattice is
-the unsolved part of [163]. The closed leaf's neutrality forces $N_cy_Q + y_L = 0$ [144]. The Standard Model's fibre
+shift) stays unchanged to $O(m^2/\Lambda^2)$ [162, 163]; its fermions are the overlap with the advance along a Hurwitz
+unit, reflection positive free and in every symmetric background tried, and positivity after the gauge average is the
+unsolved part of [163]. The closed leaf's neutrality forces $N_cy_Q + y_L = 0$ [144]. The Standard Model's fibre
 algebra is derived on the leaf, and its identification is a lead [42].
 
 **Quantum mechanics.** Schrödinger's equation comes from the leaf's history, the Born rule is the bundle's crossing
@@ -268,7 +269,7 @@ and a species-dependent speed of light or any Lorentz violation before $O((E/\La
 test are listed in `OPEN_PROBLEMS.md`.
 
 **Unsolved.** The zeros' heights as free-fermion nodes [54]; what sets the cutoff length $\ell$ [24]; the
-number of generations [20]; a reflection-positive fermion action on the Hurwitz lattice [163]; and the Yang–Mills gap
+number of generations [20]; the Hurwitz lattice's overlap fermions after the gauge average [163]; and the Yang–Mills gap
 at $\Lambda_{\rm QCD}$ on a large leaf [60]. The full list, with the leads, is `OPEN_PROBLEMS.md`.
 
 **Prior art.** The algebraic reduction, that Gauss's equation determines the second fundamental form and

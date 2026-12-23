@@ -184,7 +184,8 @@ parameter, and nothing in it is time.
   (Theorem 34j.3). Matter enters the kernel, $K = \sigma\delta + T$, which defines the one metric, $\sqrt g\,g^{ij} =
   K^{ij}$ (Proposition 34k.1). There is no integral over metrics and no sum over topologies: every leaf is a closed $S^3$
   in $E^4$ with $W_3 = 2\pi^2$ (Remark 34k.4, §16). For interacting fields the wall is the Hurwitz lattice, with no
-  anisotropic operator through dimension six (§109.4, row 163; its fermion action is the row's open part).
+  anisotropic operator through dimension six (§109.4, row 163; its fermions are the overlap along a Hurwitz unit, and
+  their positivity after the gauge average is the row's open part).
 - **The induced action** (integrating out $f$):
   $$I_E[g, \Phi] = \sigma\,\mathrm{Vol}_{E^4} - \frac1{16\pi G}\int\sqrt g\,R\,d^4x - \frac1{8\pi G}\oint\sqrt h\,K\,d^3x
   + \int\sqrt g\,\mathcal L_{R^2}\,d^4x + I_E^{\rm matter},\qquad G = \frac{6\pi}{\Lambda^2},$$
@@ -580,7 +581,7 @@ $$Q(F) = \sum_{i,j}\bar c_ic_j\,C(-u_i,x_i;u_j,x_j) = \int_0^\infty \frac{\big\l
 
 What the framework contributes is steps 1–2: the selection rule delivers a **compact** leaf (a graph over $S^3$) carrying a curvature bound, hence a discrete spectrum and a trace-class heat kernel, hence the spectral representation of step 4 with no further assumption. On a closed manifold, completeness, bounded geometry and essential self-adjointness of $-\Delta + V$ on $C_c^\infty$ are all automatic.
 
-**Remark 4a.1a (interacting fields).** Interacting fields are constructed on the walled leaf: Yang–Mills and QED on the Hurwitz lattice at $1/\Lambda$ are finite and reflection positive, with a unique vacuum and a gap on every leaf (§74, §109; ledger rows 132, 162), and there is no continuum limit to take; the fermions' lattice action is row 163. In standard quantum field theory rigorous interacting models exist in two and three dimensions, $\phi^4_4$ is trivial (Aizenman and Duminil-Copin 2021), and Yang–Mills existence in the continuum is open (§72.1). The geometric hypotheses of the reconstruction are supplied by the postulate, and Proposition 4a.1 shows the free construction runs on the leaf with no further assumption.
+**Remark 4a.1a (interacting fields).** Interacting fields are constructed on the walled leaf: Yang–Mills and QED on the Hurwitz lattice at $1/\Lambda$ are finite and reflection positive, with a unique vacuum and a gap on every leaf (§74, §109; ledger rows 132, 162), and there is no continuum limit to take; the fermions' lattice action is the overlap along a Hurwitz unit, reflection positive free and in every symmetric background tried (row 163). In standard quantum field theory rigorous interacting models exist in two and three dimensions, $\phi^4_4$ is trivial (Aizenman and Duminil-Copin 2021), and Yang–Mills existence in the continuum is open (§72.1). The geometric hypotheses of the reconstruction are supplied by the postulate, and Proposition 4a.1 shows the free construction runs on the leaf with no further assumption.
 
 ### §4a.2 Reflection positivity on an expanding leaf, for every mass
 
@@ -5276,7 +5277,7 @@ the ledger gives them.*
 | 61 | the Higgs quartic at the wall; the wall's vacuum energy through $\mathrm{Str}\,M^2$ and $\mathrm{Str}\,M^4$ | hosted (measured, §97); the Hurwitz lattice's matching moves it by $6.8\times10^{-4}$ | two-loop running |
 | 161 | the neutrino oscillation phase is the advance's share of the four-speed budget: $-m\tau + Et = pL$, $\Delta\phi = -\Delta m^2L/2E$; in a static field $\frac{\Delta m^2}{2E_\infty}\int F\,dr$ | derived | §2's budget; §83's focusing |
 | 162 | QED on the walled leaf: a sharp cut gives the photon a mass of order $e\Lambda$, so §74.2's lattice is the wall for abelian fields too; tree amplitudes, the optical theorem, $g - 2$ and the Lamb shift unchanged to $O(m^2/\Lambda^2)$ | derived | the Ward identity at one loop; §74.2 |
-| 163 | the wall for interacting hosted fields is the Hurwitz lattice ($\mathbb H$'s integers, $D_4$, point group $W(F_4)$) at $1/\Lambda$, the corrugation kept continuous: its symmetry forbids every anisotropic operator through dimension 6, so loops induce no species-dependent speed of light and the first Lorentz violation is $O((E/\Lambda)^4)$; a lattice on the leaf alone shifts $c$ by $O(\alpha)$ (Collins, Perez, Sudarsky, Urrutia and Vucetich 2004), and the hypercubic lattice's dimension-6 terms exceed the cosmic-ray bounds; its scalars and gauge fields are reflection positive | derived; open: a reflection-positive fermion action on the Hurwitz lattice (no $W(F_4)$-symmetric Wilson-type action is; Wilson's hypercubic one is) | the invariant tensors of $W(F_4)$ (characters, Molien); the 24-cell a 5-design; Osterwalder–Seiler's site reflection; Celmaster's triangle action; Wilson's term lifts its 71 doublers |
+| 163 | the wall for interacting hosted fields is the Hurwitz lattice ($\mathbb H$'s integers, $D_4$, point group $W(F_4)$) at $1/\Lambda$, the corrugation kept continuous: its symmetry forbids every anisotropic operator through dimension 6, so loops induce no species-dependent speed of light and the first Lorentz violation is $O((E/\Lambda)^4)$; a lattice on the leaf alone shifts $c$ by $O(\alpha)$ (Collins, Perez, Sudarsky, Urrutia and Vucetich 2004), and the hypercubic lattice's dimension-6 terms exceed the cosmic-ray bounds; with the advance along a Hurwitz unit its scalars and gauge fields are reflection positive, and so is the overlap Dirac fermion on its 24 units for $0 < M_0 < 0.58852587$, free and in every reflection-symmetric background tried | derived; open: positivity after the gauge average (the overlap action is non-local) | the invariant tensors of $W(F_4)$ (characters, Molien); the 24-cell a 5-design; Osterwalder–Seiler's site reflection; Celmaster's triangle action; Wilson's term lifts its 71 doublers; Neuberger's overlap |
 
 ## §40. Gauge fields on the leaf
 
@@ -5667,7 +5668,8 @@ transmutation and §64's #7. Standard theorems are cited where they carry a step
   lattice; and loops must not shift the speed of light species by species, which a lattice on the leaf
   alone does (§109.4). The wall for interacting hosted fields is therefore the **Hurwitz lattice**,
   $\mathbb H$'s integers ($D_4$, point group $W(F_4)$), at the cutoff length $\varepsilon \sim 1/\Lambda$ (§109.4).
-  - The advance is one of its axes (a $D_4$ axis), so the leaves are its layers.
+  - The advance is one of its axes, so the leaves are its layers: a Hurwitz unit ($1, i, j, k$), along which its
+    scalars, gauge fields and overlap fermions are reflection positive (§109.4).
   - Link variables $U \in SU(N)$ sit on its 24 nearest-neighbour bonds, and Celmaster's action
     (1982) sums $\beta(1 - \tfrac{1}{N}\,\mathrm{Re}\,\mathrm{tr}\,U_{\triangle})$ over its triangles.
   - Its bivectors' second moment is a multiple of the identity, so expanded in $\varepsilon$ it gives
@@ -5835,9 +5837,11 @@ $O(m^2/\Lambda^2)$: $\lvert\Delta a_e\rvert \sim 10^{-50}$, $\lvert\Delta a_\mu\
 
 ### §109.4 The wall for interacting fields is the Hurwitz lattice [E4/OS]
 *The wall for interacting hosted fields is the lattice of Hurwitz quaternions at $1/\Lambda$, with the advance along
-one of its axes and the corrugation kept continuous. Its symmetry forbids every anisotropic operator through
+one of its units and the corrugation kept continuous. Its symmetry forbids every anisotropic operator through
 dimension 6, so loops induce no species-dependent speed of light, and the first Lorentz violation is
-$O((E/\Lambda)^4)$. Its scalars and gauge fields are reflection positive.* (`test_656`; ledger row 163)
+$O((E/\Lambda)^4)$. Its scalars and gauge fields are reflection positive, and so is its overlap Dirac fermion for
+$0 < M_0 < M_0^* = 0.58852587$, free across the leaf zone and in every reflection-symmetric background tried.*
+(`test_656`, `test_700`; ledger row 163)
 - **What the wall must do for interacting fields.**
   - It must keep reflection positivity, or OS returns nothing (Remark 34j.7, W4).
   - It must keep gauge invariance, so it is a lattice: a sharp cut gives the photon a mass (§109.2).
@@ -5880,7 +5884,14 @@ $O((E/\Lambda)^4)$. Its scalars and gauge fields are reflection positive.* (`tes
   - Every triangle of Celmaster's action lies in two adjacent layers, so Osterwalder and Seiler's site reflection
     applies to gauge fields and scalars as on Wilson's lattice (§74.3). The free scalar's reflected covariance is
     positive on a $6^4$ lattice. (P5, C3)
-- **Fermions: the step left** (ledger row 163; `test_657`).
+  - With the advance along a Hurwitz unit, one of $\mathbb H$'s own axes $1, i, j, k$, the layers sit at
+    $x_4 \in \tfrac12\mathbb Z$, alternately $\mathbb Z^3$ and its shift by $(\tfrac12, \tfrac12, \tfrac12)$, and each bond
+    joins a layer to itself or to one at most a unit away. Every Celmaster triangle with vertices on both sides of
+    $x_4 = 0$ is $(-\tfrac12, 0, \tfrac12)$, its off-plane vertices joined by a pure-advance unit, so it is its own mirror
+    image, and with that link set to 1 its weight is a sum of terms $\Theta(F)\,F$. Site reflection applies along this
+    axis too, and the free scalar's reflected covariance is positive across the leaf zone (`test_700` P2). This is the
+    axis the fermions need.
+- **Fermions** (ledger row 163; `test_657`, `test_700`, `test_701`).
   - *Doublers.* On any lattice, momentum lives on a torus, so naive fermions double in pairs of opposite chirality
     (Nielsen–Ninomiya). In the continuum the advance is a line and splits chirality cleanly (§4b); discretizing it
     for isotropy makes it a circle.
@@ -5892,32 +5903,60 @@ $O((E/\Lambda)^4)$. Its scalars and gauge fields are reflection positive.* (`tes
     $W(F_4)$-symmetric Wilson-type action tried is:
     - one shell, at every $r$ and $m$, with the advance along a $D_4$ axis or along a Hurwitz unit;
     - two shells, whose parameters fitted to a set of leaf momenta only move the violation to others. (P4)
-  - So for fermions the action carrying both the isotropy the cosmic rays need and the positivity OS needs lies
-    beyond the Wilson type (ledger row 163).
-  - *The overlap.* The chiral overlap (Weyl) fermion is not reflection positive at finite spacing (Lu and Shao 2026).
-    The overlap Dirac fermion is, on the hypercubic lattice with Wilson's kernel (Kikukawa and Usui 2010). On the
-    Hurwitz lattice its kernel would be the $W(F_4)$-symmetric Wilson operator, which is not reflection positive (P4),
-    so that route needs its own proof.
-  - *Why, and the lead.*
-    - A spinor obeys a first-order equation, which sees the advance's orientation, its forward and backward
-      projectors $(1 \pm \gamma_{\rm adv})/2$ (§4b: the arrow makes fermion reconstruction positive). A boson obeys a
-      second-order one, which sees only the line. On Wilson's lattice the crossing bonds are pure advance and carry
-      the projector. On the Hurwitz lattice every crossing bond also steps along the leaf, and the projector is lost.
-    - **The lead is Kähler–Dirac fermions on the Hurwitz lattice's cells** (Becher and Joos 1982; Rabin 1982). The
-      fermion is a differential form, and the operator is $d - \delta$ on the lattice's cell complex, so it keeps the
-      whole point group. Each form splits as $\alpha + du\wedge\beta$, so the fermion carries the advance's arrow
-      itself instead of the lattice's bonds carrying it. On the hypercubic lattice this is the staggered form, which
-      is reflection positive (Sharatchandra, Thun and Weisz 1981). Whether it is reflection positive on the Hurwitz
-      cells is the calculation that decides it.
-    - The second route is chirality from a wall: domain-wall and overlap constructions get one chirality from a
-      codimension-one wall's orientation, as the advance does here (Proposition 38.3, Theorem 4b.3).
+    - Along a $D_4$ axis the one-shell obstruction is one line. With $C = \sum_a\cos p_a$ and $\mathbf S = (\sin p_a)$ the
+      forward block is $A = -\sqrt2C + 2rC\gamma_4 - i\sqrt2\gamma_4(\mathbf S\cdot\boldsymbol\gamma)$, and
+      $(A + \sqrt2C)^2 = 4r^2C^2 + 2\lvert\mathbf S\rvert^2$, so $A$ has eigenvalues of both signs at every $r$ once
+      $\mathbf S \ne 0$ (`test_700` P1).
+  - *The overlap is reflection positive along a Hurwitz unit* (`test_700`). The chiral overlap (Weyl) fermion is not
+    reflection positive at finite spacing (Lu and Shao 2026); the overlap Dirac fermion is, on the hypercubic lattice
+    with Wilson's kernel (Kikukawa and Usui 2010). On the Hurwitz lattice take the 24-unit Wilson operator $D_W$ as the
+    kernel, $D_{\rm ov} = M_0\big(1 + \gamma_5\,\mathrm{sgn}(\gamma_5D_W)\big)$, with mass $D = (1 - m/2M_0)D_{\rm ov} + m$.
+    - Along a $D_4$ axis it fails. At $\mathbf p_* = (\tfrac\pi2, \tfrac\pi2, \tfrac\pi2)$ the advance component of $D_W$
+      vanishes identically, so $\mathrm{tr}(\gamma_4G) = 0$ at every $k_4$ and the reflected block is indefinite, massive
+      or massless (P4).
+    - Along a Hurwitz unit it holds for $0 < M_0 < M_0^* = 0.58852587$. The pure-advance units $\pm1$ are in the first
+      shell, so $s_4 = \tfrac13\sin k_4 + \tfrac43\cos\tfrac{p_1}2\cos\tfrac{p_2}2\cos\tfrac{p_3}2\sin\tfrac{k_4}2$ never
+      vanishes identically. At $\mathbf p = 0$ the branch points of $\mathrm{sgn}(\gamma_5D_W)$ on the imaginary $k_4$ axis
+      are the roots $x = \cosh(\omega/2) > 1$ of
+      $$f(x) = 4x^3 + (3 + 2\tilde M)x^2 + (8\tilde M - 36)x + (\tilde M - 5)^2 + 4, \qquad \tilde M = \tfrac32M_0,$$
+      which is $\tfrac94(W^2 + s_4^2)$ there, exactly. The two roots meet at $M_0^*$ and leave the axis (P3). Below $M_0^*$
+      the reflected propagator is positive semidefinite on every layer across the leaf zone (612 momenta with its
+      boundary, to roundoff; the worst case positive at 40 digits); above it the form goes negative at $\mathbf p = 0$
+      (P5, P6, C1). Every doubler keeps a Wilson mass above $M_0^*$, so one Ginsparg–Wilson flavour remains, and the
+      kernel keeps $W(F_4)$ and with it the isotropy above.
+    - In every reflection-symmetric SU(2) background tried ($g$ up to $0.6$, three tori, three seeds each) the reflected
+      form $M_{(xa),(yb)} = -[G(y, \theta x)\gamma_4]_{(ba)}$ stays positive. Wilson's hypercubic action passes the same
+      form in every such background, as Osterwalder and Seiler require; above $M_0^*$ the overlap fails it, and so does
+      the 24-unit Wilson action under it (P7, P8, C2, C3).
+  - *Why the axis matters.* A spinor obeys a first-order equation, which sees the advance's orientation, its forward
+    and backward projectors $(1 \pm \gamma_{\rm adv})/2$ (§4b: the arrow makes fermion reconstruction positive). A boson
+    obeys a second-order one, which sees only the line. On Wilson's lattice the crossing bonds are pure advance and carry
+    the projector. Along a $D_4$ axis every crossing bond of the Hurwitz lattice also steps along the leaf, and at
+    $\mathbf p_*$ the advance drops out of the Dirac operator altogether. Along a Hurwitz unit two of the 24 units are pure
+    advance; the overlap's sign function carries their $\gamma_4$ into every momentum, and the reflected propagator is
+    positive though the Wilson kernel under it is not.
+  - **Where it sits.** Remarkable. On the hypercubic lattice the overlap's kernel, Wilson's action at $r = 1$, is
+    reflection positive itself; here the kernel is not, and the overlap is positive anyway, with its threshold an exact
+    cubic at $\mathbf p = 0$ that governs the whole zone. What makes it work is the advance along one of $\mathbb H$'s own
+    units, the quaternion axes $1, i, j, k$: the frame in which the 24 units contain the advance itself.
+  - *Kähler–Dirac fermions on the cells* (Becher and Joos 1982; Rabin 1982). $d - \delta$ on the 16-cell honeycomb, the
+    Delaunay complex of $D_4$ (72 cells per vertex), with circumcentric Hodge weights $(1, \tfrac16, \tfrac14, \tfrac32,
+    \tfrac34)$, has exactly the 16 harmonic modes of $T^4$ (four Dirac tastes) and no other light mode, a Clifford algebra
+    on them, and equal $k^4$ terms along a $D_4$ axis, a root and a unit. Its form reflection is fixed up to scale: the
+    layer blocks' commutant is one-dimensional (`test_701`). On the hypercubic lattice this is the staggered form,
+    reflection positive under link reflection (Sharatchandra, Thun and Weisz 1981; `test_701` 2a).
+  - **What is left.** The overlap action is non-local, so Osterwalder and Seiler's split of the action into a half and
+    its mirror does not apply, and positivity after the gauge average is the row's open part. The second route is
+    chirality from a wall: domain-wall constructions get one chirality from a codimension-one wall's orientation, as the
+    advance does here (Proposition 38.3, Theorem 4b.3).
   - The lattice construction of chiral gauge theories is shared with standard physics on every lattice. Any
     construction that keeps $W(F_4)$ inherits the isotropy above.
 - **The corrugation stays continuous.** It is free, so it has no loops to shift its speed: Remark 34j.7's wall on the
   leaf's modes, with the advance exact, keeps it at $c$ exactly. On a four-dimensional lattice it would give
   $\sigma G^2 = \tfrac94(1 + 7\eta^4/11520 + \ldots)$ (`test_3031`), and continuous it keeps $\sigma = 9/4$ exact.
 - **CPT.** $-I_4 \in W(F_4)$, so the Hurwitz lattice keeps Jost's rotation, and CPT stays exact (§107); for the
-  fermions Jost's step also needs their reflection-positive action, the row's open part.
+  fermions Jost's step uses their reflection-positive action, the Hurwitz-unit overlap's (after the gauge average, the
+  row's open part).
 
 ---
 
@@ -6278,7 +6317,8 @@ $\{(k+3)/a,\ -k/a\}$: Proposition 4b.6's bias. The four-dimensional mass is Prop
   (§109.4), so $-I_4$ preserves the walled measure even where
   boosts do not (Remark 4.3a). **CPT is exact**, a prediction with no exception at or above the wall. Jost's step uses
   the measure's reflection positivity as well as its $-I_4$ invariance; every sector has both except the interacting
-  fermions on the Hurwitz lattice, whose reflection-positive action is row 163's open part, and any $W(F_4)$-symmetric
+  fermions on the Hurwitz lattice, whose overlap action is reflection positive free and in symmetric backgrounds, with
+  the gauge average row 163's open part, and any $W(F_4)$-symmetric
   action keeps $-I_4$.
 - On the closed leaf the same map is the rotation $\mathrm{diag}(+1, -1, -1, -1, -1)$ of $S^4(\ell)$, inside $SO(5) \subset SO^+(4,1)$.
 
@@ -9285,7 +9325,7 @@ fields 9–13. Rows 1–30 carry a reading in every cell of the first; the cells
 | **19. instantons and Chern–Simons levels** (§40.2, Props 40.4–40.5) | levels between leaves, $\Delta k = CS(\sigma_2) - CS(\sigma_1)$; $\pi_3(SU(2)) = \mathbb Z$, the group of the leaf's Gauss-map degree (row 21); a non-round left-invariant metric in $\mathcal U$ has normalized Chern–Simons invariant strictly between $-2$ and $-1$, so none is conformally immersible in $E^4$ (§102.2; `test_3025`) | the ambient frame is flat, so its characteristic forms vanish; the anomaly's isotropic stress gives the conformal metric $g = (\sigma + dI)\delta$ (§65) | the BPST instanton; $\bar\theta = 0$ from the positive measure, with no axion (Prop 40.5); weak CP survives (Jarlskog); the hosted $B + L$ is broken by the admitted sectors, so it is not an exact global symmetry (§64.3 #5) | → 19.2, 17.4: the anomaly's stress changes the metric that guidance sees; an instanton is not a trajectory (§65) | self-dual fields carry no classical stress, so no tree-level coupling to the lift; the anomaly couples them (Proposition 40.4; §65) | the anomaly stress stiffens the kernel; the instanton floor $\rho_{\min} \approx 0.6$–$0.8\,\ell_p$ (Prop 40.4) | the instanton family's one-leaf Fisher metric from radial Green sums, computed for size and centre (§66; `test_309` P3); the action density's own metric is hyperbolic, $\frac{16}5(ds^2 + dX^2)/s^2$ (Blau–Narain–Thompson); it is the $d = 4$ rung of $d^2/(d+1)$, whose $d = 2$ rung is the shell's $\tfrac43$ (34.7) and $d = 3$ the leaf's $\tfrac94$ (12.7) | Prop 4b.6's boundary operator: $\eta(s) = -6a^s\zeta(s-1)$, $\eta(0) = \tfrac12$, so the eta-only bias is $3\zeta(-1) = -\tfrac14$ exactly; reduced eta $5/4$ (§65; `test_308` P2); the interpolation $B_t$ has $\eta = t/2 - 2t^3/3$, with a rank-two crossing at $t = 3/2$ and relative index $-2$ or $0$ by convention (§66); with an interior bundle, the index is its instanton charge plus $d_R$ times the collar's $0$ or $-2$ (§67); the collar's two zero modes are the restricted parallel spinors' level $-3/2a$, shifted (37.3) |
 | **20. the measure** (§34j Route 2) | the Gaussian $\exp[-(\sigma/2)\int\lvert\nabla f\rvert^2]$ leaf by leaf, with the advance exact *(the integral is $d^4x$: Route 2's two-point function between leaves)*; its one-leaf marginal has precision $2\sigma a^2\sqrt{D_0}$ (row 26; §66) | Sakharov's induced gravity: $G$ from the measure (Route 2); counting the modes under the step gives the same $G$, half Route 2's zero-point sum, the two agreeing only on a three-dimensional leaf (Remark 34j.11; `test_659`) | reflection positive mode by mode; the regulator is forced (Remark 34j.7); between leaves one mode's correlation is $(a_</a_>)^n$ (35.3) | the measure is quantum equilibrium: the node is distributed by $\lvert\psi\rvert^2$, and that is the outcome's randomness (§43.3) | the Gaussian free field; with the tension's volume term $e^{4\sigma}$ it is Liouville's action (§42.1) | the measure is the Gibbs state of the slope energy; between leaves its band is a gas of oscillators $d\Gamma(\sqrt{D_0})$, and the information two leaves share is half its log partition function at $\beta = 2u$ (§78.3); along the advance the measure is Markov: the outer two of three leaves are independent given the middle one (§80.4; `test_660` P5–P7) | maximum entropy at fixed mean slope (§58.3) | **Riemann's $\pi^{-s/2}\Gamma(s/2)$ is the Mellin transform of its heat trace on the stage operator (§62, row 26)** |
 | **21. the Gauss map and its degree** (§34f, §35, Propositions 39.4–39.5) | $\nu: \Sigma \to S^3$, $\int\sigma_3\,dV = 2\pi^2\deg\nu$ with $\deg\nu = \chi(M^4) = 1$; $K = d\nu$; its Jacobian is the chiral form's one nonlinearity, so $C^{1,1/2}$ is the only threshold (§64.3 #2); the Chern–Lashof certificate $J < 2\pi^2$; above $2\pi^2$, $J_{\rm abs} - 2\pi^2$ counts the folds (row 36); $J$'s integrand is $\sqrt{\det(-G_{ab})}$, $J$ is stationary at every metric of $\mathcal U$ with $F = 0$, and on left-invariant metrics $J \le 2\pi^2$ with the round metric the only critical point (§102; `test_3001`, `test_3003`) | $W_3$ is topological: no topology change, no baby universes (§35a); every leaf bounds a body: the cobordism conjecture is built in (§64.3 #5) | the coset $SO(4)/SO(3) = S^3$, with $K = d\nu$ the axial part (§48); and $\deg\nu = CS(A^+) - CS(A^-)$, the difference of the chiral frame connections' Chern–Simons levels, so $W_3 = 2\pi^2[CS(A^+) - CS(A^-)]$ (§67; `test_310` P3); the Gauss map is a degree-one Skyrme field, its strain $K^2$ and its quartic term $\lvert G\rvert^2$, and Faddeev's bound through $J$ is saturated only by the round leaf (Remark 34g.7; `test_668`) | one leaf, no Many-Worlds (Prop 43.2) | Hopf's $\int\det K = 2\pi^2\chi$ is the same Gauss–Bonnet integral, but KS fixes the topology (§35a), so there is no genus sum; §42.2's Bernoulli coefficients come from the free-fermion spectral sum (§67) | the temperature's numerator, $3\int\sigma_3 = 6\pi^2\chi$, cannot vary (§34f) | the Gauss map moves entropy by the mean log curvature, $H(\nu X) = H(X) + \mathbb E\ln\lvert\det K\rvert$, less a branch term where normals repeat (§65; `test_308` P7); the branch term is at most $\ln N(\nu)$ per normal (row 36) | $W_3 = 2\pi^2\deg\nu$: an integer times $2\pi^2$, fixed under the advance (§34f; §65) |
-| **22. reflection positivity** (§4, Theorem 4b.3, Remark 34j.7) | [E4] the reflection $\Theta$ through a leaf, $\langle\Theta F, F\rangle \ge 0$; the measure is positive mode by mode (Route 2) | [OS] Lorentzian spacetime is what the reconstruction returns: de Sitter from the reflection through its throat (Prop 4a.2c) | Osterwalder–Schrader: Wightman fields from Schwinger functions; the forward orientation bounds $H$ below and makes fermions positive, one condition (Theorem 4b.3, `test_148`); the regulator must be positive (Remark 34j.7); every mass is carried by the turn in the plane of the advance (Props 4a.2e–g; `test_652`); Yang–Mills on every walled leaf by site reflection on the Hurwitz lattice: finite, a unique vacuum and a gap (§74; `test_656` P5); no $W(F_4)$-symmetric Wilson-type fermion action is reflection positive, while Wilson's hypercubic one is (`test_657`); (lead) Kähler–Dirac fermions on the Hurwitz cells (row 163) | the transfer operator is positivity-improving (Feynman–Kac), so the ground state is strictly positive (Perron–Frobenius), real, and Bohm's particle is at rest in it (§67) | Liouville's reflection is unitary on the normalizable states $\alpha = Q/2 + iP$ (Zamolodchikov–Zamolodchikov), which are pure turning (1.5) | the KMS condition is the reflection at half the period: the thermofield double (§41.4) | the transfer operator of a Gaussian measure is the Ornstein–Uhlenbeck semigroup (Nelson): heat flow with a restoring drift, along which relative entropy falls (§58.1); on the stack its rates are the levels $n$, the ground-state transform gives the oscillators $d\Gamma(\sqrt{D_0})$ with Mehler's kernel, and relative entropy falls at the relative Fisher rate, below $e^{-6u}$ on the shape band (§78.3; `test_314` P4) | Weil's criterion, $W(g * \Theta g) \ge 0$, is the positivity of a state, with a difference kernel $w(u - u')$: the turned partner of reflection positivity, whose kernel is a sum, $S(u + u')$ (§54.8) |
+| **22. reflection positivity** (§4, Theorem 4b.3, Remark 34j.7) | [E4] the reflection $\Theta$ through a leaf, $\langle\Theta F, F\rangle \ge 0$; the measure is positive mode by mode (Route 2) | [OS] Lorentzian spacetime is what the reconstruction returns: de Sitter from the reflection through its throat (Prop 4a.2c) | Osterwalder–Schrader: Wightman fields from Schwinger functions; the forward orientation bounds $H$ below and makes fermions positive, one condition (Theorem 4b.3, `test_148`); the regulator must be positive (Remark 34j.7); every mass is carried by the turn in the plane of the advance (Props 4a.2e–g; `test_652`); Yang–Mills on every walled leaf by site reflection on the Hurwitz lattice: finite, a unique vacuum and a gap (§74; `test_656` P5); no $W(F_4)$-symmetric Wilson-type fermion action is reflection positive, while Wilson's hypercubic one is (`test_657`); the overlap on the 24-unit Wilson kernel is, along a Hurwitz unit, for $0 < M_0 < 0.58852587$ (`test_700`; row 163) | the transfer operator is positivity-improving (Feynman–Kac), so the ground state is strictly positive (Perron–Frobenius), real, and Bohm's particle is at rest in it (§67) | Liouville's reflection is unitary on the normalizable states $\alpha = Q/2 + iP$ (Zamolodchikov–Zamolodchikov), which are pure turning (1.5) | the KMS condition is the reflection at half the period: the thermofield double (§41.4) | the transfer operator of a Gaussian measure is the Ornstein–Uhlenbeck semigroup (Nelson): heat flow with a restoring drift, along which relative entropy falls (§58.1); on the stack its rates are the levels $n$, the ground-state transform gives the oscillators $d\Gamma(\sqrt{D_0})$ with Mehler's kernel, and relative entropy falls at the relative Fisher rate, below $e^{-6u}$ on the shape band (§78.3; `test_314` P4) | Weil's criterion, $W(g * \Theta g) \ge 0$, is the positivity of a state, with a difference kernel $w(u - u')$: the turned partner of reflection positivity, whose kernel is a sum, $S(u + u')$ (§54.8) |
 | **23. spin and statistics** (§4b, Theorem 4b.3, `test_148`) | $\mathrm{Spin}(4) = SU(2)_+ \times SU(2)_-$: the rotation by $2\pi$ is $-1$ on spinors; $\pi$-rotations in the $(4,1)$ and $(2,3)$ planes give $x \to -x$ and $\pm\gamma_5$ (`test_307` P3) | one spin structure on $S^3$ (§53) | Jost's PCT as the real rotation in §46's plane; Theorem 4b.3's forward form $\{0, 0, 2\omega, 2\omega\} \ge 0$ fixes Fermi statistics for spinors (§64.3 #3); CPT exact with the wall: $-I_4$ is a rotation of $E^4$, $U_+(\pi) = \gamma_5$, $U_+(\pi)U_-(\pi) = -I$, and the wall is invariant under $k \to -k$ (§107; `test_3022`) | the multi-node amplitude is antisymmetric: a Slater determinant of nodes (row 5); a framed bundle's exchange is a $2\pi$ twist (Finkelstein–Rubinstein), the frame being the spinor's (§4b) (§67) | the $c = 1$ string's free fermions (§42.2); Slater = Vandermonde at $\beta = 2$ (§58.6, `test_305`) | Fermi pressure, Thomas–Fermi's $\rho^{5/3}$, as a Jacobian (`test_296` P4) | Pauli caps each mode at one bit, $\ln 2$; at fixed number, $\ln\binom M{N_f}$ (§65) | (target, RH) Montgomery–Dyson's $\beta = 2$: the zeros as a fermionic (determinantal) process (row 5) |
 | **24. the first leaves** ($\Lambda a < \sqrt8$; Remark 31.3, `test_265`) | only $\ell = 0$ (the dilation: the advance) and $\ell = 1$ (the four translations, exact on the support function $h = a + b\cdot n$) fit: one mode below $\sqrt3$, five from $\sqrt3$, no shape (`test_307` P2; `test_616` P1, P6) | Penrose's Weyl curvature hypothesis: closed FRW's Weyl tensor vanishes identically, and there is no other state to start in (`test_307` P2; Corollary 3.3, §64.3 #4) | the shape sector has no oscillator: one vacuum and nothing else; matter is a separate sector (§65) | shape absence is not matter absence; the nonrelativistic reading is outside its regime there (§65) | the lift has only its homogeneous background; nine lift modes enter at $\ell = 2$ (§65) | gravitational entropy starts at zero while matter can be thermal: Penrose's split; from there $W_1$ grows (§34h) | the gravitational configuration space has dimension zero below $\sqrt8$ and $(\Lambda a)^3/3$ above (§58.4) | the shape dimension is $N(N+1)(2N+1)/6 - 5$ with $N = \lfloor\sqrt{1 + (\Lambda a)^2}\rfloor$: $0, 0, 9, 25, 50, 86$ (§65; `test_308` P3); at small separation two leaves share $\tfrac{d_N}2\ln(1/2u)$ nats, one logarithm per shape mode (§78.3); regularized, the shape sector counts $-5$, minus these five modes, and the TT sector $+10$ (31.8, §79) |
 | **25. horizons** ($\theta = 90°$; §46, Prop 30.1, Remark 34j.10) | where the leaf's normal is at $90°$ to mine: the Flamm turning point, the slope wall, the ceiling ball; a relative angle, not a curvature spike (§46) | Schwarzschild's $r = 2M$ and de Sitter's static horizon at $\chi = \pi/2$; surface gravity is the vertex curvature (Prop 30.1); Ceiling–Flamm, $R_{\rm crit} = 1/\Lambda$; no firewall (§64.3 #6) | [OS] the Euclidean angle about the horizon is the turning in §46's plane, and its period gives $T = \kappa/2\pi$ (§30); for the round leaf itself $aT = 1/2\pi$ in advance units, the de Sitter temperature of the space of leaves (§81); the observer hovering at a horizon sees $T_U/(T_H/N) \to 1$: one circumference for every stationary temperature (§46; `test_3021` P4) | the infalling leaf threads $r = 2M$ (§29); the guidance field is regular across it | → 13.5: not Liouville's reflection (§67) | $\beta = 8\pi M$; the Page turnover (Prop 41.3); a ceiling-density layer on the horizon outweighs the hole by $6\Lambda M$, so it would turn the leaf edge-on outside itself (`test_307` P6) | past my horizon is $E^4$ for me (§46): no channel from there; the Page curve returns the information (Prop 41.3) | → 13.8, 26, 27, 30.8 |
@@ -9446,7 +9486,7 @@ against.
 | **Rozenson**, Izv. Akad. Nauk SSSR **4** (1940), **5** (1941), **7** (1943) | a third independent solution of Gauss and Codazzi, cited by Vilms and apparently nowhere else. **Russian, three parts, not read.** *If it contains Remark 11.4c's reformulation, that attribution changes* |
 | **Kupferman–Maor–Shachar**, arXiv:1701.08892 | *"if $\mathcal M$ cannot be immersed isometrically, the infimal elastic energy is positive"* — **the quantitative form of non-realizability**, quoted from Alpern–Kupferman–Maor, not from the source |
 | **Cheeger–Colding** (1997) | intrinsic Ricci bounds and almost-rigidity. The control here is on $K$, not $\mathrm{Ric}$; *the technique is the natural tool for a quantitative version of §26a (ledger row 78)* |
-| **Lu and Shao**, arXiv:2611.20084 | the overlap Weyl fermion is not reflection positive at finite spacing; the overlap Dirac fermion is. **Abstract read.** *Narrows §109.4's fermion step (row 163)* |
+| **Lu and Shao**, arXiv:2611.20084 | the overlap Weyl fermion is not reflection positive at finite spacing; the overlap Dirac fermion is. **Abstract read.** *§109.4: the Hurwitz-unit overlap Dirac fermion is reflection positive (row 163, `test_700`)* |
 | **Kikukawa and Usui**, arXiv:1005.3751 | free overlap Dirac fermions are reflection positive under link reflection. **Abstract read.** *§109.4* |
 | **Suzuki**, arXiv:2608.19948 | de Sitter's one-particle product composed with the equatorial reflection is positive on the complementary series exactly at the scalar conformal unitarity bound (Neeb and Ólafsson), giving an AdS Hilbert space. **Abstract read.** *The same positivity with another reflection: §4a's is through a leaf, along the advance* |
 | **Casasola**, Research Square (2026), doi:10.21203/rs.3.rs-10377336/v1 | a $\mathbb Z_2$ energy-parity subtraction makes induced gravity finite at one loop, $G$ the residue of the logarithmic term and $S = A/4G$ an identity between finite quantities. **Abstract read.** *On the walled leaf nothing diverges to subtract: $G = 6\pi/\Lambda^2$ by counting (Remark 34j.11) and the area law from the same cutoff (§34l)* |

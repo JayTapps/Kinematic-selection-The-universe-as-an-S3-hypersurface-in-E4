@@ -703,9 +703,11 @@ Hurwitz lattice** ($\mathbb H$'s integers, $D_4$, $W(F_4)$) at $1/\Lambda$ (whil
 wall): no anisotropic operator exists through dimension 6, so the first Lorentz violation is $O((E/\Lambda)^4)$,
 scalars and gauge fields are reflection positive by site reflection with Celmaster's triangle action, and precision QED
 stays unchanged to $O(m^2/\Lambda^2)$ *(§74, §109.2–109.4, rows 132, 162, 163, `test_656`, `test_3030`, `test_3031`)*.
-A reflection-positive fermion action on the Hurwitz lattice is the unsolved part of row 163 (`test_657`; Kähler–Dirac
-on Hurwitz cells is the lead). **CPT is exact with the wall**: $-I_4 \in W(F_4)$ is a rotation of $E^4$, with Jost's
-step for interacting lattice fermions resting on row 163's fermion action *(§107, row 158, `test_3022`)*.
+Its fermions are the overlap Dirac fermion with the advance along a Hurwitz unit, reflection positive for
+$0 < M_0 < 0.58852587$, free and in every symmetric SU(2) background tried, though its Wilson kernel is not; positivity
+after the gauge average is the unsolved part of row 163 (`test_657`, `test_700`). **CPT is exact with the wall**:
+$-I_4 \in W(F_4)$ is a rotation of $E^4$, with Jost's step for interacting lattice fermions resting on row 163's
+overlap action *(§107, row 158, `test_3022`)*.
 
 **CP.** The positive $E^4$ measure gives $\bar\theta = 0$, and **a fundamental axion is forbidden**: its coupling is odd
 under the reflection. A pseudoscalar coupled through a chiral fermion sector's anomaly (KSVZ, DFSZ) is allowed, and
@@ -828,7 +830,7 @@ The full list, each item a ledger row, is `OPEN_PROBLEMS.md`. The major ones:
 | **the Riemann hypothesis** | proved (Alpöge, November 2026, through GRH); the explicit formula is on the stack (§44, §54); Weil's form is the Alexandrov–Fenchel deficit of the stack's form of pairs and ignitions, its negative squares the quartets of zeros off the line, and with RH the form has exactly one positive direction (§69.4–§69.5, row 53); turned, the reconstruction's spectrum is the zeros' heights (§54.8, row 199); the heights as free-fermion nodes are row 54 |
 | **what sets the cutoff length $\ell$** | the tension does not gravitate (row 59), and the observed term reduces to $\ell$, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ (§70.1, row 24; shared with standard physics) |
 | **the number of generations** | five gates any route must pass (§48, row 20); triality closed (§98) |
-| **the Hurwitz fermion action** | a reflection-positive fermion action on the Hurwitz lattice, the wall for interacting fields (row 163, `test_657`; Kähler–Dirac on Hurwitz cells is the lead) |
+| **the Hurwitz fermions after the gauge average** | the overlap along a Hurwitz unit is reflection positive free and in every symmetric background tried; its action is non-local, so the gauge-averaged positivity is the step (row 163, `test_700`) |
 | **the Yang–Mills gap on a large leaf** | the interacting measure is built — finite, reflection positive, unique vacuum and a gap — on every walled leaf (§74); whether the gap stays at $\Lambda_{\rm QCD}$ as the leaf grows is shared with standard physics (row 60) |
 | **the inflaton** | its potential from the geometry (row 46) and the minimally coupled scalar's full action per unit advance (row 48); the OS step on a drifting throat (row 47) and $f_{\rm NL}$ (row 73) are derived |
 | **the realizable set** | whether every indefinite realizable leaf connects to the convex branch (row 67); quantitative almost-rigidity (row 78); $J \le 2\pi^2$ on all of $\mathcal U(S^3)$, derived near every convex realizable metric (rows 186, 187); a solution of $(df\otimes df)^{TT} = 0$ on $S^3$ with a proper triaxial region, none being triaxial everywhere (rows 36, 192) |

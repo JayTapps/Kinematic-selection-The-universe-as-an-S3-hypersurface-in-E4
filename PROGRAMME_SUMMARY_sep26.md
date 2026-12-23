@@ -265,7 +265,7 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   the four-speed budget, $-m\tau + Et = pL$ and $\Delta\phi = -\Delta m^2L/2E$, with focusing $\int F\,dr$ in a static
   field [161] (`test_3027`). CPT is exact with the wall: $-I_4 \in W(F_4)$ is a rotation of $E^4$, with
   $U_+(\pi) = \gamma_5$ and $U_+(\pi)U_-(\pi) = -I$, with Jost's step for interacting lattice fermions resting on row
-  163's fermion action [158] (`test_3022`).
+  163's overlap action [158] (`test_3022`).
 - **CP.** $\bar\theta = 0$ [7]. A fundamental axion is forbidden: its coupling is odd under the reflection, and the
   positive measure excludes it [8]. A pseudoscalar coupled to $F\tilde F$ through a chiral fermion sector's anomaly
   (KSVZ, DFSZ) is allowed [9]. Isotropic birefringence is $\beta = 0$ [10].
@@ -276,8 +276,10 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   $1/\Lambda$ (while the corrugation keeps its continuous wall): no anisotropic operator exists through dimension 6, so
   the first Lorentz violation is $O((E/\Lambda)^4)$, scalars and gauge fields are reflection positive by site reflection
   with Celmaster's triangle action, and precision QED (tree amplitudes, optical theorem, $g - 2$, Lamb shift) stays
-  unchanged to $O(m^2/\Lambda^2)$ (`test_656`, `test_3030`, `test_3031`) [162, 163]. A reflection-positive fermion
-  action on the Hurwitz lattice is the unsolved part of [163] (`test_657`; Kähler–Dirac on Hurwitz cells is the lead).
+  unchanged to $O(m^2/\Lambda^2)$ (`test_656`, `test_3030`, `test_3031`) [162, 163]. Its fermions are the overlap
+  Dirac fermion with the advance along a Hurwitz unit, reflection positive for $0 < M_0 < 0.58852587$, free and in every
+  reflection-symmetric SU(2) background tried, though its Wilson kernel is not (`test_657`, `test_700`); positivity
+  after the gauge average is the unsolved part of [163].
 - **Neutrality and the Standard Model** [144, 42, 43]. The closed leaf's neutrality and the admitted sectors force
   $N_cy_Q + y_L = 0$, the same equation as $\mathrm{tr}(B - L) = 0$ [144] (`test_634`). The Standard Model's fibre
   algebra [42] is derived on the leaf: $U(2)$ from the Hopf structure, $U(3)$ two ways, the 16-plet with its anomalies
@@ -411,7 +413,7 @@ $O((E/\Lambda)^4)$ [163], and a Bunch–Davies primordial state [183] — are li
 ## 12. Unsolved
 
 The zeros' heights as free-fermion nodes [54]; what sets the cutoff length $\ell$ [24]; the number of
-generations [20]; a reflection-positive fermion action on the Hurwitz lattice [163]; and the Yang–Mills gap at
+generations [20]; the Hurwitz lattice's overlap fermions after the gauge average [163]; and the Yang–Mills gap at
 $\Lambda_{\rm QCD}$ on a large leaf [60]. `OPEN_PROBLEMS.md` lists all of them with the leads.
 
 ## 13. The papers
