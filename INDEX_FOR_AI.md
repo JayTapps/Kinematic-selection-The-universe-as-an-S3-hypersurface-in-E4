@@ -758,7 +758,7 @@ that hold in every dimension.
 
 ## S7: As many ways to tilt as to turn: what only three dimensions in four can do
 
-Folder: `papers/physics/S7/`. Paper: `papers/physics/S7/paper/S7.md`. Concept DOI: 10.5281/zenodo.25583135 (https://doi.org/10.5281/zenodo.25583135).
+Folder: `papers/physics/S7/`. Paper: `papers/physics/S7/paper/S7.md`. Concept DOI: 10.5281/zenodo.25583135 (https://doi.org/10.5281/zenodo.25583135). Also on aiXiv 2612.09692 (https://aixiv.online/abs/2612.09692); Hexagon hexagon:2612.06804 (https://hexagonmath.org/abs/2612.06804); alphaXiv (https://www.alphaxiv.org/abs/2612.tilt-turn-three-dimensions-in-four).
 
 A hypersurface of dimension $n$ in flat $E^{n+1}$ has two kinds of rotation at each point: turns within it, $\binom n2$ of them, and tilts of
 its normal, $n$ of them. The two numbers are equal only at $n = 3$. We show that many facts known separately to be special to three dimensions

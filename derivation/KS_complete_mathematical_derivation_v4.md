@@ -4299,7 +4299,7 @@ None of these is exotic; each is an actively searched possibility. That the excl
 | 192 | $(df\otimes df)^{TT} = 0$ globally on $S^3$ (MB open problem 7): the closed Lamé forms $H_i\theta^i$ of a Codazzi pair, so no global solution has three distinct eigenvalues everywhere; no non-zonal cubic solves it; no nondegenerate ruled rank-one solution bifurcates at first order (the kernel is the restriction of the ambient first-order rank-one tangent space); every $O(2)\times O(2)$ solution is constant; the global conformal-potential lock $w = \tfrac12f^2 - \varphi$; on $H^3$ a global two-parameter family | derived | Ferus potentials; the triply orthogonal system; the flat Lorentzian metric $P(L)$ |
 | 193 | $J$ on closed hypersurfaces and metrics: $J \ge 2\pi^2(1 + g)$ with $g$ the Heegaard genus, and $J < 4\pi^2$ only for $S^3$; tubes saturate the floors; on $O(2)\times O(2)$-invariant metrics of $\mathcal U(S^3)$, $2\pi^2 - J = 2\pi^2\int(\sqrt{A'A''} - \sqrt{-B'B''})^2$, zero exactly on the convex realizable ones; no conformally round or $SO(3)$-symmetric metric of $\mathcal U(S^3)$ is on the indefinite branch; the chiral Chern–Simons sum and the Berger helicity $H(g_r) = 32\pi^2r^2(r^2 - 1)^2/(4 - 3r^2) \ge 0$ | derived | Chern–Lashof with Morse theory and Heegaard splittings; the warped-product square; Obata-type signature argument |
 | 194 | the Steiner chain's invariants: the depressed Steiner cubic's complete invariant pair $(I_2, \mathcal C_3)$; Noether's sixteen translation laws and three Minkowski–Hsiung scaling laws; flat $E^4$ the only base whose Steiner chain is scale-invariant; the scale-invariant isoperimetric bound from Costa–Stam concavity | derived | Steiner's formula; Noether's first theorem; Minkowski–Hsiung |
-| 195 | the conformal Fisher ladder $d^2/(d+1)$ characterises $d = 3$ three ways; the spectral cutoff's bathtub minimum is $\tfrac94$ at $d = 3$, rational only there for $2 \le d \le 25$; the cylinder Weyl count matches Euler–Legendre scaling only at $d = 3$; the $d$-leg resistor ratio's extremum is $d^2/(d+1)$ at equal arms, crossing the complete-graph tensor ladder $d^2/4$ only at $d = 3$ | derived | the spherical Cauchy family's Fisher metric; the bathtub principle; Hurwitz zeta; Zhou's quadratic mass (row 184) |
+| 195 | the conformal Fisher ladder $d^2/(d+1)$ characterises $d = 3$ three ways; the spectral cutoff's bathtub minimum is $\tfrac94$ at $d = 3$, rational only there, for every $d$ (S7 Proposition 6.1); the cylinder Weyl count matches Euler–Legendre scaling only at $d = 3$; the $d$-leg resistor ratio's extremum is $d^2/(d+1)$ at equal arms, crossing the complete-graph tensor ladder $d^2/4$ only at $d = 3$ | derived | the spherical Cauchy family's Fisher metric; the bathtub principle; Hurwitz zeta; Zhou's quadratic mass (row 184) |
 | 196 | Kubota's formulas in $E^4$: the exact projection constants for $q = 3, 2, 1$; a signed Kubota theorem on non-convex hypersurfaces, its fold excesses and convexity rigidity; the Kubota Newton-flux integrands separate the branches of $\mathcal U$ by sign | derived | the Reilly–Newton Stokes identity on lit regions; the Gauss map's degree |
 | 197 | the quermassintegral floors off convexity in $E^4$: $SO(3)$-symmetric hypersurfaces satisfy both; without $R \ge 0$ both $W_2^3/W_0 \ge 108\pi^4$ and $W_2^4/V \ge 2592\pi^6$ fail (the Clifford plateau with $W_2 < 0$; a star-shaped mean-convex hyperboloid for the first; a non-star-shaped mean-convex one for both); with $R \ge 0$ both hold on star-shaped hypersurfaces, and $W_2^2 \ge 6\pi^2W_1$ on every $S^3$ (row 118) | derived | exact Sturm certificates on rational hyperboloids; 2-convexity from $R \ge 0$ |
 | 198 | three-manifolds in the four-dimensional space forms $M^4(\kappa)$: the shifted Einstein adjugate; $J_\kappa$ not stationary for $\kappa \ne 0$; every left-invariant metric on $SU(2)$ and every unimodular Lie group classified; the eight Thurston geometries' atlas (row 105 at $\kappa = 0$); Sol as an explicit complete hypersurface of $H^4(-1)$, unique and extrinsically non-homogeneous; no compact quotient of Sol immerses in any $M^4(\kappa)$; Cartan's isoparametric family has Chern–Simons invariant $-20$ | derived | Gauss–Codazzi in $M^4(\kappa)$; Milnor frames; Bryant–Florit–Ziller's curvature-homogeneous classification, reproved and identified |
@@ -5098,7 +5098,7 @@ rows 22, 69 and 118 move with them.*
   laws and three Minkowski–Hsiung scaling laws; flat $E^4$ is the only base whose Steiner chain is scale-invariant
   (M3 Theorems 3.1, 4.1, 4.3; `test_623`, `test_633`, `test_661`, `test_662`).
 - The conformal Fisher ladder $d^2/(d+1)$ characterises $d = 3$ three ways; the spectral cutoff's bathtub minimum is
-  $\tfrac94$ at $d = 3$, rational only there for $2 \le d \le 25$; the $d$-leg resistor ratio's extremum is $d^2/(d+1)$
+  $\tfrac94$ at $d = 3$, rational only there, for every $d$ (S7 Proposition 6.1); the $d$-leg resistor ratio's extremum is $d^2/(d+1)$
   at equal arms, and it crosses the complete-graph tensor ladder $d^2/4$ only at $d = 3$ (§69.3) (M5 Theorems 2.1, 3.1,
   3.2, 4.1, 4.2; `test_606`, `test_651`, `test_312`, `test_659`, `test_3046`, `test_688`, `test_3093`). The price
   of one bit shared across the leaf is its energy (Proposition 34f.8, row 184).
@@ -5181,6 +5181,16 @@ the ledger gives them.*
   is §66.3's $B^2 = -\Delta + 1 = -\Delta + R/6$; off it, intrinsic and extrinsic curvature cancel together, a fact of
   three dimensions in four beside S6's §5. (`test_3052` P3–P4; `test_687` P2 recomputes it on ten cylinders
   $S^p \times \mathbb R^{n-p}$ from Debye's expansions of $I_\nu$ and $K_\nu$.)
+- **Theorem 112.7a (the half-sum in every dimension and in a curved ambient; S7, Theorems 3.3–3.4).** *The kernel of
+  $\mathcal B_\Sigma^{-1}$ is twice the ambient Green function (the jump relation: $\Lambda_{\rm in} + \Lambda_{\rm out}$ inverts the
+  single layer), which in flat $E^{n+1}$ has no logarithm on the diagonal, so $\mathrm{res}\,\mathcal B_\Sigma^{-1} = 0$ and
+  $\mathrm{Tr}\,e^{-t\mathcal B_\Sigma^2}$ has no $t^{-1/2}$ term, for every $n \ge 2$ and every shape; for odd $n$ that is the
+  curvature term of order $(n - 1)/2$, the first only at $n = 3$. For a closed hypersurface of a closed four-manifold with
+  operator $-\Delta + V$, the $t^{-1/2}$ coefficient is*
+  $$\frac1{8\pi^{3/2}}\int_\Sigma\Big(\frac{\bar R}6 - V\Big)dV,$$
+  *from the $\tfrac12(V - \bar R/6)\ln r$ term of Hadamard's parametrix: it does not see how $\Sigma$ is bent, and it vanishes
+  for the conformal Laplacian.* Theorem 112.7 is its $n = 3$ flat case read through the symbol. (`s7_checks.py` P1, C1,
+  five exact cases; `test_697` P4–P5, C1–C2.)
 
 ### §112.4 Conformal realizability and chiral balance (rows 22, 36, 147, 150, 151)
 - **Theorem 112.8 (Piece 3, Theorems 1.1–2.1).** *$\mathbb M(e^{2u}g) = e^{-2u}\mathbb M_u(g)$ and
