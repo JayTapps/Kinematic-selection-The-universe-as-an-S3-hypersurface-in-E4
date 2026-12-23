@@ -585,27 +585,31 @@ We set each restriction against current data:
 Nothing in current data is significant against the base. Its sharpest tests are a confirmed open universe, a primordial
 $B$-mode at Starobinsky's level, and any non-Bunch–Davies primordial state.
 
-## W6: Censorship from a causal ceiling: no singularity forms, and the maximal density is visible only below one cutoff length
+## W6: Censorship from a causal ceiling: no singularity forms, and the maximal density is never visible
 
 Folder: `papers/physics/W6/`. Paper: `papers/physics/W6/paper/W6.md`. Concept DOI: 10.5281/zenodo.24322839 (https://doi.org/10.5281/zenodo.24322839). Also on aiXiv 2611.01906 (https://aixiv.online/abs/2611.01906); Hexagon hexagon:2612.00164 (https://hexagonmath.org/abs/2612.00164); alphaXiv (https://www.alphaxiv.org/abs/2612.causal-ceiling-singularity-censorship).
 
-In a base where gravity is induced by one field with stiffness $\sigma$ and a ceiling on its slope, the field's kernel
-$K = \sigma\delta + T$ must stay positive for the measure to exist. That caps every energy density below $\sigma$, and
-every principal tension too. The kernel does not cap pressure, but causal matter has $p \le \rho$, since its sound
-cannot outrun light, so every principal stress lies between $-\sigma$ and $\sigma$, the Ricci curvature is bounded, and
-in spherical symmetry no curvature at all diverges. With $\sigma = 9/4$ and
-$\Lambda^2 = 6\pi$ in Planck units, a ball of areal radius $R$ at the ceiling density has $2M/R = (\Lambda R)^2$. It is
-inside its own horizon as soon as $R \ge 1/\Lambda$, and a ball of mean density $\bar\rho$ is inside its horizon once
-$R \ge \sqrt{\sigma/\bar\rho}/\Lambda$. The cutoff length, the horizon radius of a ceiling-density ball and the Hubble
-radius a ceiling-density source drives are the same length.
+In a base where gravity is induced by one field with stiffness $\sigma$ and a wall on its slope, the field's measure is
+over the modes below the wall, with kernel $K = \sigma\delta + T$, and it exists while $K$ is positive on those modes.
+For configurations smooth on the cutoff length $\ell = 1/\Lambda$ this caps every energy density below $\sigma$, and
+every principal tension too. Causal matter has $p \le \rho$, so every principal stress lies between $-\sigma$ and
+$\sigma$ and the Ricci curvature is bounded. With $\sigma = 9/4$ and $\Lambda^2 = 6\pi$ in Planck units the ceiling
+density is the wall's curvature, $8\pi\sigma/3 = \Lambda^2$: a collapsing ball at that density is inside its own horizon
+once $R \ge \ell$.
+
+The walled modes resolve nothing finer than $\ell$, and that makes the cap a censor. For spherical dust with no trapped
+sphere of radius $\ell$ or more, the dust takes at most $17.3\%$ of the advance stiffness from any walled mode (exactly a
+sixth in the lowest sector), and the kernel can lose positivity only once a sphere of radius about $4.5\pi$ cutoff lengths
+is trapped. The cap is reached only behind a horizon, so the maximal density is never visible.
 
 We run general relativity's textbook counterexample to censorship, the marginally bound dust cloud of Eardley, Smarr
-and Christodoulou, through the ceiling. In general relativity a small cloud's central singularity is globally naked.
-Run through the ceiling, the dust's centre meets $\rho = \sigma$ at $t^* = t_c(0)(1 - \sqrt{\rho_c/\sigma})$, before the
-would-be crash, while every shell is untrapped. There the measure, and with it the Lorentzian picture, ends; nothing
-diverges, and the crash never forms. A light ray leaving the centre then crosses matter at the ceiling density only
-within a tenth of a cutoff length, and escapes. So the maximal density is visible, but only in a region smaller than one cutoff length. Penrose's conjecture permits singularities if they are clothed; the base has none, and clothes
-everything that is both dense and large.
+and Christodoulou, in the base. In general relativity the small cloud's central density diverges and its singularity
+is globally naked. Its whole mass is $0.0132\,m_P$: gathered at one point it would take under $1\%$ of the advance
+stiffness, and no sphere of radius $\ell$ or more is ever trapped. So the measure exists at every step of the advance,
+through general relativity's crash time, and its reconstruction carries on: run as walled dust, every shell passes the
+centre and the cloud re-expands. A heavier cloud, naked in general relativity too, reaches the cap only behind a horizon
+of radius at least $14\ell$, and that hole ends in a thermal burst [W3]. Penrose's conjecture permits singularities if they
+are clothed; the base has none, and in spherical symmetry its cap is clothed by the wall.
 
 ## W7: The Einstein–Rosen bridge as one smooth leaf: one entropy, two saddles, and no pinch-off in a flat four-space base
 

@@ -44,6 +44,10 @@ Re-posed checks: none.
 
 Edit (11 November 2026): P5 and P6 added, to gate the paper's tracing of the light ray from the centre at t* and its
 Corollary 2.1 (pressure and curvature); rerun.
+
+Edit (23 December 2026): W6 version 1.5 reads P4 and P5 as statements about general relativity's pointwise dust. The
+measure's condition is positivity on the walled modes, and test_703 shows the cap is reached only behind a horizon and
+that the small cloud's measure exists through t_c(0). W6 1.5 no longer uses P5's light ray. Checks unchanged; rerun.
 """
 import sys
 import time

@@ -1,12 +1,13 @@
-# W6 run log — final run, 2026-11-30
+# W6 run log — final run, 2026-12-23
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
 | test_615_censorship_ceiling | 7 | 7 | 0 | 0 | 1 s |
+| test_703_walled_cap_behind_a_horizon | 20 | 20 | 0 | 0 | 17 s |
 
-Total: 7 checks, 0 failures.
+Total: 27 checks, 0 failures.
 
 ```
 ################ test_615_censorship_ceiling.py   (exit 0, 1 s)
@@ -24,6 +25,40 @@ P6  [exact + numeric] the Kretschmann scalar of collapsing dust, and its bound b
   [PASS] Kretschmann = 48 mu^2 - 128 pi mu rho + 192 pi^2 rho^2; below (832/3) pi^2 sigma^2 under the cap  -- max relative difference 2.6e-16
 P7  [exact] the sharp supremum: 192 pi^2 sigma^2
   [PASS] positive definite; vertex values 0, 256/3, 192, 320/3 (pi^2 sigma^2); supremum 192 pi^2 sigma^2  -- vertices [0, 192, 256/3, 320/3]
-run time 0.8 s
+run time 0.9 s
 test_615: ALL PASS
+
+################ test_703_walled_cap_behind_a_horizon.py   (exit 0, 17 s)
+P1  [exact] the cap is the wall's curvature, and Ceiling-Flamm at one cutoff length
+  [PASS] 8 pi sigma/3 = Lambda^2; at R = ell the ball has 2M/R = 1 and M = ell/2 = 2 M_end; sigma/Lambda^2 = 3/(8 pi)  -- M(ell) = 0.11516, M_end = 0.05758
+P2  [numeric] the walled trace on a sphere
+  [PASS] unitary Hankel normalisation int |g|^2 r^2 dr = int |a|^2 k^2 dk (l = 0, 2)  -- ratio 1.00000000
+  [PASS] the trace equals (2/(pi r)) I_l(Lambda r) for a = j_l(k r) (equality case)
+  [PASS] 200 random walled a(k), l = 0..4: the trace stays below the bound  -- largest ratio 0.0321
+  [PASS] I_0(X)/X^3 -> 1/3 as X -> 0, so B(0) = Lambda^3/(6 pi^2)  -- 0.3333333
+P3  [exact + numeric] the l = 0 sector gives exactly sigma/6
+  [PASS] I_0 = X/2 - sin(2X)/4; I_0/X^3 decreasing; int (u - sin u)/u^3 = pi/4; bound Lambda^2/(16 pi) = sigma/6  -- integral - pi/4 = -1.09e-19, fraction = 0.166666666666667
+P4  [numeric] all sectors: the fraction c(Lambda r0) of the advance stiffness untrapped dust can take
+  [PASS] the maximising l is at most 2 on the whole grid  -- max l = 1
+  [PASS] c(0) between 0.16 and 0.18  -- c(0) = 0.1685 (l = 0 alone: 1/6)
+  [PASS] c(1) < 0.18: with no sphere of radius >= ell trapped, dust takes under 18% of the stiffness  -- c(1) = 0.1729
+  [PASS] c(X0) < 1 for X0 <= 14.0, and c reaches 1 below X0 = 4.5 pi  -- c(14.0) = 0.9980; crossing at X0 = 14.030 < 4.5 pi = 14.137
+P5  [numeric] the exact walled form on untrapped configurations
+  [PASS] (a) rho = 1/(8 pi R^2): l = 0 top eigenvalue = Lambda^2/(2 pi^3), below c(0) sigma  -- 0.30397 vs 0.30396; c(0) sigma = 0.3792
+  [PASS] (b) marginal thin shells at ell, 3 ell, 10 ell, l = 0..6: below c(0) sigma  -- largest 0.1302
+  [PASS] (c) point mass with 2 mu = ell: top eigenvalue mu Lambda^3/(6 pi^2), below c(1) sigma  -- 0.15915; c(1) sigma = 0.3890
+  [PASS] (d) 40 random untrapped profiles (max 2m/R = 0.99), l = 0..3: below c(0) sigma  -- largest 0.0597 vs c(0) sigma = 0.3792
+P6  [exact + numeric] W6's cloud: the walled form through GR's crash time
+  [PASS] M = 0.013211; 2M/ell = 0.115 bounds 2m/R on every sphere of radius >= ell; all-at-a-point form < 1% sigma  -- M = 0.013211, 2M/ell = 0.1147, M Lambda^3/6pi^2 = 0.01826 = 0.81% of sigma
+  [PASS] along GR's evolution the central density passes sigma and diverges; the walled form stays below 0.0183  -- rho_c(t) = 2.25, 1e+04, 1e+10; form = 0.01586, 0.01667, 0.01668
+P7  [numeric] the walled cloud passes the centre
+  [PASS] every shell goes through the centre and moves outward at t = 8; walled central density < M w(0); nothing of radius >= ell trapped; the half-mass radius re-expands more than 3 times  -- int w = 1.000000, mass beyond 10 ell 4.7e-04; every shell through the centre: True; min outward speed at t = 8: 0.0007; centre density <= 0.00778 (M w(0) = 0.00779); max 2m/R (R >= ell) = 0.0217; half-mass radius min 0.0189 -> 0.3527
+P8  [numeric] a heavy naked cloud is covered at the walled cap
+  [PASS] scaled cloud (M = 3.96): the walled form reaches sigma, and only while a sphere of radius >= 14 ell is trapped  -- M = 3.963; smallest largest-trapped radius while form >= sigma: 14.5 ell
+C1  [control] the pointwise reading is not the measure's condition
+  [PASS] GR's central density exceeds sigma at t_c(0)(1 - 1e-3) while the walled form is under 1% of sigma  -- rho_c = 1e+04 > sigma; form = 0.01667
+C2  [control] the hypothesis matters
+  [PASS] a point mass with mu Lambda^3/6pi^2 = 1.05 sigma breaks the walled form; its horizon 2 mu exceeds 14 ell  -- form 2.3625 > sigma; 2 mu = 14.84 ell
+run time 16.2 s
+test_703: ALL PASS
 ```

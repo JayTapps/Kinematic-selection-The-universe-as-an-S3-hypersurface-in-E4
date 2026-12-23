@@ -63,7 +63,7 @@
 §40 Gauge fields on the leaf · §40a Maxwell and gravitoelectromagnetism on the advancing leaf · §49 The gauge bosons leave $G$ alone · §50 A minimally coupled scalar on the de Sitter stack · §48 The $\Gamma/K$ split and the electroweak coset; five gates for generations · §53 Vorticity, parity, one spin structure, baryogenesis, holography and running · §74 Yang–Mills on the walled leaf: finite, reflection positive and gapped on every leaf · §95 The charge sum from neutrality · §97 The Higgs quartic at the wall and the wall's vacuum energy · §98 Triality relates one generation, its mirror and the Higgs-like vector · §109 Neutrino oscillations from the four-speed budget, and QED on the walled leaf; the wall for interacting fields is the Hurwitz lattice
 
 **Part 16 — Black holes**
-§41 ER=EPR and the Page curve · §75 Simple connectivity is causal: one sentence in two signatures · §76 Cosmic censorship in KS: no singularity, and the ceiling is visible only below one cutoff length · §105 Black holes: Penrose on the closed leaf, the Noether charges, the freeze-out at one nat, and no echoes
+§41 ER=EPR and the Page curve · §75 Simple connectivity is causal: one sentence in two signatures · §76 Cosmic censorship in KS: no singularity, and the walled cap is reached only behind a horizon · §105 Black holes: Penrose on the closed leaf, the Noether charges, the freeze-out at one nat, and no echoes
 
 **Part 17 — The plane of the advance**
 §46 The plane of the advance: $i$ is the quarter turn · §47 Mass is reach along the advance · §107 CPT is a rotation of $E^4$, and it is exact with the wall
@@ -2627,7 +2627,7 @@ peaks and the lump's pull equals the cosmic push. `test_261`.
 
 **Proposition 29.1.** For pressureless collapse, the leaves are labelled by the dust's own proper time and the admissibility gate is a function of the shell *label*, not of the areal radius. The gate therefore does not register $r = 2M$, and the leaves thread the horizon without incident.
 
-**Corollary 29.2.** The collapsing matter does not reach a singularity: the kernel caps its density below $\sigma$ (Proposition 40.3), and where general relativity's dust would crash, the density reaches the ceiling first, visibly only below one cutoff length; larger, the leaf turns edge-on around it, a horizon (§76). What the leaf does at the ceiling belongs to the kernel.
+**Corollary 29.2.** The collapsing matter does not reach a singularity: the kernel caps its density below $\sigma$ (Proposition 40.3), and the walled cap is reached only behind a horizon (§76): untrapped dust takes under a fifth of the advance stiffness from every walled mode. A cloud too light to be trapped runs through general relativity's crash time with the measure intact, and a heavier one meets the cap behind a horizon, whose end is Proposition 41.5's final burst.
 
 **Corollary 29.3 (the two families).** Theorem 28.2 and Proposition 29.1 concern different foliations of different configurations, distinguished by whether matter is present to define proper time. A static exterior has static matter and caps at the horizon; collapsing dust threads it and is stopped by the density cap, with no singularity (Corollary 29.2). Definition 1.1 tells the two apart.
 
@@ -5333,6 +5333,9 @@ Proposition 34k.1 does not exist.*
 - The cap acts on the total stress, so it covers every field on the leaf with no second
   regulator, and it does not move $G$ at first order; the medium shifts it at second order, by
   $-(\rho + p)^2/8\sigma^2$ (Corollary 34k.2).
+- The measure needs the kernel positive on the walled modes (Theorem 34k.10); pointwise positivity is sufficient, and
+  for configurations smooth on $\ell$ the two agree. For spherical dust the walled form stays positive until a sphere of
+  radius about $4.5\pi\ell$ is trapped (§76.1, `test_703`).
 
 `test_284`, `test_294` P1–P2.
 
@@ -5970,7 +5973,7 @@ $0 < M_0 < M_0^* = 0.58852587$, free across the leaf zone and in every reflectio
 | 45 | under the cap, collapsing dust's Kretschmann scalar stays below $192\pi^2\sigma^2$ (sharp supremum) | derived | the exact LTB form, positive definite, maximised at a vertex |
 | 122 | the Einstein–Rosen bridge is one leaf; area/4G is entanglement; the Page curve, $M_{\rm Page} = \sqrt{\beta/(1+\beta)}\,M_0$ with $\beta > 1$ mode by mode, and on the leaf (photons and one corrugation field, $s = 0$) $\beta = 1.744$, $M_{\rm Page} = 0.797\,M_0$, the evaporation time $0.347$ of GR's; the end of evaporation at $M = 1/4\Lambda$, $M/T = -\zeta(-1)$, the temperature one cutoff length from every horizon; a round ball's modular flow the turn about its edge | derived | Susskind–Uglum, Jacobson; the entropy bound $s(\Gamma n) > \Gamma nx$ (Zurek, Page); the greybody spectra with the corrugation as the gravitational channel; Casini–Huerta–Myers |
 | 133 | simple connectivity of the leaf is the causal statement after OS (topological censorship) | derived | $\pi_1(\mathbb R\times\Sigma) = \pi_1(\Sigma)$; the leaf is $S^3$ (Theorem 14.1), so $\pi_1 = 0$; a horizon is the edge of a leaf (Cor 31.2), with nothing behind it; no energy condition |
-| 134 | cosmic censorship under the cap: spherical dust forms no naked singularity, and the visible ceiling region is below one cutoff length | derived | the kernel's density cap (Prop 40.3); causality, $p \le \rho$; Ceiling–Flamm, $2M/R = (\Lambda R)^2$ at $\bar\rho = \sigma$, the step's $2M_1/M_0 = 1$; GR's naked LTB dust run through the cap |
+| 134 | cosmic censorship under the cap: spherical dust forms no naked singularity, and the walled cap is reached only behind a horizon, so the maximal density is never visible | derived | the kernel's density cap (Prop 40.3); causality, $p \le \rho$; Ceiling–Flamm, $2M/R = (\Lambda R)^2$ at $\bar\rho = \sigma$, the step's $2M_1/M_0 = 1$; GR's naked LTB dust run through the cap |
 | 154 | the Penrose inequality on the closed leaf for a non-overhanging region with a convex or mean-convex star-shaped throat: $\mathcal M_a(S_{\rm eq}) \ge \mathcal M_a(S_h) \ge \sqrt{A_h/16\pi}\,(1 - A_h/4\pi a^2)$ | derived | the Newton-flux identity $\mathrm{div}(-T_1\nabla u) = R(\nu\cdot\hat w)$ on any hypersurface; Minkowski + isoperimetric |
 | 155 | Wald's charge on the Flamm horizon is $TS = M/2$; inside every static star the Komar charge is $F(m + 4\pi r^3p_r) = (m + 4\pi r^3p_r)/j$, exactly $m(r)$ for the uniform star | derived | the full turn in the plane of the advance (§30); the lapse as tilt times focusing (§83) with TOV; $j = 1/F$ (R3) |
 | 156 | horizon shear freezes at the wall: $\ell(\ell + 1) \le (2GM\Lambda)^2 = 6S$, so the quadrupole freezes at $S = 1$ nat, $M = 2\sqrt6\,M_{\rm end}$ | derived | $G\Lambda^2 = 6\pi$, $S = 4\pi GM^2$ |
@@ -6118,7 +6121,7 @@ there is nothing to find: an exclusion, and so a prediction, and the searches ag
 
 ---
 
-## §76. Cosmic censorship in KS: no singularity, and the ceiling is visible only below one cutoff length — Holds (`test_313`)
+## §76. Cosmic censorship in KS: no singularity, and the walled cap is reached only behind a horizon — Holds (`test_313`, `test_703`)
 *The pieces are in canon; this puts them together and runs them on GR's textbook counterexample.*
 
 ### §76.1 The statement
@@ -6134,9 +6137,20 @@ there is nothing to find: an exclusion, and so a prediction, and the searches ag
   $\bar\rho$ has $2M/R = \tfrac{8\pi}3\bar\rho R^2$; at $\bar\rho = \sigma = 9/4$ this is exactly $(\Lambda R)^2$. So a region at
   the ceiling turns the leaf edge-on, a horizon, once $R \ge 1/\Lambda$, and a region of mean density $\bar\rho$ once
   $R \ge \sqrt{\sigma/\bar\rho}/\Lambda$ (`test_313` P1).
-- **Together:** nothing ever diverges, and maximal density is visible only below one cutoff length,
-  which is below the measure's resolution (Proposition 40.4). Penrose's conjecture allows singularities so long as
-  they are clothed; KS has none, and clothes everything dense and large.
+- [E4/OS] **The walled cap is reached only behind a horizon.** The measure is over the corrugation below the wall
+  (Theorem 34k.10), so the kernel has to be positive on the walled modes, $\lvert k\rvert \le \Lambda$, not at every point;
+  pointwise $K > 0$ is sufficient. Let marginally bound spherical dust, on its own flat proper-time leaves
+  (Proposition 29.1), have no trapped sphere of areal radius $r_0$ or more: $2m(R) < \max(R, r_0)$. In each sector of the
+  unitary Hankel transform Cauchy–Schwarz bounds the spherical mean of $g^2$ on the sphere of radius $R$ by
+  $B(R) = (\Lambda^3/2\pi^2)\max_l X^{-3}\int_0^Xj_l^2x^2dx$ ($X = \Lambda R$), and integrating by parts against $dm$ gives
+  $\int\rho g^2 \le c(\Lambda r_0)\,\sigma\int g^2$ for every walled $g = \partial_\tau f$, with $c(0) = 0.169$ (exactly
+  $\tfrac16$ in the $l = 0$ sector, from $\int_0^\infty(u - \sin u)u^{-3}du = \pi/4$), $c(1) = 0.173$, and $c < 1$ for
+  $\Lambda r_0 \le 14.0$. So the advance stiffness stays positive on every walled mode until a sphere of radius about
+  $4.5\pi\ell$ is trapped (`test_703` P1–P5, C2). One length does both jobs: $\ell$ is the finest scale the walled modes
+  resolve and the radius at which ceiling density traps.
+- **Together:** nothing ever diverges, and the maximal density is never visible: the cap is reached only behind a
+  horizon. Penrose's conjecture allows singularities so long as they are clothed; KS has none, and in spherical symmetry
+  the wall clothes its cap.
 
 ### §76.2 GR's counterexample, run through KS
 - [OS] **In GR** (Eardley–Smarr 1979, Christodoulou 1984): marginally bound Lemaître–Tolman–Bondi dust with
@@ -6144,12 +6158,17 @@ there is nothing to find: an exclusion, and so a prediction, and the searches ag
   apparent horizon forms at $t_c(r) - 4M(r)/3$. For a cloud smaller than its free-fall scale every
   horizon forms after the central crash, so the central singularity is globally naked; a large cloud
   of the same profile is trapped first and covers it (`test_313` P2, three clouds and one covered).
-- [OS] **In KS:** the centre reaches the ceiling at $t^* = t_c(0)(1 - \sqrt{\rho_c/\sigma})$, before $t_c(0)$, with every
-  shell untrapped ($2M/R \le 0.1$), so the ceiling is reached at a visible point and the singularity at
-  $t_c(0)$ never forms (P3, to $10^{-8}$). By §76.1 the visible ceiling region is below one cutoff length.
+- [OS] **In KS:** general relativity's pointwise central density meets $\sigma$ at $t^* = t_c(0)(1 - \sqrt{\rho_c/\sigma})$,
+  with every shell untrapped ($2M/R \le 0.1$; P3, to $10^{-8}$), and that is not where the measure ends. The small
+  cloud's whole mass is $0.013211$, so no sphere of radius $\ell$ or more is ever trapped ($2M/\ell = 0.115$), and
+  gathered at one point it would take $0.81\%$ of the advance stiffness from any walled mode. The measure and its
+  reconstruction exist through $t_c(0)$: along general relativity's own profile the central density reaches $10^{10}$ while
+  the walled form stays at $0.0167$. Run as walled dust, every shell passes the centre and the cloud re-expands. The same
+  profile scaled up by $300$ ($M = 3.96$), naked in general relativity, meets the walled cap only while a sphere of radius
+  at least $14.5\ell$ is trapped (`test_703` P6–P8, C1).
 
 ### §76.3 At the ceiling, and beyond spherical symmetry
-- At the ceiling the kernel governs the leaf (Proposition 40.3), in place of GR's dust equations.
+- The cap is reached only behind a horizon (§76.1), and the hole ends in Proposition 41.5's final burst.
 - Beyond spherical symmetry the mean-density form becomes a hoop statement, Thorne's hoop conjecture in KS's form
   (ledger row 25).
 
@@ -9844,7 +9863,7 @@ the field that thaws today (Corollary 5.3, §85; ledger row 81).
 | §73 | — | References (arXiv and others) |
 | §74 | L27 | Yang–Mills on the walled leaf: finite, reflection positive and gapped on every leaf |
 | §75 | L28 | Simple connectivity is causal: one sentence in two signatures |
-| §76 | L29 | Cosmic censorship in KS: no singularity, and the ceiling is visible only below one cutoff length |
+| §76 | L29 | Cosmic censorship in KS: no singularity, and the walled cap is reached only behind a horizon |
 | §77 | L30 | Poincaré, the leaf in $E^4$, and the Möbius group |
 | §78 | L31 | Rows 31–37 of the matrix, and one stage operator under every row |
 | §79 | L32 | Five cells of rows 31–37: the TT sector speaks $P_3$, the count of ten, placement in the field and in holography, each shell a frame |

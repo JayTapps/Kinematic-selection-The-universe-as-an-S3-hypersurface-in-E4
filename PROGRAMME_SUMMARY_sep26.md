@@ -502,7 +502,7 @@ suite, and `KS_supersession_manifest_sep26.md` names the live file for every rol
 
 ## Deposits
 
-All at Zenodo. A concept DOI resolves to the current version. On 23 December the 32 deposited papers are at: 1.0 W8; 1.1 S6, N1; 1.2 M3, M8, M9, R1, R2, Q1, G2, M7; 1.3 M1, S4, W1, W2, M5; 1.4 M2, M6, M10, G1, S5, W4, W6; 1.5 M4, R3, S1, S2, W3, W5, W7; MA 6.2 and MB 5.2. Each paper leads with its own DOI,
+All at Zenodo. A concept DOI resolves to the current version. On 23 December the 32 deposited papers are at: 1.0 W8; 1.1 S6, N1; 1.2 M3, M8, M9, R1, R2, Q1, G2, M7; 1.3 M1, S4, W1, W2, M5; 1.4 M2, M6, M10, G1, S5, W4; 1.5 M4, R3, S1, S2, W3, W5, W6, W7; MA 6.2 and MB 5.2. Each paper leads with its own DOI,
 cites its companions by key and DOI, and carries in its own bundle every test it cites, with its run log. The sixteen
 physics papers of November 2026 (R1–W7) are the first series; W4 adds reflection positivity for every mass
 (Proposition 3.5, `test_652`). W8 completes the series: collapse as the conditional wavefunction on one leaf, with tests
@@ -545,7 +545,7 @@ places are listed in `links/links.json` and on its page at research.jtapps.co.uk
 | **W3** — No remnants: the end of evaporation at a causal ceiling, and what follows for cobordism, global symmetries and weak gravity | [10.5281/zenodo.24322843](https://doi.org/10.5281/zenodo.24322843) |
 | **W4** — Time from reconstruction: a timeless flat four-space, one advancing hypersurface, and the Lorentzian world it reconstructs | [10.5281/zenodo.24322833](https://doi.org/10.5281/zenodo.24322833) |
 | **W5** — A closed universe with a tension: what a flat four-space base excludes in cosmology, and where the data stand in November 2026 | [10.5281/zenodo.24322835](https://doi.org/10.5281/zenodo.24322835) |
-| **W6** — Censorship from a causal ceiling: no singularity forms, and the maximal density is visible only below one cutoff length | [10.5281/zenodo.24322839](https://doi.org/10.5281/zenodo.24322839) |
+| **W6** — Censorship from a causal ceiling: no singularity forms, and the maximal density is never visible | [10.5281/zenodo.24322839](https://doi.org/10.5281/zenodo.24322839) |
 | **W7** — The Einstein–Rosen bridge as one smooth leaf: one entropy, two saddles, and no pinch-off in a flat four-space base | [10.5281/zenodo.24322837](https://doi.org/10.5281/zenodo.24322837) |
 | **W8** — Collapse without spontaneous radiation: the conditional wavefunction on one leaf, the Diósi–Penrose energy as two lifts, and the quantum Jeans scale on a closed universe | [10.5281/zenodo.25023874](https://doi.org/10.5281/zenodo.25023874) |
 | **G2** — The price of a shared bit is the energy of a hypersurface: Euclidean tensor prices and the Steiner ladder in four dimensions | [10.5281/zenodo.25300589](https://doi.org/10.5281/zenodo.25300589) |
