@@ -6551,7 +6551,7 @@ at any sensitivity (§43.3; Donadi et al.; the Majorana Demonstrator).
 
 | row | result | status | routes |
 |---|------------------------------|------------|--------------------------|
-| 53 | RH: Weil's form is the Alexandrov–Fenchel deficit of the stack's form of pairs and ignitions, Pólya's kernel the round leaf; its negative squares number the quartets of zeros off the line; with RH (Alpöge, November 2026, Lean-certified) the form has exactly one positive direction | derived | Weil's criterion; Alexandrov–Fenchel as the Hodge index theorem; Krein–Langer's count; RH from Alpöge |
+| 53 | RH: Weil's form is the Alexandrov–Fenchel deficit of the stack's form of pairs and ignitions, Pólya's kernel the round leaf; its negative squares number the quartets of zeros off the line; with RH (Alpöge, November 2026, Lean-certified) the form has exactly one positive direction | derived | Weil's criterion; Alexandrov–Fenchel as the Hodge index theorem; Bombieri's count; RH from Alpöge |
 | 54 | the zeros' heights as free-fermion nodes (the zeros on the critical line by GRH, Alpöge 2026); the heights as a spectrum are row 199 | open | — |
 | 199 | Weil's form turned: the correlator from $\xi$ with no zero supplied, reflection positive with RH; the reconstruction's Hamiltonian has the zeros' heights as its spectrum, the first to $7\times10^{-19}$ | derived | Osterwalder–Schrader; Lagarias's Euclidean partner; RH from Alpöge |
 | 200 | the ladder counts the zeros off the line: $\kappa$ negative rungs of each parity, $2\kappa$ negative squares on the circle | derived | Stieltjes; Li; Heine |
@@ -9063,7 +9063,7 @@ leaf**, and $P$ is negative on the rest (§69.5; ledger row 53).
 [M] Write the zeros as $\rho = \tfrac12 + i\omega$, $\Omega_+$ for those with $\mathrm{Re}\,\omega > 0$, and $\kappa$ for the
 number of quartets $\{\pm\omega, \pm\bar\omega\}$ off the line.
 
-- **The count (unconditional).** On even profiles $W$ has exactly $\kappa$ negative squares, and on odd profiles exactly
+- **The count (unconditional; Bombieri's, by parity).** On even profiles $W$ has exactly $\kappa$ negative squares, and on odd profiles exactly
   $\kappa$; on even profiles $P$ has exactly $1 + \kappa$ positive squares, and on odd profiles at most $\kappa$. On even
   profiles $W(f, f) = 2\sum_{\Omega_+}m_\omega\hat f(\omega)^2$. A negative subspace of dimension above $\kappa$ contains
   an $f \ne 0$ with $\hat f$ real at one $\omega$ of each quartet, hence at all of $\Omega_+$, and then $W(f, f) \ge 0$.
@@ -9073,6 +9073,8 @@ number of quartets $\{\pm\omega, \pm\bar\omega\}$ off the line.
   negative. Odd profiles use $\hat f(z) = iz\,x^3q(x)$. For $P$, write $f = 2A(f)\Phi + f_\perp$: by §69.4 $P$ is one
   positive square plus $-W$ on $\{A = 0\}$, and on odd profiles $P = -2S^2 - W$ (`test_693` P5, P6: on eight odd
   Gaussian profiles, from pairs and ignitions alone, $P = -2BB^T - W$ to $3\times10^{-26}$, no positive eigenvalue).
+  The total, $2\kappa$, half the number of zeros off the line, is Bombieri's count for finitely many such zeros
+  (Rend. Mat. Acc. Lincei 11 (2000) 183); the split by parity, the count for $P$ and the infinite case are added here.
 - **With RH.** $\kappa = 0$, so $W \ge 0$ and $P$ has exactly one positive direction, $\Phi$, on every profile:
   $$P(\Phi, f)^2 \;\ge\; P(\Phi, \Phi)\,P(f, f),$$
   with equality on even profiles exactly when $\hat f$ vanishes at every zero. A closed convex leaf obeys
@@ -9091,12 +9093,17 @@ number of quartets $\{\pm\omega, \pm\bar\omega\}$ off the line.
 - **Pólya's kernel is the heat trace with no Gaussian in log-scale:** $\Phi(u) = 2x^{3/4}\,\tfrac{d}{dx}\big(x^{3/2}\psi'(x)\big)$
   at $x = e^{4u}$, and $H_0(z) = \tfrac18\Xi(z/2)$, so the stack sits at de Bruijn–Newman time $0$ (P8), the apex
   Rodgers and Tao's $\Lambda \ge 0$ allows (§54.8, "No slack").
+- **The levels matter** (`test_699`). The signature needs the ignitions at the conformal levels $\ln n$. Moved to the
+  bare spectrum $\ln\sqrt{n^2 - 1}$, weights unchanged, the form on the nine even profiles of §69.4 has five positive
+  directions in place of one (four on a second family), stable with the ignitions summed to $n = 16000$; moving every
+  ignition by the same $0.144$ breaks it too. The bare spectrum is the one that fixes $G$ (Remark 34j.11) and the
+  levels the ones that carry $\xi$ exactly (§54.5): gravity and RH read the leaf through its two spectra.
 
 *Where it sits.* A known landing, by KS's route. The pole's term in Weil's form is rank one, so "one positive direction"
 is Weil's criterion in signature form. What the stack supplies is which direction it is, Pólya's kernel, the heat trace of
 the levels with its continuum removed and the stack's round leaf, and that the signature is Alexandrov–Fenchel's (§34g), the
-convex form of the Hodge index theorem behind Weil's proof for curves. The count is Krein and Langer's index theory applied
-to Weil's form, and the reconstruction is Osterwalder and Schrader's. What comes out clean is that one form, built only from
+convex form of the Hodge index theorem behind Weil's proof for curves. The count is Bombieri's (2000), here split by parity, and
+the reconstruction is Osterwalder and Schrader's. What comes out clean is that one form, built only from
 the measure's pairs and ignitions, carries all three: its signature is RH, its index counts the zeros off the line, and
 turned through §4 it is a correlator whose Hamiltonian has the zeros' heights as its spectrum. The input is RH itself, as
 other derived rows take Perelman's or Rodgers and Tao's theorem.
