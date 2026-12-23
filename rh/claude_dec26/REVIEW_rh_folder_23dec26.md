@@ -20,10 +20,10 @@ Every fix below comes with the proof or the check that shows it.
 | `fable_nov26/scripts` (x01–x26) | 31 | 319 | 15 |
 | **All** | **51** | **434** | **15** |
 
-Every script exits 0, and the whole rerun takes 1149 s on two cores. All 15 FAIL lines sit in seven of Fable's
-November exploration scripts (x12, x16, x17, x17b, x17c, x21, x21b). Each one matches its archived log exactly. They
-are first attempts that were left failing on purpose and then posed again (x16 says so itself: "II-6's first-posed
-gate is left failing on purpose; see II-6b"). They record failed routes, not regressions.
+Every script exits 0, and the whole rerun takes 1149 s on two cores. The 15 FAIL lines are 8 failing checks and 7
+"SOME FAIL" summary lines, in seven of Fable's November exploration scripts (x12, x16, x17, x17b, x17c, x21, x21b). Each
+matches its archived log exactly, so nothing has regressed. x16 says that its failing gate was left on purpose and posed
+again as II-6b; x17 and x21 were posed again in x17b, x17c and x21b.
 
 The December side notes' own counts agree with the rerun, script by script. There is one exception: the comparison
 script gives 7 checks, but `explore_rh_programmes_comparison_2026-12-21.md` says "8/8" (the companion note says
@@ -43,9 +43,11 @@ an off-line zero hides in the moment data; here it shows up as one sector with t
 **Theorem A(1): Pólya's kernel is the one positive direction.** This is canon row 171 (§69.4, `test_664`), and it is
 unconditional. c02 P5 recomputes it: A(Φ) = ξ(1) = 1/2, Φ's transform is ξ(1/2 + iz), and it vanishes at γ₁ to
 1e-28. A(2) is row 171 together with RH (Alpöge). A(3), the counterfactual with the gravity wall, is the KS part:
-replace the conformal wall n by √(n² − 1) and the prime form's signature goes from n₊ = 1 to n₊ = 6 (x22, which
-passes). The same wall that fixes σ and G is the one that makes the form Lorentzian. That is an expected landing on
-the wall route, and it deserves a sentence in §69.4.
+replace the conformal levels n by the bare spectrum √(n² − 1) and the prime form's signature goes from n₊ = 1 to
+n₊ = 6 (x22; 5 on even profiles alone, x26). The bare spectrum is the one that fixes σ and G (row 165), and it is the one
+that breaks the signature. The conformal levels keep it. Derivation §54.5 already has the two jobs apart: "The slope's
+spectrum gives gravity; the conformal level's gives exact ξ." *(Corrected 23 December: this paragraph first said the two
+were the same wall.)*
 
 **The odd-sphere determinant tower (Prop. 2.2).** ln det_ζ B on S^(2m+1) is a ℚ-combination of ζ(2j+1)/π^(2j) with
 a nonzero top coefficient, unconditionally. c02 P1 checks m = 1, 2, 3. This is the turn and the kernel route
@@ -131,8 +133,8 @@ together, and it is exact.
   numbered test built from the DH script, the Toda threshold script and c02 P10.
 - **Prop. 2.2's tower**, with the corrected coefficient: beside row 164 / §112.9's odd-sphere towers.
 - **Theorem A(3)**, the gravity-wall counterfactual (n₊ = 6): a remark in §69.4 under row 171.
-- **Row 53 keeps its status.** Theorem A(2) writes W exactly as the Alexandrov–Fenchel deficit of P, with Φ as the
-  round leaf, but that algebra is already row 171's `test_664` P3, and the positivity is RH's. The open step (a
-  KS-native reason for P's signature (1, ∞)) remains the target.
+- **Row 53 is done** *(corrected 23 December, Jay; this first said it keeps its status)*. W is the Alexandrov–Fenchel
+  deficit of the stack's own form P with Φ as the round leaf (row 171), and RH makes it non-negative. The changes canon
+  needs are noted separately and are not applied yet.
 - **Not for canon:** F(2), F(3), D(2)'s Haar label, 8.2 read as a shtuka for ζ, and the BSD pole, for the reasons in
   §3.
