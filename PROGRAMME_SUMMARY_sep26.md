@@ -562,7 +562,7 @@ places are listed in `links/links.json` and on its page at research.jtapps.co.uk
 | Paper 9 — the quermassintegral ladder and the parts of the gravitational action (replaced by G1) | [10.5281/zenodo.22844252](https://doi.org/10.5281/zenodo.22844252) |
 | Paper 10 — the thermodynamics of the quermassintegral ladder (replaced by G1) | [10.5281/zenodo.22844277](https://doi.org/10.5281/zenodo.22844277) |
 | Paper 11 — the Euclidean measure: tension, the causal ceiling, reconstruction | [10.5281/zenodo.22844308](https://doi.org/10.5281/zenodo.22844308) |
-| Master derivation — the complete mathematical derivation, with the status ledger (concept; current version 4.4, [10.5281/zenodo.25536457](https://doi.org/10.5281/zenodo.25536457)) | [10.5281/zenodo.22260676](https://doi.org/10.5281/zenodo.22260676) |
+| Master derivation — the complete mathematical derivation, with the status ledger (concept; current version 4.5, [10.5281/zenodo.25584297](https://doi.org/10.5281/zenodo.25584297)) | [10.5281/zenodo.22260676](https://doi.org/10.5281/zenodo.22260676) |
 | Synthesis — the framework stated, with the complete derivation (concept; current version 3.4, [10.5281/zenodo.25536510](https://doi.org/10.5281/zenodo.25536510)) | [10.5281/zenodo.22844356](https://doi.org/10.5281/zenodo.22844356) |
 | Mathematics paper 1 — the Einstein adjugate and the Codazzi obstruction (replaced by MA) | [10.5281/zenodo.21978286](https://doi.org/10.5281/zenodo.21978286) |
 | Mathematics paper 2 — meagerness of the realizable set (replaced by MA and MB) | [10.5281/zenodo.22171949](https://doi.org/10.5281/zenodo.22171949) |
