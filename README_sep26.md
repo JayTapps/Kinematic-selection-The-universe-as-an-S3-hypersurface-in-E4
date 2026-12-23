@@ -280,7 +280,7 @@ $\mathrm{adj}\,\mathbb M$. What is new is the analysis of the operator (MA) and 
 
 ## Deposits
 
-All at Zenodo. A concept DOI resolves to the current version. On 23 December the 32 deposited papers are at: 1.0 W8, N1; 1.1 S6; 1.2 M3, M8, M9, R1, R2, Q1, G2, M7; 1.3 M1, M2, S4, W1, W2, M5; 1.4 M6, M10, G1, S5, W3, W4, W6; 1.5 M4, R3, S1, S2, W5, W7; MA 6.2 and MB 5.2. Each paper leads with its own DOI,
+All at Zenodo. A concept DOI resolves to the current version. On 23 December the 32 deposited papers are at: 1.0 W8; 1.1 S6, N1; 1.2 M3, M8, M9, R1, R2, Q1, G2, M7; 1.3 M1, S4, W1, W2, M5; 1.4 M2, M6, M10, G1, S5, W4, W6; 1.5 M4, R3, S1, S2, W3, W5, W7; MA 6.2 and MB 5.2. Each paper leads with its own DOI,
 cites its companions by key and DOI, and carries in its own bundle every test it cites, with its run log. The sixteen
 physics papers of November 2026 (R1–W7) are the first series; W4 adds reflection positivity for every mass
 (Proposition 3.5, `test_652`). W8 completes the series: collapse as the conditional wavefunction on one leaf, with tests
