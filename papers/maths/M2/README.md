@@ -17,7 +17,8 @@
 | `scripts/test_3036_ext_a2_pythagorean_flat_h3_step7.py` | flat Lorentzian metric $P(L)$, $O(2)\times O(2)$ family, Pythagorean orthogonal coordinates (partial-fraction trio, 3 curl–Lamé identities, 6 straightened characteristics), Flat-Surface Distance Theorem on $S^3$, conformal Schouten PDE & global $H^3$ solution, global $(X, V, w, \varphi)$ lock, weighted-curvature identity, Combescure/mixed-volume shift identity, experimental BFGS scan on $\mathcal H_2\oplus\mathcal H_3$ with rank-1 barrier (12 checks) |
 | `scripts/test_3043_m2_ferus_ambient_lame_and_h3.py` | exact ambient $\mathbb R^4$ Schwarz obstruction & closed-form Ferus potentials for all three rank-1 families including tangent developables, exact $e_k(\ln H_i^2) = 2a_{ki}$ Lamé 1-form closedness, $O(2)\times O(2)$ multi-valued $X$ & eigenvalue gaps, full 2-parameter global $H^3$ family $f_{A,B}$, global Ferus–Steiner cubic pairing, controls (9 checks) |
 | `scripts/test_3055_darboux_egorov_all_n.py` | Darboux–Egorov in every dimension $n \ge 3$: alternating flat signature, Pythagorean law, closed-Lamé rank $n - 2$, uniqueness of $S_2(L)$ at $n = 3$, finite-$\pi_1$ obstruction, and Dubrovin pencil (8 checks) |
-| `RUN_LOG.txt` | verbatim output of all seven scripts under `python3 -I` (65 checks, all pass) |
+| `scripts/test_3103_m2_rank_one_tangent_space.py` | Theorem 3.3(2) in full: the rank-one tangent space at a rank-one matrix, the structure of the three ruled families (two nondegenerate tangent rulings, $\alpha = \lambda(1 - h^2)$), the extension through the tangent rulings by Whitney's even functions, the polarised Saint-Venant identity, controls (9 checks) |
+| `RUN_LOG.txt` | verbatim output of all eight scripts under `python3 -I` (74 checks, all pass) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check (`P1`, `P2`, …) that reproduce it.
