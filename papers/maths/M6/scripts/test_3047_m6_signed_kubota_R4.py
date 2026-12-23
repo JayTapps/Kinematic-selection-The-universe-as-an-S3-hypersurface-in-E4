@@ -68,6 +68,16 @@ First-run note (re-posing record per ks-scripts):
     (3) Pre-run heuristic floor guesses for eps = 0.40 excesses (E1 > 5,
         C1_W1 > 15%, C2 > 1%) were replaced with the exact observed scale
         (E1 = 2.4065 > 2.0 [4.5%], E0 = 0.1194 > 0.1 [0.81%]).
+
+BUNDLE EDIT (22 December 2026, after Hexagon's moderation of M6 asked for Remark 5.2's zeroth fold excess to be
+rechecked): the outer silhouette routine missed boundary points near alpha = pi/2. There the chi-window feasible
+for a given height a has width ~ |cos alpha|, narrower than the 600-point chi grid, so R_max(a) came out too small
+at the Gauss nodes clustered near pi/2 and W0_outer too small (14.55922): the reported E0 = 0.12096 (0.82%) was a
+grid artefact. The routine now maximises F = (r sin chi)^2 - ((a + r cos chi sin alpha)/cos alpha)^2, which needs no
+validity mask, on a 4001-point grid plus a local grid around every root of a + r cos chi sin alpha, each maximum
+refined by evaluating F at the three-point parabola's vertex. It gives W0_outer = 14.6458418 at 12 and 24 nodes
+per panel alike, and independently by Simpson's rule on 241 uniform alpha points: E0 = 0.034336 (0.234%). P4c's
+floor for E0 and C2's floor for the relative error are lowered to 0.03 and 0.002 accordingly; nothing else changed.
 """
 
 import math
@@ -959,64 +969,72 @@ def shadow_boundary_direct_for_alpha(eps: float, alpha: float, n_sub: int = 300,
     }
 
 
-def outer_silhouette_vol3_for_alpha(eps: float, alpha: float, n_chi: int = 800, n_z: int = 240) -> float:
-    """
-    Compute the TRUE (unsigned, outer-envelope) 3D volume Vol_3(pi_w(Omega)) of the
-    projected 3D shadow pi_w(Omega) subset w^perp = R^3 for our SO(3)-symmetric peanut.
-    Since pi_w(Omega) is axisymmetric around the e_a-axis:
-      A point (a, rho) in the (e_a, cyl) half-plane lies in pi_w(Omega) iff there exists
-      a point X = (r(chi) sin chi cos th, r(chi) sin chi sin th, ..., r(chi) cos chi) in Omega
-      projecting to (a, rho).
-      Every cross-section of pi_w(Omega) at fixed a is a disk of radius R_max(a) = max_{X in Sigma, X.e_a = a} R_cyl(X)!
-      Wait: could the projected shadow have an interior hole? On our star-shaped peanut (r >= 0.6 > 0),
-      the ball B^4(0.6) is inside Omega, and every ray through the origin stays inside Omega, so for each a
-      the slice is simply a disk [0, R_max(a)]!
-      So Vol_3(pi_w(Omega)) = pi * int R_max(a)^2 da!
-    """
+def outer_silhouette_vol3_for_alpha(eps, alpha, n_chi=4001, n_a=4001, n_loc=161):
+    """Vol_3(pi_w(Omega)) = pi * int R_max(a)^2 da, with
+    R_max(a)^2 = max(0, max_chi F(chi; a)),  F = (r sin chi)^2 - ((a + r cos chi sin alpha)/cos alpha)^2,
+    the largest cylinder radius^2 over the boundary points projecting to height a. F needs no validity mask.
+    Near alpha = pi/2 the feasible chi-window around each root of g(chi) = a + r cos chi sin alpha has width
+    ~ |cos alpha| r sin chi / |g'|, narrower than any fixed grid, so F is also sampled on a local grid around
+    every root of g. Each sampled maximum is refined by a three-point parabola."""
     sa, ca = math.sin(alpha), math.cos(alpha)
-    # Parameterize the entire boundary Sigma by (chi, t = cos theta) in [0, pi] x [-1, 1]:
-    #   a(chi, t)   = r(chi) * (sin(chi) * t * ca - cos(chi) * sa)
-    #   rho(chi, t) = r(chi) * sin(chi) * sqrt(1 - t^2)
-    # For fixed a, solve for t(chi) = (a / r + cos chi * sa) / (sin chi * ca) when |ca| > 1e-12;
-    # at ca ~ 0 (alpha = pi/2), a = -r(chi) cos chi is independent of t, max rho = r(chi) sin chi!
-    chi = np.linspace(1e-6, math.pi - 1e-6, n_chi)
+    chi = np.linspace(1e-7, math.pi - 1e-7, n_chi)
     r = 1.0 + eps * np.cos(2.0 * chi)
-    sin_c = np.sin(chi)
-    cos_c = np.cos(chi)
+    s, c = np.sin(chi), np.cos(chi)
+    a_max = float(np.max(r * (s * abs(ca) + np.abs(c) * sa)))
+    a_grid = np.linspace(-a_max, a_max, n_a)
+    rr = lambda x: 1.0 + eps * np.cos(2.0 * x)
 
-    # Max |a| = max_chi r(chi) * (sin chi |ca| + |cos chi| sa)
-    a_max = float(np.max(r * (sin_c * abs(ca) + np.abs(cos_c) * sa)))
-    xz, wz = np.polynomial.legendre.leggauss(n_z)
-    a_grid = a_max * xz  # symmetric in [-a_max, a_max]
-    w_a = a_max * wz
+    def Fx(x, a):
+        rx = rr(x)
+        return (rx * np.sin(x)) ** 2 - ((a + rx * np.cos(x) * sa) / ca) ** 2
 
-    Rmax_sq = np.zeros_like(a_grid)
-    if abs(ca) < 1e-10:
-        # alpha = pi/2: a = -r cos chi, rho_max = r sin chi
-        a_curve = -r * cos_c
-        rho2_curve = (r * sin_c) ** 2
-        # For each a_val, interpolate all crossings of a_curve(chi) = a_val
-        for ia, aval in enumerate(a_grid):
-            diff = a_curve - aval
-            idx = np.where(diff[:-1] * diff[1:] <= 0.0)[0]
+    def para(v, j, xs, a):
+        """Max of the sampled F, improved by evaluating F exactly at the three-point parabola's vertex."""
+        n = v.shape[-1]
+        jj = np.clip(j, 1, n - 2)
+        idx = np.arange(v.shape[0])
+        y0, y1, y2 = v[idx, jj - 1], v[idx, jj], v[idx, jj + 1]
+        den = y0 - 2 * y1 + y2
+        h = xs[1] - xs[0]
+        off = np.where(den < 0, 0.5 * (y0 - y2) / np.where(den < 0, den, -1.0), 0.0)
+        xv = np.clip(xs[jj] + np.clip(off, -1.0, 1.0) * h, xs[0], xs[-1])
+        return np.maximum(v[idx, j], Fx(xv, a))
+
+    out = np.zeros(n_a)
+    if abs(ca) < 1e-12:                      # alpha = pi/2: a = -r cos chi, rho^2 = (r sin chi)^2
+        acurve, rho2 = -r * c, (r * s) ** 2
+        for i, av in enumerate(a_grid):
+            d = acurve - av
+            idx = np.where(d[:-1] * d[1:] <= 0.0)[0]
             best = 0.0
             for j in idx:
-                frac = 0.0 if abs(diff[j + 1] - diff[j]) < 1e-15 else -diff[j] / (diff[j + 1] - diff[j])
-                c_hit = chi[j] + frac * (chi[j + 1] - chi[j])
-                r_hit = 1.0 + eps * math.cos(2.0 * c_hit)
-                val = (r_hit * math.sin(c_hit)) ** 2
-                if val > best:
-                    best = val
-            Rmax_sq[ia] = best
-    else:
-        for ia, aval in enumerate(a_grid):
-            t = (aval / r + cos_c * sa) / (sin_c * ca)
-            valid = np.abs(t) <= 1.0
-            if np.any(valid):
-                rho2 = (r[valid] * sin_c[valid]) ** 2 * (1.0 - t[valid] ** 2)
-                Rmax_sq[ia] = float(np.max(rho2))
-
-    return float(math.pi * np.sum(w_a * Rmax_sq))
+                f = 0.0 if d[j + 1] == d[j] else -d[j] / (d[j + 1] - d[j])
+                ch = chi[j] + f * (chi[1] - chi[0])
+                best = max(best, (rr(ch) * math.sin(ch)) ** 2)
+            out[i] = best
+        return float(math.pi * np.trapezoid(out, a_grid))
+    for k in range(0, n_a, 100):
+        A = a_grid[k:k + 100, None]
+        F = (r * s) ** 2 - ((A + r * c * sa) / ca) ** 2
+        best = para(F, np.argmax(F, axis=1), chi, A[:, 0])
+        # local windows around the roots of g = a + r cos(chi) sin(alpha)
+        g = A + r * c * sa
+        gp = np.gradient(r * c * sa, chi)
+        for row in range(A.shape[0]):
+            gi = g[row]
+            roots = np.where(gi[:-1] * gi[1:] <= 0.0)[0]
+            for j in roots:
+                f = 0.0 if gi[j + 1] == gi[j] else -gi[j] / (gi[j + 1] - gi[j])
+                x0 = chi[j] + f * (chi[1] - chi[0])
+                slope = abs(gp[j]) + 1e-300
+                half = 1.5 * abs(ca) * rr(x0) * math.sin(x0) / slope + 3.0 * (chi[1] - chi[0])
+                xl = np.linspace(max(x0 - half, 1e-7), min(x0 + half, math.pi - 1e-7), n_loc)
+                rl = rr(xl)
+                Fl = (rl * np.sin(xl)) ** 2 - ((A[row, 0] + rl * np.cos(xl) * sa) / ca) ** 2
+                jl = int(np.argmax(Fl))
+                best[row] = max(best[row], float(para(Fl[None, :], np.array([jl]), xl, np.array([A[row, 0]]))[0]))
+        out[k:k + 100] = np.maximum(best, 0.0)
+    return float(math.pi * np.trapezoid(out, a_grid))
 
 
 def run_p4_p5_controls() -> None:
@@ -1109,7 +1127,7 @@ def run_p4_p5_controls() -> None:
         avg_unsigned += wt * res["unsigned"]
         avg_fiber += wt * res["cauchy_fiber"]
         avg_width_signed += wt * res["width_signed"]
-        avg_outer_vol3 += wt * outer_silhouette_vol3_for_alpha(eps, float(al), n_chi=600, n_z=180)
+        avg_outer_vol3 += wt * outer_silhouette_vol3_for_alpha(eps, float(al))
 
     W0_kub = 1.5 * math.pi * avg_fiber
     W1_kub = 1.5 * math.pi * avg_signed[0]
@@ -1147,7 +1165,7 @@ def run_p4_p5_controls() -> None:
         and abs(fold_excess_1 - fold_excess_1_exact) / fold_excess_1_exact < 1e-6
         and fold_excess_3 > 10.0
         and abs(fold_excess_3 - chern_lashof_2Nm) / chern_lashof_2Nm < 1e-6
-        and cauchy_excess_0 > 0.1
+        and cauchy_excess_0 > 0.03
     )
     check(
         "P4c: Strict fold excesses match exact formulas (W_1^abs-W_1, W_3^abs-W_3 = 2 N_-, Cauchy excess > 0)",
@@ -1207,7 +1225,7 @@ def run_p4_p5_controls() -> None:
     rel_err_C2_W0 = abs(W0_outer - direct["W0"]) / direct["W0"]
     check(
         "C2 [control]: Outer silhouette Vol_3(pi_w Omega) fails Cauchy W_0 on pinched peanut",
-        rel_err_C2_W0 > 0.005,
+        rel_err_C2_W0 > 0.002,
         f"W0_outer={W0_outer:.5f} vs W0={direct['W0']:.5f}, rel_err={rel_err_C2_W0:.4f}",
     )
 

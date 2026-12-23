@@ -4,13 +4,13 @@ Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_3047_m6_signed_kubota_R4 | 13 | 13 | 0 | 0 | 2 s |
-| test_3056_signed_kubota_and_simons_cones | 8 | 8 | 0 | 0 | 4 s |
+| test_3047_m6_signed_kubota_R4 | 13 | 13 | 0 | 0 | 30 s |
+| test_3056_signed_kubota_and_simons_cones | 8 | 8 | 0 | 0 | 6 s |
 
 Total: 21 checks, 0 failures.
 
 ```
-################ test_3047_m6_signed_kubota_R4.py   (exit 0, 2 s)
+################ test_3047_m6_signed_kubota_R4.py   (exit 0, 30 s)
 === test_3047_m6_signed_kubota_R4.py ===
 [PASS] P1a: Symbolic Schur-complement & Reilly identities <T_r w, Kw> = kappa_w * sigma_r(K_proj) (r=0,1,2)  (all 6 polynomial differences identically 0)
 [PASS] P1b: Exact S^2_x averages give (1/3)sigma_1, (2/3)sigma_2, sigma_3  (avgs = (k1/3 + k2/3 + k3/3, 2*k1*k2/3 + 2*k1*k3/3 + 2*k2*k3/3, k1*k2*k3))
@@ -20,15 +20,15 @@ Total: 21 checks, 0 failures.
 [PASS] P4-setup: Folded radial graph r = 1 + 0.40 cos(2 chi) crosses seams (min k_chi < 0, N_- > 0, W_3 = 2 pi^2)  (min_kc=-2.7777, N_-=7.1672, |W3-2pi^2|=4.76e-13)
 [PASS] P4a: Pointwise Stokes identity on Omega_+(w) matches 3D-projected Gamma_w (r=0,1,2) in 3-comp & 1-comp regimes  (alpha_crit=0.293454, n_components=[3, 1], max_rel_err=8.481e-16)
 [PASS] P4b: S^3-averaged Signed Kubota recovers W_0, W_1, W_2 (H_2 & 1D width), W_3 on folded graph  (max_rel_err=4.417e-12, W_direct=[14.68018, 53.01552, 59.72545, 19.73921])
-[PASS] P4c: Strict fold excesses match exact formulas (W_1^abs-W_1, W_3^abs-W_3 = 2 N_-, Cauchy excess > 0)  (E1=2.406528 (exact 2.406528), E3=14.334441 (2N_-=14.334441), E0=0.12096)
+[PASS] P4c: Strict fold excesses match exact formulas (W_1^abs-W_1, W_3^abs-W_3 = 2 N_-, Cauchy excess > 0)  (E1=2.406528 (exact 2.406528), E3=14.334441 (2N_-=14.334441), E0=0.03434)
 [PASS] P5: Intrinsic U-formulation: W_2 integrand invariant under K <-> tilde_K; W_1, W_3 carry sgn(det K)  (both_branches=True, diffs=(0.0e+00, 0.0e+00, 0.0e+00))
 [PASS] C1 [control]: Unsigned shadow-boundary integrals fail W_1, W_2, W_3 on folded graph  (rel_errs=(W1:0.0454, W2:0.1664, W3:0.7262))
-[PASS] C2 [control]: Outer silhouette Vol_3(pi_w Omega) fails Cauchy W_0 on pinched peanut  (W0_outer=14.55922 vs W0=14.68018, rel_err=0.0082)
+[PASS] C2 [control]: Outer silhouette Vol_3(pi_w Omega) fails Cauchy W_0 on pinched peanut  (W0_outer=14.64584 vs W0=14.68018, rel_err=0.0023)
 [PASS] C3 [control]: Dropping sgn(det K) in intrinsic W_3 yields J_abs != 2 pi^2  (J_abs=34.07365 vs W3=2pi^2=19.73921, rel_err=0.7262)
 
 SUMMARY: 13 PASS, 0 FAIL
 
-################ test_3056_signed_kubota_and_simons_cones.py   (exit 0, 4 s)
+################ test_3056_signed_kubota_and_simons_cones.py   (exit 0, 6 s)
 === test_3056_signed_kubota_and_simons_cones.py ===
 [PASS] P1_theorem_1_1_generating_function_and_newton_schur :: n=2 symbolic (r=0..1); n=3 symbolic (r=0..2); n=4 symbolic (r=0..3); n=5 exact rational
 [PASS] P2_theorem_2_1_stokes_bridge_signed_kubota_dumbbell_and_parity :: rotational primitive exact (n=2..5); dumbbell bulge kw=12*sqrt(5)/5, waist kw=-2, fold excess=2*C(n-1,r)*om_{n-1}; S^n Kubota exact (n=2..6)

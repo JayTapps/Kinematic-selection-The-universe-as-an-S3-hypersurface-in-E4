@@ -1,6 +1,6 @@
 # Verification bundle
 
-**Paper.** J. Thrussell, *The linearised realizability operator at the round odd sphere is Branson's intertwiner: Cotton–York duality, $\zeta_{TT}^{(n)}(0) = \dim SO(n+1, 1)$, exact functional determinants, and spin-2/spin-0 trace duality* (December 2026).
+**Paper.** J. Thrussell, *The linearised realizability operator at the round odd spheres is the linearised Cotton operator, and on $S^3$ Branson's spin-2 intertwiner: Cotton–York duality, $\zeta_{TT}^{(n)}(0) = \dim SO(n+1, 1)$, exact functional determinants, and spin-2/spin-0 trace duality* (December 2026).
 **This record** carries the paper, its verification scripts and their run log: concept DOI [10.5281/zenodo.25017114](https://doi.org/10.5281/zenodo.25017114).
 **Companions:** [MA] DOI [10.5281/zenodo.23765514](https://doi.org/10.5281/zenodo.23765514); [MB] DOI [10.5281/zenodo.23805266](https://doi.org/10.5281/zenodo.23805266).
 **Programme archive:** concept DOI [10.5281/zenodo.21264118](https://doi.org/10.5281/zenodo.21264118).
@@ -10,7 +10,7 @@
 | path | what |
 |---|---|
 | `paper/M4.pdf`, `paper/M4.md` | the paper and its source |
-| `scripts/test_333_zeta_count_scope.py` | analytic Hurwitz continuation of $\zeta_{TT}(0) = 10$ on even-power multipliers and sharp odd-power counterexamples ($112/9$, $313/36$, $26/3$) (4 checks) |
+| `scripts/test_333_zeta_count_scope.py` | analytic Hurwitz continuation of $\zeta_{TT}(0) = 10$ on even-power multipliers and the odd-power families ($112/9$, $313/36$, $26/3$) (4 checks) |
 | `scripts/test_336_round_sphere_linearisation.py` | $TT$ factorisation $DF_\gamma = \operatorname{Cod}\circ\tfrac{1}{2}(-\Delta+2)$, level-3 $SU(2)$ identity, augmented symbol, $\zeta_{TT}(0) = 10$ and $\ln\det_\zeta P_3|_{TT} = -14.0371968\ldots$ (5 checks total; P1–P4 serve M4) |
 | `scripts/test_625_dF_equals_dC.py` | exact rational dual-number verification of $DF_\gamma(H) = DC_\gamma(H)$ pointwise on all $\operatorname{Sym}^2 T^*S^3$ + conformal/Lie controls (2 checks) |
 | `scripts/test_627_zeta_tt_count.py` | Gilkey–Lichnerowicz York–Hodge mode-count table ($TT = +10$, $\operatorname{im}\mathcal K = -5 - 5$, Obata scalar shape $= -5$, full bundles $= 0$, odd-power control) (5 checks) |
@@ -23,7 +23,8 @@
 | `scripts/test_3040_ext_f_odd_dims_helicity_regge.py` | odd-sphere Lovelock variation $\delta\mathbb M^{(n)} = \tfrac{1}{n-2}\delta(-G)$, $DF^{(n)}_\gamma = DC_\gamma$, gaps $288, 120, \tfrac{2688}{25}$, $SO(n+1)$ Weyl dimensions & $\zeta_{TT}^{(n)}(0) = 10, 21, 36, 55, 78$ ($n=3,5,7,9,11$), controls (12 checks total; P1a–P1c, C1a serve M4) |
 | `scripts/test_3045_m4_exact_determinants_and_duality.py` | exact symbolic + 50-digit closed forms for $\ln\det_\zeta$ of $P_1, P_3, \tfrac{1}{2}P_3^2, \tfrac{1}{16}P_1P_3$ on $TT(S^3)$, $(B^2-4)$ on scalar shape modes, and $DF^{(5)*}_\gamma DF^{(5)}_\gamma|_{TT}$ on $S^5$; universal odd-power cancellation & zero multiplicative anomaly + controls (5 checks) |
 | `scripts/test_3052_calabi_bgg_and_dtn_symbol.py` | curved Calabi–BGG exactness on strictly convex realizable $S^3$, Gauss-map pullback, Kontsevich–Vishik odd-class symbols $\Pi_0$–$\Pi_{-3}$ giving $\zeta_{\mathcal S(g_0)}(0) = 10$ across the convex cone (7 checks total; P1–P2, C1–C2 serve M4) |
-| `RUN_LOG.txt` | verbatim output of all thirteen scripts under `python3 -I` (71 checks, all pass) |
+| `scripts/test_691_zeta_tt_exact_shift_rule.py` | the exact rule $\zeta_{TT,\lambda}(0) = 10 + (8c_1 - 2c_3)/p$: odd powers beyond $n^{-3}$ leave $10$, $4c_1 = c_3$ leaves $10$, a mixed multiplier gives $173/16$, Theorem 3.1(2)'s families recovered, and a failing control (6 checks) |
+| `RUN_LOG.txt` | verbatim output of all fourteen scripts under `python3 -I` (77 checks, all pass) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check (`P1`, `P2`, …) that reproduce it.

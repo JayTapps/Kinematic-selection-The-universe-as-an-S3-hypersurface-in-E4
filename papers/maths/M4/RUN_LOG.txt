@@ -4,24 +4,25 @@ Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_3017_items_6_to_13 | 9 | 9 | 0 | 0 | 1 s |
-| test_3018_smarr_measure_bridge | 7 | 7 | 0 | 0 | 1 s |
-| test_3040_ext_f_odd_dims_helicity_regge | 12 | 12 | 0 | 0 | 2 s |
-| test_3045_m4_exact_determinants_and_duality | 5 | 5 | 0 | 0 | 4 s |
-| test_3052_calabi_bgg_and_dtn_symbol | 7 | 7 | 0 | 0 | 15 s |
-| test_333_zeta_count_scope | 4 | 4 | 0 | 0 | 7 s |
-| test_336_round_sphere_linearisation | 5 | 5 | 0 | 0 | 22 s |
-| test_625_dF_equals_dC | 2 | 2 | 0 | 0 | 40 s |
+| test_3017_items_6_to_13 | 9 | 9 | 0 | 0 | 0 s |
+| test_3018_smarr_measure_bridge | 7 | 7 | 0 | 0 | 0 s |
+| test_3040_ext_f_odd_dims_helicity_regge | 12 | 12 | 0 | 0 | 4 s |
+| test_3045_m4_exact_determinants_and_duality | 5 | 5 | 0 | 0 | 7 s |
+| test_3052_calabi_bgg_and_dtn_symbol | 7 | 7 | 0 | 0 | 22 s |
+| test_333_zeta_count_scope | 4 | 4 | 0 | 0 | 11 s |
+| test_336_round_sphere_linearisation | 5 | 5 | 0 | 0 | 34 s |
+| test_625_dF_equals_dC | 2 | 2 | 0 | 0 | 58 s |
 | test_627_zeta_tt_count | 5 | 5 | 0 | 0 | 1 s |
-| test_629_branson_intertwiner | 2 | 2 | 0 | 0 | 44 s |
+| test_629_branson_intertwiner | 2 | 2 | 0 | 0 | 59 s |
 | test_631_gemini_extensions_two | 1 | 1 | 0 | 0 | 1 s |
 | test_662_lift_and_corrugation | 5 | 5 | 0 | 0 | 1 s |
 | test_672_ext_theorem38_zeta_tt_odd_spheres | 7 | 7 | 0 | 0 | 1 s |
+| test_691_zeta_tt_exact_shift_rule | 6 | 6 | 0 | 0 | 25 s |
 
-Total: 71 checks, 0 failures.
+Total: 77 checks, 0 failures.
 
 ```
-################ test_3017_items_6_to_13.py   (exit 0, 1 s)
+################ test_3017_items_6_to_13.py   (exit 0, 0 s)
 [PASS] P1 hyperboloid chord identity and differential inversive distance   (max chord err=8.88e-15, max diff err=6.77e-13)
 [PASS] P2 radial graph curvature split, -|nabla z|^2/2=-m/r, and det M=0 seam at rho=bar_rho/3   (max err=1.19e-12, M^th_th(0.7R)=+4.120e-03, M^th_th(x_*)=+0.00e+00, M^th_th(0.95R)=-8.300e-04, M^th_th(1.5R)=-5.926e-04)
 [PASS] P3 step weight moments M_0=1, M_1=1/2 give (9/2)M_1/M_0^2=9/4 and (2M_1/M_0)(Lam R)^2=1 at R=1/Lam   (M_0=1, M_1=1/2, (9/2)M_1/M_0^2=9/4, 2M_1/M_0=1)
@@ -34,7 +35,7 @@ Total: 71 checks, 0 failures.
 
 ALL PASS
 
-################ test_3018_smarr_measure_bridge.py   (exit 0, 1 s)
+################ test_3018_smarr_measure_bridge.py   (exit 0, 0 s)
 [PASS] P1 Exact S^3 polynomial integration: w_2^2 - 3 w_1 w_3 == 3 a^2 avg(zeta (B^2 - 4) zeta) == spectral sum   (avg(zeta)=0, deficit=157/256, op_rhs=157/256, spec_rhs=157/256)
 [PASS] P2 deficit identity E-2TS=int zeta delta_rho dV and its Gaussian weight   ((E-2TS)/pi=785/4608, (beta/2)(E-2TS)/pi^2=785/3072)
 [PASS] P3 Triple Measure-Observable Duality across harmonic shells 3 <= n <= 19   (all 4 shell traces equal n(n^2 - 4) for n=3..19)
@@ -45,7 +46,7 @@ ALL PASS
 
 ALL PASS
 
-################ test_3040_ext_f_odd_dims_helicity_regge.py   (exit 0, 2 s)
+################ test_3040_ext_f_odd_dims_helicity_regge.py   (exit 0, 4 s)
 === test_3040: Extension F / Track 4 (Odd Dims S^{2m+1}, Chiral Helicity, Regge 4-Polytopes) ===
 [PASS] P1a [symbolic]: Thm 38(1) Lovelock M^{(n)} direct delta-contraction: M^{(n)}|_{S^n}=Id & delta M^{(n)} = (1/(n-2)) delta(-G)   (diag(n=3,5,7)={3: True, 5: True, 7: True}, offdiag(n=3,5)={3: True, 5: True})
 [PASS] P1b [symbolic]: Thm 38(2) DF^{(n)}|_{TT} == DC|_{TT} = (1/(2(n-2))) Cod(-Delta+2) & exact gaps 288, 120, 2688/25   (gaps(n=3,5,7)=(288, 120, 2688/25))
@@ -61,7 +62,7 @@ ALL PASS
 [PASS] P3c [numeric, tol 1e-12]: Prop 40(2) vertex normal-cone volume sum = 2 pi^2 on regular & deformed (1,1.5,1.5,0.7) 16-cells   (err_reg=7.11e-15, err_def=1.07e-14, def_cone_vols=[1.7408, 3.68997, 3.68997, 0.74887] (spread=4.93x))
 === SUMMARY: 0 failure(s) ===
 
-################ test_3045_m4_exact_determinants_and_duality.py   (exit 0, 4 s)
+################ test_3045_m4_exact_determinants_and_duality.py   (exit 0, 7 s)
 [PASS] P1 Exact closed-form S^3 determinants (P_1, P_3, P_3^2/2, P_1P_3/16 on TT, and scalar perturbation B^2-4)   (max_err=7.338e-44, P3=-14.03719683838342, P1P3/16=-49.05369541230183, perturbation=0.7686154466064963)
 [PASS] P2 Exact closed-form S^5 TT determinant ln det_zeta(DF^{(5)*} DF^{(5)}|_{TT}) = -27 zeta(5)/(8pi^4) + 81 zeta(3)/(8pi^2) + 9 ln 2 - 15 ln 3 - 36 ln pi   (zeta_5(0)=21.0, ld5=-50.25390023622183, err=8.553e-50)
 [PASS] P3 Universal odd-power cancellation (zero Glaisher-Kinkelin) & zero multiplicative anomaly for even-power multipliers   (odd_coeffs=[], O(s^1)=0, max_anom=0.0)
@@ -71,7 +72,7 @@ ALL PASS
 SUMMARY: 5/5 checks passed.
 ALL PASS
 
-################ test_3052_calabi_bgg_and_dtn_symbol.py   (exit 0, 15 s)
+################ test_3052_calabi_bgg_and_dtn_symbol.py   (exit 0, 22 s)
 [PASS] P1 [exact]: Thm 1.1 & 1.2 on triaxial convex S^3 (shared LC, div intertwining, C_{g0}^*(Z) in S(g_0), dual pullback)   (det(L0)=1081.532256, CsZ[0,0](p)=-0.000028)
 [PASS] C1 [control]: Breaking Codazzi breaks Thm 1.2(1); breaking div_{g0,1}(Z)=0 breaks div_{g0}(C_{g0}^*(Z))=0   (cod_res=3.1521, div_C*_res=['0.00e+00', '-1.47e-07', '1.89e-07'])
 [PASS] P2 [exact]: Thm 2.1 graded DN parity, Kohn-Nirenberg Pi_{-0..-3} odd-class parity (all 4 nonzero), & dPi block-off-diagonal   (Pi_(-0..-3) nonzero=[True, True, True, True])
@@ -82,7 +83,7 @@ ALL PASS
 
 ALL PASS
 
-################ test_333_zeta_count_scope.py   (exit 0, 7 s)
+################ test_333_zeta_count_scope.py   (exit 0, 11 s)
 P1  the continuation against direct sums
   [PASS] continuation = direct sum at s = 2, 3 for all five lambda  -- n^3 + 7n, 2n^5 + n^3/2, n^3 + n^2, n^3 - n^2/2, n^3 + 2
 P2  even powers: zeta(0) = 10
@@ -94,7 +95,7 @@ P4  a third odd power changes it too
 
 test_333: ALL PASS
 
-################ test_336_round_sphere_linearisation.py   (exit 0, 22 s)
+################ test_336_round_sphere_linearisation.py   (exit 0, 34 s)
 P1  DF_gamma h = Cod (1/2)(-Lap + 2) h on transverse-traceless jets
       120 jet coefficients, 50 constraint equations, 70 free
   [PASS] O(eps) of F(gamma + eps h) at 0 = Cod((1/2)(-Lap h + 2h))(0) on three random TT jets; differs off TT  -- trial 0: equal; trial 1: equal; trial 2: equal; control differs: True
@@ -109,7 +110,7 @@ P5  the shell dipole's decomposition
 
 test_336: ALL PASS
 
-################ test_625_dF_equals_dC.py   (exit 0, 40 s)
+################ test_625_dF_equals_dC.py   (exit 0, 58 s)
 [PASS] P1 F(gamma) = C(gamma) = 0, and DF_gamma(H) = DC_gamma(H) for general H at two rational points   (e.g. (0,1,2): DF = 982939805/99574272, DC = 982939805/99574272)
 [PASS] P2 controls: both sides vanish on 2u gamma and on L_X gamma
 
@@ -124,7 +125,7 @@ ALL PASS
 
 ALL PASS
 
-################ test_629_branson_intertwiner.py   (exit 0, 44 s)
+################ test_629_branson_intertwiner.py   (exit 0, 59 s)
 [PASS] P1 on TT: curl preserves TT, curl^2 = nabla*nabla + 3, eigenvalues +-n (n >= 3 integer), multiplicities n^2 - 4 each sign (n <= 7)   (max |eig - integer| = 2.8e-14; weighted counts 3: 5/5, 4: 12/12, 5: 21/21, 6: 32/32, 7: 45/45)
 [PASS] P2 DC_gamma(Omega^-2 Phi^* H) = Phi^* DC_gamma(H) for the Moebius dilation y -> 2y (exact, two points)
 
@@ -152,4 +153,19 @@ ALL PASS
 [PASS] C1 [control]: summing from l = 3 at n = 5 does not give 21   (zeta(0)=-63)
 [PASS] C2 [control]: dropping (n+1)(n-2)/2 at n = 5 does not give 21   (zeta(0)=7/3)
 === SUMMARY: 0 failure(s) ===
+
+################ test_691_zeta_tt_exact_shift_rule.py   (exit 0, 25 s)
+P1  continuation against the direct sum at s = 2
+  [PASS] all six multipliers  -- worst difference 6.59e-83
+P2  odd powers beyond n^-3 alone leave 10
+  [PASS] n^3 (1 + n^-5) and n^3 + 2 n^-4 give 10  -- 10.0, 10.0
+P3  odd powers with 4 c_1 = c_3 give 10
+  [PASS] n^3 exp(1/(4n) + 1/n^3) gives 10  -- 10.0
+P4  a mixed multiplier follows 10 + (8 c_1 - 2 c_3)/p
+  [PASS] n^4 (1 + 1/(2n) + 1/(3n^3)) gives 173/16  -- 10.8125
+P5  Theorem 3.1(2)'s families are cases of the rule
+  [PASS] 112/9 and 26/3  -- 12.444444444444444444, 8.6666666666666666667
+C1  control: without the k = 1 pole term P4 misses
+  [PASS] value moves away from 173/16  -- 9.8125
+test_691: ALL PASS
 ```
