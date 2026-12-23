@@ -1,6 +1,6 @@
 # Verification bundle
 
-**Paper.** J. Thrussell, *The linearised realizability operator at the round odd spheres is the linearised Cotton operator, and on $S^3$ Branson's spin-2 intertwiner: Cotton–York duality, $\zeta_{TT}^{(n)}(0) = \dim SO(n+1, 1)$, exact functional determinants, and spin-2/spin-0 trace duality* (December 2026).
+**Paper.** J. Thrussell, *The linearised realizability operator on round odd spheres is the linearised Cotton operator, and on $S^3$ Branson's spin-2 intertwiner: $\zeta_{TT}(0) = \dim SO(n+1, 1)$, exact functional determinants, and spin-2/spin-0 trace duality* (December 2026).
 **This record** carries the paper, its verification scripts and their run log: concept DOI [10.5281/zenodo.25017114](https://doi.org/10.5281/zenodo.25017114).
 **Companions:** [MA] DOI [10.5281/zenodo.23765514](https://doi.org/10.5281/zenodo.23765514); [MB] DOI [10.5281/zenodo.23805266](https://doi.org/10.5281/zenodo.23805266).
 **Programme archive:** concept DOI [10.5281/zenodo.21264118](https://doi.org/10.5281/zenodo.21264118).
