@@ -675,8 +675,8 @@ the stack. The primes are the steps between the radii at which the levels light 
 share through their lowest level, the functional equation is the inversion, and the trivial zeros are the sphere's
 curvature.
 
-The form built from the Gamma factor and the primes alone has one positive direction, which is Pólya's kernel, and is
-negative on everything else. This is the Alexandrov–Fenchel inequality with Pólya's kernel as the round sphere, and it
+The form built from the Gamma factor and the primes alone has positive index one, with Pólya's kernel as its positive
+vector: it is positive at Pólya's kernel and non-positive on the complement orthogonal to it. This is the Alexandrov–Fenchel inequality with Pólya's kernel as the round sphere, and it
 is Weil's positivity. Turned through a right angle it is reflection positivity, so the Osterwalder–Schrader
 reconstruction runs, and the energies it returns are the heights of the zeros. Computed from $\xi$ to the right of the
 line, with no zero supplied, the first comes out as $14.13472514\ldots$, correct to $7\times10^{-19}$. One count lies

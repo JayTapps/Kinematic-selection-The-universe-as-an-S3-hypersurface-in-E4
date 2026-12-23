@@ -9103,7 +9103,7 @@ leaf**, and $P$ is negative on the rest (§69.5; ledger row 53).
 [M] Write the zeros as $\rho = \tfrac12 + i\omega$, $\Omega_+$ for those with $\mathrm{Re}\,\omega > 0$, and $\kappa$ for the
 number of quartets $\{\pm\omega, \pm\bar\omega\}$ off the line.
 
-- **The count (unconditional; Bombieri's, by parity).** On even profiles $W$ has exactly $\kappa$ negative squares, and on odd profiles exactly
+- **The count (unconditional; Bombieri's).** On even profiles $W$ has exactly $\kappa$ negative squares, and on odd profiles exactly
   $\kappa$; on even profiles $P$ has exactly $1 + \kappa$ positive squares, and on odd profiles at most $\kappa$. On even
   profiles $W(f, f) = 2\sum_{\Omega_+}m_\omega\hat f(\omega)^2$. A negative subspace of dimension above $\kappa$ contains
   an $f \ne 0$ with $\hat f$ real at one $\omega$ of each quartet, hence at all of $\Omega_+$, and then $W(f, f) \ge 0$.
@@ -9113,9 +9113,12 @@ number of quartets $\{\pm\omega, \pm\bar\omega\}$ off the line.
   negative. Odd profiles use $\hat f(z) = iz\,x^3q(x)$. For $P$, write $f = 2A(f)\Phi + f_\perp$: by §69.4 $P$ is one
   positive square plus $-W$ on $\{A = 0\}$, and on odd profiles $P = -2S^2 - W$ (`test_693` P5, P6: on eight odd
   Gaussian profiles, from pairs and ignitions alone, $P = -2BB^T - W$ to $3\times10^{-26}$, no positive eigenvalue).
-  The total, $2\kappa$, half the number of zeros off the line, is Bombieri's count for finitely many such zeros
-  (Rend. Mat. Acc. Lincei 11 (2000) 183); the split by parity, the count for $P$ and the infinite case are added here.
-- **With RH.** $\kappa = 0$, so $W \ge 0$ and $P$ has exactly one positive direction, $\Phi$, on every profile:
+  The total, $2\kappa$, half the number of zeros off the line, is Bombieri's count for finitely many such zeros, and
+  he separates the even and odd cases too (Rend. Mat. Acc. Lincei 11 (2000) 183, Theorems 8 and 9). What is added here
+  is the count for $P$, which makes Pólya's kernel the positive direction, and the count on the whole space of profiles
+  for every $\kappa$, infinite included.
+- **With RH.** $\kappa = 0$, so $W \ge 0$ and $P$ has positive index one, $\Phi$ positive and $P \le 0$ on the complement
+  $P$-orthogonal to $\Phi$, which holds nonzero null vectors, on every profile:
   $$P(\Phi, f)^2 \;\ge\; P(\Phi, \Phi)\,P(f, f),$$
   with equality on even profiles exactly when $\hat f$ vanishes at every zero. A closed convex leaf obeys
   Alexandrov–Fenchel, and its second variation on the round $S^3$ is $4 - n^2$ on the levels: one positive direction,
@@ -9142,7 +9145,7 @@ number of quartets $\{\pm\omega, \pm\bar\omega\}$ off the line.
 *Where it sits.* A known landing, by KS's route. The pole's term in Weil's form is rank one, so "one positive direction"
 is Weil's criterion in signature form. What the stack supplies is which direction it is, Pólya's kernel, the heat trace of
 the levels with its continuum removed and the stack's round leaf, and that the signature is Alexandrov–Fenchel's (§34g), the
-convex form of the Hodge index theorem behind Weil's proof for curves. The count is Bombieri's (2000), here split by parity, and
+convex form of the Hodge index theorem behind Weil's proof for curves. The count is Bombieri's (2000), by parity too, the count for $P$ added here, and
 the reconstruction is Osterwalder and Schrader's. What comes out clean is that one form, built only from
 the measure's pairs and ignitions, carries all three: its signature is RH, its index counts the zeros off the line, and
 turned through §4 it is a correlator whose Hamiltonian has the zeros' heights as its spectrum. The input is RH itself, as
