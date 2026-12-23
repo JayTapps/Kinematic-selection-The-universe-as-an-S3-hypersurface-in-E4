@@ -2945,6 +2945,11 @@ gravitational action is $\beta F$; for Schwarzschild $I_E = \beta M/2$, giving
 $F = M/2$ and $E = 2F = M$. **The ladder produces the same structure with no black
 hole present** — a round leaf, its rungs, and §34b.*
 
+*In $d$ dimensions the three are separate: $A : TS = \binom d2 : d$, $TS : F = d - 2$ and $A : F = \binom{d-1}2$, with $A$
+the intrinsic Einstein–Hilbert term, all one exactly at $d = 3$ (Remark 34j.12). And a closed leaf has zero total
+energy, so its action per unit advance is $0 - TS = -F$: the sign of the induced Einstein–Hilbert term (Theorem 34k.10's
+proof, ledger row 201).*
+
 **Proposition 34f.3 (the temperature is a ratio of rungs).** *From §34b,*
 
 $$\frac{dS}{da} = \frac{1}{2}\int\sigma_2\,dV,
@@ -3353,7 +3358,9 @@ $W_k = \int_{S^3}\sigma_{3-k}(L_h)\,d\nu$; $E = W_2/4\pi G$, $S = W_1/4G$, $T = 
 | 44 | no one-graviton pole | derived | no path integral over metrics; $h^{TT}$ a composite of the corrugation; the two-corrugon continuum |
 | 113 | the tension is forced: $\sigma = 9/4$ and $G\Lambda^2 = 6\pi$, from the ceiling and the step | derived | Route 2 (the rungs); the equal-time correlator; the Fisher 9/4 (§71) |
 | 114 | the matter kernel defines the metric; matter does not correct $G$; only the corrugation induces it | derived | heat kernel of Laplace–Beltrami |
-| 165 | counting the modes under the wall gives $G = 6\pi/\Lambda^2$: the step-cutoff spectral action is $X^4/16a$, one term, half Route 2's zero-point sum ($E = 2F$), the two agreeing on a three-dimensional leaf | derived | Chamseddine–Connes's principle with the forced step on the closed leaf |
+| 165 | counting the modes under the wall gives $G = 6\pi/\Lambda^2$: the step-cutoff spectral action is $X^4/16a$, one term, half Route 2's zero-point sum ($E = 2F$), the two agreeing on a three-dimensional leaf and on no other (row 202) | derived | Chamseddine–Connes's principle with the forced step on the closed leaf |
+| 201 | the induced action's sign and size: $I_E = -S_{\rm modes}$, one nat per mode under the wall, attractive, $G\Lambda^2 = 6\pi$; $\ln Z$ alone gives half | derived | Gibbons–Hawking's $I_E = \beta F$; the Legendre transform (Prop 34f.2); the closed leaf's zero energy |
+| 202 | one $G$, and only in three dimensions: $G_{\rm action}/G_{\rm energy} = \frac{(d-2)(2d-3)}{2d}r(d)$, one only at $d = 3$; the energy is the Einstein–Hilbert term alone on every closed leaf only at $d = 3$ | derived | Mukhopadhyay–Padmanabhan's surface-to-bulk constant; Archimedes' hat-box theorem; $\lvert\rho\rvert^2 = R/6$ on a group |
 | 175 | the induced action varied: $G_{\mu\nu} + \Lambda_{\rm obs}g_{\mu\nu} = 8\pi G\,T_{\mu\nu}$, the tension absent, every correction of order $R/\Lambda^2$ and zero on every vacuum, the Lorentzian action by the continuation | derived | the heat kernel of the kernel's metric; Hilbert's variation; the sweep a boundary term in the history; the reflection leaf's well; Osterwalder–Schrader |
 
 ## §34j. The Euclidean measure: the ceiling is derived, and it forces the tension
@@ -3500,7 +3507,7 @@ count term by term, and twice the count's $R^2$ term is Remark 34j.9's $1/8a$. T
 $F$ and the zero-point sum its energy $E$ (§34f), with $E = 2F$. On a leaf of dimension $d$ the ratio of zero-point
 sum to count is $\pi/((d+1)\,\mathrm B(d/2, 3/2))$, which is $1$, $\pi/2$, $2$, $3\pi/4$ at $d = 1, \dots, 4$, while a
 ladder with the Einstein–Hilbert rung, the area law and $T \propto 1/a$ has $E/F = d - 1$: the two agree at $d = 3$ and
-at no other $d$ up to 12. So the action and the energy give one $G$ on the three-dimensional leaf, as §69.3's
+at no other $d$ (M5 Theorem 4.2(3); for the curvature terms, Remark 34j.12). So the action and the energy give one $G$ on the three-dimensional leaf, as §69.3's
 $d^2/(d+1) = (d/2)^2$ holds in $E^4$.* What the spectral action puts in, the stack supplies: Euclidean signature ($E^4$
 and the reconstruction, §4), a compact space (the closed leaf), the cutoff function (the step, which maximum entropy
 under the ceiling picks, §54.5, §62), and $\Lambda$, fixed with $G$ by $6\pi$. Chamseddine and Connes found the
@@ -3508,6 +3515,56 @@ expansion on $S^3\times S^1$ and $S^4$ exact up to exponentially small terms ("T
 action", Commun. Math. Phys. 293 (2010) 867); on the stack that is the stage operator's heat trace stopping (§54.4,
 §86). The count is mass-blind: the wall sits on the leaf's level, so a hosted field's mass changes no count, and the
 $G$ the count gives sees no hosted mass (§97). `test_659`.
+
+**Remark 34j.12 (one $G$, and only in three dimensions).** [E4] *Run the stack in $E^{d+1}$ with every rule kept: a round
+leaf $S^d(a)$ advancing along its normal, one corrugation field below the step wall, the temperature $1/2\pi a$ (one full
+turn in the plane of the advance, the same in every dimension), the area law $W_1/4G$, the first law along the advance,
+zero total energy on a closed leaf, the energy as Route 2's zero-point sum and the action as minus the modes' entropy
+(Theorem 34k.10's proof). The action and the energy each fix Newton's constant, and*
+$$\frac{G_{\rm action}}{G_{\rm energy}} \;=\; \frac{d-2}2\cdot r(d)\cdot\frac{g(d)}{w(d)} \;=\; \frac{(d-2)(2d-3)}{2d}\,r(d),
+\qquad r(d) = \frac{\sqrt\pi\,\Gamma(\frac{d+1}2)}{\Gamma(\frac d2)},$$
+*which is $0$, $1$, $2.945$, $5.600$, $8.836$ at $d = 2, \dots, 6$ and increases with $d$: one $G$ at $d = 3$ and at no
+other $d$.* Each factor has its reading (`test_695`, `test_696`):
+- **The ladder.** With $A = (1/16\pi G)\int R\,dV$ per unit advance, $A : TS = \binom d2 : d$, turns within the leaf to
+  tilts out of it; $TS : F = d - 2$, the directions a plane leaves over, whatever the area law's coefficient or the
+  temperature's; $A : F = \binom{d-1}2$, the planes across a direction. All three are one exactly at $d = 3$, which is
+  Proposition 34f.2's $A = TS = F$. The Einstein–Hilbert term adds over pairs of directions ($\sigma_2$), the entropy over
+  single directions ($\sigma_1$), and there are as many pairs as singles only in three dimensions. $TS$ is the
+  Gibbons–Hawking–York term times $1/a$, so $A = TS$ reads bulk equals boundary.
+- **One nat per mode.** The curvature term weights the modes under the wall by $x^{(d-3)/2}$, $x = \lambda/\Lambda^2$, so
+  the average entropy per mode is $w(d) = \frac{d+1}{2(d-1)}$ nats, one only at $d = 3$.
+- **Archimedes.** $r(d)$ is one over the average of $\lvert\cos\theta\rvert$ over the directions in the leaf, whose height
+  has density $(1 - x^2)^{(d-3)/2}$: flat only on the two-sphere, Archimedes' sphere and cylinder. So $r(3) = 2$, and
+  Proposition 34f.2's $E = 2F$ is the hat-box theorem.
+- **The leaf is a group.** Curvature enters the energy twice, in the number of modes under the wall (the heat kernel's
+  $R/6$) and in each mode's frequency ($\lvert\rho\rvert^2 = (\frac{d-1}2)^2$): the energy's curvature term is
+  $[(d-2)\frac R6 + \lvert\rho\rvert^2]/(d-1)$, and $g(d)$, its ratio to $\frac R6$, is one exactly when
+  $\lvert\rho\rvert^2 = R/6$, which on a sphere means the sphere is a Lie group (Freudenthal and de Vries): $S^3$, the unit
+  quaternions. At $d = 3$ the count and the shift contribute a half each.
+
+*On every shape.* With the zero-point energy as $\tfrac12\mathrm{Tr}\,\mathcal B$ under the wall, $\mathcal B$ the mean of
+the field's decay rates outward and inward from the leaf (Route 2's $n/a$ on the round leaf), Theorem 112.7's symbol gives
+its curvature term on any closed leaf as
+$$\int\Big[g(d)\,\frac R6 \;-\; \frac{d-3}{4(d-1)(d+2)}\,\lvert K^{\rm tf}\rvert^2\Big]dV .$$
+Only at $d = 3$ is it the Einstein–Hilbert term alone. In any other dimension the energy sees how the leaf is bent, and no
+single $G$ can be read from it. At $d = 3$ it gives $E = W_2/4\pi G$ with $G = 6\pi/\Lambda^2$ on every closed leaf: Route 2,
+computed on the round stack, carried to every shape. Direct Bessel sums on five cylinders, in two to five dimensions,
+agree (`test_696` P3, P4).
+
+*It does not hang on one choice* (`test_695` P7, C1). With the action as the count, with the free energy as the action and
+the area law's coefficient unused, or with that coefficient free and fixed by zero total energy, the only dimension that
+closes is $3$ each time. With $\ln Z$ alone as the action no dimension closes, which backs Theorem 34k.10's sign from
+outside.
+
+*Where it sits.* Remarkable. Nothing in the rules knows the dimension, and general relativity runs in any. Two separate
+computations, a sum over energies and an entropy of modes, have to land on one constant, and the dimension is the only
+thing left to vary: they land together at the observed three, and each factor says why (pairs against singles,
+Archimedes' sphere, the quaternions). Three stays an observation; what is derived is that the leaf's gravity is
+consistent with it and with no other. Mukhopadhyay and Padmanabhan (hep-th/0608120, eq. (16)) relate the Einstein–Hilbert
+action's surface and bulk parts by $1/[(D/2) - 1]$ and note that it is one at $D = 4$; with $D = d + 1$ that is
+$TS : A = 2/(d - 1)$, the count of tilts against turns, which gives their four its reason and joins it to the wall. M5
+Theorem 4.2(3) has the leading powers' ratio $r(d)$ against the ladder's $d - 1$ for every $d$; `test_697` (P1, P3, P6)
+checks the root, the group condition and that ratio.
 
 *See also §51, §58, §62, §66, §67, §68, §71.*
 
@@ -3679,6 +3736,26 @@ $\mathcal L_{R^2}$ quadratic in the curvature with dimensionless coefficients th
   (Steiner's chain, Remark 34k.8): on the round leaf both are $3\pi a/2G$ (P4). On the $S^3$ stack these are Route 2's
   rungs, $(\Lambda^4/16\pi^2)W_0 + (\Lambda^2/24\pi^2)W_2 + 31/240a$ per unit advance (Theorem 34j.3, Remark 34j.9).
   The metric is the kernel's, the only one (Proposition 34k.1), and nothing integrates over it (Remark 34k.4).
+- *The sign and the size* (`test_694`; ledger row 201). The induced action is minus the modes' entropy,
+  $I_E = -S_{\rm modes}$ with $S_{\rm modes} = \ln Z + \langle S_E\rangle$, the Legendre transform of Proposition 34f.2.
+  Mode by mode on $\mathbb R\times S^3$, with $E^2 = n^2 - 1$ and $W^2 = \Lambda^2 - E^2$ on the unit leaf,
+  $-\ln Z = \sum_nn^2[E\arctan(W/E) - W]/\pi$: the zero-point part's curvature term is $+\tfrac12$ in units of
+  $\Lambda^2/96\pi^2$, the count of frequencies under the wall $-1$, total $-\tfrac12$ (P4). $\langle S_E\rangle$ adds a half
+  per mode by equipartition, so $S_{\rm modes}$'s coefficient is $1$, on $\mathbb R\times S^3$, $S^4$ and $S^2\times S^2$
+  alike (P2, P3). The reason is that the count is the entropy: a Gaussian mode at $x = \lambda/\Lambda^2$, with the
+  measure's unit fixed at the wall, carries $\tfrac12 - \tfrac12\ln x$ nats, the curvature term weights every $x$ in
+  $[0, 1]$ equally, and $\int_0^1(\tfrac12 - \tfrac12\ln x)\,dx = 1$: one nat per mode (P1). So
+  $I_E \supset -(\Lambda^2/96\pi^2)\int\sqrt g\,R = -(1/16\pi G)\int\sqrt g\,R$, attractive, with $G\Lambda^2 = 6\pi$. The
+  same line is in the ladder: a closed leaf has zero total energy, matter and gravity together (the Hamiltonian
+  constraint), so its action per unit advance is $0 - TS = -F = -(1/16\pi G)\int R$ (Proposition 34f.2), the reduced
+  Euclidean Lagrangian of the closed leaf at rest, $-3\pi a/4G$ (P5). Route 2's zero-point sum,
+  $+(\Lambda^2/48\pi^2)\int R$, is the energy rung and carries the opposite sign (C1); $\ln Z$ alone has half the
+  coefficient, $G\Lambda^2 = 12\pi$ and $\sigma = 9$, the values `test_257`'s one-field proper-time $G$ found (P6). So
+  $\sigma$ is read from the energy rung (Route 2) and $G$ from the entropy; the volume term of $-S_{\rm modes}$,
+  $-\tfrac38\Lambda^4/16\pi^2$ per unit volume, drops out of the variation as the tension's does (Proposition 34k.7).
+  Remark 34j.7's wall cuts the leaf's modes and leaves the advance exact, as reflection positivity needs; the count's
+  wall, $n^2 - 1 + (a\omega)^2 \le (\Lambda a)^2$, cuts mode and frequency together. Both sit at $\Lambda$: the energy is
+  read on the first and the entropy on the second.
 - *(1)* The sweep counts $E^4$ distance: in any leaf label it is the derivative of $\pi^2\sigma a^4/2$, a boundary term
   in the history, while the proper-volume reading puts $\sigma$ into Friedmann's equation (P2; Proposition 34k.7).
 - *(2)* Hilbert's variation: $\delta(\sqrt g\,R) = -\sqrt g\,G^{\mu\nu}\delta g_{\mu\nu}$ plus a divergence, which the
@@ -6474,8 +6551,10 @@ at any sensitivity (§43.3; Donadi et al.; the Majorana Demonstrator).
 
 | row | result | status | routes |
 |---|------------------------------|------------|--------------------------|
-| 53 | RH: the explicit-formula functional $W$ is one of the KS measure's own positive forms. $W$ is positive: GRH, and with it RH, is proved (Alpöge, November 2026, formalized in Lean and checked against Mathlib), and Weil's criterion makes $W \ge 0$ equivalent to RH. The open step is KS's own: $W$ as a positive form of the measure | open (the identification; Alexandrov–Fenchel the candidate) | Weil's criterion in OS form; RH itself from Alpöge's GRH |
-| 54 | the zeros' heights as free-fermion nodes (the zeros on the critical line by GRH, Alpöge 2026) | open | — |
+| 53 | RH: Weil's form is the Alexandrov–Fenchel deficit of the stack's form of pairs and ignitions, Pólya's kernel the round leaf; its negative squares number the quartets of zeros off the line; with RH (Alpöge, November 2026, Lean-certified) the form has exactly one positive direction | derived | Weil's criterion; Alexandrov–Fenchel as the Hodge index theorem; Krein–Langer's count; RH from Alpöge |
+| 54 | the zeros' heights as free-fermion nodes (the zeros on the critical line by GRH, Alpöge 2026); the heights as a spectrum are row 199 | open | — |
+| 199 | Weil's form turned: the correlator from $\xi$ with no zero supplied, reflection positive with RH; the reconstruction's Hamiltonian has the zeros' heights as its spectrum, the first to $7\times10^{-19}$ | derived | Osterwalder–Schrader; Lagarias's Euclidean partner; RH from Alpöge |
+| 200 | the ladder counts the zeros off the line: $\kappa$ negative rungs of each parity, $2\kappa$ negative squares on the circle | derived | Stieltjes; Li; Heine |
 | 55 | the step's half in $M_{\rm end}/T_{\rm end} = -\zeta(-1)$ is Euler–Maclaurin's half (the ratio from $\sum n$ directly) | lead | — |
 | 125 | RH's structure on the stack: OS reflection is $s \leftrightarrow 1 - s$; $\zeta$ in the leaf's spectrum; primes from the ignition steps; the counterterm carries the zeros; every part of Weil's explicit formula has a home | derived | Connes; Berry–Keating |
 | 128 | the wall is the step: maximum entropy under the hard bound; the endpoint ratios $1/12 = -\zeta(-1)$ and $1/24$ | derived | Shannon |
@@ -6484,8 +6563,9 @@ at any sensitivity (§43.3; Donadi et al.; the Majorana Demonstrator).
 
 ## §44. The zeta function on the stack
 
-*The Hilbert–Pólya route, with a geometric basis. What is proved is stated as proved, and the remaining
-step is named (ledger row 53).*
+*The Hilbert–Pólya route, with a geometric basis. Weil's positivity on the stack is a signature: Weil's form is the
+Alexandrov–Fenchel deficit of the stack's form of pairs and ignitions, and RH makes the deficit non-negative (§69.4–§69.5,
+ledger row 53).*
 
 **Proposition 44.1 (the reflection).** [E4] OS reflection is inversion through the reflection
 leaf, $a \mapsto \ell^2/a$ (§4a.2c). Acting unitarily on the half-density,
@@ -6526,27 +6606,31 @@ finite at the first zero while $\mathrm{Re}\,P \to -\infty$.
 $\mathrm{Re}\,w > \tfrac12$*: the dent built up by the ignitions up to $x$ stays within about
 $\sqrt x$ of its smooth part. RH is proved (Alpöge, November 2026, through GRH, formalized in Lean), so this holds: the lift's response is
 regular on the whole half-plane. The prime sum converges only to the right of the strip and exists inside it only by
-extension, which is where KS's own route to the same positivity has to land (row 53).
+extension. On the stack the positivity sits on the form of pairs and ignitions, where it is a signature: one positive
+direction, Pólya's kernel, and the rest negative (§69.4–§69.5, row 53).
 
 **§44.5 The remaining ingredients.**
 - [OS] Reflection positivity gives a positive self-adjoint Hamiltonian, so its spectrum is real:
-  the Hilbert–Pólya shape. Its eigenvalues as the zeros' heights is ledger row 54.
+  the Hilbert–Pólya shape. Turned, Weil's form is reflection positive, and the reconstruction returns a Hamiltonian
+  whose spectrum is exactly the zeros' heights (§54.8, ledger row 199). The heights as free-fermion nodes is ledger
+  row 54.
 - Least slip (Theorem 25.4) keeps the reflection exact: no slip phase mixes with the advance.
   With a "no zeros to the right of the line" result, the reflection then puts every zero on it.
 - $-i\partial_\sigma$ has no self-adjoint extension on a half-line, and on an interval its spectra
   are evenly spaced, which the zeros are not. The operator needed is the dressed one, with the
-  ignitions and the lift.
+  ignitions and the lift: the reconstruction of ledger row 199 is that operator, read from $\xi$'s turned correlator.
 
-**KS's step (ledger row 53): positivity on the right object.** RH is proved (Alpöge, November 2026, through GRH, formalized in Lean); the step is to
-obtain its positivity from the measure. Alexandrov–Fenchel is the convex-geometry form
+**The positivity on the right object (ledger row 53).** RH is proved (Alpöge, November 2026, through GRH, formalized in
+Lean), and on the stack its positivity takes the form Weil's proof for curves gives it. Alexandrov–Fenchel is the convex-geometry form
 of the Hodge index theorem (Khovanskii–Teissier), and the Hodge index theorem is what puts the
 zeros on the line in Weil's proof for curves over finite fields, applied to the graph of the
 Frobenius map on the curve paired with itself. In KS, Frobenius corresponds to the advance step by
-$\ln p$, and the surface to the stack paired with itself. The target is Alexandrov–Fenchel, or
-reflection positivity, applied to the graph of the $\ln p$ advance: the object Connes' programme
-lacks for the integers. KS carries the reflection (Proposition 44.1), $\zeta$ in its steps and its
-spectrum (Propositions 44.2–44.3), a self-adjoint generator, and two positivities. The step left is
-that positivity applied to that graph. (The advance has an orientation, which after OS is the arrow of time. The
+$\ln p$, and the surface to the stack paired with itself. KS carries the reflection (Proposition 44.1), $\zeta$ in its
+steps and its spectrum (Propositions 44.2–44.3), a self-adjoint generator, and two positivities, and the positivity has
+Alexandrov–Fenchel's form: Weil's form is the deficit of the stack's form of pairs and ignitions, with Pólya's kernel as
+the round body (§69.4). That form has one positive direction and is negative on the rest exactly when RH holds, and in
+general its further positive directions number the quartets of zeros off the line (§69.5). With RH it has exactly one,
+and the reflection, turned, is the reconstruction whose spectrum is the zeros' heights (§54.8). (The advance has an orientation, which after OS is the arrow of time. The
 zeros' GUE statistics are Dyson's $\beta = 2$, which free-fermion nodes give through the Vandermonde with no argument
 about time reversal (§58.6); the zeros' heights as those nodes is ledger row 54.)
 
@@ -6554,7 +6638,7 @@ about time reversal (§58.6); the zeros' heights as those nodes is ledger row 54
 
 ---
 
-## §54. The explicit formula on the stack — Holds (`test_304`); KS's step to Weil's positivity named exactly
+## §54. The explicit formula on the stack — Holds (`test_304`); Weil's positivity as the stack's signature (`test_664`, `test_693`)
 
 *This is §44's Hilbert–Pólya route, with Connes' absorption spectrum and Berry–Keating's dilation, which is the
 advance, plus a new link: every part of Weil's explicit formula has a home on the stack.*
@@ -6678,11 +6762,26 @@ is the theta group's cusp scattering (ledger row 52).
   the positivity of a state, on the Lorentzian side of the turn; reflection positivity has a sum kernel,
   $S(u + u')$. The OS theorem takes the second to the first, and the Euclidean partner of Weil's form is
   Lagarias's, $\sum_\gamma 1/(k^2 + \gamma^2)$.
-- **The target.** RH is proved (Alpöge, November 2026, through GRH, formalized in Lean), so $W \ge 0$. KS's step is to show that $W$ is one of
-  the KS measure's own positive forms: a Lee–Yang-type positivity of the one-sided heat-trace sum that survives the
-  continuum subtraction, with Alexandrov–Fenchel (§34g, the Hodge index theorem) as the candidate. Then the
-  framework's forced positivity (Remark 34j.7: no positivity, no reconstruction, no physics) is the reason every zero
-  is on the line.
+- **The positivity, on the measure's own form.** RH is proved (Alpöge, November 2026, through GRH, formalized in Lean),
+  so $W \ge 0$. On the stack $W$ is the Alexandrov–Fenchel deficit of the measure's own form of pairs and ignitions
+  (§34g's inequality, the Hodge index theorem's convex form), with Pólya's kernel as the round leaf (§69.4): that form
+  has exactly one positive direction and is negative on the rest. The count of §69.5 makes the identification exact:
+  each quartet of zeros off the line would be one more positive direction, so the signature is RH, and RH fixes it. The
+  framework's forced positivity (Remark 34j.7: no positivity, no reconstruction, no physics) and Weil's are one
+  signature on one form.
+- **The Euclidean partner, reconstructed** (`test_693` P2–P4; ledger row 199). Put $m(k^2) = \xi'/\xi(\tfrac12 + k)/2k$,
+  Lagarias's sum, a sum of free propagators in $k$ by Hadamard's product. Its transform along the ray $\arg k = \pi/4$,
+  $$S(\tau) = \frac1\pi\,\mathrm{Re}\int_0^{e^{i\pi/4}\infty}m(k^2)\,e^{ik\tau}\,dk,$$
+  runs through $\mathrm{Re}\,s > \tfrac12$ and needs no zero. It equals $\sum_{\Omega_+}m_\omega e^{-\omega\tau}/2\omega$
+  (largest difference $7\times10^{-37}$ on $\tau \in [0.4, 2.8]$), and its reflection form
+  $\sum c_ic_jS(\tau_i + \tau_j)$ has exactly as many negative squares as there are quartets off the line (§69.5). With
+  RH it is reflection positive, and the Osterwalder–Schrader reconstruction gives a Hilbert space and $H \ge 0$ with
+  simple spectrum, exactly the zeros' heights; continuing $\tau \to iu$ turns $e^{-\tau H}$ into translation along the
+  advance and the state into Weil's. Run on $S$ alone, six separations and the transfer matrix give the first four
+  heights as $14.13472514$, $21.02203964$, $25.01085796$, $30.4303$, with errors $7\times10^{-19}$, $7\times10^{-11}$,
+  $4\times10^{-7}$ and $6\times10^{-3}$; the leaf's own correlator $\sum_ne^{-n\tau}/2n$ returns $1, 2, 3$ (C2). This
+  is the Hilbert–Pólya operator reached by the programme's own bridge, the turn (§4). Suzuki reaches the same spectrum
+  from the Lorentzian side, as the generator of translations on the space completed under Weil's form.
 
 ### §54.9 What the known routes assume, and what KS supplies
 - **Assumed elsewhere.** Hilbert–Pólya assumes a self-adjoint operator. Berry–Keating assumes
@@ -6697,7 +6796,8 @@ is the theta group's cusp scattering (ledger row 52).
   - the smooth part as the continuum (§54.2);
   - and a positivity that is forced, not assumed.
 
-**The assumption becomes the framework.** One step remains, the positivity on $W$ (§54.8): ledger row 53.
+**The assumption becomes the framework.** The positivity on $W$ is the stack's signature (§54.8, §69.4–§69.5;
+ledger row 53), and its turned form is the reconstruction whose spectrum is the zeros' heights (ledger row 199).
 
 ### §54.10 The lift's second variation: pairs and ignitions minus the continuum — Holds (`test_663`)
 [M] The measure's second variation under a lift is $(\ln\xi)''$, the variance of the advance under the tilt
@@ -8837,9 +8937,9 @@ picks the Landau level is the leaf's own $SU(2)_\pm$ split.** `test_310` P4.
 
 ### §67.8 What the matrix is
 - Every cell of rows 1–30 carries a result, a definite resolution, or a cross-reference.
-- **RH targets:** four cells stand as the programme's targets, marked (target, RH): 5.8, 7.8, 9.8 and 23.8, the
-  zeros as nodes and Weil's positivity from the measure (ledger rows 53, 54); RH itself is proved (Alpöge, November
-  2026).
+- **RH targets:** three cells stand as the programme's targets, marked (target, RH): 5.8, 7.8 and 23.8, the zeros'
+  heights as free-fermion nodes (ledger row 54). Cell 9.8, Weil's positivity as Alexandrov–Fenchel, is filled
+  (§69.4–§69.5, ledger row 53); RH itself is proved (Alpöge, November 2026).
 - **An RH lead (ledger row 52):** $\theta(\tau) = \sum e^{i\pi n^2\tau}$ is the stage operator's trace on
   §46's plane, with Euclidean $y$ and Lorentzian $x$. It is modular for the theta group:
   - $S$ is the OS inversion through $a = 1/\Lambda$ (§54.4, §62);
@@ -8855,7 +8955,7 @@ Faddeev–Pavlov, Riegert.
 
 ---
 
-## §69. 17.8 on the native measure, the shape-splitting Fisher law, the conformal Fisher ladder and Pólya's kernel on the stack, the one positive direction of the pairs-and-ignitions form — Holds (`test_311`, `test_664`)
+## §69. 17.8 on the native measure, the shape-splitting Fisher law, the conformal Fisher ladder and Pólya's kernel on the stack, the one positive direction of the pairs-and-ignitions form, the count and the reconstruction — Holds (`test_311`, `test_664`, `test_693`)
 *Checked line by line; `test_311`, 15 checks, all pass.*
 
 ### §69.1 Cell 17.8 on the native measure — Holds
@@ -8945,7 +9045,7 @@ centre given the tips, the Cramér–Rao bound for the centre (`test_683` P6). L
 
 **What this does for §54.8.** Every nontrivial zero lives in the ignition comb, the Euler product
 over Proposition 44.3's steps. The stack supplies everything else: the $\Gamma$ factor, the pole
-removal and the reflection. The remaining step (ledger row 53) sits in one place: a positivity for the comb.
+removal and the reflection. The positivity sits in one place, the comb, and the next paragraph gives its form.
 
 **Pólya's kernel is the one positive direction of the pairs-and-ignitions form** (`test_664`). [M] Let $P$ be the
 quadratic form on even lift profiles built from the pairs and the ignitions alone (§54.10), and
@@ -8957,7 +9057,49 @@ $P(f, f) = 2A(f)^2 + P(f_\perp, f_\perp)$ and $W(f, f) = -P(f_\perp, f_\perp)$. 
 the statement that $P$ has exactly one positive direction, $\Phi$. The leaf's Alexandrov–Fenchel form $4 - n^2$ has one
 positive direction, the uniform lift, then a null level, then every shape mode negative (§34ca); the stack's $P$ has
 one positive direction, $\Phi$, and null directions $\Phi * \psi$ with $A(\psi) = 0$. **$\Phi$ is the stack's round
-leaf**, and row 53's step, in this form, is that $P$ is negative on the rest.
+leaf**, and $P$ is negative on the rest (§69.5; ledger row 53).
+
+### §69.5 The count, the reconstruction and the ladder — Holds (`test_693`)
+[M] Write the zeros as $\rho = \tfrac12 + i\omega$, $\Omega_+$ for those with $\mathrm{Re}\,\omega > 0$, and $\kappa$ for the
+number of quartets $\{\pm\omega, \pm\bar\omega\}$ off the line.
+
+- **The count (unconditional).** On even profiles $W$ has exactly $\kappa$ negative squares, and on odd profiles exactly
+  $\kappa$; on even profiles $P$ has exactly $1 + \kappa$ positive squares, and on odd profiles at most $\kappa$. On even
+  profiles $W(f, f) = 2\sum_{\Omega_+}m_\omega\hat f(\omega)^2$. A negative subspace of dimension above $\kappa$ contains
+  an $f \ne 0$ with $\hat f$ real at one $\omega$ of each quartet, hence at all of $\Omega_+$, and then $W(f, f) \ge 0$.
+  For the lower bound take $\hat f(z) = x^3q(x)$, $x = 1/(1 + z^2)$, $q$ a real polynomial: the points $1/(1 + \omega^2)$
+  are distinct, non-real exactly at the off-line zeros, and accumulate only at $0$, and Runge's theorem gives
+  polynomials near $i/\sqrt{m_\omega}$ at each chosen off-line point and near zero on the rest, on whose span $W$ is
+  negative. Odd profiles use $\hat f(z) = iz\,x^3q(x)$. For $P$, write $f = 2A(f)\Phi + f_\perp$: by §69.4 $P$ is one
+  positive square plus $-W$ on $\{A = 0\}$, and on odd profiles $P = -2S^2 - W$ (`test_693` P5, P6: on eight odd
+  Gaussian profiles, from pairs and ignitions alone, $P = -2BB^T - W$ to $3\times10^{-26}$, no positive eigenvalue).
+- **With RH.** $\kappa = 0$, so $W \ge 0$ and $P$ has exactly one positive direction, $\Phi$, on every profile:
+  $$P(\Phi, f)^2 \;\ge\; P(\Phi, \Phi)\,P(f, f),$$
+  with equality on even profiles exactly when $\hat f$ vanishes at every zero. A closed convex leaf obeys
+  Alexandrov–Fenchel, and its second variation on the round $S^3$ is $4 - n^2$ on the levels: one positive direction,
+  the uniform swelling; the translations null at $n = 2$; every change of shape negative (§34ca). The stack's form has
+  the same signature, with $\Phi$, the heat trace of the levels with its continuum removed, as the swelling.
+- **The turned form** (§54.8; ledger row 199). The reflection form of the turned correlator has exactly $\kappa$
+  negative squares, by the same lemma with points $e^{-\omega\tau_0}$ (`test_693` P5), and with RH the reconstruction
+  returns the zeros' heights.
+- **The ladder and the circle** (ledger row 200). The Stieltjes continued fraction of $m$ has exactly $\kappa$ negative
+  rungs of each parity when no Hankel determinant vanishes, and the Carathéodory–Li Toeplitz form has $2\kappa$
+  negative squares: with $\kappa = 0, 1, 2, 3$ quartets planted among the first 60 zeros, exactly $\kappa$ even and
+  $\kappa$ odd rungs of 52 turn negative, and a zero moved along the line by $0.01$ leaves every rung positive
+  (`test_693` P1, P7, C1). The leaf's own ladder, from $\sinh(\pi k)/\pi k$, is $a_{2j} = 2(4j+3)/\pi^2$,
+  $a_{2j+1} = (4j+5)/2$ exactly (P9).
+- **Pólya's kernel is the heat trace with no Gaussian in log-scale:** $\Phi(u) = 2x^{3/4}\,\tfrac{d}{dx}\big(x^{3/2}\psi'(x)\big)$
+  at $x = e^{4u}$, and $H_0(z) = \tfrac18\Xi(z/2)$, so the stack sits at de Bruijn–Newman time $0$ (P8), the apex
+  Rodgers and Tao's $\Lambda \ge 0$ allows (§54.8, "No slack").
+
+*Where it sits.* A known landing, by KS's route. The pole's term in Weil's form is rank one, so "one positive direction"
+is Weil's criterion in signature form. What the stack supplies is which direction it is, Pólya's kernel, the heat trace of
+the levels with its continuum removed and the stack's round leaf, and that the signature is Alexandrov–Fenchel's (§34g), the
+convex form of the Hodge index theorem behind Weil's proof for curves. The count is Krein and Langer's index theory applied
+to Weil's form, and the reconstruction is Osterwalder and Schrader's. What comes out clean is that one form, built only from
+the measure's pairs and ignitions, carries all three: its signature is RH, its index counts the zeros off the line, and
+turned through §4 it is a correlator whose Hamiltonian has the zeros' heights as its spectrum. The input is RH itself, as
+other derived rows take Perelman's or Rodgers and Tao's theorem.
 
 ---
 
@@ -9060,7 +9202,7 @@ change to any object has to be checked against every line it carries.
 | **$\ell = 1$** | Obata's diffeomorphism, GR's gauge mode; restacking; de Sitter's four boosts (Proposition 4a.2c); the tie's zero (§24.8); the missing mass and density dipoles (`test_271`); the bounce (`test_265`); Theorem E's canal drift, its amplitude free (§24, §90); Szekeres's whole angular budget (Corollary 21.5); the harmonic mass cannot source on a closed leaf, as $\ell = 0$ is for charge (Remark 40.2a); moving between observers' patches (§46); the ideal of BMS and the zero of Bondi's memory operator (§106) |
 | **the Flamm leaf** | the horizon; the surface gravity (Proposition 30.1); ER=EPR as one leaf with two sheets (Proposition 41.1); the throat as the only closed minimal surface; the Page curve, turning at $\sqrt{\beta/(1+\beta)}\,M_0$ (Proposition 41.3); with a lump on the round leaf, GR's static radius in Kottler (Remark 28.4); least slip as Hamilton's principle, $\Phi_N = -\tfrac12\lvert\nabla w\rvert^2$ (Remark 25.8); Penrose on the closed leaf (§105.2); Wald's charge $TS = M/2$ (§105.3); no echoes (§105.5) |
 | **Gauss and Codazzi** | realizability; chiral flatness of $A^\pm$ (Theorem 38.1); the scalar/tensor divide (Paper VI); the Standard Model fibre algebra (§40.6); generalized Killing spinors (Bär–Gauduchon–Moroianu, Remark 38.4); the coset parallel with the Higgs vacuum manifold (§48); Bianchi IX excluded by algebra alone (Theorem 15.1(a′)); one parallel spinor (§93.1); TT-ellipticity wherever $R \ge 0$ (§88.2); the rotation curve reading the static leaf (§39.4); the Gauss map as a Skyrme field (Remark 34g.7); the Kerr leaf's $\det\mathbb M < 0$ (Theorem 32.4a); $(df\otimes df)^{TT} = 0$ as a Codazzi condition (§100) |
-| **the Steiner ladder** | gravity's terms as rungs (§34); only the even rungs in the measure (§34a); the four thermodynamic quantities and $E - TS - F = 0$ (§34f); the round leaf from Alexandrov–Fenchel equality (§34g); the arrow, $dW_k/da \ge 0$ (§34h); Alexandrov–Fenchel as the Hodge index theorem, the candidate for the positivity RH needs (§54.8, ledger row 53); the flat ambient forced (§94); Alexandrov–Fenchel as the Steiner quartic's Newton inequalities (Remark 34g.6); the deficits at every amplitude and Noether's two theorems (§104); the collapse's ladder (Proposition 29.4) |
+| **the Steiner ladder** | gravity's terms as rungs (§34); only the even rungs in the measure (§34a); the four thermodynamic quantities and $E - TS - F = 0$ (§34f); the round leaf from Alexandrov–Fenchel equality (§34g); the arrow, $dW_k/da \ge 0$ (§34h); Alexandrov–Fenchel as the Hodge index theorem, the form of Weil's positivity on the stack (§54.8, §69.5, ledger row 53); the flat ambient forced (§94); Alexandrov–Fenchel as the Steiner quartic's Newton inequalities (Remark 34g.6); the deficits at every amplitude and Noether's two theorems (§104); the collapse's ladder (Proposition 29.4) |
 | **the corrugation as one field** | $G$ (Route 2); both tensor polarizations (Remark 34j.8); the area law as entanglement, $S = A/4G$ (§34l, Proposition 41.2); no graviton pole (Remark 34k.4); Weinberg–Witten with nothing to forbid; corrugations at exactly $c$ (Remark 34j.7); Riemann's $\zeta$ in its spectrum (Proposition 44.2); the only radiation, two helicity-2 modes, with the quadrupole formula and the binary pulsars (§84); counting its modes gives $G$ (Remark 34j.11); one normal field with the lift, at second order (§34ca); evaporation's gravitational channel, which with the photons sets the Page turnover (Proposition 41.3); the induced action to Einstein's equations (Theorem 34k.10); BMV with no graviton pole (§108); memory and ringdown (§106) |
 | **the lift** | Newton (Proposition 42.1); the gravitoelectric potential, the clock rate after OS (§42.4); the Liouville field (§42.1); Diósi–Penrose's energy as the Dirichlet energy of two lifts (§43.3); the field conjugate to $s$ (§54.7); the comoving curvature perturbation and $\delta N$ (§63); the dents' energy $E - 2TS$ (§104); spectral dimension 2 (§96); its Lévy measure, with the trivial zeros as the curvature shift (§54.10) |
 | **the slip** | the gravitomagnetic potential, the velocity after OS (§42.4); the vorticity of the congruence (§42.4); the wavefunction's phase, $u_\flat = -dS$ (Theorem 43.1); frame dragging is half its curl, and it is constrained, so it never radiates (§84); a homogeneous Hopf slip has no leaf (§40a.8); around a star, the drift reading $Q - Q_{\rm Kerr}$ (Theorem 33.2) |
@@ -9108,7 +9250,7 @@ of thirteen fields that are kept separate outside KS. Every reading in a cell is
 
 **How to read it.** A filled cell cites a canon or tested result. **(lead)** marks a reading not yet tested. **→**
 marks a cross-reference: the reading lives in the rows named and is not counted twice. **(target, RH)** marks the
-four cells whose reading is KS's route to Weil's positivity (§54.8). **—** marks a cell with no reading. Each blank is a place
+three cells whose reading is KS's route to the zeros' heights as nodes (ledger row 54). **—** marks a cell with no reading. Each blank is a place
 where the object ought to have a reading in that field. The matrix is printed in two spreads, fields 1–8 and then
 fields 9–13. Rows 1–30 carry a reading in every cell of the first; the cells of rows 31–37 without one are listed in
 §87.6, and the second spread's fifteen below it.
@@ -9123,7 +9265,7 @@ fields 9–13. Rows 1–30 carry a reading in every cell of the first; the cells
 | **6. Frobenius and the slip** $\mathbf A$ (§§7–9, Remark 25.8, §42.4) | $u_\flat \wedge du_\flat = 0$ with $u_\flat = -dS$; the tangential shift; a homogeneous Hopf slip $A = \Omega\alpha$ makes the leaf Berger with $\lambda^2 = 1 + \Omega^2$, realizable only at $\Omega = 0$, so no leaf carries it, as none rotates rigidly (§40a.8; Corollary 7.3) | $\omega = 0$ for dust and radiation (§53); $\mathbf B = \nabla\times\mathbf A$, the vorticity; least slip as Hamilton's principle; the microwave dipole, $\lvert\dot V\rvert < \dot a$ (Remark 25.8); $\lvert\dot V\rvert < \dot a$ is the timelike condition in the space of leaves (§77.6(b)), and concentric placement is also where two leaves share the least information (row 35); the three are one principle, the native measure's conformal invariance (§80); around a star the free-fall drift reads $Q - Q_{\rm Kerr}$, and in Kerr there is none (Theorem 33.2; `test_619`, `test_621`) | $\pi_1(S^3) = 0$: no Aharonov–Bohm phases; no NUT charge (Prop 40.2); the homogeneous slip's helicity is $\int A\wedge dA = 4\pi^2\Omega^2$ (`test_3025` P7); (lead) an inhomogeneous slip's helicity as a quantized Chern–Simons level (row 72) | the guidance velocity $\mathbf v = \nabla S/m$, and continuity (§59) | the velocity potential conjugate to the collective field, Das–Jevicki's $\tfrac12\rho(\partial\Pi)^2$ (§42.3) | rigid rotations never decay (§45.1) | the phase part of the momentum: $\lvert\nabla\psi\rvert^2 = \rho\lvert\nabla S\rvert^2 + \lvert\nabla\rho\rvert^2/4\rho$ (Theorem 43.1) | least slip keeps the reflection exact (§44.5) |
 | **7. the Paneitz kernel and the well** (Prop 4a.2d, §50, §58.6) | $D(D+2)$ is the Paneitz operator; the depth-2 Pöschl–Teller well on the reflection leaf; on one leaf its covariance is $(A_P/4)P_3^{-1}$ with $P_3 = \sqrt{D_0}(D_0 - 1)$, Branson's order-three operator (§78.1); on TT tensors $P_3/\sqrt2$ is the realizability obstruction's singular value (31.8) and $-P_1P_3/16$ is $J$'s Hessian (36.8) (§79); the lift's fourth-order kernel has spectral dimension 2 at short scales, the 2 of the triangulations and asymptotic safety (§96; `test_635`) | the inflaton's home, $n_s - 1 = 2(1-s)$ (§45.3): the observed tilt is written through it (§64.1); a minimal scalar's Einstein–Hilbert-shaped term (§50); the observed cosmological term is this well, $\Lambda_{\rm obs} = 3/\ell^2$ with coefficient one and $w = -1$, the tension not gravitating (§70.1, Theorem 34k.10; `test_669` P3) | Riegert's anomaly action; $G_{\min} = G_{\rm conf} + 2G_P$; with de Sitter's weight the covariance is Bunch–Davies for every $m^2 + 12\xi > 0$ (Props 4a.2, 4a.2g; `test_670`) | the Paneitz lift pushed through the Gauss map: $C_{\rho,n} = A_Pc^2(n^2-4)^2/4n(n^2-1)$; $\delta E_F/\delta\rho = Q$, so $C_{Q,n} \propto (n^2-1)(n^2-4)^2/n$; the amplitude is the primordial one, $A_P = 8\pi^2A_s = 1.7\times10^{-7}$ (§45.3, §63) (§66, §67; `test_309` P1) | the four-dimensional Coulomb gas; Dyson's circular log-gas on a great circle (§58.6); $P_3$'s critical Liouville equation, $P_3\omega + 2 = 2e^{3\omega}$, is solved by the log of the leaf's conformal family (Beckner–Onofri; row 12, §78.2) | the leaf is Haldane's monopole bundle: its holomorphic level-$n$ harmonics are the lowest Landau level on the Hopf base, and filling it gives the $\beta = 2$ plasma, $\lvert u_iv_j - u_jv_i\rvert^2 = (1 - n_i\cdot n_j)/2$; the field is the vorticity of a Clifford rotation, curl $\xi = 2\xi$ (§67; `test_310` P4) | on a great circle the Paneitz energy is minus Voiculescu's free entropy of a unitary, $\iint\ln\lvert e^{is} - e^{it}\rvert$, zero (maximal) for the uniform measure (§67; `test_310` P5) | (target, RH) a log kernel among the zeros' heights, if they are nodes (§58.6) |
 | **8. ignitions minus the continuum** (Remark 34j.9, Prop 44.3, §54.2–3) | harmonics igniting at $\Lambda a_n = n$, steps $\ln n$ | the $R^2$ rung's $1/(8a)$ lives below the lowest mode (§51) | the conformal zero-point sum, $\tfrac12\sum n^3 \to \zeta(-3)/2a$; $31/(240a)$ by Euler–Maclaurin (§51, row 27); it is the vacuum energy of the advance's oscillators $d\Gamma(\sqrt{D_0})$ (§78.3) | a band-limited $\psi$ winds at most $N - 1$ times on a great circle; there is no general nodal or loop bound: six hyperplanes give 52 nodal domains at degree six on $S^3$ (§65; `test_308` P10) | the $c = 1$ genus-two coefficient, $-1/240 = B_4/8$ (§42.2) | Stefan–Boltzmann's $\zeta(4)$ through the functional equation (Proposition 44.2); the information two leaves share is $\tfrac12\ln Z(2u)$ of those oscillators, and without the wall it is Stefan–Boltzmann's $\pi^4/720u^3$ at small separation (§78.3; `test_314` P4); with the full field the expansion stops after it, at $-\zeta(3)/8\pi^2 + u/240$ (35.8, §86) | each ignition adds $n^2$ degrees of freedom; the count to the wall is $\approx(\Lambda a)^3/3$ (§58.4) | $\zeta(w)$ as the discrete sum minus its continuum (§54.2); the zeros' Bragg peaks at $\ln p^m$: Dyson's quasicrystal (§54.3, §58.7); the lift's second variation is the pairs and the ignitions minus the continuum, a positive Lévy measure, and the trivial zeros' term is Proposition 44.3's curvature offset (§54.10; `test_663`) |
-| **9. the Steiner ladder** (§34) | quermassintegrals; $dW_k/da = (k+1)W_{k+1}$; Alexandrov–Fenchel, equality at the round leaf (§34g); in support form $W_k = \int\sigma_{3-k}(\nabla^2h + h\gamma)\,d\Omega$ (row 33); only in $E^4$ is the advance a change of scale, the leaves similar, so the flat ambient is forced (§94; `test_633`); Alexandrov–Fenchel is the Steiner quartic's Newton inequalities, all equalities at the round leaf's fourfold zero (Remark 34g.6; `test_661`) | gravity's terms as rungs (§34); the round leaf selected (§34g); positive mass and Penrose as boundary terms, with Minkowski's inequality on the throat (row 29); at every amplitude $W_2^2 - 3W_1W_3 = 6\pi^2a^2\int\zeta(B^2 - 4)\zeta$, and every rung's gradient is conserved by Noether's second theorem (§104; `test_3017`, `test_3020`); collapsing dust on the closed leaf raises every rung but $W_3$ by one common factor (Prop 29.4; `test_3033` P12) | the bulk/boundary parity grading (§34a, §34i) | $W_3$ is topological: one leaf, no Many-Worlds (Prop 43.2) | the tension rung, $\propto e^{4\sigma}$, is the Liouville wall: Liouville's cosmological term (§42.1) | $E - TS - F = 0$; the second law as monotone Hadwiger, from a start with no shape (row 24); $T = 3\int\sigma_3/(2\pi\int\sigma_2)$ (§§34f–h); along the advance $T$ falls as $1/a$ while $S$ grows as $a^2$, all heat, and a bath of evenly spaced modes cools in step: $T_{\rm bath}/T$ is a constant of the advance (§81); the first law's temperature is geometric only in the flat ambient (§94) | the entropy rung $S = \int\sigma_1dV/4G$ (§34f) *(§34l's area law is entanglement across a 2-surface, a different object)*; it is $(W_0/4G)\,dH_{\rm uniform}/d\delta$, the leaf's volume times the first variation of a uniform density's entropy (37.7) | (target, RH) Alexandrov–Fenchel, the Hodge index theorem, as Weil's positivity (§54.8) |
+| **9. the Steiner ladder** (§34) | quermassintegrals; $dW_k/da = (k+1)W_{k+1}$; Alexandrov–Fenchel, equality at the round leaf (§34g); in support form $W_k = \int\sigma_{3-k}(\nabla^2h + h\gamma)\,d\Omega$ (row 33); only in $E^4$ is the advance a change of scale, the leaves similar, so the flat ambient is forced (§94; `test_633`); Alexandrov–Fenchel is the Steiner quartic's Newton inequalities, all equalities at the round leaf's fourfold zero (Remark 34g.6; `test_661`) | gravity's terms as rungs (§34); the round leaf selected (§34g); positive mass and Penrose as boundary terms, with Minkowski's inequality on the throat (row 29); at every amplitude $W_2^2 - 3W_1W_3 = 6\pi^2a^2\int\zeta(B^2 - 4)\zeta$, and every rung's gradient is conserved by Noether's second theorem (§104; `test_3017`, `test_3020`); collapsing dust on the closed leaf raises every rung but $W_3$ by one common factor (Prop 29.4; `test_3033` P12) | the bulk/boundary parity grading (§34a, §34i) | $W_3$ is topological: one leaf, no Many-Worlds (Prop 43.2) | the tension rung, $\propto e^{4\sigma}$, is the Liouville wall: Liouville's cosmological term (§42.1) | $E - TS - F = 0$; the second law as monotone Hadwiger, from a start with no shape (row 24); $T = 3\int\sigma_3/(2\pi\int\sigma_2)$ (§§34f–h); along the advance $T$ falls as $1/a$ while $S$ grows as $a^2$, all heat, and a bath of evenly spaced modes cools in step: $T_{\rm bath}/T$ is a constant of the advance (§81); the first law's temperature is geometric only in the flat ambient (§94) | the entropy rung $S = \int\sigma_1dV/4G$ (§34f) *(§34l's area law is entanglement across a 2-surface, a different object)*; it is $(W_0/4G)\,dH_{\rm uniform}/d\delta$, the leaf's volume times the first variation of a uniform density's entropy (37.7) | Alexandrov–Fenchel, the Hodge index theorem, as Weil's positivity: Weil's form is the deficit of the stack's form of pairs and ignitions, Pólya's kernel the round leaf (§69.4–§69.5, ledger row 53) |
 | **10. $n = 3$ and the chiral split** (§11, §39.3, §38, §40.6) | six Gauss equations for six unknowns; $\tilde K = \sqrt{\det\mathbb M}\,\mathbb M^{-1}$; $F(g) = \tfrac12(F(A^+) - F(A^-))$, with one nonlinearity, so $C^{1,1/2}$ is the only threshold (§64.3 #2); the 2-form star and $\Delta^2$ are scale-free only in $D = 4$; on $\det\mathbb M > 0$ realizability is one parallel spinor of one chirality (§93.1; Lawn–Roth) | the scalar/tensor divide; $H^3$, Bianchi IX and Sol³ excluded | the real graviweak split (Remark 38.6); the $\Gamma/K$ coset parallel (§48); the photon's helicities are the two $SU(2)$s (Corollary 2.5); $\bar\theta = 0$ (Prop 40.5); one spin structure (§53); the Standard Model fibre algebra on $(\Sigma^3\subset E^4)$, its identification a lead (§40.6, row 42); triality relates one generation, its mirror and the Higgs-like vector (§98; `test_637`) | in $n = 3$ the bundle's vorticity is a vector, the gravitomagnetic $\mathbf B$ (§42.4, §39.3); an irrotational bundle satisfies Frobenius at every width (Theorem 43.1) | the Paneitz operator is conformal in $D = 4$ as the Laplacian is in $D = 2$ (§58.6) | the free energy above the Einstein–Hilbert rung, equal at the round leaf (§34g); the floor $864\pi^4$ (Proposition 39.5) | the born count $(\Lambda a)^3/3$ is the three-dimensional Weyl law: volume-like because $n = 3$ (§58.4; `test_307` P2) | the leaf's conformal levels are the integers, degeneracy $n^2$, so its spectral zeta is exactly $a^{2s}\zeta(2s-2)$ (Prop 44.2) |
 | **11. smooth background and corrugations** (§§17–18, §34ca, Thm 32.4) | $C^2$ graph against $C^{1,\alpha}$ corrugation (Remark 17.5a); Gauss quadratic, Codazzi linear in the weak limit (Prop 38.5); the Kerr leaf has $\det\mathbb M < 0$ at every point for $a \ne 0$, so its content is corrugation (Theorem 32.4a) | gravitational waves as corrugations, two polarisations; the Kerr leaf's $\ell = 2$ tensor content (Theorems 32.3–32.4); $r \approx 0$ (Remark 37.2), against Starobinsky's $12/N^2 \approx 0.003$–$0.004$: the sharpest live test (§64.1); $W_2$ blind to high-frequency corrugations at every amplitude (§39.5); the induced action varied gives $G_{\mu\nu} + \Lambda_{\rm obs}g_{\mu\nu} = 8\pi G\,T_{\mu\nu}$, its curvature-squared corrections $O(R/\Lambda^2)$ and zero on every vacuum (Theorem 34k.10; `test_669`); the far leaf reads a star's whole quadrupole, $\mathbb M = Q\,\mathbb M_{\rm closed}$ at $O(1/r^5)$ (Prop 33.4); memory and ringdown are GR's, from the classical sector (§106; `test_3026`, `test_3029`) | one field induces $G$; no graviton pole, so no first-order primordial tensors; Dyson's graviton (§58.8); BMV entanglement positive with no graviton pole (§108; `test_3023`) | not the decoherer: the lift carries nothing away (§84.1), so a measurement's branches separate in the apparatus's configuration, and the outcome is the conditional wavefunction given the leaf's configuration (§43.3) | the transverse fluctuations of the Nambu–Goto 3-brane (row 15): $\sigma\sqrt{1 + \lvert\nabla f\rvert^2}$ to second order is the slope measure (row 20) | content with $p > 0$ averages away (Theorem 18.2); the even dressing (Prop 38.5) | the background keeps one number per corrugation, its slope: $\langle f'^2\rangle = s^2/2$ at every frequency (`test_301`) | the explicit formula is a smooth background plus corrugations: each zero adds an oscillation of size $\sqrt x/\lvert\gamma\rvert$ to the prime count, and RH is that every one grows as $\sqrt x$ (Proposition 44.4) |
 | **12. $\ell = 1$** (Obata, §25a, Prop 4a.2c) | Obata's diffeomorphism, in both the conformal and the Lie parts (Theorem 13.2); the normal part of $E^4$'s four translations (`test_307` P2) | restacking; de Sitter's four boosts; the canal drift, its amplitude free (§24, §90); no mass dipole; moving between observers' patches (§46); BMS from placement: the four translations are its ideal, and Bondi's memory operator, §19's double divergence $\tfrac12\ell(\ell + 1)(\ell - 1)(\ell + 2)$, vanishes exactly at $\ell \le 1$ (§106; `test_3026`) | GR's gauge mode in closed-FRW perturbations (`test_298`) | the leaf-wide restacking is gauge and costs nothing; displacing one body costs the standard Diósi–Penrose energy (§108.4) | the Möbius chart group (§§21, 23); its chart point $(P, Q, S)$ is a point of $H^3$, and the shells' Fisher speed is $\tfrac43\lvert\vec W\rvert^2$ (row 34); it is the Lorentz group of each shell's sky, with Szekeres's $E$ a Doppler factor (34.3) | the microwave sky's dipole is the observer's velocity against the leaf, a kinematic $\ell = 1$ (Remark 25.8) | the $\ell = 1$ part projected out of $\mathcal G$ (Prop 42.1); the leaf's conformal family (its conformal maps, de Sitter's four boosts after OS) has Fisher metric $\tfrac94(ds^2 + dX^2)/s^2$, $\sigma$'s number (§69; `test_311` P3), and it is one tilt's information read two ways (§71.4); the family is the Poisson kernel of the hyperbolic ball the leaf bounds, and its Fisher metric is $\tfrac92\int u_a\sqrt{D_0}\,u_b$, the native precision's own operator (§78.2; `test_314` P2) | the $\ell = 1$ zero mode is the pole $n = 2$ of $n/(n^2-4) = \tfrac12[1/(n-2) + 1/(n+2)]$, removed exactly (`test_303` P5); the same $n = 2$ is the shared kernel of the dent, sharp-Sobolev and critical-Liouville second variations, $(n-2)(n+2)$, $2(n-2)$ and $(n-2)(n^2+2n+3)$ (§78.1); the Möbius group's dimension, ten, is the TT sector's regularized mode count (31.8, §79) |
@@ -9555,10 +9697,9 @@ These are definite; the data decide them.
 ### §72.3 Open
 
 **Major.**
-1. **RH through the measure:** RH is proved (Alpöge, November 2026, through GRH, formalized in Lean), so Weil's functional $W$ is positive; KS's
-   step is $W$ as one of the measure's own positive forms (§54.8; ledger row 53), with Alexandrov–Fenchel the
-   candidate, the matrix's RH cells 5.8, 7.8, 9.8 and 23.8, and the zeros' heights as free-fermion nodes (§58.6;
-   ledger row 54).
+1. **The zeros' heights as free-fermion nodes** (§58.6; ledger row 54), the matrix's RH cells 5.8, 7.8 and 23.8.
+   Weil's positivity on the stack is settled (§69.4–§69.5; ledger row 53), and the heights as a spectrum are the
+   reconstruction of §54.8 (ledger row 199).
 2. **What sets $\ell$** (ledger row 24).
 3. **Generations** (§48; ledger row 20; the triality route closed, §98).
 

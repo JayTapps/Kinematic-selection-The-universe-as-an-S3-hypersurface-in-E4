@@ -21,9 +21,11 @@ public repository (Jay, 21 December).
 
 - **The derivation's sections:** §44 (RH's structure on the stack), §54 (§54.7–54.8), §58.6, §62, §67.8, §69.4 (Pólya's
   kernel) and §86 (§86.4–86.5).
-- **The ledger's rows:** 52 (the reflection amplitude, a lead), 53 (Weil's form as one of the measure's positive forms,
-  open), 54 (the zeros' heights as nodes, open), 55 (the step's half, a lead) and 125 (RH's structure on the stack,
-  derived).
+- **The ledger's rows:** 52 (the reflection amplitude, a lead), 53 (Weil's form as the Alexandrov–Fenchel deficit of the
+  stack's form, its negative squares the quartets off the line, one positive direction with RH: derived), 54 (the zeros'
+  heights as nodes, open), 55 (the step's half, a lead), 125 (RH's structure on the stack, derived), 199 (the turned
+  correlator and the reconstruction, the zeros' heights as its spectrum: derived) and 200 (the ladder counts the zeros
+  off the line: derived). The derivation's §69.5 holds the count, the reconstruction and the ladder (`test_693`).
 
 ## Where it stands
 
@@ -32,7 +34,12 @@ public repository (Jay, 21 December).
 - **The native proof.** No proof of RH from $E^4$ alone is claimed. On Gemini's reading (§7.3), KS holds the
   archimedean half of Alpöge's machine: compact $U(N)$, the metaplectic theta, and the one-sided ramp ceiling. The
   finite-prime half, $p$-adic lattice divisibility with CM, is not in KS.
-- **Canon.** Its rows stay as they are until this is taken further.
+- **Canon (23 December).** Weil's positivity on the stack is settled and written in: Weil's form is the
+  Alexandrov–Fenchel deficit of the stack's form of pairs and ignitions, with Pólya's kernel as the round leaf; its
+  negative squares number the quartets of zeros off the line; Alpöge's proof makes the form's signature exactly one
+  positive direction (rows 53, 199, 200; derivation §44, §54.8, §69.4–§69.5). The draft paper is
+  `working docs/current/opus_5.6_december_work/RH_paper_draft_23dec26.md`, with `test_693` (from `c03` there) and
+  `claude_dec26/scripts/c02_rh_folder_check.py`. What stays open is the zeros' heights as free-fermion nodes (row 54).
 
 ## Research list
 

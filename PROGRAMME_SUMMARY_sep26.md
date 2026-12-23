@@ -39,7 +39,7 @@ the assumptions, with sharper predictions where the numbers differ (derivation �
 | mass as a parameter of a field | reach along the advance; the Higgs mass term lies along the normal | §47, §66.5 [126] |
 | the spectrum condition $E \ge c\lvert p\rvert$ | reflection positivity orients the cone | Prop 2.1a, §4 |
 | **Gravity** | | |
-| Einstein's equations and the value of $G$ | induced by the one corrugation field, varied from one action: $G\Lambda^2 = 6\pi$, $\sigma = 9/4$; counting the modes under the wall gives the same $G$ | Thm 34j.3, Prop 34k.1, Thm 34k.10, Remark 34j.11 [113, 114, 165, 175] |
+| Einstein's equations and the value of $G$ | induced by the one corrugation field, varied from one action: $G\Lambda^2 = 6\pi$, $\sigma = 9/4$; counting the modes under the wall gives the same $G$ | Thm 34j.3, Prop 34k.1, Thm 34k.10, Remarks 34j.11–34j.12 [113, 114, 165, 175, 201, 202] |
 | a graviton to quantize | none: the metric is induced, with no one-graviton pole | Remark 34k.4 [44] |
 | two polarizations of spin 2 | the corrugation sector is the tensor sector | §34ca [115] |
 | gravitational waves at $c$ with Newton's $G$ | only the corrugation's two modes radiate; Isaacson's flux, the quadrupole formula | §84 [136] |
@@ -148,7 +148,11 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
 - **The metric, the mode count and the field equations.** The matter kernel defines the metric; matter does not correct
   $G$, and only the corrugation induces it [114]. The gauge bosons leave $G$ unchanged [127]. Counting the modes under
   the step wall (Chamseddine–Connes spectral action) gives the exact same $G = 6\pi/\Lambda^2$ — half the zero-point
-  sum, matching uniquely at leaf dimension $d = 3$ and strictly mass-blind (Remark 34j.11, `test_659`) [165]. Varying
+  sum, matching uniquely at leaf dimension $d = 3$ and strictly mass-blind (Remark 34j.11, `test_659`) [165]. The sign comes from the count being the modes' entropy, one nat per mode under the wall: the induced action is
+  $-S_{\rm modes}$, attractive, with $G\Lambda^2 = 6\pi$, while $\ln Z$ alone gives half (`test_694`) [201]. Run in any
+  dimension, the action and the energy give one $G$ only at $d = 3$: $G_{\rm action}/G_{\rm energy} = \frac{(d-2)(2d-3)}{2d}r(d)$,
+  each factor one only there (turns against tilts, one nat per mode, Archimedes' sphere, the leaf a group), and on every
+  closed leaf the energy is the Einstein–Hilbert term alone only at $d = 3$ (Remark 34j.12, `test_695`, `test_696`) [202]. Varying
   the induced action directly yields $G_{\mu\nu} + \Lambda_{\rm obs}g_{\mu\nu} = 8\pi G\,T_{\mu\nu} + O(R/\Lambda^2)$
   with the tension absent, $O(R/\Lambda^2)$ vanishing on every vacuum solution, and $I_E = -iS_L$ (Theorem 34k.10,
   `test_669`) [175]. The corrugation sector is the tensor sector, with two polarizations and no preferred one
@@ -310,8 +314,11 @@ positive direction of the pairs-and-ignitions form (`test_664`) [171], the count
 part of Weil's explicit formula has a home [125]. Cell 35.8 at the self-dual point gives $E_4(i)$'s lemniscatic values,
 $\sum\sigma_3(m)(1/m + 1/2\pi m^2)e^{-2\pi m} = \pi/1440$ and
 $\pi^{-s}\mathcal M[\mathcal E](s) = \tfrac18(s^2 - 1)\Lambda(2 + s)\Lambda(2 - s)$ [164] (`test_3017` P6,
-`test_3019`), with $\sigma_3$ pairing harmonic and winding (`test_660`) [166]. The step that remains for the Riemann
-hypothesis is to show that Weil's functional is one of the measure's own positive forms [53].
+`test_3019`), with $\sigma_3$ pairing harmonic and winding (`test_660`) [166]. Weil's form is the Alexandrov–Fenchel deficit of the stack's form of pairs and ignitions, with $\Phi$ as the round
+leaf; its negative squares number the quartets of zeros off the line, and with the Riemann hypothesis (proved by Alpöge,
+November 2026) the form has exactly one positive direction (`test_693`) [53]. Turned, the same form is reflection
+positive, and the reconstruction's Hamiltonian has the zeros' heights as its spectrum, the first, $14.13472514$, read
+from $\xi$ alone to $7\times10^{-19}$ [199]; the Stieltjes ladder has as many negative rungs as quartets off the line [200].
 
 ## 10. The mathematics of the realizable set
 
@@ -403,8 +410,7 @@ $O((E/\Lambda)^4)$ [163], and a Bunch–Davies primordial state [183] — are li
 
 ## 12. Unsolved
 
-Weil's positivity as one of the measure's own positive forms, KS's route to the Riemann hypothesis (proved by
-Alpöge, November 2026) [53, 54]; what sets the cutoff length $\ell$ [24]; the number of
+The zeros' heights as free-fermion nodes [54]; what sets the cutoff length $\ell$ [24]; the number of
 generations [20]; a reflection-positive fermion action on the Hurwitz lattice [163]; and the Yang–Mills gap at
 $\Lambda_{\rm QCD}$ on a large leaf [60]. `OPEN_PROBLEMS.md` lists all of them with the leads.
 

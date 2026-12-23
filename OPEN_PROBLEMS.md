@@ -36,10 +36,11 @@ These are definite; the data decide them (derivation §72.2).
 
 ### Major
 
-1. **RH through the measure.** RH is proved (Alpöge, November 2026, through GRH, formalized in Lean), so Weil's
-   functional $W$ is positive. KS's step is $W$ as one of the measure's own positive forms (row 53), with
-   Alexandrov–Fenchel the candidate, and the zeros' heights as free-fermion nodes (row 54). The matrix's RH cells are
-   5.8, 7.8, 9.8 and 23.8.
+1. **The zeros' heights as free-fermion nodes** (row 54). Weil's positivity on the stack is settled: Weil's form is the
+   Alexandrov–Fenchel deficit of the stack's form of pairs and ignitions, with Pólya's kernel as the round leaf, and RH
+   (Alpöge, November 2026, formalized in Lean) makes the deficit non-negative (derivation §69.4–§69.5). The heights as a
+   spectrum are the reconstruction of §54.8. This item asks for the heights as the nodes of the leaf's free fermions, which
+   gives Montgomery–Dyson's $\beta = 2$ through the Vandermonde: the matrix's cells 5.8, 7.8 and 23.8.
 2. **What sets $\ell$** (row 24).
 3. **Generations** (row 20; the triality route closed, RETRACTIONS F33).
 

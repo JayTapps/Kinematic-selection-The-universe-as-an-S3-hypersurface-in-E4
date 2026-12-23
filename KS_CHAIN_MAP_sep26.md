@@ -260,7 +260,7 @@ graph TD
 | **tension through OS** | Remark 5.5; Prop 34k.7 | [E4] swept tension → [OS] $\tau = it$ → [M] $T_{ab} = -\sigma g_{ab}$, $w = -1$ (`test_257` A3–A4) [87]; its sweep counts $E^4$ distance (a boundary term in the history) and **does not gravitate** (`test_653`) [59] | — |
 | **regulator forced** | reflection positivity; $W(F_4)$ | the corrugation keeps Remark 34j.7's continuous wall; for all interacting hosted fields (Yang–Mills and QED) the wall is the 4D Hurwitz lattice ($\mathbb H$, $D_4$, $W(F_4)$) at $1/\Lambda$: no anisotropic operator through dimension 6, first Lorentz violation $O((E/\Lambda)^4)$, scalars and gauge fields reflection positive by site reflection (`test_656`, `test_3030`, `test_3031`) [163] | ⬜ a reflection-positive fermion action on the Hurwitz lattice (`test_657`; Kähler–Dirac on Hurwitz cells is the lead) [163] |
 | **one field** | one normal | both polarizations from one scalar (`test_257` C, `test_662`) [115, 169] | — |
-| **$a_1 \to G$ & mode count** | Seeley–DeWitt; $\xi = 0$ forced; Chamseddine–Connes | on the $S^3$ stack, even rungs only, [OS] energy rung, $G = 6\pi/\Lambda^2$, one field (`test_258`); counting modes under the step wall gives the exact same $G$ — half Route 2's zero-point sum, matching uniquely at $d = 3$ and strictly mass-blind (Remark 34j.11, `test_659`) [165] | — |
+| **$a_1 \to G$ & mode count** | Seeley–DeWitt; $\xi = 0$ forced; Chamseddine–Connes | on the $S^3$ stack, even rungs only, [OS] energy rung, $G = 6\pi/\Lambda^2$, one field (`test_258`); counting modes under the step wall gives the exact same $G$ — half Route 2's zero-point sum, matching uniquely at $d = 3$ and strictly mass-blind (Remark 34j.11, `test_659`) [165]; the count is the modes' entropy, so the induced action is $-S_{\rm modes}$, attractive (`test_694`) [201]; one $G$ from action and energy only at $d = 3$, in every dimension and on every closed leaf (Remark 34j.12, `test_695`, `test_696`) [202] | — |
 | **action varied to Einstein's equations** | Hilbert variation; Prop 34k.7; Gauss–Bonnet; OS | varying $I_E[g,\Phi]$ directly gives $G_{\mu\nu} + \Lambda_{\rm obs}g_{\mu\nu} = 8\pi G\,T_{\mu\nu} + O(R/\Lambda^2)$ with the tension absent, $\Lambda_{\rm obs} = 3/\ell^2$, $O(R/\Lambda^2)$ vanishing on every vacuum solution, and $I_E = -iS_L$ (Theorem 34k.10, `test_669`) [175] | — |
 | **$a_2$ is the anomaly** | $\langle T^\mu{}_\mu\rangle = a_2/(4\pi)^2$ | the ladder's $R^2$ puts a Starobinsky scalaron at the wall, $M = \Lambda$, far too heavy for the CMB (`test_297`) | — |
 | **coupling is a kernel** | a graph's induced metric $\delta + \nabla f\otimes\nabla f$ | derived (`test_224`) | no free function to match: the graviton is composite |
@@ -476,7 +476,8 @@ graph TD
 | **trivial zeros and Pólya's $\Phi$** | lift's Lévy measure; pairs-and-ignitions form | the trivial zeros are the leaf's curvature shift (§54.10, `test_663`) [170]; Pólya's kernel $\Phi$ is the one positive direction of the pairs-and-ignitions form (§69.4, `test_664`) [171] | — |
 | **Riemann's $\Gamma$** | the heat trace | the stage operator's heat trace supplies it; the wall is the step (§54.4, §62) | — |
 | **cell 35.8 at the self-dual point & harmonic-sum bridge** | Ramanujan's self-dual identity; $\sum\sigma_3(m)m^{-w} = \zeta(w)\zeta(w - 3)$; functional equation | $E_4(i)$'s lemniscatic values, $\sum\sigma_3(m)(1/m + 1/2\pi m^2)e^{-2\pi m} = \pi/1440$, and $\pi^{-s}\mathcal M[\mathcal E](s) = \tfrac18(s^2 - 1)\Lambda(2 + s)\Lambda(2 - s)$ (`test_3017` P6, `test_3019`, §86.5) [164]; harmonic-sum identity pairing harmonic $k$ with winding $m/k$ (`test_660` P1–P4, §99) [166] | — |
-| **the remaining step** | Weil's criterion in OS form | — | ⬜ $W$ as one of the measure's own positive forms, Alexandrov–Fenchel the candidate [53]; the zeros' heights as free-fermion nodes [54]; 💡 the theta group's cusp scattering [52]; Euler–Maclaurin's half [55] |
+| **Weil's positivity as a signature** | Weil's criterion; Alexandrov–Fenchel as the Hodge index theorem; RH (Alpöge) | Weil's form is the Alexandrov–Fenchel deficit of the pairs-and-ignitions form, $\Phi$ the round leaf; its negative squares number the quartets off the line; with RH exactly one positive direction (§69.4–§69.5, `test_693`) [53]; turned, reflection positive, the reconstruction's spectrum the zeros' heights (§54.8) [199]; the Stieltjes ladder counts the zeros off the line [200] | a proof of RH from $E^4$ alone |
+| **the remaining step** | Weil's criterion in OS form | — | ⬜ the zeros' heights as free-fermion nodes [54]; 💡 the theta group's cusp scattering [52]; Euler–Maclaurin's half [55] |
 
 ---
 
@@ -576,7 +577,7 @@ The full list, with the leads, is `OPEN_PROBLEMS.md`. By chain:
 | C9 | the ceiling beyond $O(a^2)$ near extremality | 80 |
 | C10 | the hoop form; the Penrose inequality on general closed leaves; a binary black hole | 25, 57, 71 |
 | C11 | generations; the Yang–Mills gap's scale; the baryon asymmetry's size; a reflection-positive fermion action on the Hurwitz lattice | 20, 60, 49, 163 |
-| C13 | Weil's positivity; the zeros as free-fermion nodes | 53, 54 |
+| C13 | the zeros as free-fermion nodes | 54 |
 | the octality matrix | the full shape derivative of a moving wall; a wall-adapted displaced stack; angular transfer and density; whole-leaf branch weights | 62, 63, 64, 65 |
 
 **Standing rule:** any quantity in Planck units compared to an observation states which side of the axis it was

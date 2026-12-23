@@ -134,8 +134,9 @@ The programme summary (`PROGRAMME_SUMMARY_sep26.md`) gives them by topic with th
   (row 26), Markov screening along the advance (row 167), multi-node superadditivity, no signalling, closed-leaf
   Diósi–Penrose energy and positive BMV entanglement from the leaf's history; Weil's explicit formula, trivial zeros as
   the curvature shift (row 170), Pólya's kernel $\Phi$ as the one positive direction (row 171), and the self-dual
-  $\pi/1440$ / completed-zeta identity. The Riemann hypothesis is proved (Alpöge, November 2026, through GRH); KS's
-  step is Weil's positivity from the measure (row 53).
+  $\pi/1440$ / completed-zeta identity. The Riemann hypothesis is proved (Alpöge, November 2026, through GRH); Weil's
+  form is the Alexandrov–Fenchel deficit of the stack's form, with exactly one positive direction (row 53), and turned it
+  is the reconstruction whose spectrum is the zeros' heights (row 199).
 - **Mathematics.** Realizability as one operator on metrics, $F(g) = \mathrm{Cod}(\tilde K(g))$, analysed locally (MA)
   and globally (MB): $R \ge 0$ forces TT-ellipticity wherever $\det\mathbb M > 0$ (row 172); $J$'s integrand is
   $\sqrt{\det(-G_{ab})}\,d^3x$ and $J$ is stationary at every realizable metric on every closed orientable 3-manifold;

@@ -825,7 +825,7 @@ The full list, each item a ledger row, is `OPEN_PROBLEMS.md`. The major ones:
 
 | | |
 |---|---|
-| **the Riemann hypothesis** | proved (Alpöge, November 2026, through GRH); the explicit formula is on the stack (§44, §54), and KS's step is to show that Weil's functional is one of the measure's own positive forms, with Alexandrov–Fenchel the candidate (rows 53, 54) |
+| **the Riemann hypothesis** | proved (Alpöge, November 2026, through GRH); the explicit formula is on the stack (§44, §54); Weil's form is the Alexandrov–Fenchel deficit of the stack's form of pairs and ignitions, its negative squares the quartets of zeros off the line, and with RH the form has exactly one positive direction (§69.4–§69.5, row 53); turned, the reconstruction's spectrum is the zeros' heights (§54.8, row 199); the heights as free-fermion nodes are row 54 |
 | **what sets the cutoff length $\ell$** | the tension does not gravitate (row 59), and the observed term reduces to $\ell$, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ (§70.1, row 24; shared with standard physics) |
 | **the number of generations** | five gates any route must pass (§48, row 20); triality closed (§98) |
 | **the Hurwitz fermion action** | a reflection-positive fermion action on the Hurwitz lattice, the wall for interacting fields (row 163, `test_657`; Kähler–Dirac on Hurwitz cells is the lead) |

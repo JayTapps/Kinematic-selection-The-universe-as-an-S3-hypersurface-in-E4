@@ -35,7 +35,7 @@ none of the assumptions, with sharper predictions where the numbers differ (deri
 | mass as a parameter of a field | reach along the advance; the Higgs mass term lies along the normal | §47, §66.5 [126] |
 | the spectrum condition $E \ge c\lvert p\rvert$ | reflection positivity orients the cone | Prop 2.1a, §4 |
 | **Gravity** | | |
-| Einstein's equations and the value of $G$ | induced by the one corrugation field, varied from one action: $G\Lambda^2 = 6\pi$, $\sigma = 9/4$; counting the modes under the wall gives the same $G$ | Thm 34j.3, Prop 34k.1, Thm 34k.10, Remark 34j.11 [113, 114, 165, 175] |
+| Einstein's equations and the value of $G$ | induced by the one corrugation field, varied from one action: $G\Lambda^2 = 6\pi$, $\sigma = 9/4$; counting the modes under the wall gives the same $G$ | Thm 34j.3, Prop 34k.1, Thm 34k.10, Remarks 34j.11–34j.12 [113, 114, 165, 175, 201, 202] |
 | a graviton to quantize | none: the metric is induced, with no one-graviton pole | Remark 34k.4 [44] |
 | two polarizations of spin 2 | the corrugation sector is the tensor sector | §34ca [115] |
 | gravitational waves at $c$ with Newton's $G$ | only the corrugation's two modes radiate; Isaacson's flux, the quadrupole formula | §84 [136] |
@@ -111,7 +111,7 @@ Gravity in KS is one Euclidean action, one wall and the reconstruction, with no 
 
 | file | what it holds |
 |---|---|
-| `STATUS_LEDGER.md` | the status of every result (198 rows: 163 derived, forced or forbidden; 24 unsolved and 5 leads), with its routes, its checks and every place it is stated; every other document is written from it |
+| `STATUS_LEDGER.md` | the status of every result (202 rows: 168 derived, forced or forbidden; 23 unsolved and 5 leads), with its routes, its checks and every place it is stated; every other document is written from it |
 | `OPEN_PROBLEMS.md` | the problems the programme has not solved and its leads, each a ledger row, and the work the archive carries |
 | `RETRACTIONS_sep26.md` | the ideas that failed, why they fail, and what stands in their place; the deposits that carry one |
 | `derivation/KS_complete_mathematical_derivation_v4.md` | the master derivation: every result with its proof |
@@ -139,7 +139,9 @@ mass shell, and one complex null cone of $E^4$'s one metric; $c$ is units and un
 [114]; gravity is matter denting the leaf against the tension ($G = 3/2\sqrt\sigma$), with mass setting the volume
 element through $\mathrm{tr}\,T$ while light does not [59]; the gauge bosons leave $G$ unchanged [127]. Counting the
 modes under the step wall gives the exact same $G = 6\pi/\Lambda^2$ — half the zero-point sum, matching uniquely at
-leaf dimension $d = 3$ and strictly mass-blind [165]. Varying the induced action gives Einstein's equations
+leaf dimension $d = 3$ and strictly mass-blind [165]. The count is the modes' entropy, one nat per mode, so the
+induced action is $-S_{\rm modes}$, attractive [201], and in any dimension the action and the energy give one $G$ only at
+$d = 3$ [202]. Varying the induced action gives Einstein's equations
 $G_{\mu\nu} + \Lambda_{\rm obs}g_{\mu\nu} = 8\pi G\,T_{\mu\nu} + O(R/\Lambda^2)$ with the tension absent, the
 curvature-squared terms vanishing on every vacuum solution, and $I_E = -iS_L$ (Theorem 34k.10) [175]. The corrugation
 sector is the tensor sector, with two polarizations and no preferred one [115, 169], and there is no one-graviton pole
@@ -223,9 +225,11 @@ closed form as a Bose or Fermi integral [146, 166].
 from the ignition steps, the trivial zeros are the leaf's curvature shift [170], Pólya's kernel $\Phi$ is the one
 positive direction of the pairs-and-ignitions form [171], and every part of Weil's explicit formula has a home on the
 stack [125]. The self-dual invariant between two positions of the leaf gives Ramanujan's $\pi/1440$ identity and the
-completed-zeta Mellin image [164], with $\sigma_3$ pairing harmonic and winding [166]. The Riemann hypothesis is
-proved (Alpöge, November 2026, through GRH); KS's step is Weil's positivity as one of the measure's own positive
-forms [53].
+completed-zeta Mellin image [164], with $\sigma_3$ pairing harmonic and winding [166]. Weil's form is the Alexandrov–Fenchel deficit of the stack's form of pairs and ignitions, with $\Phi$ as the round
+leaf; its negative squares number the quartets of zeros off the line, and with the Riemann hypothesis (proved by Alpöge,
+November 2026) the form has exactly one positive direction [53]. Turned, the same form is reflection
+positive, and the reconstruction's Hamiltonian has the zeros' heights as its spectrum, the first, $14.13472514$, read
+from $\xi$ alone to $7\times10^{-19}$ [199]; the Stieltjes ladder has as many negative rungs as quartets off the line [200].
 
 **Mathematics.** Gauss's equation is solved, $K = \mathrm{cof}(\mathbb M)/\sqrt{\det\mathbb M}$, and realizability is
 Codazzi on $\tilde K$ [91]; Gauss and Codazzi are the flatness of two chiral connections [116], and one parallel spinor
@@ -263,8 +267,7 @@ $\bar\theta \ne 0$ (a neutron EDM from strong CP) [7], spontaneous collapse radi
 and a species-dependent speed of light or any Lorentz violation before $O((E/\Lambda)^4)$ [163]. The predictions under
 test are listed in `OPEN_PROBLEMS.md`.
 
-**Unsolved.** Weil's positivity as one of the measure's own positive forms, KS's route to the Riemann hypothesis
-(proved by Alpöge, November 2026) [53, 54]; what sets the cutoff length $\ell$ [24]; the
+**Unsolved.** The zeros' heights as free-fermion nodes [54]; what sets the cutoff length $\ell$ [24]; the
 number of generations [20]; a reflection-positive fermion action on the Hurwitz lattice [163]; and the Yang–Mills gap
 at $\Lambda_{\rm QCD}$ on a large leaf [60]. The full list, with the leads, is `OPEN_PROBLEMS.md`.
 
