@@ -503,11 +503,12 @@ In a flat four-space base with induced gravity, $G\Lambda^2 = 6\pi$, a black hol
 embedded leaf, and the surface gravity is the curvature of the leaf's profile at its throat, $1/4GM$. As the hole
 evaporates that curvature grows, and the base's ceiling sets the end. The throat's curvature reaches $\Lambda$ at
 $M_{\rm end} = 1/4G\Lambda \approx 0.058\,m_P$, where $T = \Lambda/2\pi$, the entropy is $S = 1/24$ nat, and
-$M_{\rm end}/T_{\rm end} = 1/12 = -\zeta(-1)$. $\Lambda$ cancels from both numbers. But the hole runs out of quanta before
-that. $M = T$ already at $2\sqrt3\,M_{\rm end}$, with $S = \tfrac12$ nat, and the curvature there is $0.29\Lambda$, so the
-leaf never reaches the ceiling. The last quantum carries what is left, as a final burst, and nothing remains to be a
-remnant: every throat the leaf can carry below $2\sqrt6\,M_{\rm end}$ holds less than one nat, so there is no room left
-to store information. Three swampland statements follow:
+$M_{\rm end}/T_{\rm end} = 1/12 = -\zeta(-1)$. $\Lambda$ cancels from both numbers. No throat lighter than $M_{\rm end}$
+exists on the leaf, so an emission that would leave less than $M_{\rm end}$ leaves no throat at all: the whole remaining
+mass goes out with it. That ending channel exists at every mass, its rate has a positive minimum, and at
+$M_{\rm end}$ it is the only channel. So with probability one evaporation ends in a final burst, and nothing remains to be a remnant. The
+burst comes when the hole is light: at $M = T$, $2\sqrt3\,M_{\rm end}$, where $S = \tfrac12$ nat and the throat's curvature
+is $0.29\Lambda$, the ending channel is already 61% of the spectrum. Three swampland statements follow:
 - cobordism is built in, since every leaf bounds a ball in $E^4$, with its unique spin structure and any gauge bundle,
   and the top curvature integral is topological;
 - with no remnants, Banks and Dixon's argument excludes global symmetries;

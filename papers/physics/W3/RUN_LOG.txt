@@ -1,18 +1,19 @@
-# W3 run log — final run, 2026-12-01
+# W3 run log — final run, 2026-12-23
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_305_shannon_and_dyson_on_the_stack | 13 | 13 | 0 | 0 | 5 s |
-| test_307_penrose_first_leaves_jost_charged_throat_firewall | 45 | 45 | 0 | 0 | 3 s |
-| test_308_matrix_rederivation_checked | 40 | 40 | 0 | 0 | 6 s |
+| test_305_shannon_and_dyson_on_the_stack | 13 | 13 | 0 | 0 | 7 s |
+| test_307_penrose_first_leaves_jost_charged_throat_firewall | 45 | 45 | 0 | 0 | 4 s |
+| test_308_matrix_rederivation_checked | 40 | 40 | 0 | 0 | 5 s |
 | test_617_no_remnants | 5 | 5 | 0 | 0 | 1 s |
+| test_702_complete_emission_at_the_ceiling | 8 | 8 | 0 | 0 | 1 s |
 
-Total: 103 checks, 0 failures.
+Total: 111 checks, 0 failures.
 
 ```
-################ test_305_shannon_and_dyson_on_the_stack.py   (exit 0, 5 s)
+################ test_305_shannon_and_dyson_on_the_stack.py   (exit 0, 7 s)
 P1  de Bruijn's identity on the leaf
   [PASS] dH/dt = J under the heat flow on S^3 (and H rises)  -- t=0.02: dH/dt=0.968060648953, J=0.968060648953; t=0.1: dH/dt=0.347892554047, J=0.347892554047
 P2  Heisenberg from the Jacobian
@@ -36,7 +37,7 @@ P7  Lee-Yang: positivity puts the zeros on the circle
 
 test_305: ALL PASS
 
-################ test_307_penrose_first_leaves_jost_charged_throat_firewall.py   (exit 0, 3 s)
+################ test_307_penrose_first_leaves_jost_charged_throat_firewall.py   (exit 0, 4 s)
 P1  the Penrose route is a boundary term
   [PASS] graph 1: Gauss-equation R equals the flat divergence of V  -- R = -0.232672723083728, div V = -0.232672723083728
   [PASS] graph 2: Gauss-equation R equals the flat divergence of V  -- R = 0.154348477717461, div V = 0.154348477717461
@@ -92,7 +93,7 @@ P7  the closed leaf's curvature range
 
 test_307: ALL PASS
 
-################ test_308_matrix_rederivation_checked.py   (exit 0, 6 s)
+################ test_308_matrix_rederivation_checked.py   (exit 0, 5 s)
 P1  the Gaussian seam
   [PASS] rho = rhobar/3 root is A6's 1.51122 widths  -- 1.51121855632765658
   [PASS] gamma(5/2, x^2) = gamma(3/2, x^2) there (factor one)  -- 1.0
@@ -158,6 +159,28 @@ P4  [numeric] the electron's weak-gravity ratio
   [PASS] sqrt(alpha) m_P/m_e = 2.0e21  -- 2.041e+21
 P5  [exact] cobordism: the leaf bounds a ball; W3 = 2 pi^2 chi(B^4)
   [PASS] W3 = 2 pi^2 chi(B^4) = 2 pi^2
-run time 0.2 s
+run time 0.3 s
 test_617: ALL PASS
+
+################ test_702_complete_emission_at_the_ceiling.py   (exit 0, 1 s)
+P1  [exact] Parikh-Wilczek exponent and the endpoint entropies
+  [PASS] Delta S = -8 pi G w (M - w/2); -S(M) at w = M; S(M_end) = 1/24; S(2 sqrt3 M_end) = 1/2
+P2  [exact] the ceiling's channel map
+  [PASS] ending band (M - M_end, M] has length min(M, M_end) > 0; at M = M_end it is all of (0, M]
+P3  [numeric] the ending fraction of the spectrum
+  [PASS] f(M_end) = 1, f(2 sqrt3 M_end) = 0.6145, f(2 sqrt6 M_end) = 0.4497; decreasing on [M_end, 8 M_end]  -- f = 1.0000, 0.6145, 0.4497
+P4  [numeric] the ending rate's positive minimum
+  [PASS] Gamma_end > 0 on [M_end, 2 sqrt6 M_end], minimum at M_end, c = 1.75e-6  -- c = 1.7469e-06, survival <= exp(-c t)
+P5  [Monte Carlo] chains from 2 sqrt6 M_end and from 8 M_end
+      M0 = 4.899 M_end: ended 100000/100000, max emissions 6, mean 1.64; burst mass / M_end 10/50/90% = 1.20/3.04/4.90
+      M0 = 8.000 M_end: ended 100000/100000, max emissions 7, mean 2.06; burst mass / M_end 10/50/90% = 1.20/2.71/8.00
+  [PASS] every chain ends in a burst within 60 emissions; burst in [M_end, M_0]; no throat below M_end
+C1  [control] refuse the ending band: the hole stalls at the ceiling
+  [PASS] control: with the ending band refused, no chain ends and all sit within 1e-3 M_end of M_end  -- max (M - M_end)/M_end = 1.00e-12
+C2  [control] M = T alone does not end the hole
+  [PASS] control: from M = T the partial-emission chance is 0.3855 > 0  -- 0.3855
+C3  [control] without the ceiling the number of emissions is unbounded
+  [PASS] control: mean emissions grow with log(1/eps) as the ceiling is removed  -- means = 2.91, 4.16, 5.39
+
+0 failure(s); 0.3 s
 ```
