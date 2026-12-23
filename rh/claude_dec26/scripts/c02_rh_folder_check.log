@@ -1,0 +1,16 @@
+PASS  P1 top coefficient of ln det_zeta B on S^(2m+1) is (-1)^(m-1)/(2 pi)^(2m) (not 1/(2^(2m-1) pi^(2m)))   [[1/(4*pi**2), -1/(16*pi**4), 1/(64*pi**6)]]
+PASS  C2 control: the printed coefficient fails at m = 1
+PASS  P2 1/240 + 1/8 = 31/240 and int v^3/(e^(2 pi v) - 1) dv = 1/240
+PASS  P3 W_p(f) = f^p mod p for p = 2, 3, 5, 7; fails for n = 4, 6
+PASS  P4 pi u/sinh(pi u) is the Levy-Khintchine exponential of the pairs measure
+PASS  P5 A(Phi) = xi(1) = 1/2, Phi's transform is xi(1/2 + i z) and vanishes at gamma_1 (unconditional)   [A = 0.5, at gamma_1 -8.93e-29]
+PASS  C3 control: with the manuscript's psi~ = 2 e^(u/2) sum ..., A(Phi) = 1, not 1/2   [1.0]
+PASS  P6 Theorem F(3)'s convex leaf exists for any decreasing F (1/(1+k^2), e^(-k^2): J/2pi^2 = 1); F_zeta decreases without RH (each quartet above height 1 adds a positive term)   [J/2pi^2 = 1.00000, 1.00000]
+PASS  C1 control: a quartet at height 0.3 with delta = 0.45 makes the contribution negative near k = 0
+PASS  P7 five points of any Euclidean space span at most R^4; 45 points on the screw line span 44 dimensions   [rank 44, min eig 9.35e-03]
+PASS  P8 Heine's identity holds for an arbitrary measure (Haar only when the measure is uniform)
+PASS  P9 Gram -(p-1)^2, Lefschetz p + 1: Weil's bound with genus 0, nothing to bound
+PASS  P10 Hankel determinant = 0- + 1- + 2-site sectors exactly; the 2-site sector is (w/2)^2 (x+ - x-)^2 times a positive Hankel determinant, and (x+ - x-)^2 < 0
+PASS  P11 the trace law is Fubini on G; a_0 = 2/(ln xi)''(1/2) = 43.2807   [43.2806880748]
+PASS  P12 a zero of order r at the centre gives r/(2 lambda): the order of vanishing
+OVERALL: PASS
