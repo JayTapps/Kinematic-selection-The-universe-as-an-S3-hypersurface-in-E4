@@ -266,7 +266,7 @@ graph TD
 | **coupling is a kernel** | a graph's induced metric $\delta + \nabla f\otimes\nabla f$ | derived (`test_224`) | no free function to match: the graviton is the stretch quantum, a bound corrugation pair |
 | **kernel defines the metric** | Laplace–Beltrami | $g_{ij} = (\det K)^{1/2}(K^{-1})_{ij}$ exactly (`test_256`) [114]; gravity is denting against tension ($G = 3/2\sqrt\sigma$), mass setting $\sqrt g$ via $\mathrm{tr}\,T$ while light does not (Remarks 34k.8–34k.9, `test_653`) [59] | — |
 | **$G$ with matter** | leaf-by-leaf measure | $G_T/G = 2\sqrt\gamma/(1+\gamma)$: no first-order change (`test_259`); the gauge bosons leave $G$ unchanged (`test_303` P3) [127] | — |
-| **contact term** | Wick | $\langle\nabla f\nabla f\rangle$ is algebraic in $T$ (`test_250`) | not GR's $h$ (Remark 34k.4) |
+| **contact term** | Wick | $\langle\nabla f\nabla f\rangle$ is algebraic in $T$ (`test_250`) | a one-loop expectation, not the metric's fluctuation (Remark 34k.4) |
 | **induced series** | $\mathrm{Tr}\log(\sigma\delta + T)$ | convergence radius = the measure's domain (`test_238`); local interactions preserve reflection positivity (Osterwalder–Seiler; `test_241`) | — |
 | **$\sigma = 9/4$** | the ceiling and the step | forced: ceiling scale = $G$'s cutoff (`test_245`); natively, one field (`test_258` P7); the Fisher $9/4$ is the same number, only in $E^4$ (`test_311`, `test_312`); at $d = 3$ OpenAI's tripod rate $9/4$ is $\sigma$, and the shared-bit price is the ladder energy (Proposition 34f.8, `test_651`, `test_683`) [113, 130, 184] | not the Friedrich bound (`test_236`) |
 | **$a_0$ at saturation** | — | $a_0 = \sigma$ at every wall, the corrugation's zero-point energy (`test_258` P8) | — |
@@ -338,7 +338,7 @@ graph TD
 | **composite** | graph structure | the induced metric of a graph is quadratic | this is Sakharov's position |
 | **spans TT** | — | exactly two polarizations, no preferred one (`test_192`); $h = s^2/2$ (`test_193`) [115] | — |
 | **TT from cross terms** | — | a single mode's TT part is zero; a cross term's is not (`test_243` P3) | the tensor sector is interference |
-| **no pole** | Wick; massless bubble $\sim\log k^2$, residue zero | `test_235`; on $S^3$ the composite starts at $L + 4$ (`test_262`) [44] | no isolated pole in the free two-point function |
+| **free pairs and the stretch quantum** | Wick; massless bubble $\sim\log k^2$; the area's square root written out (Polyakov); W1 Corollary 5.3 | the free pairs are a branch cut (`test_235`), on $S^3$ from $L + 4$ (`test_262`); bound through the leaf's own metric they give the TT pole $32\pi G/k^2$, massless because the tension is the zero-point energy (`test_708`, `test_707`) [44] | the continuum is not the whole TT sector |
 | **$SO(4)$ counting** | Wigner little group; Clebsch–Gordan | $ISO(2)$ is abelian, so charges must balance; $SO(3)$ is not, so the triangle inequality $\lvert2-2\rvert \le 2 \le 4$ allows it (`test_234`) | — |
 | **Nash–Kuiper** | convex integration | the dressing rides as a $C^{1,\alpha}$ corrugation; Gauss cancels the rough parts (Theorem 17.3) [96] | — |
 | **spectrum** | — | on the $S^3$ stack the corrugation is conformally coupled; its composite is a reflection-positive continuum, never amplified, negligible at CMB scales (`test_262`) | — |
