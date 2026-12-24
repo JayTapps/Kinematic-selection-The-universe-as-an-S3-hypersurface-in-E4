@@ -141,6 +141,18 @@ $E^{n+1}$ on a closed hypersurface has precision twice the half-sum of its two D
 heat coefficient of that half-sum's square carries the factor $n - 3$. So on every closed leaf of $E^4$ it is the
 conformal Laplacian's coefficient, and the leaf's extrinsic shape enters nowhere. *Theorem 112.7.*
 
+**The root of these facts is one count.** A hypersurface of $E^{n+1}$ turns within itself in $\binom n2$ ways and tilts
+its normal in $n$, and the two are equal only at $n = 3$; the facts above are that equality read in different places
+*(paper S7)*. The reason behind Theorem 112.7 holds in every dimension: the half-sum's inverse is twice the ambient Green
+function, which has no logarithm on the diagonal, so the heat trace of its square has no $t^{-1/2}$ term for any shape
+in any dimension; for odd $n$ that term is the curvature term of order $(n - 1)/2$, the first one only at $n = 3$,
+which is why the leaf's shape drops out exactly there. On a hypersurface of a curved four-manifold with $-\Delta + V$
+the $t^{-1/2}$ coefficient is $(1/8\pi^{3/2})\int_\Sigma(\bar R/6 - V)\,dV$. *Theorem 112.7a.* **Gravity counts the same
+way.** Run the stack in $E^{d+1}$ with every rule kept, and $G$ from the action over $G$ from the energy is
+$\frac{(d-2)(2d-3)}{2d}\,r(d)$: turns against tilts, one nat per mode, Archimedes' sphere and the leaf as a group, each
+factor one only at $d = 3$, so **there is one Newton constant only in three dimensions** *(Remark 34j.12, row 202,
+`test_695`, `test_696`)*; and the bathtub value of $\sigma$ is rational only at $d = 3$, for every $d$ *(row 195)*.
+
 ## The branch
 
 The sign is a real ambiguity and it is avoidable. Set
@@ -524,6 +536,12 @@ with $\sigma\,\mathrm{Vol}_{E^4}$ dropping out as an $E^4$ boundary term *(Propo
 curvature-squared terms $O(R/\Lambda^2)$ ($6\times 10^{-80}$ at nuclear density)
 vanishing identically on every vacuum solution, and continuation giving $I_E = -iS_L$.
 
+**The sign is the entropy's.** Each mode under the step wall carries one nat in the curvature term on average, so the
+count that gives $G$ is the modes' entropy and the induced action is $-S_{\rm modes}$, attractive, with
+$G\Lambda^2 = 6\pi$; $\ln Z$ alone has half the coefficient, and the zero-point sum alone the opposite sign, being the
+energy rung. On a closed leaf the action per unit advance is $0 - TS = -F$. *Theorem 34k.10's proof, Remark 34j.11,
+row 201, `test_694`.*
+
 > **One metric. Matter does not source it; matter is in it. The theory is not
 > bimetric and the self-consistency question closes by construction.** *§34k.*
 
@@ -643,7 +661,10 @@ minimum, the throat a two-sphere, and $Z$ the Euclidean cigar radius. *§28, §3
 **Collapsing dust threads the horizon — its ladder $W_0, W_1, W_2$ and Alexandrov–Fenchel deficit rising monotonically
 at pinned $W_3 = 2\pi^2$ *(Proposition 29.4, row 182, `test_3033` P12)* — and is stopped by the density cap, with no
 singularity**; under the cap its Kretschmann scalar stays below $192\pi^2\sigma^2$, and spherical dust forms no naked
-singularity. *§29, §76.* **The Big Bang is where the leaf's history begins, its first position**: a time, not a place,
+singularity. **The walled cap is reached only behind a horizon:** the measure needs the kernel positive on the walled
+modes alone, untrapped spherical dust takes at most $0.173\sigma$ of the advance stiffness from any of them, and the
+kernel fails only once a sphere of radius about $4.5\pi\ell$ is trapped, so **the maximal density is never visible** *(§76,
+row 134, `test_703`; paper W6)*. *§29, §76.* **The Big Bang is where the leaf's history begins, its first position**: a time, not a place,
 with nothing singular about the surrounding geometry; and a horizon is the edge of a leaf. *Proposition 31.1, Corollary
 31.2.*
 
@@ -728,7 +749,9 @@ the Higgs quartic at the wall by $6.8\times10^{-4}$ *(§97, rows 50 and 61, `tes
 the Page curve turns at $\sqrt{\beta/(1+\beta)}\,M_0$ — **$0.797\,M_0$** on the leaf with photons and the $s = 0$
 corrugation gravitational channel ($t_{\rm Page} = 0.493\,\tau$, evaporation time $0.347$ of GR's; *Proposition 41.3,
 `test_654`*); 't Hooft's brick wall sits at $\Lambda/2\pi = T_{\rm end}$ *(Proposition 41.5)*; evaporation ends at
-$M = 1/4\Lambda$ with $M/T = -\zeta(-1)$, leaving no remnant; horizon shear freezes at $S = 1$ nat *(§105.4)*; and
+$M = 1/4\Lambda$ with $M/T = -\zeta(-1)$, leaving no remnant, **in a final burst with probability one**, since no throat
+is lighter than $M_{\rm end}$ and the top band of the spectrum ends the hole *(Proposition 41.5, row 122, `test_702`;
+paper W3)*; horizon shear freezes at $S = 1$ nat *(§105.4)*; and
 there are no gravitational-wave echoes *(§105.5)*. Closed-leaf Penrose holds for non-overhanging convex/mean-convex
 star-shaped throats *(§105.2)*, with Wald $TS = M/2$ and Komar charges *(§105.3)*. *§41, §62, §105.*
 
@@ -752,7 +775,13 @@ Pólya's kernel $\Phi$ is the one positive direction of the pairs-and-ignitions 
 counterterm carries the zeros; and every part of Weil's explicit formula has a home, Riemann's $\Gamma$ factor being
 the stage operator's heat trace *(§44, §54)*. Cell 35.8 at the self-dual point gives Ramanujan's $\pi/1440$ identity
 and the completed-zeta Mellin image *(§86.5, row 164)*, linked to massive leaf free energy by the harmonic-sum bridge
-pairing harmonic and winding *(§99, row 166)*. The step that remains is positivity.
+pairing harmonic and winding *(§99, row 166)*. **And Weil's positivity is the stack's own signature.** Weil's form is
+the Alexandrov–Fenchel deficit of the pairs-and-ignitions form with $\Phi$ as the round leaf; its negative squares
+number the quartets of zeros off the line (Bombieri's count, split here by parity), and with the Riemann hypothesis,
+proved by Alpöge, the form has exactly one positive direction *(§69.5, row 53, `test_693`)*. Turned, the same form is
+reflection positive, and the reconstruction's Hamiltonian has the zeros' heights as its spectrum, the first,
+$14.13472514$, read from $\xi$ alone *(row 199)*; the Stieltjes ladder has as many negative rungs as quartets off the
+line *(row 200)*. *Paper N1.*
 
 ## The checks against general relativity
 
@@ -827,7 +856,7 @@ The full list, each item a ledger row, is `OPEN_PROBLEMS.md`. The major ones:
 
 | | |
 |---|---|
-| **the Riemann hypothesis** | proved (Alpöge, November 2026, through GRH); the explicit formula is on the stack (§44, §54); Weil's form is the Alexandrov–Fenchel deficit of the stack's form of pairs and ignitions, its negative squares the quartets of zeros off the line, and with RH the form has exactly one positive direction (§69.4–§69.5, row 53); turned, the reconstruction's spectrum is the zeros' heights (§54.8, row 199); the heights as free-fermion nodes are row 54 |
+| **the zeros as free-fermion nodes** | the Riemann hypothesis is proved (Alpöge, November 2026), and on the stack Weil's positivity is the form's signature (§69.5, row 53) with the zeros' heights as the reconstruction's spectrum (row 199); reading the heights as free-fermion nodes is row 54 |
 | **what sets the cutoff length $\ell$** | the tension does not gravitate (row 59), and the observed term reduces to $\ell$, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ (§70.1, row 24; shared with standard physics) |
 | **the number of generations** | five gates any route must pass (§48, row 20); triality closed (§98) |
 | **the Hurwitz fermions after the gauge average** | the overlap along a Hurwitz unit is reflection positive free and in every symmetric background tried; its action is non-local, so the gauge-averaged positivity is the step (row 163, `test_700`) |
