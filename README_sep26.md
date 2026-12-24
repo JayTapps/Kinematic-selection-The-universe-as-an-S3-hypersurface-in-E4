@@ -111,7 +111,7 @@ Gravity in KS is one Euclidean action, one wall and the reconstruction, with no 
 
 | file | what it holds |
 |---|---|
-| `STATUS_LEDGER.md` | the status of every result (202 rows: 168 derived, forced or forbidden; 23 unsolved and 5 leads), with its routes, its checks and every place it is stated; every other document is written from it |
+| `STATUS_LEDGER.md` | the status of every result (203 rows: 169 derived, forced or forbidden; 23 unsolved and 5 leads), with its routes, its checks and every place it is stated; every other document is written from it |
 | `OPEN_PROBLEMS.md` | the problems the programme has not solved and its leads, each a ledger row, and the work the archive carries |
 | `RETRACTIONS_sep26.md` | the ideas that failed, why they fail, and what stands in their place; the deposits that carry one |
 | `derivation/KS_complete_mathematical_derivation_v4.md` | the master derivation: every result with its proof |
@@ -154,7 +154,9 @@ Noether's sixteen translation laws [153], Noether's second theorem on every rung
 $\tfrac34(n^2-1)^2$ [178]. PPN $\beta = \gamma = 1$, and light is deflected by $4M/b$ [41]; the uniform star is general
 relativity's exactly [135]; the far leaf reads the quadrupole at $O(1/r^5)$ and stays radially flat at $O(J^2)$ [176];
 the rotation curve reads the static leaf [173]; every sector of the Einstein tensor is checked against radiation,
-rotation (Gravity Probe B, LARES 2) and the cosmological history [136]; gravitational-wave memory, BMS from placement,
+rotation (Gravity Probe B, LARES 2) and the cosmological history [136]; the corrugation's scalar quantum couples to
+matter only in pairs, so binaries radiate no scalar and the gravitational sector adds no dark radiation,
+$\Delta N_{\rm eff} < 10^{-4}$ [203]; gravitational-wave memory, BMS from placement,
 and black-hole ringdown follow from the classical sector [75, 181]. Maxwell's theory and gravitoelectromagnetism live
 on the advancing leaf: electricity turns under OS and magnetism does not, lift and slip are the gravitational
 potentials, the monopole and the NUT charge are excluded together, and the universe is electrically neutral [21].

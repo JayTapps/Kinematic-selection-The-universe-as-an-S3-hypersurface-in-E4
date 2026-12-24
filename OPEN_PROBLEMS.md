@@ -70,7 +70,8 @@ These are definite; the data decide them (derivation §72.2).
 - the ceiling at a near-extremal Kerr horizon (row 80): at $O(a^2)$ the corrugation on the bridge carries
   $a^2M(8M - 3r)P_2/r^4$ of the radial metric, $a^2/8M^2$ at the throat (Proposition 32.7); whether it stays under
   Condition 18.1 beyond that order in the bridge's polar cap above $(\sqrt3/2)M$, up to $a = M$ (on the infalling leaf
-  it stays below $a/r_+ < 1$ at every spin, Proposition 32.8);
+  it stays below $a/r_+ < 1$ at every spin, Proposition 32.8, and a curved base would keep it at $0.885$ at $a = M$
+  itself if its $(r, \theta)$ flatness equation is solved, Remark 32.10);
 - a binary black hole as one leaf, a closed $S^3$ with two throats (row 71).
 
 ### Mathematics of the realizable set

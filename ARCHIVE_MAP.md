@@ -63,7 +63,7 @@ Several folder names contain spaces. Quote them in a shell.
 | `KS_CHAIN_MAP_sep26.md` | the chains of results: what each node uses, what checks it, what it does not claim |
 | `KS_supersession_manifest_sep26.md` | **the live file for every role**, and where the replaced files are |
 | `ARCHIVE_MAP.md` | this map |
-| `TEST_INDEX_sep26.md` | every numbered test to 701, 3001–3074 and 3093: what each checks and where it is. *Not a list of passing results* |
+| `TEST_INDEX_sep26.md` | every numbered test to 706, 3001–3074 and 3093: what each checks and where it is. *Not a list of passing results* |
 | `WORKING_METHODOLOGY.md` | the rules the work is run by |
 | `HANDOFF_nov26.md` | the handoff between sessions: where the work stands, what is next, the publishing rules, the traps |
 | `PROJECT_CANON.txt` | which files mirror into the claude.ai Project |

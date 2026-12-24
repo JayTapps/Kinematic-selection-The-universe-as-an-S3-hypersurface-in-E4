@@ -180,7 +180,10 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   Hartle–Thorne and Kerr's Doran leaf, staying radially flat ($h_{rr} = 1$) at $O(J^2)$ (Proposition 33.4, `test_3016`)
   [176]; the cold-matter rotation curve reads the static leaf's convex/funnel zones and rank-one peak (`test_667`)
   [173]. Every sector of the Einstein tensor is checked: radiation, rotation (Gravity Probe B, LARES 2) and the
-  cosmological history [136]. Gravitational-wave memory, BMS from placement (translations as $\ell \le 1$ placement
+  cosmological history [136]. The corrugation's scalar quantum couples to matter only in pairs, so a binary radiates
+  no scalar ($10^{-282}$ of its quadrupole power for PSR B1913+16), and the density cap stops the hot bath before it can
+  bring the quantum into equilibrium: the gravitational sector adds no dark radiation, $\Delta N_{\rm eff} < 10^{-4}$
+  (§84.5, `test_704`) [203]. Gravitational-wave memory, BMS from placement (translations as $\ell \le 1$ placement
   modes, finite soft factor with gap $\sqrt6/a$), and black-hole ringdown follow from the classical sector: Bondi
   balance and Christodoulou's memory with §84.1's flux, Regge–Wheeler–Zerilli isospectrality, Leaver's spectrum and the
   greybody factors [75, 181] (`test_3026`, `test_3029`). Negative ADM mass is excluded near infinity,
