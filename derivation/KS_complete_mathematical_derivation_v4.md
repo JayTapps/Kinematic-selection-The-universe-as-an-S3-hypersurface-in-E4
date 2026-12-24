@@ -5304,7 +5304,7 @@ the ledger gives them.*
 | 61 | the Higgs quartic at the wall; the wall's vacuum energy through $\mathrm{Str}\,M^2$ and $\mathrm{Str}\,M^4$ | hosted (measured, §97); the Hurwitz lattice's matching moves it by $6.8\times10^{-4}$ | two-loop running |
 | 161 | the neutrino oscillation phase is the advance's share of the four-speed budget: $-m\tau + Et = pL$, $\Delta\phi = -\Delta m^2L/2E$; in a static field $\frac{\Delta m^2}{2E_\infty}\int F\,dr$ | derived | §2's budget; §83's focusing |
 | 162 | QED on the walled leaf: a sharp cut gives the photon a mass of order $e\Lambda$, so §74.2's lattice is the wall for abelian fields too; tree amplitudes, the optical theorem, $g - 2$ and the Lamb shift unchanged to $O(m^2/\Lambda^2)$ | derived | the Ward identity at one loop; §74.2 |
-| 163 | the wall for interacting hosted fields is the Hurwitz lattice ($\mathbb H$'s integers, $D_4$, point group $W(F_4)$) at $1/\Lambda$, the corrugation kept continuous: its symmetry forbids every anisotropic operator through dimension 6, so loops induce no species-dependent speed of light and the first Lorentz violation is $O((E/\Lambda)^4)$; a lattice on the leaf alone shifts $c$ by $O(\alpha)$ (Collins, Perez, Sudarsky, Urrutia and Vucetich 2004), and the hypercubic lattice's dimension-6 terms exceed the cosmic-ray bounds; with the advance along a Hurwitz unit its scalars and gauge fields are reflection positive, and so is the overlap Dirac fermion on its 24 units for $0 < M_0 < 0.58852587$, free and in every reflection-symmetric background tried | derived; open: positivity after the gauge average (the overlap action is non-local) | the invariant tensors of $W(F_4)$ (characters, Molien); the 24-cell a 5-design; Osterwalder–Seiler's site reflection; Celmaster's triangle action; Wilson's term lifts its 71 doublers; Neuberger's overlap |
+| 163 | the wall for interacting hosted fields is the Hurwitz lattice ($\mathbb H$'s integers, $D_4$, point group $W(F_4)$) at $1/\Lambda$, the corrugation kept continuous: its symmetry forbids every anisotropic operator through dimension 6, so loops induce no species-dependent speed of light and the first Lorentz violation is $O((E/\Lambda)^4)$; a lattice on the leaf alone shifts $c$ by $O(\alpha)$ (Collins, Perez, Sudarsky, Urrutia and Vucetich 2004), and the hypercubic lattice's dimension-6 terms exceed the cosmic-ray bounds; with the advance along a Hurwitz unit its scalars and gauge fields are reflection positive, and so is the overlap Dirac fermion on its 24 units for $0 < M_0 < 0.58852587$, free and in every reflection-symmetric background tried | derived; open: positivity after the gauge average (the overlap's kernel is not of finite range) | the invariant tensors of $W(F_4)$ (characters, Molien); the 24-cell a 5-design; Osterwalder–Seiler's site reflection; Celmaster's triangle action; Wilson's term lifts its 71 doublers; Neuberger's overlap |
 
 ## §40. Gauge fields on the leaf
 
@@ -5975,10 +5975,20 @@ $0 < M_0 < M_0^* = 0.58852587$, free across the leaf zone and in every reflectio
     on them, and equal $k^4$ terms along a $D_4$ axis, a root and a unit. Its form reflection is fixed up to scale: the
     layer blocks' commutant is one-dimensional (`test_701`). On the hypercubic lattice this is the staggered form,
     reflection positive under link reflection (Sharatchandra, Thun and Weisz 1981; `test_701` 2a).
-  - **What is left.** The overlap action is non-local, so Osterwalder and Seiler's split of the action into a half and
-    its mirror does not apply, and positivity after the gauge average is the row's open part. The second route is
-    chirality from a wall: domain-wall constructions get one chirality from a codimension-one wall's orientation, as the
-    advance does here (Proposition 38.3, Theorem 4b.3).
+  - **What is left.** The overlap's kernel is not of finite range. It decays exponentially (Hernández, Jansen and
+    Lüscher 1999) but couples sites at every separation, as every Ginsparg–Wilson operator on the hypercubic lattice
+    must (Horváth 1998; Bietenholz 1999): exact chirality on a lattice costs finite range. So Osterwalder and Seiler's
+    split of the action into a half and its mirror does not apply, and positivity after the gauge average is the row's
+    open part. Two routes.
+    - *The two seas* (lead). The massless determinant of a Ginsparg–Wilson operator is $\lvert\langle\Omega_-|\Omega_+\rangle\rvert^2$,
+      the overlap of two many-body ground states, the filled Dirac seas of $\gamma_5D_W$ with masses of opposite sign
+      (Narayanan and Neuberger 1993; Narayanan 1998), and $\mathrm{sgn}(\gamma_5D_W) = P_+ - P_-$ is the difference of
+      the seas' projectors. Positivity after the gauge average then asks whether the seas are built leaf by leaf along
+      the advance, so that the reflected form is a norm rather than a split of the action. The 24-unit Wilson kernel
+      is not itself positive, while its sign is (`test_700`), so the step from leaf to leaf has to come from the
+      projector, not from the kernel's own transfer matrix.
+    - *Chirality from a wall.* Domain-wall constructions get one chirality from a codimension-one wall's orientation,
+      as the advance does here (Proposition 38.3, Theorem 4b.3).
   - The lattice construction of chiral gauge theories is shared with standard physics on every lattice. Any
     construction that keeps $W(F_4)$ inherits the isotropy above.
 - **The corrugation stays continuous.** It is free, so it has no loops to shift its speed: Remark 34j.7's wall on the
@@ -9572,6 +9582,9 @@ against.
 | **Cheeger–Colding** (1997) | intrinsic Ricci bounds and almost-rigidity. The control here is on $K$, not $\mathrm{Ric}$; *the technique is the natural tool for a quantitative version of §26a (ledger row 78)* |
 | **Lu and Shao**, arXiv:2611.20084 | the overlap Weyl fermion is not reflection positive at finite spacing; the overlap Dirac fermion is. **Abstract read.** *§109.4: the Hurwitz-unit overlap Dirac fermion is reflection positive (row 163, `test_700`)* |
 | **Kikukawa and Usui**, arXiv:1005.3751 | free overlap Dirac fermions are reflection positive under link reflection. **Abstract read.** *§109.4* |
+| **Horváth**, hep-lat/9808002; **Bietenholz**, hep-lat/9901005 | no Ginsparg–Wilson operator on the hypercubic lattice is ultralocal (Horváth for the standard relation, Bietenholz for every Ginsparg–Wilson kernel): exponential decay at best. **Abstracts read.** *§109.4* |
+| **Hernández, Jansen and Lüscher**, hep-lat/9808010 | Neuberger's operator is local, with exponentially decaying tails, for smooth gauge fields. **Abstract read.** *§109.4* |
+| **Narayanan and Neuberger**, hep-lat/9307006; **Narayanan**, hep-lat/9802018 | the chiral determinant is the overlap of two Fock ground states of Hamiltonians with masses of opposite sign; a Ginsparg–Wilson determinant factorises into two complex-conjugate chiral factors, each such an overlap. **Abstracts read.** *§109.4* |
 | **Suzuki**, arXiv:2608.19948 | de Sitter's one-particle product composed with the equatorial reflection is positive on the complementary series exactly at the scalar conformal unitarity bound (Neeb and Ólafsson), giving an AdS Hilbert space. **Abstract read.** *The same positivity with another reflection: §4a's is through a leaf, along the advance* |
 | **Casasola**, Research Square (2026), doi:10.21203/rs.3.rs-10377336/v1 | a $\mathbb Z_2$ energy-parity subtraction makes induced gravity finite at one loop, $G$ the residue of the logarithmic term and $S = A/4G$ an identity between finite quantities. **Abstract read.** *On the walled leaf nothing diverges to subtract: $G = 6\pi/\Lambda^2$ by counting (Remark 34j.11) and the area law from the same cutoff (§34l)* |
 
@@ -9728,7 +9741,12 @@ cited from a secondary source are in §36d and marked as such.*
   github.com/openai/math. The shared-bit price (Proposition 34f.8): OpenAI, *Euclidean geometry in the asymptotic
   spectrum of tensors* (2026), same repository.
 - The overlap (§109.4): Lu and Shao, reflection positivity of lattice chiral fermions: 2611.20084. Kikukawa and Usui,
-  reflection positivity of free overlap fermions: 1005.3751.
+  reflection positivity of free overlap fermions: 1005.3751. Horváth, Ginsparg–Wilson relation and ultralocality,
+  *Phys. Rev. Lett.* 81 (1998) 4063, hep-lat/9808002; Bietenholz, the absence of ultralocal Ginsparg–Wilson fermions,
+  hep-lat/9901005; Hernández, Jansen and Lüscher, locality properties of Neuberger's lattice Dirac operator,
+  *Nucl. Phys. B* 552 (1999) 363, hep-lat/9808010; Narayanan and Neuberger, chiral determinant as an overlap of two
+  vacua, *Nucl. Phys. B* 412 (1994) 574, hep-lat/9307006; Narayanan, Ginsparg–Wilson relation and the overlap formula,
+  *Phys. Rev. D* 58 (1998) 097501, hep-lat/9802018.
 - The conditional wavefunction (§43.3): Dürr, Goldstein and Zanghì, quantum equilibrium and the origin of absolute
   uncertainty, *J. Stat. Phys.* 67 (1992) 843, quant-ph/0308039. Not on arXiv: Gisin, *Phys. Lett. A* 143 (1990) 1,
   and Polchinski, *Phys. Rev. Lett.* 66 (1991) 397, nonlinear collapse signals; Ghirardi, Rimini and Weber, *Phys.

@@ -58,8 +58,11 @@ These are definite; the data decide them (derivation §72.2).
 - the Hurwitz lattice's fermions after the gauge average, the wall for interacting fields (row 163). The overlap Dirac
   fermion on its 24-unit Wilson kernel, with the advance along a Hurwitz unit, is reflection positive for
   $0 < M_0 < 0.58852587$, free across the leaf zone and in every reflection-symmetric SU(2) background tried
-  (`test_700`). Its action is non-local, so Osterwalder–Seiler's split into halves does not carry the positivity
-  through the gauge average; this item asks for that step. The other route is chirality from a wall.
+  (`test_700`). Its kernel decays exponentially but is not of finite range, as no Ginsparg–Wilson operator on the
+  hypercubic lattice can be (Horváth 1998), so Osterwalder–Seiler's split into halves does not carry the positivity
+  through the gauge average; this item asks for that step. Two routes: the two seas (the massless determinant is
+  $\lvert\langle\Omega_-|\Omega_+\rangle\rvert^2$, the overlap of two filled Dirac seas, Narayanan and Neuberger; build
+  the seas leaf by leaf along the advance, so that the reflected form is a norm), and chirality from a wall.
 
 ### Gravity and black holes
 
