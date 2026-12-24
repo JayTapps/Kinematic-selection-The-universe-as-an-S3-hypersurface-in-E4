@@ -118,7 +118,7 @@ where the numbers differ (§37).
 | the spectrum condition $E \ge c\lvert p\rvert$ | reflection positivity orients the cone | Prop 2.1a, §4 |
 | **Gravity** | | |
 | Einstein's equations and the value of $G$ | induced by the one corrugation field, varied from one action: $G\Lambda^2 = 6\pi$, $\sigma = 9/4$; counting the modes under the wall gives the same $G$ | Thm 34j.3, Prop 34k.1, Thm 34k.10, Remark 34j.11 (rows 113, 114, 165, 175) |
-| a graviton to quantize | none: the metric is induced, with no one-graviton pole | Remark 34k.4 (row 44) |
+| a graviton to quantize | the stretch quantum: a corrugation pair bound through the leaf's own metric, which the area's square root integrates; massless because the tension is the zero-point energy | Remark 34k.4 (row 44) |
 | two polarizations of spin 2 | the corrugation sector is the tensor sector | §34ca (row 115) |
 | gravitational waves at $c$ with Newton's $G$ | only the corrugation's two modes radiate; Isaacson's flux, the quadrupole formula | §84 (row 136) |
 | free fall along geodesics | the Hamilton–Jacobi congruence: unit, irrotational, geodesic | Thm 9.1 (row 90) |
@@ -154,7 +154,7 @@ where the numbers differ (§37).
 | Heisenberg's uncertainty bound | Cramér–Rao from the Jacobian | §58 (row 142) |
 | the quantum potential | the Fisher information of the leaf's measure | §34n (row 29) |
 | Tsirelson's bound and no signalling | several nodes on one leaf: Fisher superadditivity | §108 (row 159) |
-| gravitational entanglement through a graviton | BMV entanglement with no graviton pole | §108 (row 160) |
+| gravitational entanglement through a graviton | BMV entanglement, each configuration sourcing its own lift | §108 (row 160) |
 | **Fields and particles** | | |
 | CPT and spin–statistics | exact: $-I_4$ is a rotation of $E^4$ | §107 (row 158) |
 | $\bar\theta$ small, and an axion to make it so | $\bar\theta = 0$ from the positive measure; no fundamental axion | Prop 40.5 (rows 7, 8) |
@@ -182,8 +182,8 @@ parameter, and nothing in it is time.
   (Remark 5.5). One wall: the ceiling $\lvert\nabla f\rvert < 1$ as the step on the leaf's slope harmonics,
   $\lambda_\ell = \ell(\ell+2) \le (\Lambda a)^2$, with $\sigma = 9/4$ and $\Lambda = \sqrt{6\pi}$ in Planck units
   (Theorem 34j.3). Matter enters the kernel, $K = \sigma\delta + T$, which defines the one metric, $\sqrt g\,g^{ij} =
-  K^{ij}$ (Proposition 34k.1). There is no integral over metrics and no sum over topologies: every leaf is a closed $S^3$
-  in $E^4$ with $W_3 = 2\pi^2$ (Remark 34k.4, §16). For interacting fields the wall is the Hurwitz lattice, with no
+  K^{ij}$ (Proposition 34k.1). There is no sum over topologies and no metric beyond the leaf's own, which the area's square root integrates (Remark 34k.4): every leaf is a closed $S^3$
+  in $E^4$ with $W_3 = 2\pi^2$ (§16). For interacting fields the wall is the Hurwitz lattice, with no
   anisotropic operator through dimension six (§109.4, row 163; its fermions are the overlap along a Hurwitz unit, and
   their positivity after the gauge average is the row's open part).
 - **The induced action** (integrating out $f$):
@@ -199,8 +199,9 @@ parameter, and nothing in it is time.
   space, the Hamiltonian, unitary evolution and the boosts. The quarter turn $\tau = it$ takes the induced action to
   $S_L = (1/16\pi G)\int\sqrt{-g}\,R\,d^4x + (1/8\pi G)\oint\sqrt{\lvert h\rvert}\,K\,d^3x - \int\sqrt{-g}\,\mathcal L_{R^2}\,d^4x +
   S_L^{\rm matter}$, whose Euler–Lagrange equations are general relativity's (`test_669`). The classical saddle
-  radiates with the quadrupole formula (§84.1), and the metric's quantum two-point function is the two-corrugon
-  continuum, with no graviton pole (Remark 34k.4).
+  radiates with the quadrupole formula (§84.1), as the coherent state of the stretch quantum: the leaf's own metric,
+  which the area's square root integrates, with the pole $32\pi G/k^2$ and the two-corrugon continuum above it
+  (Remark 34k.4).
 
 ## The argument in one page
 
@@ -3311,6 +3312,10 @@ two chiralities are the corrugation's two polarizations. The scalar ladder's cou
 $\zeta$ sits in the scalar ladder's spectrum (Proposition 44.2) and the vector and tensor ladders give
 $\zeta(w - 2) - s^2\zeta(w)$: the prime structure rides on the one displacement field's conformal levels.
 
+**The stretch's quantum** (`test_708`). The stretch is quadratic in the displacement, so its quantum is a corrugation
+pair. The area's square root, written out, binds the pair through the leaf's own metric into one massless helicity-2
+packet, the stretch quantum (Remark 34k.4), and free pairs are the continuum above it (`test_262`).
+
 ---
 
 ## §104. The Steiner ladder at every amplitude: the deficits, the advance's two charges, and Noether's two theorems — Holds (`test_3017`, `test_3019`, `test_3020`)
@@ -3372,7 +3377,7 @@ $W_k = \int_{S^3}\sigma_{3-k}(L_h)\,d\nu$; $E = W_2/4\pi G$, $S = W_1/4G$, $T = 
 | row | result | status | routes |
 |---|------------------------------|------------|--------------------------|
 | 29 | in $n = 3$, $W_2(\rho^2\gamma) = 3\int\rho + I_{\rm Fisher}[\rho]$, its variation Bohm's $Q$; the log-Sobolev bound $\int\rho\ln\rho \le I/6$ | derived | the conformal curvature formula; the sharp spherical log-Sobolev (Mueller–Weissler; Bakry–Émery) |
-| 44 | no one-graviton pole | derived | no path integral over metrics; $h^{TT}$ a composite of the corrugation; the two-corrugon continuum |
+| 44 | the stretch quantum: the TT pole $32\pi G/k^2$, massless, with the two-corrugon continuum above it | derived | the area's square root written out (Polyakov); the pairs' induced action; the tension is the zero-point energy (W1 Corollary 5.3) |
 | 113 | the tension is forced: $\sigma = 9/4$ and $G\Lambda^2 = 6\pi$, from the ceiling and the step | derived | Route 2 (the rungs); the equal-time correlator; the Fisher 9/4 (§71) |
 | 114 | the matter kernel defines the metric; matter does not correct $G$; only the corrugation induces it | derived | heat kernel of Laplace–Beltrami |
 | 165 | counting the modes under the wall gives $G = 6\pi/\Lambda^2$: the step-cutoff spectral action is $X^4/16a$, one term, half Route 2's zero-point sum ($E = 2F$), the two agreeing on a three-dimensional leaf and on no other (row 202) | derived | Chamseddine–Connes's principle with the forced step on the closed leaf |
@@ -3624,28 +3629,50 @@ Planck density.* `test_259`. *The caps that the kernel's positivity puts on ever
 $h$" is the **semiclassical** picture. In an induced theory the metric's dynamics
 come from varying the effective action, not from a composite expectation value.*
 
-**Remark 34k.4 (the composite is a contact term).**
-$\langle\nabla_if\,\nabla_jf\rangle$ is a one-loop expectation value: **algebraic
-in $T$, with no Green function**, whereas a metric perturbation in general
-relativity is a non-local solution of a wave equation. *These are different objects
-and comparing them is an error. And the composite cannot propagate:
-$\langle hh\rangle$ is a convolution of two massless propagators, giving a **branch
-cut with vanishing residue — no pole, no one-particle state.*** On the $S^3$ stack the
-statement is exact level by level: the TT composite at level $L$ starts at frequency
-$L+4$, above the one-graviton level $\sqrt{L(L+2)}$ (`test_262`). This is where KS parts from Sakharov–Adler
-induced gravity as usually run. There a one-graviton pole appears only because an independent metric fluctuation
-$h_{\mu\nu}$ is also integrated over, and resumming the matter loops on its external lines gives the $1/k^2$ pole.
-KS has no path integral over metrics (§41.4): the measure integrates the corrugation field alone (§34j), and $h^{TT}$
-is a composite of it (§34ca). So the effective action's saddle gives classical GR radiation (§84.1), while
-$\langle h^{TT}h^{TT}\rangle$ is the two-corrugon continuum with no single-particle pole.
+**Remark 34k.4 (the stretch quantum).** [E4/OS] *The leaf's area is a square root, $\sigma\sqrt{\det g}$ with
+$g = \delta + \nabla f\otimes\nabla f$, and the square root of a determinant is the stationary value of the Polyakov form
+over an intrinsic metric $\gamma$ (Brink, Di Vecchia and Howe 1976; Howe and Tucker 1977): in four dimensions*
+$$\sigma\sqrt{\det g} = \mathop{\rm stat}_\gamma\ \tfrac\sigma2\sqrt\gamma\,\big(\gamma^{mn}g_{mn} - 2\big),$$
+*a minimum along $\gamma$'s shape and a maximum along its scale, the conformal factor's usual sign. So the corrugation
+measure, written out, already integrates the leaf's intrinsic metric, and nothing is added: $f$ enters only through
+$\tfrac\sigma2\sqrt\gamma\,\gamma^{mn}\partial_mf\,\partial_nf$, Proposition 34k.1's kernel. Integrating the corrugation
+gives $\gamma$ the pairs' induced action, the Einstein–Hilbert term with $G\Lambda^2 = 6\pi$ and the pairs' zero-point
+energy $c_v\sqrt\gamma$. About flat space the transverse-traceless part of $\gamma$ then carries*
+$$\frac1{64\pi G}\,(\partial h)^2 + \frac{\sigma - c_v}4\,h^2,$$
+*the tension's pinning against the pairs' zero-point energy. They are one quantity, counted once (W1 Corollary 5.3;
+§34m), so $c_v = \sigma$, the mass term vanishes, and the propagator is $32\pi G\,P^{TT}/k^2$: a pole with general
+relativity's residue. This is the stretch quantum: a corrugation pair bound into one packet through the area's own
+metric, with two helicities (§34ca), massless and moving at $c$, which OS reconstructs as general relativity's graviton
+at low energy.* `test_708`; `test_707` P6–P7.
+- *The free pairs sit above it.* Two corrugons that are not bound form the continuum, a convolution of two massless
+  propagators with a branch cut. Its TT weight grows as $s^2$ from $s = 0$ (`test_707` P2), and on the $S^3$ stack TT
+  level $L$ starts at frequency $L + 4$, above the one-quantum level $\sqrt{L(L+2)}$ (`test_262`).
+  $\langle\nabla_if\,\nabla_jf\rangle$ itself is a one-loop expectation value, algebraic in $T$: Proposition 34k.1's
+  contact term.
+- *Why the pole is needed.* Matter couples to the corrugation only in pairs (§84.5), and pairs cannot carry what is
+  observed. Pair emission from PSR B1913+16 is $3\times10^{-282}$ of the quadrupole power, against $0.9983 \pm 0.0016$
+  observed. A pair moving at $c$ is collinear and carries no TT polarization, so $2\times10^{-43}$ of the continuum's
+  weight lies inside GW170817's speed window. Pair exchange between two masses falls as $r^{-7}$, not $r^{-1}$
+  (`test_707` P3–P5). Newton's law and the radiation are the induced action's saddle in $\gamma$ (Theorem 34k.10), and
+  the stretch quantum is the fluctuation about that saddle, with the same weight and the same $G$.
+- *Why it is massless.* With $c_v \ne \sigma$ the mode would have $m^2 = 16\pi G(\sigma - c_v)$, $36\pi$ in Planck units
+  ($10.6\,m_P$) with no zero-point term. The identity that keeps the tension from gravitating (Proposition 34k.7) keeps
+  the stretch quantum massless. In four dimensions the remainder $\tfrac\sigma2\sqrt\gamma\,\gamma^{mn}\delta_{mn}$ has no
+  TT quadratic part at any scale (`test_708` P4). $\gamma$'s conformal factor has no stationary point at $c_v = \sigma$:
+  it is the advance and the lift, which the stack fixes (Proposition 34k.7, §34ca).
+- *Where it sits.* The graviton itself is a landing on a known result. KS's route is the area's square root:
+  Sakharov–Adler induced gravity gets its pole by integrating an independent metric, and here that integral is the
+  leaf's own area written out, with no second metric. **Remarkable:** a massless spin-2 mode built from a scalar
+  normally needs an emergent gauge symmetry to protect it (Gu and Wen's lattice models, arXiv:0907.1203), and an
+  induced graviton's mass is normally a separate fine-tuning; here the mass is the tension minus the zero-point energy,
+  which W1's saturation already sets to zero. Weinberg–Witten does not apply: it needs exact Lorentz invariance, and here
+  Lorentz invariance is reconstructed below the wall, broken at order $(E/\Lambda)^4$ by the Hurwitz lattice (§109.4).
 
-**Remark 34k.5 (classical radiation is untouched).** *Classical gravitational
-radiation follows the Euler–Lagrange equation of the effective action, which is
-standard general relativity with a standard pole, giving the quadrupole formula.
-**The two-corrugon continuum is a statement about the quantum two-point function
-of a composite operator. Both hold** — the analogue
-is sound, where the classical wave equation has a pole and "phonon" is a
-quasiparticle of the effective theory. Binary pulsar timing is unaffected. Corrugations move at $c$ exactly: the leaf-by-leaf two-point function continues, mode by mode, to energy equal to momentum (Remark 34j.7). The only radiating modes are the corrugation's two, and the quadrupole formula, Isaacson's flux and Peters–Mathews' enhancement follow from the induced field equations, meeting PSR B1913+16, PSR J0737−3039 and GW170817 (§84.1, `test_319`).*
+**Remark 34k.5 (classical radiation is the stretch quanta's coherent state).** *Classical gravitational
+radiation follows the Euler–Lagrange equation of the induced action, general relativity's, with the quadrupole formula.
+The stretch quantum has the same weight and the same $G$, so the classical wave is its coherent state, as a sound wave
+is the phonons': the pole is the corrugated leaf's quasiparticle, and the two-corrugon continuum is the free pairs above
+it. Binary pulsar timing is unaffected. Corrugations move at $c$ exactly: the leaf-by-leaf two-point function continues, mode by mode, to energy equal to momentum (Remark 34j.7). The only radiating modes are the stretch's two helicities, and the quadrupole formula, Isaacson's flux and Peters–Mathews' enhancement follow from the induced field equations, meeting PSR B1913+16, PSR J0737−3039 and GW170817 (§84.1, `test_319`).*
 
 **Remark 34k.6 (the continuation of the kernel).** *Splitting the advance
 direction off and sending $\tau\to it$ gives the dispersion
@@ -3721,7 +3748,8 @@ $\mathrm{tr}\,T = -\rho + 3p$.*
 
 **Theorem 34k.10 (the action gives Einstein's equations).** [E4/OS] *Let the measure be the postulate's: the one
 corrugation field $f$ below the step wall, $\lambda_\ell = \ell(\ell+2) \le (\Lambda a)^2$, and the hosted fields $\Phi$
-with stress $T$, with no integral over metrics and no sum over topologies (Remark 34k.4, §41.4):*
+with stress $T$, with no sum over topologies and no metric beyond the leaf's own, which the area's square root
+integrates (Remark 34k.4, §41.4):*
 $$Z_E = \int_{\lambda_\ell \le (\Lambda a)^2}\mathcal Df\,\mathcal D\Phi\;e^{-S_E[f,\Phi]},\qquad
 S_E = \sigma\int\sqrt{1 + \lvert\nabla f\rvert^2}\,dV_3\,da + S_E^{\rm matter}[\Phi, g],$$
 *whose quadratic part is $\tfrac12\int\mathsf K^{ij}\partial_if\,\partial_jf$ with the kernel $\mathsf K = \sigma\delta + T$ (Proposition 34k.1).
@@ -3752,7 +3780,8 @@ $\mathcal L_{R^2}$ quadratic in the curvature with dimensionless coefficients th
   region's own action, its Gibbons–Hawking–York rung, which changes along the advance by the Einstein–Hilbert rung
   (Steiner's chain, Remark 34k.8): on the round leaf both are $3\pi a/2G$ (P4). On the $S^3$ stack these are Route 2's
   rungs, $(\Lambda^4/16\pi^2)W_0 + (\Lambda^2/24\pi^2)W_2 + 31/240a$ per unit advance (Theorem 34j.3, Remark 34j.9).
-  The metric is the kernel's, the only one (Proposition 34k.1), and nothing integrates over it (Remark 34k.4).
+  The metric is the kernel's, the only one (Proposition 34k.1); the area's square root integrates it, and nothing
+  else does (Remark 34k.4).
 - *The sign and the size* (`test_694`; ledger row 201). The induced action is minus the modes' entropy,
   $I_E = -S_{\rm modes}$ with $S_{\rm modes} = \ln Z + \langle S_E\rangle$, the Legendre transform of Proposition 34f.2.
   Mode by mode on $\mathbb R\times S^3$, with $E^2 = n^2 - 1$ and $W^2 = \Lambda^2 - E^2$ on the unit leaf,
@@ -3789,7 +3818,8 @@ $\mathcal L_{R^2}$ quadratic in the curvature with dimensionless coefficients th
   general, OS reconstructs the Lorentzian theory from the measure (§4), and the continued action's saddle is the
   classical solution: closed FRW (Remark 25a.1a), static stars with the lapse as tilt times focusing (§83), frame
   dragging with $j = 1/F$ (Proposition 33.3), Kerr's leaf (§32), and radiation with the quadrupole formula (§84.1).
-  The metric's quantum two-point function is the two-corrugon continuum, with no one-graviton pole (Remark 34k.4).
+  The metric's TT two-point function is the stretch quantum's pole, $32\pi G/k^2$, with the two-corrugon continuum
+  above it (Remark 34k.4).
 
 *Where it sits.* The field equations are general relativity's, a landing on a known result. KS's route is one
 field, one wall and the kernel's metric in $E^4$. Standard physics posits the Einstein–Hilbert action and measures
@@ -4059,7 +4089,7 @@ curvature of the profile curve at its vertex, and $\beta = 2\pi/\kappa$.
 slices pinching off — the interior ending on a disconnected piece, information behind a
 horizon that is subsequently not there. **Here the leaf stays connected**, because
 hypersurfaces do not spontaneously disconnect, and the Page curve runs on the one leaf: the
-radiation's entropy turns over at $\sqrt{\beta/(1+\beta)}\,M_0$, $0.797\,M_0$ on the leaf, and
+radiation's entropy turns over at $\sqrt{\beta/(1+\beta)}\,M_0$, $0.796\,M_0$ on the leaf, and
 returns to zero, with no remnant (the end of evaporation at $M/T = -\zeta(-1)$) and no firewall
 (Propositions 41.3 and 41.5, §64.3 #6; ledger row 122). Unitarity holds.
 
@@ -4072,7 +4102,7 @@ worldline segment, entangling surface $=$ throat) are KS's interpretive contribu
 **The evaporation law.** $A \sim M^2$ comes from the certified Flamm embedding and $T \sim 1/M$ from Proposition 30.1,
 so $dM/dt \propto -1/M^2$ follows from KS's own ingredients. The $T^4$ exponent is dimensional in three spatial
 dimensions. The coefficient is the greybody-weighted sum over the channels: the hosted fields' and, in the
-gravitational channel, the corrugation's one $s = 0$ mode (Proposition 41.3).
+gravitational channel, the corrugon's $s = 0$ mode and the stretch quantum's two helicities (Proposition 41.3).
 
 **The strong version — enforced for every leaf: by convexity for convex leaves, by topology for the rest.** Connectedness holds on every leaf. **For convex leaves:** a convex body cannot pinch and Huisken's flow preserves convexity (§26c). **Non-convex embedded leaves do exist** — a radial graph is star-shaped, strictly weaker than convex — and for them topology does the work:
 **What protects connectedness for non-convex leaves is topology, not the criterion.**
@@ -4174,8 +4204,7 @@ already an on-leaf rotation, so the tilt is one of the leaf's own rotations.
 that was corrected (an overclaimed void result, a drift-run overreach, a prefactor with the wrong sign, a conflated
 coupling); the framework itself stands. Its empirical standing comes from the kill conditions of §37 and the
 predictions that now face live data: $w = -1$ against DESI and DES (Corollary 5.3; an evolving $w$ would be a hosted
-field on top of the cosmological term), $r \approx 0$ against Starobinsky's 0.0035
-(Remark 37.2), $\beta = 0$ against ACT's birefringence, and no spontaneous collapse radiation (§43.3).
+field on top of the cosmological term), $\beta = 0$ against ACT's birefringence, and no spontaneous collapse radiation (§43.3).
 
 
 **Two axes.** A claim's proof grade is its ledger status; a check's severity grade is given in the tables above. The
@@ -4190,7 +4219,7 @@ C0 check and a MEASURED result on a C3 one.
 
 | row | result | status | routes |
 |---|------------------------------|------------|--------------------------|
-| 11 | $r \approx 0$ | derived, definite | Remark 37.2 (§84.1, a scalar's TT stress is second order) |
+| 11 | $r = 16\varepsilon$, $n_t = -2\varepsilon$: the stretch quantum's vacuum fluctuation, with the hosted inflaton's $\varepsilon$ | derived | Remark 37.2 (Remark 34k.4; `test_707` P8) |
 
 ## §37. What would falsify the framework
 
@@ -4205,7 +4234,6 @@ admit.
 | detected non-trivial topology | Theorems 16.1, 16.3 (Corollary 16.4) |
 | rotating dust cosmology | Corollary 7.3; Theorem 26.3, Proposition 27.1 |
 | confirmed net electric charge of the universe | Theorem 14.1 with the Gauss constraint on a closed leaf (Remark 40.2a) |
-| a confirmed primordial B-mode detection at the level current experiments target, such as Starobinsky's $r = 12/N^2 \approx 0.003$ | Remark 37.2 (`test_262`; §84.1) |
 | a non-Bunch–Davies primordial state: an $\alpha$-vacuum, or the folded bispectrum of Planck's non-Bunch–Davies templates (consistent with zero in Planck 2018, the largest about $2\sigma$ before the look-elsewhere correction) | Proposition 4a.2 (`test_670`; ledger row 183) |
 | any CPT violation | §107 (`test_3022`; ledger row 158) |
 | gravitational-wave echoes after ringdown | §105.5 (`test_3029`; ledger row 157) |
@@ -4249,28 +4277,17 @@ the tension is forced by Theorem 34j.3.*
 *The field content is closed: only the corrugation induces $G$, and every other field leaves it unchanged at first
 order (Corollary 34k.2, §68).*
 
-**Remark 37.2 (the tensor-to-scalar ratio).** *On the $S^3$ stack the corrugation is
-conformally coupled: flat $E^4$ written in $u = \ln a$ is $a^2$ times the cylinder
-$du^2 + d\Omega^2$, and the $+1$
-that gives the Einstein–Hilbert rung is the conformal term. Its tensor composite
-reaches TT level $L$ only from pairs with $\ell_1+\ell_2 \ge L+2$. Each corrugon has cylinder
-frequency $n_i = \ell_i + 1$ (from $\lambda_\ell = \ell(\ell+2) = n^2 - 1$), so
-$n_1 + n_2 \ge L + 4 > \sqrt{L(L+2)}$, and through
-Osterwalder–Schrader it is a reflection-positive two-corrugon continuum from frequency
-$L+4$ up, above the one-graviton level. Conformal fields are not amplified by
-expansion, so the composite never freezes out and is negligible at CMB scales; the
-primordial tensors that remain are those sourced at second order by the scalar
-perturbations (`test_262`). **A confirmed primordial B-mode detection at the level
-current experiments target — Starobinsky's $r = 12/N^2 \approx 0.003$ — would be
-fatal.** The exact TT weights fix only the shape of a negligible spectrum, and the scalar
-spectrum comes from the inflaton, a non-conformal hosted field (Remark 31.3).
-**Both inputs the condition rests on are settled.** That the first-order tensor sector is the
-corrugation composite alone: §84.1, where the only wave operator of the induced field equations
-is on the corrugation's stretch, $G^{TT} = \tfrac12(k^2 - \omega^2)h$, sourced by the transverse-traceless
-stress, and its quantum two-point function is the composite's, with no pole. That whatever sources
-the scalar spectrum adds no first-order tensors: a scalar's transverse-traceless stress,
-$(\partial_i\delta\phi\,\partial_j\delta\phi)^{TT}$, is second order in its fluctuation, so the inflaton
-sources tensors only at second order. **The condition is definite.***
+**Remark 37.2 (the tensor-to-scalar ratio).** *The primordial tensors are the stretch quantum's vacuum fluctuation
+(Remark 34k.4). It is not conformally coupled: its weight is the induced Einstein–Hilbert term, which makes it the
+minimally coupled TT mode, so expansion amplifies it and it freezes out at horizon exit like any massless helicity-2
+field. With the residue $32\pi G$, $P_t = 2\cdot32\pi G\,(H/2\pi)^2 = 16GH^2/\pi = 2H^2/\pi^2\bar M^2$, and with the hosted
+inflaton's scalar spectrum $r = 16\varepsilon$ and $n_t = -2\varepsilon$, single-field inflation's consistency relations
+(`test_707` P8). The size of $r$ is the hosted inflaton's (row 46): Starobinsky's potential gives $12/N^2 \approx 0.003$,
+and a B-mode detection measures $\varepsilon$. The single corrugon is conformally coupled on the stack: flat $E^4$
+written in $u = \ln a$ is $a^2$ times the cylinder $du^2 + d\Omega^2$, so its quanta are not amplified, and its free pairs'
+TT composite, a reflection-positive continuum from frequency $L + 4$ at level $L$ (`test_262`), adds nothing at CMB
+scales. A scalar's transverse-traceless stress, $(\partial_i\delta\phi\,\partial_j\delta\phi)^{TT}$, adds tensors at second
+order on top.*
 
 None of these is exotic; each is an actively searched possibility. That the excluded set coincides with what is not observed is the framework's empirical content, and §§18–19 supply the reason rather than the coincidence: observed structure is radiative or bounded, and both pass by their nature. The rest follow from the measure: CPT from the rotation group of $E^4$ (§107), no echoes from the smooth horizon (§105.5), BMV entanglement and no collapse radiation from the node reading (§108, §43.3), no low-order Lorentz violation from the Hurwitz lattice (§109.4), and $\bar\theta = 0$ from the positive measure (Proposition 40.5).
 
@@ -6007,7 +6024,7 @@ $0 < M_0 < M_0^* = 0.58852587$, free across the leaf zone and in every reflectio
 | row | result | status | routes |
 |---|------------------------------|------------|--------------------------|
 | 45 | under the cap, collapsing dust's Kretschmann scalar stays below $192\pi^2\sigma^2$ (sharp supremum) | derived | the exact LTB form, positive definite, maximised at a vertex |
-| 122 | the Einstein–Rosen bridge is one leaf; area/4G is entanglement; the Page curve, $M_{\rm Page} = \sqrt{\beta/(1+\beta)}\,M_0$ with $\beta > 1$ mode by mode, and on the leaf (photons and one corrugation field, $s = 0$) $\beta = 1.744$, $M_{\rm Page} = 0.797\,M_0$, the evaporation time $0.347$ of GR's; the end of evaporation at $M = 1/4\Lambda$, $M/T = -\zeta(-1)$, the temperature one cutoff length from every horizon; a round ball's modular flow the turn about its edge | derived | Susskind–Uglum, Jacobson; the entropy bound $s(\Gamma n) > \Gamma nx$ (Zurek, Page); the greybody spectra with the corrugation as the gravitational channel; Casini–Huerta–Myers |
+| 122 | the Einstein–Rosen bridge is one leaf; area/4G is entanglement; the Page curve, $M_{\rm Page} = \sqrt{\beta/(1+\beta)}\,M_0$ with $\beta > 1$ mode by mode, and on the leaf (photons, the corrugon, $s = 0$, and the stretch quantum, $s = 2$) $\beta = 1.7305$, $M_{\rm Page} = 0.7961\,M_0$, the evaporation time $0.335$ of GR's; the end of evaporation at $M = 1/4\Lambda$, $M/T = -\zeta(-1)$, the temperature one cutoff length from every horizon; a round ball's modular flow the turn about its edge | derived | Susskind–Uglum, Jacobson; the entropy bound $s(\Gamma n) > \Gamma nx$ (Zurek, Page); the greybody spectra with the corrugon and the stretch quantum as the gravitational channels; Casini–Huerta–Myers |
 | 133 | simple connectivity of the leaf is the causal statement after OS (topological censorship) | derived | $\pi_1(\mathbb R\times\Sigma) = \pi_1(\Sigma)$; the leaf is $S^3$ (Theorem 14.1), so $\pi_1 = 0$; a horizon is the edge of a leaf (Cor 31.2), with nothing behind it; no energy condition |
 | 134 | cosmic censorship under the cap: spherical dust forms no naked singularity, and the walled cap is reached only behind a horizon, so the maximal density is never visible | derived | the kernel's density cap (Prop 40.3); causality, $p \le \rho$; Ceiling–Flamm, $2M/R = (\Lambda R)^2$ at $\bar\rho = \sigma$, the step's $2M_1/M_0 = 1$; GR's naked LTB dust run through the cap |
 | 154 | the Penrose inequality on the closed leaf for a non-overhanging region with a convex or mean-convex star-shaped throat: $\mathcal M_a(S_{\rm eq}) \ge \mathcal M_a(S_h) \ge \sqrt{A_h/16\pi}\,(1 - A_h/4\pi a^2)$ | derived | the Newton-flux identity $\mathrm{div}(-T_1\nabla u) = R(\nu\cdot\hat w)$ on any hypersurface; Minkowski + isoperimetric |
@@ -6055,29 +6072,30 @@ where the entropy peaks at $\beta/(1 + \beta)$ of the initial area entropy. (`te
   (§41.4): the radiation streams out into the growing leaf. Blackbody emission gives $\beta = 4/3$ exactly, for bosons
   and fermions alike, so $M_{\rm Page} = \sqrt{4/7}\,M_0 = 0.756\,M_0$. (P2–P3)
 - **The leaf's channels.** The hosted fields radiate as in GR (Page 1976, 1983): photons with $\beta = 1.5003$, and
-  each two-component neutrino lighter than $T$ with $\beta = 1.6390$. The gravitational channel is the corrugation.
-  - Gravity is induced by one corrugation field (§34j, Remark 34j.8). The metric is induced rather than integrated over
-    (§41.4), and $h^{TT}$ is the corrugation's composite (§34ca, Remark 34k.4), so the corrugation is the whole
-    gravitational channel.
-  - The corrugation moves at $c$ on the induced metric (Remark 34j.7) and is conformally coupled (`test_262`). On the
-    Flamm exterior $R = 0$, so it radiates as one massless $s = 0$ field: $M^2P = 7.44\times10^{-5}$ and
-    $\beta = 1.854$.
-  - It is the field whose entanglement across the throat is $A/4G$ (Proposition 41.2). The full turn (§30) makes it
-    thermal at $\kappa/2\pi$, like every field on the leaf.
+  each two-component neutrino lighter than $T$ with $\beta = 1.6390$. The gravitational channels are the corrugation's
+  two kinds of quantum.
+  - Gravity is induced by one corrugation field (§34j, Remark 34j.8), and it radiates in two ways: its single quanta, and
+    the stretch quantum, the corrugation pair bound through the leaf's own metric (Remark 34k.4).
+  - The single corrugon moves at $c$ on the induced metric (Remark 34j.7) and is conformally coupled (`test_262`). On the
+    Flamm exterior $R = 0$, so it radiates as one massless $s = 0$ field: $M^2P = 7.44\times10^{-5}$ and $\beta = 1.854$.
+  - The stretch quantum radiates as a massless helicity-2 field with general relativity's greybody factors:
+    $M^2P = 3.84\times10^{-6}$ and $\beta = 1.348$ (Page 1976, 1983).
+  - The corrugation is the field whose entanglement across the throat is $A/4G$ (Proposition 41.2). The full turn (§30)
+    makes every channel thermal at $\kappa/2\pi$.
 - **The turnover on the leaf.**
-  - A hole radiating photons and the corrugation, with $T$ below every neutrino mass: $\beta = 1.744$,
-    $M_{\rm Page} = 0.797\,M_0$ and $t_{\rm Page} = 0.493\,\tau$.
-  - With the lightest neutrino flavour massless, $\beta = 1.699$ ($0.793\,M_0$); with all three massless,
-    $\beta = 1.671$ ($0.791\,M_0$).
+  - A hole radiating photons, the corrugon and the stretch quantum, with $T$ below every neutrino mass:
+    $\beta = 1.7305$, $M_{\rm Page} = 0.7961\,M_0$ and $t_{\rm Page} = 0.4955\,\tau$.
+  - With the lightest neutrino flavour massless, $\beta = 1.6918$ ($0.7928\,M_0$); with all three massless,
+    $\beta = 1.6676$ ($0.7907\,M_0$).
   - GR's photons and gravitons give Page's $\beta = 1.4847$, $0.773\,M_0$ and $0.5381\,\tau$ (Page 2013), which the
-    same computation reproduces. (P4–P7)
-- **The evaporation rate.** The corrugation's one scalar mode carries more power than two graviton helicities.
-  Photons and the corrugation give $M^2P = 1.080\times10^{-4}$, against $3.75\times10^{-5}$ for GR's photons and
-  gravitons, so a hole radiating only these evaporates in $0.347$ of GR's time. (P7)
+    same computation reproduces. (P4–P7; `test_707` P9)
+- **The evaporation rate.** The corrugon's one scalar mode carries more power than the two helicities. Photons, the
+  corrugon and the stretch quantum give $M^2P = 1.119\times10^{-4}$, against $3.75\times10^{-5}$ for GR's photons and
+  gravitons, so a hole radiating only these evaporates in $0.335$ of GR's time. (P7; `test_707` P9)
 
 **§41.4 The closed universe, pinch-off, and the thermofield double.**
 - KS's closed universe carries a full Hilbert space. Gravity is induced and the topology is fixed (§35a), so the
-  measure runs over matter on the leaf alone; the one-dimensional Hilbert space that gravity's sum over metrics and
+  measure runs over the leaf and its matter alone; the one-dimensional Hilbert space that gravity's sum over metrics and
   topologies gives a closed universe belongs to that sum. OS builds the matter Hilbert space on the compact leaf,
   which the hole and its radiation share with no bath.
 - A smooth family of embedded leaves stays connected, and $W_3 = 2\pi^2$ is pinned (`test_260`), so the leaf keeps
@@ -6396,7 +6414,7 @@ $\{(k+3)/a,\ -k/a\}$: Proposition 4b.6's bias. The four-dimensional mass is Prop
 | 26 | the base's collapse rate: there is none. The particle is the node, and a measurement's outcome is the conditional wavefunction given the one leaf's configuration, at the rate the measuring interaction sets; no spontaneous noise and no spontaneous radiation, so the underground bounds are met at every sensitivity | derived (a prediction) | the node reading forced by no signalling (§108.3); Bohm's equations (§59); the conditional wavefunction (Dürr, Goldstein and Zanghì) |
 | 124 | Schrödinger from the stack: the particle is the node, and the bundle's crossing density $\lvert\psi\rvert^2$ is the measure it is distributed by (the Born rule); one leaf, one outcome (no Many-Worlds) | derived | Madelung; de Broglie–Bohm (§59) |
 | 159 | several nodes on one leaf: Fisher superadditivity on $(\Sigma^3)^N$; Tsirelson's bound; no signalling with the lift sourced configuration by configuration, where a gravitating collapsing bundle would signal ($\Delta\langle F^2\rangle = \tfrac14(F_L - F_R)^2$); the closed-leaf Diósi–Penrose energy is $\tfrac12(E - 2TS)[\Delta\zeta] = (G/3\pi a)\,\mathcal C_2[\Delta\zeta]$ | derived | the chain rule; Gisin–Polchinski; §104 |
-| 160 | BMV gravitational entanglement positive, with no graviton pole | derived (a prediction) | the node reading: each configuration sources its own lift |
+| 160 | BMV gravitational entanglement positive | derived (a prediction) | the node reading: each configuration sources its own lift |
 
 ## §42. Liouville and point–wake duality
 
@@ -6613,8 +6631,8 @@ at any sensitivity (§43.3; Donadi et al.; the Majorana Demonstrator).
    zero on the $\ell = 1$ shifts (§104).
 5. **BMV.** For two masses each in two places on one leaf, every configuration sources its own lift, so each branch pair
    picks up its own Newtonian phase and the masses entangle (concurrence to 1, entropy to $\ln2$); a gravitating bundle,
-   as in Schrödinger–Newton, entangles nothing. **KS predicts positive BMV entanglement**, with no graviton pole
-   (Remark 34k.4).
+   as in Schrödinger–Newton, entangles nothing. **KS predicts positive BMV entanglement**, mediated
+   as in GR by the stretch quantum's Newtonian field (Remark 34k.4).
 
 ---
 
@@ -7038,9 +7056,8 @@ zeros leave the circle (P7). **Positivity puts the zeros on the line.**
 ### §58.8 Dyson's graviton — Holds
 Dyson (2013, "Is a graviton detectable?") argued that single gravitons cannot be detected: a
 detector precise enough would collapse into a black hole. The argument concerns detection, and KS says more:
-- there is no one-graviton state at all, since the composite has a branch cut and no pole (Remark
-  34k.4);
-- classical waves are standard GR with a standard pole (Remark 34k.5);
+- the one-quantum state exists, the stretch quantum (Remark 34k.4), so Dyson's question is KS's as it is GR's;
+- classical waves are its coherent states (Remark 34k.5);
 - Dyson's black-hole step is Ceiling–Flamm (Remark 34j.10): a region at the cutoff density larger than one
   cutoff length has already turned the leaf edge-on, a horizon.
 
@@ -7230,14 +7247,10 @@ Standard inflation takes the same as given.
 pressure. KS takes whichever scalar potential the data selects. In $E^4$ each is a different well
 depth.
 
-**Tensors are KS's own, and they are the sharp test.** The hosted inflaton sets the scalar
-spectrum only. In KS the graviton is a composite of corrugations: conformal, not amplified by
-expansion, a continuum with no one-graviton pole (Remark 34k.4). So primordial tensors stay at
-second order, $r \approx 0$, where standard Starobinsky gives $0.0035$ (Remark 37.2). A primordial
-B-mode at $r \sim 0.003$, the level LiteBIRD and CMB-S4 target, would confirm standard
-Starobinsky and be fatal to KS (§37). Standard inflation's tensor bound on $H$
-($r < 0.034 \Rightarrow H < 3.8\times10^{-6}$; Balkenhol et al. 2025) therefore does not apply here (Remark 37.2); the bounds above use
-the amplitude instead, $H/\Lambda < 2\times10^{-5}$ and $V \ll \sigma$.
+**Tensors.** The hosted inflaton sets the scalar spectrum, and the stretch quantum's vacuum fluctuation gives the
+tensors with single-field inflation's consistency relation, $r = 16\varepsilon$ (Remark 37.2). Standard inflation's
+tensor bound on $H$ ($r < 0.034 \Rightarrow H < 3.8\times10^{-6}$; Balkenhol et al. 2025) applies as it stands, beside the
+amplitude bounds $H/\Lambda < 2\times10^{-5}$ and $V \ll \sigma$.
 
 ---
 
@@ -7265,8 +7278,8 @@ and the lift records the offset.
   delays the end of inflation, the leaf advances further: $\mathcal R = -H\,\delta\phi/\dot\phi$ is §45.3's
   hosted field written onto the leaf as a lift.
 - **The scalar/tensor divide matches the sky.** The lift is the radial graph, KS's native sector
-  (Theorem 13.2), and the tensors are second order ($r \approx 0$, Remark 37.2). The observed
-  primordial perturbation is scalar, with $r < 0.034$: the native sector carries what is seen.
+  (Theorem 13.2), and the tensors are the stretch quantum's, $r = 16\varepsilon$ (Remark 37.2). The observed
+  primordial perturbation is scalar, with $r < 0.034$, as a small $\varepsilon$ gives.
 - **Conservation.** $\mathcal R$ is conserved on superhorizon scales for adiabatic perturbations:
   patches with the same history differ only by an offset in the advance, and an offset stays an offset.
 - **Where the Gauss law sits.** Proposition 42.1's $(-\Delta - 3)\zeta = 4\pi Ga^2\delta\rho$ holds on
@@ -7323,13 +7336,10 @@ Does it change the dark-energy equation of state? And seven problems from physic
   background with the inflaton, and the inflaton fits exactly.** It
   supplies the amplitude and the tilt; the lift is the variable that carries them and is measured;
   $\mathcal R \approx 4.6\times10^{-5}$ is a pattern of dents in $E^4$.
-- **[M] What KS adds to GR plus an inflaton: the tensors.** In GR the graviton's own vacuum
-  fluctuation gives $r = 16\varepsilon$ at first order. In KS the tensors are corrugations, second
-  order, and there is no graviton pole (Remark 37.2; row 11): **$r \approx 0$ with the same
-  inflaton.** Starobinsky's $R^2$ inflation gives $r = 12/N^2 \approx 0.003$–$0.004$ for
-  $N = 55$–$60$; $r < 0.034$ (Balkenhol et al. 2025; BICEP/Keck alone, $r < 0.036$); LiteBIRD aims at $\sigma(r) \approx 10^{-3}$. **A
-  primordial B-mode detection at that level contradicts Remark 37.2** and is fatal to KS (§37): the
-  sharpest live test.
+- **[M] The tensors are GR's.** The stretch quantum's vacuum fluctuation gives $r = 16\varepsilon$ at first order, as
+  the graviton's does in GR (Remark 37.2; row 11), so KS and GR agree with the same inflaton. Starobinsky's $R^2$
+  inflation gives $r = 12/N^2 \approx 0.003$–$0.004$ for $N = 55$–$60$; $r < 0.034$ (Balkenhol et al. 2025; BICEP/Keck
+  alone, $r < 0.036$); LiteBIRD aims at $\sigma(r) \approx 10^{-3}$, and a detection measures the inflaton's $\varepsilon$.
 - **[OS]** Conservation on superhorizon scales, the scalar-only sky and the slope numbers are §63's.
 
 ### §64.2 Dark energy: $w = -1$, unchanged — Holds; the data are the live test
@@ -7821,8 +7831,8 @@ checks add is the KS reading of every component and the comparison with data.
   quoted $1.3\times10^{-4}$.
 - *Speed (P7).* Corrugations move at $c$ exactly (Remark 34j.7), inside GW170817's
   $-3\times10^{-15} \le \Delta v/c \le +7\times10^{-16}$.
-- *Scope.* This is the classical wave; its microscopic carrier, one corrugation field with a continuum and no graviton
-  pole, is Remark 34k.4–34k.5's.
+- *Scope.* This is the classical wave. Its quantum is the stretch quantum, a corrugation pair bound through the leaf's
+  own metric, with the free pairs' continuum above it (Remarks 34k.4–34k.5).
 
 ### §84.2 Rotation [OS; E4 → OS]
 - *The momentum constraint (P1).* A stationary body's far field is
@@ -7903,8 +7913,9 @@ checks add is the KS reading of every component and the comparison with data.
   $T_{\max} = 0.503\,M_{\rm Pl}$ for $g_* = 106.75$, where $\Gamma/H \le 0.025$. The stack makes no corrugation quanta
   itself (conformal coupling, `test_262`), so whatever is present the bath made: at most $(\Gamma/H)(T_{\max})/7$ of
   equilibrium, and $\Delta N_{\rm eff} < 10^{-4}$ from this channel for every history under the cap. A thermal
-  population would have given $\frac47(10.75/106.75)^{4/3} = 0.027$, half the two graviton helicities' $0.054$; the
-  cap forbids it. **The gravitational sector adds no dark radiation**, and a measured excess in $N_{\rm eff}$ is a
+  population would have given $\frac47(10.75/106.75)^{4/3} = 0.027$, half the two helicities' $0.054$; the
+  cap forbids it. **The corrugon adds no dark radiation.** The stretch quantum couples with $G$, as GR's graviton does,
+  so its thermal relic is GR's, at most $0.054$ at full equilibrium; a larger measured excess in $N_{\rm eff}$ is a
   hosted field's.
 
 (`test_704`, ledger row 203. From AI Studio's audit of 24 December, Seam B and Exploration 1,
@@ -9344,7 +9355,7 @@ change to any object has to be checked against every line it carries.
 | **the Flamm leaf** | the horizon; the surface gravity (Proposition 30.1); ER=EPR as one leaf with two sheets (Proposition 41.1); the throat as the only closed minimal surface; the Page curve, turning at $\sqrt{\beta/(1+\beta)}\,M_0$ (Proposition 41.3); with a lump on the round leaf, GR's static radius in Kottler (Remark 28.4); least slip as Hamilton's principle, $\Phi_N = -\tfrac12\lvert\nabla w\rvert^2$ (Remark 25.8); Penrose on the closed leaf (§105.2); Wald's charge $TS = M/2$ (§105.3); no echoes (§105.5) |
 | **Gauss and Codazzi** | realizability; chiral flatness of $A^\pm$ (Theorem 38.1); the scalar/tensor divide (Paper VI); the Standard Model fibre algebra (§40.6); generalized Killing spinors (Bär–Gauduchon–Moroianu, Remark 38.4); the coset parallel with the Higgs vacuum manifold (§48); Bianchi IX excluded by algebra alone (Theorem 15.1(a′)); one parallel spinor (§93.1); TT-ellipticity wherever $R \ge 0$ (§88.2); the rotation curve reading the static leaf (§39.4); the Gauss map as a Skyrme field (Remark 34g.7); the Kerr leaf's $\det\mathbb M < 0$ (Theorem 32.4a); $(df\otimes df)^{TT} = 0$ as a Codazzi condition (§100) |
 | **the Steiner ladder** | gravity's terms as rungs (§34); only the even rungs in the measure (§34a); the four thermodynamic quantities and $E - TS - F = 0$ (§34f); the round leaf from Alexandrov–Fenchel equality (§34g); the arrow, $dW_k/da \ge 0$ (§34h); Alexandrov–Fenchel as the Hodge index theorem, the form of Weil's positivity on the stack (§54.8, §69.5, ledger row 53); the flat ambient forced (§94); Alexandrov–Fenchel as the Steiner quartic's Newton inequalities (Remark 34g.6); the deficits at every amplitude and Noether's two theorems (§104); the collapse's ladder (Proposition 29.4) |
-| **the corrugation as one field** | $G$ (Route 2); both tensor polarizations (Remark 34j.8); the area law as entanglement, $S = A/4G$ (§34l, Proposition 41.2); no graviton pole (Remark 34k.4); Weinberg–Witten with nothing to forbid; corrugations at exactly $c$ (Remark 34j.7); Riemann's $\zeta$ in its spectrum (Proposition 44.2); the only radiation, two helicity-2 modes, with the quadrupole formula and the binary pulsars (§84); counting its modes gives $G$ (Remark 34j.11); one normal field with the lift, at second order (§34ca); evaporation's gravitational channel, which with the photons sets the Page turnover (Proposition 41.3); the induced action to Einstein's equations (Theorem 34k.10); BMV with no graviton pole (§108); memory and ringdown (§106) |
+| **the corrugation as one field** | $G$ (Route 2); both tensor polarizations (Remark 34j.8); the area law as entanglement, $S = A/4G$ (§34l, Proposition 41.2); the stretch quantum, massless because the tension is the zero-point energy (Remark 34k.4); Weinberg–Witten not applicable, Lorentz invariance being reconstructed below the wall (§109.4); corrugations at exactly $c$ (Remark 34j.7); Riemann's $\zeta$ in its spectrum (Proposition 44.2); the only radiation, two helicity-2 modes, with the quadrupole formula and the binary pulsars (§84); counting its modes gives $G$ (Remark 34j.11); one normal field with the lift, at second order (§34ca); evaporation's gravitational channel, which with the photons sets the Page turnover (Proposition 41.3); the induced action to Einstein's equations (Theorem 34k.10); BMV with no graviton pole (§108); memory and ringdown (§106) |
 | **the lift** | Newton (Proposition 42.1); the gravitoelectric potential, the clock rate after OS (§42.4); the Liouville field (§42.1); Diósi–Penrose's energy as the Dirichlet energy of two lifts (§43.3); the field conjugate to $s$ (§54.7); the comoving curvature perturbation and $\delta N$ (§63); the dents' energy $E - 2TS$ (§104); spectral dimension 2 (§96); its Lévy measure, with the trivial zeros as the curvature shift (§54.10) |
 | **the slip** | the gravitomagnetic potential, the velocity after OS (§42.4); the vorticity of the congruence (§42.4); the wavefunction's phase, $u_\flat = -dS$ (Theorem 43.1); frame dragging is half its curl, and it is constrained, so it never radiates (§84); a homogeneous Hopf slip has no leaf (§40a.8); around a star, the drift reading $Q - Q_{\rm Kerr}$ (Theorem 33.2) |
 | **the node map's Jacobian** | the quantum pressure (Fisher information); the Fermi pressure and Pauli exclusion; Das–Jevicki's cubic term; Thomas–Fermi on the leaf (Theorem 42.2); with the crossing density, Schrödinger, Born and Madelung (Theorem 43.1); the node as the particle, forced by no signalling (§108.3); the conditional wavefunction (§43.3); Tsirelson's bound (§108) |
@@ -9408,9 +9419,9 @@ fields 9–13. Rows 1–30 carry a reading in every cell of the first; the cells
 | **8. ignitions minus the continuum** (Remark 34j.9, Prop 44.3, §54.2–3) | harmonics igniting at $\Lambda a_n = n$, steps $\ln n$ | the $R^2$ rung's $1/(8a)$ lives below the lowest mode (§51) | the conformal zero-point sum, $\tfrac12\sum n^3 \to \zeta(-3)/2a$; $31/(240a)$ by Euler–Maclaurin (§51, row 27); it is the vacuum energy of the advance's oscillators $d\Gamma(\sqrt{D_0})$ (§78.3) | a band-limited $\psi$ winds at most $N - 1$ times on a great circle; there is no general nodal or loop bound: six hyperplanes give 52 nodal domains at degree six on $S^3$ (§65; `test_308` P10) | the $c = 1$ genus-two coefficient, $-1/240 = B_4/8$ (§42.2) | Stefan–Boltzmann's $\zeta(4)$ through the functional equation (Proposition 44.2); the information two leaves share is $\tfrac12\ln Z(2u)$ of those oscillators, and without the wall it is Stefan–Boltzmann's $\pi^4/720u^3$ at small separation (§78.3; `test_314` P4); with the full field the expansion stops after it, at $-\zeta(3)/8\pi^2 + u/240$ (35.8, §86) | each ignition adds $n^2$ degrees of freedom; the count to the wall is $\approx(\Lambda a)^3/3$ (§58.4) | $\zeta(w)$ as the discrete sum minus its continuum (§54.2); the zeros' Bragg peaks at $\ln p^m$: Dyson's quasicrystal (§54.3, §58.7); the lift's second variation is the pairs and the ignitions minus the continuum, a positive Lévy measure, and the trivial zeros' term is Proposition 44.3's curvature offset (§54.10; `test_663`) |
 | **9. the Steiner ladder** (§34) | quermassintegrals; $dW_k/da = (k+1)W_{k+1}$; Alexandrov–Fenchel, equality at the round leaf (§34g); in support form $W_k = \int\sigma_{3-k}(\nabla^2h + h\gamma)\,d\Omega$ (row 33); only in $E^4$ is the advance a change of scale, the leaves similar, so the flat ambient is forced (§94; `test_633`); Alexandrov–Fenchel is the Steiner quartic's Newton inequalities, all equalities at the round leaf's fourfold zero (Remark 34g.6; `test_661`) | gravity's terms as rungs (§34); the round leaf selected (§34g); positive mass and Penrose as boundary terms, with Minkowski's inequality on the throat (row 29); at every amplitude $W_2^2 - 3W_1W_3 = 6\pi^2a^2\int\zeta(B^2 - 4)\zeta$, and every rung's gradient is conserved by Noether's second theorem (§104; `test_3017`, `test_3020`); collapsing dust on the closed leaf raises every rung but $W_3$ by one common factor (Prop 29.4; `test_3033` P12) | the bulk/boundary parity grading (§34a, §34i) | $W_3$ is topological: one leaf, no Many-Worlds (Prop 43.2) | the tension rung, $\propto e^{4\sigma}$, is the Liouville wall: Liouville's cosmological term (§42.1) | $E - TS - F = 0$; the second law as monotone Hadwiger, from a start with no shape (row 24); $T = 3\int\sigma_3/(2\pi\int\sigma_2)$ (§§34f–h); along the advance $T$ falls as $1/a$ while $S$ grows as $a^2$, all heat, and a bath of evenly spaced modes cools in step: $T_{\rm bath}/T$ is a constant of the advance (§81); the first law's temperature is geometric only in the flat ambient (§94) | the entropy rung $S = \int\sigma_1dV/4G$ (§34f) *(§34l's area law is entanglement across a 2-surface, a different object)*; it is $(W_0/4G)\,dH_{\rm uniform}/d\delta$, the leaf's volume times the first variation of a uniform density's entropy (37.7) | Alexandrov–Fenchel, the Hodge index theorem, as Weil's positivity: Weil's form is the deficit of the stack's form of pairs and ignitions, Pólya's kernel the round leaf (§69.4–§69.5, ledger row 53) |
 | **10. $n = 3$ and the chiral split** (§11, §39.3, §38, §40.6) | six Gauss equations for six unknowns; $\tilde K = \sqrt{\det\mathbb M}\,\mathbb M^{-1}$; $F(g) = \tfrac12(F(A^+) - F(A^-))$, with one nonlinearity, so $C^{1,1/2}$ is the only threshold (§64.3 #2); the 2-form star and $\Delta^2$ are scale-free only in $D = 4$; on $\det\mathbb M > 0$ realizability is one parallel spinor of one chirality (§93.1; Lawn–Roth) | the scalar/tensor divide; $H^3$, Bianchi IX and Sol³ excluded | the real graviweak split (Remark 38.6); the $\Gamma/K$ coset parallel (§48); the photon's helicities are the two $SU(2)$s (Corollary 2.5); $\bar\theta = 0$ (Prop 40.5); one spin structure (§53); the Standard Model fibre algebra on $(\Sigma^3\subset E^4)$, its identification a lead (§40.6, row 42); triality relates one generation, its mirror and the Higgs-like vector (§98; `test_637`); one generation as $\Lambda^\bullet(\mathbb C^3_{\rm leaf}\oplus\mathbb C_{\rm advance})$, with $Q = q - p/3$ and $B - L = 1 - 2p/3$ in leaf degree $p$ and advance degree $q$, charge in thirds because the leaf has three dimensions, and charge conjugation the Hodge map $(p, q) \mapsto (3 - p, 1 - q)$ (Baez and Huerta's exterior form of the $\mathbf{16}$; its identification a lead, row 42; `test_705` F3) | in $n = 3$ the bundle's vorticity is a vector, the gravitomagnetic $\mathbf B$ (§42.4, §39.3); an irrotational bundle satisfies Frobenius at every width (Theorem 43.1) | the Paneitz operator is conformal in $D = 4$ as the Laplacian is in $D = 2$ (§58.6) | the free energy above the Einstein–Hilbert rung, equal at the round leaf (§34g); the floor $864\pi^4$ (Proposition 39.5) | the born count $(\Lambda a)^3/3$ is the three-dimensional Weyl law: volume-like because $n = 3$ (§58.4; `test_307` P2) | the leaf's conformal levels are the integers, degeneracy $n^2$, so its spectral zeta is exactly $a^{2s}\zeta(2s-2)$ (Prop 44.2) |
-| **11. smooth background and corrugations** (§§17–18, §34ca, Thm 32.4) | $C^2$ graph against $C^{1,\alpha}$ corrugation (Remark 17.5a); Gauss quadratic, Codazzi linear in the weak limit (Prop 38.5); the Kerr leaf has $\det\mathbb M < 0$ at every point for $a \ne 0$, so its content is corrugation (Theorem 32.4a) | gravitational waves as corrugations, two polarisations; the Kerr leaf's $\ell = 2$ tensor content (Theorems 32.3–32.4); $r \approx 0$ (Remark 37.2), against Starobinsky's $12/N^2 \approx 0.003$–$0.004$: the sharpest live test (§64.1); $W_2$ blind to high-frequency corrugations at every amplitude (§39.5); the induced action varied gives $G_{\mu\nu} + \Lambda_{\rm obs}g_{\mu\nu} = 8\pi G\,T_{\mu\nu}$, its curvature-squared corrections $O(R/\Lambda^2)$ and zero on every vacuum (Theorem 34k.10; `test_669`); the far leaf reads a star's whole quadrupole, $\mathbb M = Q\,\mathbb M_{\rm closed}$ at $O(1/r^5)$ (Prop 33.4); memory and ringdown are GR's, from the classical sector (§106; `test_3026`, `test_3029`) | one field induces $G$; no graviton pole, so no first-order primordial tensors; Dyson's graviton (§58.8); BMV entanglement positive with no graviton pole (§108; `test_3023`) | not the decoherer: the lift carries nothing away (§84.1), so a measurement's branches separate in the apparatus's configuration, and the outcome is the conditional wavefunction given the leaf's configuration (§43.3) | the transverse fluctuations of the Nambu–Goto 3-brane (row 15): $\sigma\sqrt{1 + \lvert\nabla f\rvert^2}$ to second order is the slope measure (row 20) | content with $p > 0$ averages away (Theorem 18.2); the even dressing (Prop 38.5) | the background keeps one number per corrugation, its slope: $\langle f'^2\rangle = s^2/2$ at every frequency (`test_301`) | the explicit formula is a smooth background plus corrugations: each zero adds an oscillation of size $\sqrt x/\lvert\gamma\rvert$ to the prime count, and RH is that every one grows as $\sqrt x$ (Proposition 44.4) |
+| **11. smooth background and corrugations** (§§17–18, §34ca, Thm 32.4) | $C^2$ graph against $C^{1,\alpha}$ corrugation (Remark 17.5a); Gauss quadratic, Codazzi linear in the weak limit (Prop 38.5); the Kerr leaf has $\det\mathbb M < 0$ at every point for $a \ne 0$, so its content is corrugation (Theorem 32.4a) | gravitational waves as corrugations, two polarisations; the Kerr leaf's $\ell = 2$ tensor content (Theorems 32.3–32.4); $r = 16\varepsilon$ from the stretch quantum (Remark 37.2); $W_2$ blind to high-frequency corrugations at every amplitude (§39.5); the induced action varied gives $G_{\mu\nu} + \Lambda_{\rm obs}g_{\mu\nu} = 8\pi G\,T_{\mu\nu}$, its curvature-squared corrections $O(R/\Lambda^2)$ and zero on every vacuum (Theorem 34k.10; `test_669`); the far leaf reads a star's whole quadrupole, $\mathbb M = Q\,\mathbb M_{\rm closed}$ at $O(1/r^5)$ (Prop 33.4); memory and ringdown are GR's, from the classical sector (§106; `test_3026`, `test_3029`) | one field induces $G$; the stretch quantum, a corrugation pair bound through the leaf's own metric, gives $r = 16\varepsilon$ (Remark 34k.4); Dyson's graviton (§58.8); BMV entanglement positive (§108; `test_3023`) | not the decoherer: the lift carries nothing away (§84.1), so a measurement's branches separate in the apparatus's configuration, and the outcome is the conditional wavefunction given the leaf's configuration (§43.3) | the transverse fluctuations of the Nambu–Goto 3-brane (row 15): $\sigma\sqrt{1 + \lvert\nabla f\rvert^2}$ to second order is the slope measure (row 20) | content with $p > 0$ averages away (Theorem 18.2); the even dressing (Prop 38.5) | the background keeps one number per corrugation, its slope: $\langle f'^2\rangle = s^2/2$ at every frequency (`test_301`) | the explicit formula is a smooth background plus corrugations: each zero adds an oscillation of size $\sqrt x/\lvert\gamma\rvert$ to the prime count, and RH is that every one grows as $\sqrt x$ (Proposition 44.4) |
 | **12. $\ell = 1$** (Obata, §25a, Prop 4a.2c) | Obata's diffeomorphism, in both the conformal and the Lie parts (Theorem 13.2); the normal part of $E^4$'s four translations (`test_307` P2) | restacking; de Sitter's four boosts; the canal drift, its amplitude free (§24, §90); no mass dipole; moving between observers' patches (§46); BMS from placement: the four translations are its ideal, and Bondi's memory operator, §19's double divergence $\tfrac12\ell(\ell + 1)(\ell - 1)(\ell + 2)$, vanishes exactly at $\ell \le 1$ (§106; `test_3026`) | GR's gauge mode in closed-FRW perturbations (`test_298`) | the leaf-wide restacking is gauge and costs nothing; displacing one body costs the standard Diósi–Penrose energy (§108.4) | the Möbius chart group (§§21, 23); its chart point $(P, Q, S)$ is a point of $H^3$, and the shells' Fisher speed is $\tfrac43\lvert\vec W\rvert^2$ (row 34); it is the Lorentz group of each shell's sky, with Szekeres's $E$ a Doppler factor (34.3) | the microwave sky's dipole is the observer's velocity against the leaf, a kinematic $\ell = 1$ (Remark 25.8) | the $\ell = 1$ part projected out of $\mathcal G$ (Prop 42.1); the leaf's conformal family (its conformal maps, de Sitter's four boosts after OS) has Fisher metric $\tfrac94(ds^2 + dX^2)/s^2$, $\sigma$'s number (§69; `test_311` P3), and it is one tilt's information read two ways (§71.4); the family is the Poisson kernel of the hyperbolic ball the leaf bounds, and its Fisher metric is $\tfrac92\int u_a\sqrt{D_0}\,u_b$, the native precision's own operator (§78.2; `test_314` P2) | the $\ell = 1$ zero mode is the pole $n = 2$ of $n/(n^2-4) = \tfrac12[1/(n-2) + 1/(n+2)]$, removed exactly (`test_303` P5); the same $n = 2$ is the shared kernel of the dent, sharp-Sobolev and critical-Liouville second variations, $(n-2)(n+2)$, $2(n-2)$ and $(n-2)(n^2+2n+3)$ (§78.1); the Möbius group's dimension, ten, is the TT sector's regularized mode count (31.8, §79) |
-| **13. the Flamm throat** (§28, §30, §41) | $\rho(Z) = 2M + Z^2/8M$; vertex curvature $1/4M$; the only closed minimal surface, $A'' = 4\pi$; Penrose with equality, $M = \sqrt{A/16\pi}$ (`test_307` P1); on the closed leaf $\mathcal M_a(S_h) \ge \sqrt{A_h/16\pi}\,(1 - A_h/4\pi a^2)$ for a non-overhanging region with a convex or mean-convex star-shaped throat (§105.2; `test_3024`) | surface gravity is the vertex curvature (Prop 30.1); ER=EPR, two sheets on one leaf (Prop 41.1); no firewall: $1/4M \ll \Lambda$ (row 25); no echoes: the horizon reflects nothing (§105.5; `test_3029`) | $S = A/4G$ across the throat, no Kabat term (Prop 41.2); the final burst, no remnant (Prop 41.5), hence no global symmetries and weak gravity (§64.3 #5); a round ball's modular flow is the turn about its edge (Casini–Huerta–Myers; §41; `test_3021` P6) | the bundle's worldlines run through $r = 2M$ on the infalling matter's own leaves, and the guidance field is regular there (§29, §59; §64.3 #6) | not Liouville's reflection: the sheet swap $Z \to -Z$ is a spatial isometry (the TFD, §41.4), while $\alpha \to Q - \alpha$ acts on the lift's exponents along $\ln a$ (2.5); string theory's black-hole–Liouville duality (FZZ) needs a dilaton KS does not have (§67) | $\beta = 8\pi M$; the thermofield double (§41.4); the Page turnover at $\sqrt{\beta/(1+\beta)}\,M_0$, $0.797\,M_0$ with photons and the corrugation (Prop 41.3); evaporation takes $0.347$ of GR's time (`test_654`); Wald's charge on the horizon is $TS = M/2$ (§105.3); horizon shear freezes at one nat, $M = 2\sqrt6\,M_{\rm end}$ (§105.4) | the burst carries the last bit (§58.5) | $M_{\rm end}/T_{\rm end} = 1/12 = -\zeta(-1)$ and $S_{\rm end} = 1/24 = -\zeta(-1)/2$, exactly, with the step (§62) |
+| **13. the Flamm throat** (§28, §30, §41) | $\rho(Z) = 2M + Z^2/8M$; vertex curvature $1/4M$; the only closed minimal surface, $A'' = 4\pi$; Penrose with equality, $M = \sqrt{A/16\pi}$ (`test_307` P1); on the closed leaf $\mathcal M_a(S_h) \ge \sqrt{A_h/16\pi}\,(1 - A_h/4\pi a^2)$ for a non-overhanging region with a convex or mean-convex star-shaped throat (§105.2; `test_3024`) | surface gravity is the vertex curvature (Prop 30.1); ER=EPR, two sheets on one leaf (Prop 41.1); no firewall: $1/4M \ll \Lambda$ (row 25); no echoes: the horizon reflects nothing (§105.5; `test_3029`) | $S = A/4G$ across the throat, no Kabat term (Prop 41.2); the final burst, no remnant (Prop 41.5), hence no global symmetries and weak gravity (§64.3 #5); a round ball's modular flow is the turn about its edge (Casini–Huerta–Myers; §41; `test_3021` P6) | the bundle's worldlines run through $r = 2M$ on the infalling matter's own leaves, and the guidance field is regular there (§29, §59; §64.3 #6) | not Liouville's reflection: the sheet swap $Z \to -Z$ is a spatial isometry (the TFD, §41.4), while $\alpha \to Q - \alpha$ acts on the lift's exponents along $\ln a$ (2.5); string theory's black-hole–Liouville duality (FZZ) needs a dilaton KS does not have (§67) | $\beta = 8\pi M$; the thermofield double (§41.4); the Page turnover at $\sqrt{\beta/(1+\beta)}\,M_0$, $0.796\,M_0$ with photons, the corrugon and the stretch quantum (Prop 41.3); evaporation takes $0.335$ of GR's time (`test_654`, `test_707`); Wald's charge on the horizon is $TS = M/2$ (§105.3); horizon shear freezes at one nat, $M = 2\sqrt6\,M_{\rm end}$ (§105.4) | the burst carries the last bit (§58.5) | $M_{\rm end}/T_{\rm end} = 1/12 = -\zeta(-1)$ and $S_{\rm end} = 1/24 = -\zeta(-1)/2$, exactly, with the step (§62) |
 | **14. the degenerate seam** ($\det\mathbb M = 0$; §39.1, §39.4) | rank-2 $K$, rank-1 $\mathbb M$; the Codazzi block system (Theorem 39.2); $\tilde K$ flips sign across it while $K$ stays continuous (Remark 11.4f, Corollary 39.3); $\varepsilon = 1/5$ (§39.5) | GR's static radius in Kottler (Remark 28.4); dust rulings (Prop 39.1); the rotation curve reads the static leaf, $Q = 2v^2/c^2r^2$ and $P = (v^2)'/c^2r$: convex where it rises, a funnel where it falls, rank one where it turns, so every seam is its lump's rotation-curve peak (§39.4; `test_667`) | the flat chiral connections $\Gamma \pm K$ run smoothly through the seam; the algebraic branch $\tilde K$ swaps their labels where $\det K$ changes sign; the seam is a fold of the Gauss map (§65) | a Gaussian packet's seam at $1.51122$ widths (Proposition 39.6) | the seam is where $M(r)/r$ is stationary: $\rho = \bar\rho/3 \iff (M/r)' = 0$ (§65; `test_308` P1); it is not a support edge, so there is no log-gas edge (§67) | the balance $\rho = \bar\rho/3$ between local and mean interior density (Remark 28.4) | the Gaussian seam is a nondegenerate fold of the Gauss map with positive density: the two branches tend to equal weight, so the seam carries one bit, $\ln 2$, of which-side information (§66; `test_309` P2); on the closed leaf a second fold sits at the static radius, and the whole-leaf entropy is the isolated lump's up to $28(w/a)^2$ (§67; `test_310` P8); per normal, branch entropy is at most $\ln N(\nu)$, the fold pair's $\ln 2$ (row 36) | the Gaussian seam is the one positive root of $\gamma(5/2, x^2) = \gamma(3/2, x^2)$: $x = 1.5112185\ldots$ (§65; `test_308` P1) |
 | **15. the tension $\sigma$** (§5, Remark 5.5, Route 2) | one functional, $\sigma\sqrt{1 + \lvert\nabla f\rvert^2}$: the swept $E^4$ volume and the corrugation stiffness (Remark 5.5) | the stress $-\sigma g_{ab}$, $w = -1$ (§5), with $\sigma = 9/4$ fixed by the ceiling and the step; it does not gravitate: a constant in $E^4$ only rescales the kernel, and its sweep counts $E^4$ distance, a boundary term in the history (Prop 34k.7; `test_653`); gravity is matter denting the leaf against it, $G = 3/2\sqrt\sigma$ (Remark 34k.8); the observed term is the reflection leaf's well, $w = -1$ (7.2, §70.1), and DESI and DES are the live test (§64.2); a ceiling-density source's Hubble rate is $\Lambda$ (Remark 34j.10); the 122 orders as $(\Lambda a)^2/2$ (Remark 5.6); a rigid static stack reads any uniform region as de Sitter: pure restacking, no growth (§82, §83) | the zero-point energy at saturation (§34m, Route 2) | a uniform energy is a phase only, so no direct force on guidance; the tension acts through the measure and the geometry (§65) | the Liouville wall (§42.1); the functional $\sigma\int\sqrt{1 + \lvert\nabla f\rvert^2}$ is the Dirac–Nambu–Goto action of a 3-brane in $E^4$ | the volume rung of the ladder's thermodynamics (§34f) | the tension is the Fisher precision of the native measure: a four-dimensional mean shift costs $\tfrac\sigma2\int\lvert\nabla h\rvert^2d^4x$; on one leaf the precision is $2\sigma a^2\sqrt{D_0}$ per harmonic (§65, scoped in §66.6); $\sigma\ell_p^4 \ge 9/4$ over walls, equality only for the step, and the minimum is the leaf's conformal Fisher coefficient, in $E^4$ only (§71); that coefficient is the native precision operator $\sqrt{D_0}$ pulled back to the conformal family (§78.2); the resistor / conformal-Fisher ladder $d^2/(d+1)$ meets the $d$-star complete-graph tensor ladder $d^2/4$ uniquely at $d = 3$ (value $9/4$, where OpenAI's tripod rate $D_* = L - R_{\rm eff}$ gives $\omega = 9/4$; Zhou, Pokutta, Grenfell, §69.3; `test_651`, `test_688`); the price of one bit shared across the leaf is its energy, and $D_* = L - R_{\rm eff}$ (Proposition 34f.8, §69.3; row 184) | → 13.8, §62: $G\Lambda^2 = 6\pi$ is $-\pi/2\zeta(-1)$, the same fact as $M_{\rm end}/T_{\rm end} = -\zeta(-1)$, and $\sigma = 9/4$ follows through the ceiling: one route, the step's moments (§67) |
 | **16. the closed leaf** ($S^3$; §§14–16, §26a) | compact and simply connected; $\pi_1 = H^1 = H^2 = 0$; $\pi_3(SU(2)) = \mathbb Z$; it bounds $B^4$, so it is null-cobordant (§64.3 #5); simple connectivity is the causal statement after OS, topological censorship with no energy condition (§75) | closed FRW, $\Omega_k < 0$ (`test_307` P7); against DESI DR2 with the CMB the window's best fit is its flat edge and $\lvert\Omega_k\rvert < 0.0023$, so the radius today is at least $1.7\times10^{62}\,\ell_p$ (§85); the dent law's $(\nabla^2 + 3K)$ (Remark 31.3); no mass dipole (`test_271`); on the background distances the closed window tightens $\sum m_\nu$ (95%: 0.111 eV at $\Omega_k = 0$, 0.079 eV at $\Omega_k = -0.0015$) and favours the normal ordering (§110; `test_3027`) | no net charge (Remark 40.2a), so a charged hole's discharge always has somewhere to go (§64.3 #5); no monopoles (Prop 40.2); the gauge gap $2/a$ (Prop 40.1); one spin structure (§53); every instanton sector admitted; the charge sum $N_cy_Q + y_L = 0$ from its neutrality and the admitted sectors, the same equation as $\mathrm{tr}(B - L) = 0$ (§95; `test_634`); Weinberg's soft factor finite, with the TT gap $\sqrt6/a$ (§106) | on a closed leaf the bundle's normalisation cannot leak, and $\int\rho Q\,dV = \frac{\hbar^2}{8m}\int\lvert\nabla\rho\rvert^2/\rho\,dV$ with no boundary term (§65; `test_308` P4); the same on the exact graph metric (32.4), where it is Hall's amplitude kinetic energy (§78) | the radial reduction $-(d^2/d\chi^2 + 4)$ carries the $c = 1$ relation onto the leaf (Prop 42.1) | the quantum Jeans threshold, $\rho_0 < 4\hbar^2/\pi Gm^2a^4$ at $\ell = 2$ (`test_298` P4) | a finite mode count below the wall (§58.4) | integer conformal levels, so $\zeta$ is in the spectrum (Prop 44.2) |
@@ -9831,13 +9842,12 @@ These are definite; the data decide them.
 - $w = -1$ against DESI and DES (§64.2, §85; ledger rows 4–5). Closed curvature absorbs none of the evolving-$w$
   preference, so a confirmed evolving $w$ is a hosted scalar on top of the cosmological term; the refit with Union3 and
   the full CMB likelihood is ledger row 76.
-- $r \approx 0$ against Starobinsky's $0.0035$ (Remark 37.2; ledger row 11).
 - $\beta = 0$ against ACT DR6's birefringence at 2.9σ (§53; ledger row 10).
 - A confirmed open universe would kill KS (Corollary 14.2, §85.3; ledger row 6).
 - No spontaneous collapse radiation in the underground experiments, at any sensitivity (§43.3, §70.2; ledger row 26):
   collapse is the conditional wavefunction's, with no noise term.
 - No gravitational-wave echoes after ringdown (§105.5; ledger row 157).
-- BMV gravitational entanglement positive, with no graviton pole (§108; ledger row 160).
+- BMV gravitational entanglement positive (§108; ledger row 160).
 - CPT exact, with the wall (§107; ledger row 158).
 - No species-dependent speed of light; the first Lorentz violation at $O((E/\Lambda)^4)$ (§109.4; ledger row 163).
 - The primordial state is Bunch–Davies, with no $\alpha$-vacuum and no non-Bunch–Davies bispectrum (Proposition 4a.2;

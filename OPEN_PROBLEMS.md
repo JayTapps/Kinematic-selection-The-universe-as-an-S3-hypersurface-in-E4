@@ -21,13 +21,12 @@ These are definite; the data decide them (derivation §72.2).
 
 - $w = -1$ against DESI and DES (rows 4–5). Closed curvature absorbs none of the evolving-$w$ preference
   (§85); the refit with Union3 and the full CMB likelihood is row 76.
-- $r \approx 0$ against Starobinsky's $0.0035$ (row 11).
 - $\beta = 0$ against ACT DR6's birefringence at 2.9σ (row 10).
 - A confirmed open universe kills KS (row 6).
 - No spontaneous collapse radiation in the underground experiments, at any sensitivity (row 26): collapse is the
   conditional wavefunction's, with no noise term.
 - No gravitational-wave echoes after ringdown (row 157).
-- BMV gravitational entanglement positive, with no graviton pole (row 160).
+- BMV gravitational entanglement positive (row 160).
 - CPT exact, with the wall (row 158).
 - No species-dependent speed of light; the first Lorentz violation at $O((E/\Lambda)^4)$ (row 163).
 - The primordial state is Bunch–Davies, with no $\alpha$-vacuum and no non-Bunch–Davies bispectrum (row 183).

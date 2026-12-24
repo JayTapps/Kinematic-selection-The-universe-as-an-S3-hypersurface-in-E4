@@ -115,7 +115,7 @@ component (`test_57` shows the artefact, `test_58` the resolution).
 
 **F4. An observational bound on $r$ from the wrinkle budget** (Paper I §7, A.6).
 *Why it fails.* The wrinkle budget is a capacity, not a ceiling (Paper IV §5).
-*What stands.* $r \approx 0$, definite: primordial tensors are second order (derivation Remark 37.2; ledger row 11).
+*What stands.* $r = 16\varepsilon$: the primordial tensors are the stretch quantum's vacuum fluctuation, with the hosted inflaton's $\varepsilon$ (derivation Remark 37.2; ledger row 11).
 
 **F5. Irrotationality around a spinning mass forces an $O(J^2)$ meridional drift, which sources the tensor content**,
 $u_\theta = 2E^2J^2\sin2\theta\,I(r)$ (derivation §32 and Propositions 33.3–33.5, Corollaries 33.6–33.8, as they stood;
@@ -318,6 +318,15 @@ the measured $1/g_3^2(\Lambda) = 4.344$ and gives one value for all three. The 1
 the measured $0.4816$ at the wall.
 *What stands.* The charges and their ratios are the leaf's (the 16-plet, row 42); the couplings' size at the wall is
 measured, $1/g_i^2(\Lambda) = (2.566, 3.974, 4.344)$, as the hosted masses are (§97).
+
+**F36. The metric's TT sector is the two-corrugon continuum alone, with no one-graviton pole, so $r \approx 0$** (ledger
+rows 44 and 11, Remarks 34k.4 and 37.2 as they stood; `test_262` read as the whole tensor sector).
+*Why it fails.* The continuum is the free pairs, and pairs cannot carry what is observed: pair emission from
+PSR B1913+16 is $3\times10^{-282}$ of the quadrupole power, a pair moving at $c$ carries no TT polarization (GW170817),
+and pair exchange falls as $r^{-7}$, not Newton's $r^{-1}$ (`test_707`). The leaf's area, written out, integrates the
+leaf's own metric, and the pairs bound through it give a TT pole (`test_708`).
+*What stands.* The stretch quantum, with the TT propagator $32\pi G/k^2$ and the continuum above it (row 44), and
+$r = 16\varepsilon$ with the hosted inflaton's $\varepsilon$ (row 11).
 
 ## Mathematics
 

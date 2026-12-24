@@ -37,7 +37,8 @@ and `PROGRAMME_SUMMARY_sep26.md`):
   and Einstein's velocity addition, the arrow of time, $i$ and Wick rotation, mass as reach along the advance, and the
   spectrum condition.
 - *Gravity:* Einstein's equations and $G = 6\pi/\Lambda^2$ (both from one induced action and from counting the modes
-  under the wall, uniquely at $d = 3$), no graviton to quantize, two polarizations of spin 2, gravitational waves at
+  under the wall, uniquely at $d = 3$), the graviton as the stretch quantum (a corrugation pair bound through the
+  leaf's own metric, massless because the tension is the zero-point energy), two polarizations of spin 2, gravitational waves at
   $c$, free fall along geodesics, PPN $\beta = \gamma = 1$, matter-independent $G$, non-gravitating Planck-scale
   tension, positive mass, and $p \le \rho$.
 - *Cosmology:* $w = -1$ from the reflection leaf's well (stable under renormalization), closed spatial sections, initial
@@ -45,11 +46,11 @@ and `PROGRAMME_SUMMARY_sep26.md`):
   of Big Bang singularity, Bunch–Davies as the measure's only vacuum (every $\alpha$-vacuum excluded), and Casimir
   energy $31/240a$.
 - *Black holes and thermodynamics:* Hawking, Unruh, Gibbons–Hawking, Deser–Levin and hovering temperatures from one
-  circumference law, $S = A/4G$, the first and second laws, the Page curve on one leaf ($0.797\,M_0$) with no remnant or
+  circumference law, $S = A/4G$, the first and second laws, the Page curve on one leaf ($0.796\,M_0$) with no remnant or
   firewall, no singularities, censorship under the cap, and no gravitational-wave echoes.
 - *Quantum theory:* positive-energy Hilbert space, Schrödinger's equation, the Born rule and one outcome, the
   conditional wavefunction with no collapse rate or noise, Heisenberg's bound, Bohm's quantum potential, Tsirelson's
-  bound and no signalling, and BMV entanglement with no graviton pole.
+  bound and no signalling, and BMV entanglement positive.
 - *Fields and particles:* exact CPT and spin–statistics, $\bar\theta = 0$ with no fundamental axion, the Standard Model
   fibre algebra, electric neutrality and $N_cy_Q + y_L = 0$, no monopoles or NUT charge, one chirality, baryon-asymmetry
   sign, gauge gap $2/a$, the finite reflection-positive gapped Yang–Mills measure on every walled leaf, the forced wall
@@ -109,20 +110,20 @@ The programme summary (`PROGRAMME_SUMMARY_sep26.md`) gives them by topic with th
   $u_{\rm crit}$, Noether's sixteen translation laws, Noether II on every rung (row 177), and the Gauss map as a Skyrme
   field (row 174); PPN $\beta = \gamma = 1$, far-leaf quadrupole and $O(J^2)$ radial flatness (row 176), rotation curve
   reading the static leaf (row 173); gravitational-wave memory, BMS from placement (row 181), and ringdown from the
-  classical sector; no one-graviton pole; Maxwell and gravitoelectromagnetism on the advancing leaf, with a neutral
+  classical sector; the stretch quantum, the TT pole $32\pi G/k^2$ (row 44); Maxwell and gravitoelectromagnetism on the advancing leaf, with a neutral
   universe.
 - **Rotation and black holes.** Hypersurface-orthogonal matter, vorticity conserved at zero; the exact Kerr leaf with
   no drift and $\det\mathbb M < 0$ everywhere for $a \ne 0$; collapsing dust tracked on the ladder (row 182) and stopped
   by the density cap with no singularity; censorship under the cap; Penrose on the closed leaf for a non-overhanging
   region with a convex throat; every stationary temperature from one Euclidean circumference law (row 179); Wald's
   $TS = M/2$ and the static star's Komar charge; the Einstein–Rosen bridge as one smooth leaf, the Page curve turning at
-  $\sqrt{\beta/(1+\beta)}\,M_0 = 0.797\,M_0$ (evaporation time $0.347\,\tau_{\rm GR}$), 't Hooft's brick wall at
+  $\sqrt{\beta/(1+\beta)}\,M_0 = 0.796\,M_0$ (evaporation time $0.335\,\tau_{\rm GR}$), 't Hooft's brick wall at
   $\Lambda/2\pi$, evaporation ending at $M = 1/4\Lambda$ with no remnant, horizon shear freezing at $S = 1$ nat, and no
   echoes.
 - **Cosmology.** A closed universe, $a_0/\ell \ge 17.3$, tightening $\sum m_\nu$ on the background distances and favouring
   the normal ordering; the tension non-gravitating and the observed $w = -1$ cosmological term coming from the
   reflection leaf's well ($\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$); Bunch–Davies the measure's only vacuum on compact
-  $S^4$, excluding every $\alpha$-vacuum (row 183); $r \approx 0$; the inflaton and any scalar rolling today hosted.
+  $S^4$, excluding every $\alpha$-vacuum (row 183); $r = 16\varepsilon$; the inflaton and any scalar rolling today hosted.
 - **Matter, quantum and number theory.** Reflection positivity for every mass; fermions with chirality conjugation as
   the OS reflection; the neutrino oscillation phase from the four-speed budget; CPT exact with the wall ($-I_4 \in W(F_4)$,
   Jost's step for interacting lattice fermions resting on row 163's overlap action); $\bar\theta = 0$ and a fundamental
@@ -157,7 +158,7 @@ Each of these failed and is in `RETRACTIONS_sep26.md`; none is carried anywhere.
 - That dark energy is a projection artefact (F27): the cosmological constant is kept, as the reflection leaf's well
   ($w = -1$; the tension's sweep does not gravitate, Proposition 34k.7).
 - That an observational bound on $r$ follows from the wrinkle budget (F4): the budget is a capacity, not a ceiling;
-  $r \approx 0$ comes from the tensors being second order.
+  $r = 16\varepsilon$ comes from the stretch quantum and the hosted inflaton.
 - That a dynamical brane action is forced (F2): the obstruction was an ansatz artefact; the framework is kinematic,
   and a curvature-squared action is an optional richer theory.
 - That the algebraic reduction is new (N1): it is Beez–Killing's on the nondegenerate branch and Bryan, Ivaki and

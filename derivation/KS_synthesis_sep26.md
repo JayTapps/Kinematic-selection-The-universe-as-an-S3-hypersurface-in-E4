@@ -549,19 +549,20 @@ row 201, `test_694`.*
 belong here.** In an induced theory the dynamics come from varying the effective
 action.
 
-**And the composite is a contact term.** $\langle\nabla f\nabla f\rangle$ is a
-tadpole — algebraic, no Green function — where a metric perturbation in general
-relativity is non-local. $\langle hh\rangle$ is a convolution of two massless
-propagators: **branch cut, vanishing residue, no pole, no one-particle state.**
+**The stretch has a quantum.** The leaf's area is a square root, and written out it is the stationary value of the
+Polyakov form over the leaf's own metric $\gamma$, so the measure already integrates $\gamma$ and nothing is added. The
+corrugation pairs give $\gamma$ the Einstein–Hilbert term, and its transverse-traceless mass, the tension's pinning minus
+the pairs' zero-point energy, vanishes because they are one quantity (W1 Corollary 5.3). The TT propagator is
+$32\pi G/k^2$: the stretch quantum, a corrugation pair bound into one packet, which OS reconstructs as general
+relativity's graviton. Free pairs are a branch cut above it, the two-corrugon continuum (`test_262`), and they alone
+could not carry the binary pulsars' power, GW170817's speed or Newton's $1/r$ (`test_707`, `test_708`; Remark 34k.4).
 
-**Which leaves classical radiation untouched.** It follows the effective action's
-Euler–Lagrange equation — standard general relativity, standard pole, standard
-quadrupole formula. **The two-corrugon continuum is a statement about a quantum
-composite. Both true, no conflict.** *The analogue is sound: the classical wave
-equation has a pole and "phonon" is a quasiparticle.*
+**Classical radiation is its coherent state.** It follows the induced action's Euler–Lagrange equation: general
+relativity, the quadrupole formula, the same $G$. The analogue is exact: the pole is the corrugated leaf's
+quasiparticle, as the phonon is a crystal's.
 
-**Weinberg–Witten has no subject.** There is no fundamental graviton field and no
-asymptotic one-particle graviton state.
+**Weinberg–Witten does not apply.** Its theorem needs exact Lorentz invariance; here Lorentz invariance is
+reconstructed below the wall and broken at order $(E/\Lambda)^4$ by the Hurwitz lattice (§109.4).
 
 ## The light cone, and what matter does to it
 
@@ -746,9 +747,9 @@ the Higgs quartic at the wall by $6.8\times10^{-4}$ *(§97, rows 50 and 61, `tes
 ## Black holes
 
 **The Einstein–Rosen bridge is one smooth leaf**; area over $4G$ is entanglement (matching round-ball modular flow);
-the Page curve turns at $\sqrt{\beta/(1+\beta)}\,M_0$ — **$0.797\,M_0$** on the leaf with photons and the $s = 0$
-corrugation gravitational channel ($t_{\rm Page} = 0.493\,\tau$, evaporation time $0.347$ of GR's; *Proposition 41.3,
-`test_654`*); 't Hooft's brick wall sits at $\Lambda/2\pi = T_{\rm end}$ *(Proposition 41.5)*; evaporation ends at
+the Page curve turns at $\sqrt{\beta/(1+\beta)}\,M_0$ — **$0.796\,M_0$** on the leaf with photons, the $s = 0$
+corrugon and the stretch quantum ($t_{\rm Page} = 0.4955\,\tau$, evaporation time $0.335$ of GR's; *Proposition 41.3,
+`test_654`, `test_707`*); 't Hooft's brick wall sits at $\Lambda/2\pi = T_{\rm end}$ *(Proposition 41.5)*; evaporation ends at
 $M = 1/4\Lambda$ with $M/T = -\zeta(-1)$, leaving no remnant, **in a final burst with probability one**, since no throat
 is lighter than $M_{\rm end}$ and the top band of the spectrum ends the hole *(Proposition 41.5, row 122, `test_702`;
 paper W3)*; horizon shear freezes at $S = 1$ nat *(§105.4)*; and
@@ -762,7 +763,7 @@ is the node (forced by no signalling, §108.3), and one leaf has one outcome *(T
 the conditional wavefunction** given the leaf's configuration: there is no fundamental collapse rate, no localising
 noise, no smearing length, and no spontaneous collapse radiation at any sensitivity *(§43.3, row 26, `test_655`)*.
 Several nodes on one leaf give Fisher superadditivity, Tsirelson's bound, closed-leaf Diósi–Penrose energy, and
-positive BMV gravitational entanglement with no graviton pole *(§108, rows 159–160, `test_3023`)*. The history is
+positive BMV gravitational entanglement *(§108, rows 159–160, `test_3023`)*. The history is
 Markov along the advance *(§80.4, row 167)*. The node-to-lift Jacobian is the Fisher term, which after OS is Madelung's
 quantum pressure for bosons and the Fermi pressure for fermions (with curvature correction $-\tfrac5{48}\int R\rho$,
 row 51). *§42, §43.* **The wall is the step**: maximum entropy under the hard bound. *§62.*
@@ -821,7 +822,6 @@ which is the same fact as Gauss becoming overdetermined. *§34, Remarks 34.2a–
 | detected non-trivial topology | Theorems 16.1, 16.3 |
 | rotating dust cosmology | Corollary 7.3; Theorem 26.3, Proposition 27.1 |
 | confirmed net electric charge of the universe | Theorem 14.1 with the Gauss constraint (Remark 40.2a) |
-| confirmed primordial B-mode at current targets, such as Starobinsky's $r \approx 0.003$ | Remark 37.2 |
 | a non-Bunch–Davies primordial state (an $\alpha$-vacuum, or Planck's non-Bunch–Davies bispectrum) | Proposition 4a.2 (`test_670`; row 183) |
 | any CPT violation | §107 (`test_3022`; row 158) |
 | gravitational-wave echoes after ringdown | §105.5 (`test_3029`; row 157) |
@@ -835,9 +835,9 @@ which is the same fact as Gauss becoming overdetermined. *§34, Remarks 34.2a–
 **And zero free parameters makes every row harder.** A framework with three
 adjustable couplings can absorb a discrepancy. **This one has nothing to turn.**
 
-**The B-mode row is definite.** The first-order tensor sector is the corrugation composite alone, a
-reflection-positive continuum never amplified by expansion (`test_262`), and a scalar's transverse-traceless stress is
-second order, so the inflaton sources tensors only at second order: $r \approx 0$. *Remark 37.2, §84.1.*
+**The tensors are the stretch quantum's.** It is minimally coupled, so its vacuum fluctuation freezes out at horizon
+exit: $r = 16\varepsilon$ and $n_t = -2\varepsilon$ with the hosted inflaton's $\varepsilon$, as in single-field inflation;
+the corrugon itself is conformal on the stack and adds nothing at CMB scales (`test_262`). *Remark 37.2.*
 
 **The bispectrum is Maldacena's.** The lift is gauge in exact de Sitter and adds no non-Gaussianity of its own; with
 the hosted inflaton in its Bunch–Davies state, $f_{\rm NL}^{\rm local} = \tfrac5{12}(1 - n_s) = 0.0146$, with no folded

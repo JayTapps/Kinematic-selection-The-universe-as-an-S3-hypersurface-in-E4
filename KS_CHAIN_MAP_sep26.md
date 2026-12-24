@@ -263,7 +263,7 @@ graph TD
 | **$a_1 \to G$ & mode count** | Seeley–DeWitt; $\xi = 0$ forced; Chamseddine–Connes | on the $S^3$ stack, even rungs only, [OS] energy rung, $G = 6\pi/\Lambda^2$, one field (`test_258`); counting modes under the step wall gives the exact same $G$ — half Route 2's zero-point sum, matching uniquely at $d = 3$ and strictly mass-blind (Remark 34j.11, `test_659`) [165]; the count is the modes' entropy, so the induced action is $-S_{\rm modes}$, attractive (`test_694`) [201]; one $G$ from action and energy only at $d = 3$, in every dimension and on every closed leaf (Remark 34j.12, `test_695`, `test_696`) [202] | — |
 | **action varied to Einstein's equations** | Hilbert variation; Prop 34k.7; Gauss–Bonnet; OS | varying $I_E[g,\Phi]$ directly gives $G_{\mu\nu} + \Lambda_{\rm obs}g_{\mu\nu} = 8\pi G\,T_{\mu\nu} + O(R/\Lambda^2)$ with the tension absent, $\Lambda_{\rm obs} = 3/\ell^2$, $O(R/\Lambda^2)$ vanishing on every vacuum solution, and $I_E = -iS_L$ (Theorem 34k.10, `test_669`) [175] | — |
 | **$a_2$ is the anomaly** | $\langle T^\mu{}_\mu\rangle = a_2/(4\pi)^2$ | the ladder's $R^2$ puts a Starobinsky scalaron at the wall, $M = \Lambda$, far too heavy for the CMB (`test_297`) | — |
-| **coupling is a kernel** | a graph's induced metric $\delta + \nabla f\otimes\nabla f$ | derived (`test_224`) | no free function to match: the graviton is composite |
+| **coupling is a kernel** | a graph's induced metric $\delta + \nabla f\otimes\nabla f$ | derived (`test_224`) | no free function to match: the graviton is the stretch quantum, a bound corrugation pair |
 | **kernel defines the metric** | Laplace–Beltrami | $g_{ij} = (\det K)^{1/2}(K^{-1})_{ij}$ exactly (`test_256`) [114]; gravity is denting against tension ($G = 3/2\sqrt\sigma$), mass setting $\sqrt g$ via $\mathrm{tr}\,T$ while light does not (Remarks 34k.8–34k.9, `test_653`) [59] | — |
 | **$G$ with matter** | leaf-by-leaf measure | $G_T/G = 2\sqrt\gamma/(1+\gamma)$: no first-order change (`test_259`); the gauge bosons leave $G$ unchanged (`test_303` P3) [127] | — |
 | **contact term** | Wick | $\langle\nabla f\nabla f\rangle$ is algebraic in $T$ (`test_250`) | not GR's $h$ (Remark 34k.4) |
@@ -323,12 +323,14 @@ graph TD
   A["h = ∇f⊗∇f<br/><b>composite</b>"] --> B["single mode = k⊗k<br/>longitudinal, TT part zero"]
   B --> C["TT = cross terms<br/>between modes"]
   A --> D["⟨hh⟩ = convolution"]
-  D --> E["branch cut, no pole<br/><b>no graviton particle</b>"]
-  E --> F["Weinberg–Witten<br/>has no subject"]
+  D --> E["free pairs: branch cut<br/>(the continuum)"]
+  A --> K["area = √det, written out:<br/>the leaf's own metric γ"]
+  K --> L["pairs bound through γ<br/><b>the stretch quantum</b>, 32πG/k²"]
+  L --> F["massless: tension =<br/>zero-point energy"]
   A --> G["SO(4) little group<br/>= compact SO(3)"]
   G --> H["2⊗2 ∋ 2"]
-  D --> I["S³ stack: conformal,<br/>never amplified"]
-  I --> J["r ≈ 0"]
+  D --> I["S³ stack: the corrugon conformal,<br/>never amplified"]
+  L --> J["r = 16ε"]
 ```
 
 | node | uses | checks | does not claim |
@@ -340,7 +342,7 @@ graph TD
 | **$SO(4)$ counting** | Wigner little group; Clebsch–Gordan | $ISO(2)$ is abelian, so charges must balance; $SO(3)$ is not, so the triangle inequality $\lvert2-2\rvert \le 2 \le 4$ allows it (`test_234`) | — |
 | **Nash–Kuiper** | convex integration | the dressing rides as a $C^{1,\alpha}$ corrugation; Gauss cancels the rough parts (Theorem 17.3) [96] | — |
 | **spectrum** | — | on the $S^3$ stack the corrugation is conformally coupled; its composite is a reflection-positive continuum, never amplified, negligible at CMB scales (`test_262`) | — |
-| **B-modes** | Remark 37.2 | a scalar's TT stress is second order, so the inflaton sources tensors at second order; $r \approx 0$, definite [11] | — |
+| **B-modes** | Remark 37.2 | the stretch quantum is minimally coupled, so its vacuum fluctuation freezes out: $r = 16\varepsilon$, $n_t = -2\varepsilon$, with the hosted inflaton's $\varepsilon$ [11] (`test_707` P8) | — |
 | **memory and ringdown** | §84's classical sector | Bondi balance and Christodoulou's memory with §84.1's flux; Regge–Wheeler–Zerilli isospectrality, Leaver's spectrum, greybody factors (`test_3026`, `test_3029`, §106) [75] | — |
 | **gravitational-wave energy** | Isaacson; Burnett; Green–Wald; $2\sigma_2(D^2f)$ a null Lagrangian | a wave's energy is the weak-limit defect of $K\wedge K$; Burnett's limit sits exactly at the $C^{1,1/2}$ threshold; the leaf and the advance give half of Isaacson's $t_{00}$ each, and the trace-reversed defect is his stress (Proposition 38.7, `test_680`, `test_3062`) [70] | — |
 
@@ -416,7 +418,7 @@ graph TD
   D --> E["Kretschmann < 192π²σ²"]
   D --> F["censorship under the cap"]
   G["the bridge is one leaf"] --> H["area/4G = entanglement"]
-  H --> I["Page curve, 0.797 M₀"]
+  H --> I["Page curve, 0.796 M₀"]
   I --> J["evaporation ends at M = 1/4Λ<br/>no remnant"]
 ```
 
@@ -427,7 +429,7 @@ graph TD
 | **censorship** | — | spherical dust forms no naked singularity; the walled cap is reached only behind a horizon, so the maximal density is never visible (`test_615`, `test_703`) [134]; simple connectivity is topological censorship after OS (§75) [133] | ⬜ beyond spherical symmetry, the hoop form [25] |
 | **temperature** | — | every stationary temperature is one over its Euclidean circle's circumference (Corollary 30.2, §46, `test_3021`) [108, 179] | — |
 | **Wald and Komar charges** | the advance plane (§30); focusing (§83) with TOV; $j = 1/F$ | Wald's charge on the Flamm horizon is $TS = M/2$; inside every static star the Komar charge is $F(m + 4\pi r^3p_r) = (m + 4\pi r^3p_r)/j$, exactly $m(r)$ for the uniform star (`test_3020`, §105.3) [155] | — |
-| **the bridge, Page turnover and brick wall** | Susskind–Uglum; Jacobson; CHM; greybody concavity | one smooth leaf, $S = A/4G$ matching CHM ball modular flow (`test_3021` P6); Page turnover at $\sqrt{\beta/(1+\beta)}\,M_0 = 0.797\,M_0$ ($t_{\rm Page} = 0.493\,\tau$, $\tau = 0.347\,\tau_{\rm GR}$, `test_654`); 't Hooft's brick wall at $\Lambda/2\pi = T_{\rm end}$ (`test_3033` P6); endpoint $M = 1/4\Lambda$ with no remnant (Propositions 41.1–41.5, `test_306`) [122] | — |
+| **the bridge, Page turnover and brick wall** | Susskind–Uglum; Jacobson; CHM; greybody concavity | one smooth leaf, $S = A/4G$ matching CHM ball modular flow (`test_3021` P6); Page turnover at $\sqrt{\beta/(1+\beta)}\,M_0 = 0.796\,M_0$ ($t_{\rm Page} = 0.4955\,\tau$, $\tau = 0.335\,\tau_{\rm GR}$, `test_654`, `test_707`); 't Hooft's brick wall at $\Lambda/2\pi = T_{\rm end}$ (`test_3033` P6); endpoint $M = 1/4\Lambda$ with no remnant (Propositions 41.1–41.5, `test_306`) [122] | — |
 | **freeze-out and no echoes** | $G\Lambda^2 = 6\pi$; smooth horizon (§64.3 #6) | horizon shear freezes at the wall, $\ell(\ell + 1) \le (2GM\Lambda)^2 = 6S$, quadrupole at $S = 1$ nat, $M = 2\sqrt6\,M_{\rm end}$ (`test_3028`, §105.4) [156]; no gravitational-wave echoes as the horizon reflects nothing (`test_3029`, §105.5) [157] | — |
 | **positive mass** | the Gauss gate on an asymptotically Schwarzschild end; Newton flux $\mathrm{div}(-T_1\nabla u) = R(\nu\cdot\hat w)$ | $\det\mathbb M = 2M^3/r^9$; with the graph mass and Penrose for graph leaves, three routes (`test_623` P1) [19]; Penrose on the closed leaf for a non-overhanging region with a convex or mean-convex star-shaped throat (`test_3024`, §105.2) [154] | ⬜ the Penrose inequality on general closed leaves [57] |
 | **stars** | Jacobson's equation of state | the uniform star is GR's; inside matter the lapse is the tilt times the focusing of radial light (`test_317`, `test_318`) [135] | — |
@@ -501,7 +503,7 @@ why it holds together, with the catalogue of every cell and the atlas as its sup
 | $\mathrm{adj}\,\mathbb M$ | Chow–Hamilton cross curvature | exactly | C3 ↔ C4 |
 | ladder parity | holographic intrinsic and extrinsic schemes | they differ by a topological invariant, the $k = 3$ rung | C1 ↔ literature |
 | corrugation sector | TT sector | spans it exactly, two dimensions | C7 ↔ C5 |
-| matter coupling | composite graviton | a kernel, because $\delta g$ is quadratic | C5 ↔ C7 |
+| matter coupling | the stretch quantum | a kernel, because $\delta g$ is quadratic; the pair bound through the leaf's own metric | C5 ↔ C7 |
 | anomaly | $a_2$ | the same expansion as $\Lambda$ and $G$ | C5 |
 | ceiling | spacelike condition | derived | C6 ↔ C5 |
 | $Z$ | Euclidean cigar radius $\rho$ | exactly | C6 |
@@ -547,7 +549,7 @@ The internal links weigh most: they cannot be explained by having read the same 
 | **M6** | contractibility of the convex branch by support functions | no | `test_214` |
 | **M7** | the cap identity for every static $f$, and $Z = \rho$ | no | `test_218`, `test_219` |
 | **M8** | the ceiling is the spacelike condition | yes | Paper 11 |
-| **M9** | no graviton pole, so Weinberg–Witten has no subject | yes | Paper 11; W1 |
+| **M9** | the stretch quantum, massless because the tension is the zero-point energy; Weinberg–Witten inapplicable, Lorentz being reconstructed below the wall | yes | Paper 11; W1 |
 | **M10** | the $E^4$ measure and the no-equation framing | yes | the anchor; W4 |
 | **M11** | the ladder as thermodynamics | partly | Paper 10; G1 |
 | **M12** | indefinite leaves only behind a degenerate locus | no | MB (`test_255`, `test_267`) |

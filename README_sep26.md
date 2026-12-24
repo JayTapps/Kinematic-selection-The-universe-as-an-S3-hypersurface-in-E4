@@ -36,7 +36,7 @@ none of the assumptions, with sharper predictions where the numbers differ (deri
 | the spectrum condition $E \ge c\lvert p\rvert$ | reflection positivity orients the cone | Prop 2.1a, §4 |
 | **Gravity** | | |
 | Einstein's equations and the value of $G$ | induced by the one corrugation field, varied from one action: $G\Lambda^2 = 6\pi$, $\sigma = 9/4$; counting the modes under the wall gives the same $G$ | Thm 34j.3, Prop 34k.1, Thm 34k.10, Remarks 34j.11–34j.12 [113, 114, 165, 175, 201, 202] |
-| a graviton to quantize | none: the metric is induced, with no one-graviton pole | Remark 34k.4 [44] |
+| a graviton to quantize | the stretch quantum: a corrugation pair bound through the leaf's own metric, which the area's square root integrates; massless because the tension is the zero-point energy | Remark 34k.4 [44] |
 | two polarizations of spin 2 | the corrugation sector is the tensor sector | §34ca [115] |
 | gravitational waves at $c$ with Newton's $G$ | only the corrugation's two modes radiate; Isaacson's flux, the quadrupole formula | §84 [136] |
 | free fall along geodesics | the Hamilton–Jacobi congruence: unit, irrotational, geodesic | Thm 9.1 [90] |
@@ -60,7 +60,7 @@ none of the assumptions, with sharper predictions where the numbers differ (deri
 | the Hawking and Unruh temperatures | the Flamm profile's vertex curvature and the full turn in the plane of the advance; every stationary temperature, de Sitter's, Deser–Levin's and the hovering limit with them, one over its circle's circumference | Prop 30.1, Props 4a.2e–g, §46 [108, 179] |
 | $S = A/4G$ | the corrugation's entanglement | Prop 41.2 [122] |
 | the first and second laws for horizons | the ladder's chain rule and monotone Hadwiger | Props 34f.1–34f.4 [111] |
-| information loss, to be resolved | the Page curve on one leaf ($0.797\,M_0$), no remnant, no firewall | Props 41.3, 41.5, §64.3 [122] |
+| information loss, to be resolved | the Page curve on one leaf ($0.796\,M_0$), no remnant, no firewall | Props 41.3, 41.5, §64.3 [122] |
 | singularities, to be cut off by hand | none: the density cap from the kernel | Prop 40.3, §76 [107, 121] |
 | cosmic censorship, as a conjecture | derived under the cap | §76 [134] |
 | a smooth horizon | nothing at the horizon reflects: no echoes | §105.5 [157] |
@@ -72,7 +72,7 @@ none of the assumptions, with sharper predictions where the numbers differ (deri
 | Heisenberg's uncertainty bound | Cramér–Rao from the Jacobian | §58 [142] |
 | the quantum potential | the Fisher information of the leaf's measure | §34n [29] |
 | Tsirelson's bound and no signalling | several nodes on one leaf: Fisher superadditivity | §108 [159] |
-| gravitational entanglement through a graviton | BMV entanglement with no graviton pole | §108 [160] |
+| gravitational entanglement through a graviton | BMV entanglement, each configuration sourcing its own lift | §108 [160] |
 | **Fields and particles** | | |
 | CPT and spin–statistics | exact: $-I_4$ is a rotation of $E^4$ | §107 [158] |
 | $\bar\theta$ small, and an axion to make it so | $\bar\theta = 0$ from the positive measure; no fundamental axion | Prop 40.5 [7, 8] |
@@ -144,8 +144,10 @@ induced action is $-S_{\rm modes}$, attractive [201], and in any dimension the a
 $d = 3$ [202]. Varying the induced action gives Einstein's equations
 $G_{\mu\nu} + \Lambda_{\rm obs}g_{\mu\nu} = 8\pi G\,T_{\mu\nu} + O(R/\Lambda^2)$ with the tension absent, the
 curvature-squared terms vanishing on every vacuum solution, and $I_E = -iS_L$ (Theorem 34k.10) [175]. The corrugation
-sector is the tensor sector, with two polarizations and no preferred one [115, 169], and there is no one-graviton pole
-[44]. The quermassintegral ladder carries the whole gravitational action, its $k = 1$ rung the Gibbons–Hawking–York
+sector is the tensor sector, with two polarizations and no preferred one [115, 169]. Its quantum is the stretch
+quantum: the leaf's area, a square root, integrates the leaf's own metric, the corrugation pairs give it the
+Einstein–Hilbert term, and its mass vanishes because the tension is the pairs' zero-point energy, so the TT propagator
+is general relativity's $32\pi G/k^2$, with the two-corrugon continuum above it [44]. The quermassintegral ladder carries the whole gravitational action, its $k = 1$ rung the Gibbons–Hawking–York
 term [110]; the ladder is thermodynamics, the chain rule its first law and monotone Hadwiger its second [111], and it
 is consistent iff the leaf is round [112, 168], with the Gauss map a degree-one Skyrme field whose bound is saturated
 only on the round leaf [174]. At every amplitude on a strictly convex leaf, the ladder gives exact deficit identities,
@@ -177,8 +179,8 @@ finite excitation under the leaf-frame wall [180]. Wald's charge on the Flamm ho
 static star the Komar charge is $F(m + 4\pi r^3p_r)$ [155]. The Penrose inequality holds on the closed leaf for a
 non-overhanging region with a convex or mean-convex star-shaped throat [154, 57]. The Einstein–Rosen bridge is one
 smooth leaf, area over $4G$ is entanglement (matching round-ball modular flow), the Page curve turns at
-$\sqrt{\beta/(1+\beta)}\,M_0$ — $0.797\,M_0$ on the leaf with photons and the corrugation ($t_{\rm Page} = 0.493\,\tau$,
-evaporation time $0.347$ of GR's) — 't Hooft's brick wall sits at $\Lambda/2\pi = T_{\rm end}$, and evaporation ends
+$\sqrt{\beta/(1+\beta)}\,M_0$ — $0.796\,M_0$ on the leaf with photons, the corrugon and the stretch quantum
+($t_{\rm Page} = 0.4955\,\tau$, evaporation time $0.335$ of GR's) — 't Hooft's brick wall sits at $\Lambda/2\pi = T_{\rm end}$, and evaporation ends
 at $M = 1/4\Lambda$ with no remnant [122]; horizon shear freezes at the wall, the quadrupole at $S = 1$ nat [156], and
 there are no gravitational-wave echoes [157].
 
@@ -189,7 +191,8 @@ homogeneous leaves [94], compact flat leaves and non-trivial topology [95] are f
 reduces to the cutoff length through the reflection leaf's well, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ [129].
 Bunch–Davies is the measure's only vacuum on compact $S^4$, excluding every $\alpha$-vacuum [183]. OS keeps a
 spectrum's tilt, and KS's own sector cannot make the CMB: the scalar spectrum's source is the inflaton, which is hosted
-[137]. Primordial tensors are second order, $r \approx 0$ [11]. An evolving total $w$ is a hosted scalar on top of the
+[137]. Primordial tensors are the stretch quantum's vacuum fluctuation, $r = 16\varepsilon$ with the inflaton's
+$\varepsilon$ [11]. An evolving total $w$ is a hosted scalar on top of the
 cosmological term [5].
 
 **Matter and fields.** Reflection positivity holds for free scalars of every mass, spinors and photons: on the static
@@ -217,7 +220,7 @@ density, the particle is the node (forced by no signalling), and one leaf has on
 conditional wavefunction given the leaf's configuration: there is no fundamental collapse rate, no localising noise, no
 smearing length, and no spontaneous collapse radiation at any sensitivity [26]. With several nodes on one leaf, Fisher
 information is superadditive, Tsirelson's bound holds, configuration-by-configuration sourcing prevents signalling and
-gives the closed-leaf Diósi–Penrose energy [159], and BMV gravitational entanglement is positive with no graviton pole
+gives the closed-leaf Diósi–Penrose energy [159], and BMV gravitational entanglement is positive
 [160]. The node-to-lift Jacobian is Madelung's quantum pressure [123, 29], and Thomas–Fermi on the leaf is exact to
 $25/12K^2$ with curvature correction $-\tfrac5{48}\int R\rho$ [32, 51]. The wall is the step, maximum entropy under the
 hard bound [128], and Shannon's and Dyson's structures sit on the history [142], which is Markov along the advance
@@ -262,8 +265,7 @@ corrugation [96]. The octality matrix sets thirty-seven objects in thirteen fiel
 
 **What would kill it.** Each of these is excluded by a theorem (derivation §37): a confirmed open universe
 ($\Omega_k > 0$ in Planck's sign convention) [6], order-one homogeneous shear [94], detected non-trivial topology [95],
-a rotating dust cosmology [88, 103], a confirmed net electric charge of the universe [21], a confirmed primordial
-B-mode at the level current experiments target such as Starobinsky's $r \approx 0.003$ [11], a non-Bunch–Davies
+a rotating dust cosmology [88, 103], a confirmed net electric charge of the universe [21], a non-Bunch–Davies
 primordial state (an $\alpha$-vacuum, or Planck's non-Bunch–Davies bispectrum) [183], any CPT violation [158],
 gravitational-wave echoes after ringdown [157], no gravitational entanglement in a BMV experiment [160],
 $\bar\theta \ne 0$ (a neutron EDM from strong CP) [7], spontaneous collapse radiation in underground experiments [26],
