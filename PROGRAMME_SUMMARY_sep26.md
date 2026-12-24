@@ -185,7 +185,7 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   [173]. Every sector of the Einstein tensor is checked: radiation, rotation (Gravity Probe B, LARES 2) and the
   cosmological history [136]. The corrugation's scalar quantum couples to matter only in pairs, so a binary radiates
   no scalar ($10^{-282}$ of its quadrupole power for PSR B1913+16), and the density cap stops the hot bath before it can
-  bring the quantum into equilibrium: the gravitational sector adds no dark radiation, $\Delta N_{\rm eff} < 10^{-4}$
+  bring the quantum into equilibrium: the corrugon adds no dark radiation, $\Delta N_{\rm eff} < 10^{-4}$
   (§84.5, `test_704`) [203]. Gravitational-wave memory, BMS from placement (translations as $\ell \le 1$ placement
   modes, finite soft factor with gap $\sqrt6/a$), and black-hole ringdown follow from the classical sector: Bondi
   balance and Christodoulou's memory with §84.1's flux, Regge–Wheeler–Zerilli isospectrality, Leaver's spectrum and the

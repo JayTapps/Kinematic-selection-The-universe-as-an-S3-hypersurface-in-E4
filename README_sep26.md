@@ -157,7 +157,7 @@ $\tfrac34(n^2-1)^2$ [178]. PPN $\beta = \gamma = 1$, and light is deflected by $
 relativity's exactly [135]; the far leaf reads the quadrupole at $O(1/r^5)$ and stays radially flat at $O(J^2)$ [176];
 the rotation curve reads the static leaf [173]; every sector of the Einstein tensor is checked against radiation,
 rotation (Gravity Probe B, LARES 2) and the cosmological history [136]; the corrugation's scalar quantum couples to
-matter only in pairs, so binaries radiate no scalar and the gravitational sector adds no dark radiation,
+matter only in pairs, so binaries radiate no scalar and the corrugon adds no dark radiation,
 $\Delta N_{\rm eff} < 10^{-4}$ [203]; gravitational-wave memory, BMS from placement,
 and black-hole ringdown follow from the classical sector [75, 181]. Maxwell's theory and gravitoelectromagnetism live
 on the advancing leaf: electricity turns under OS and magnetism does not, lift and slip are the gravitational
