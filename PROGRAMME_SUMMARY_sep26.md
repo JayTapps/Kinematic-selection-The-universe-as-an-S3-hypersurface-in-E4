@@ -24,7 +24,7 @@ There is no brane action, no new field and no free parameter.
 ### What standard physics assumes and KS derives
 
 General relativity and quantum field theory are built from separate assumptions, each taken as given in its own domain.
-KS derives each of the fifty-five items below from one postulate, (P), and gets the same verified numbers with none of
+KS derives each of the fifty-seven items below from one postulate, (P), and gets the same verified numbers with none of
 the assumptions, with sharper predictions where the numbers differ (derivation §37).
 
 | standard physics assumes | KS derives it | where |
@@ -39,8 +39,8 @@ the assumptions, with sharper predictions where the numbers differ (derivation �
 | mass as a parameter of a field | reach along the advance; the Higgs mass term lies along the normal | §47, §66.5 [126] |
 | the spectrum condition $E \ge c\lvert p\rvert$ | reflection positivity orients the cone | Prop 2.1a, §4 |
 | **Gravity** | | |
-| Einstein's equations and the value of $G$ | induced by the one corrugation field, varied from one action: $G\Lambda^2 = 6\pi$, $\sigma = 9/4$; counting the modes under the wall gives the same $G$ | Thm 34j.3, Prop 34k.1, Thm 34k.10, Remarks 34j.11–34j.12 [113, 114, 165, 175, 201, 202] |
-| a graviton to quantize | the stretch quantum: a corrugation pair bound through the leaf's own metric, which the area's square root integrates; massless because the tension is the zero-point energy | Remark 34k.4 [44] |
+| Einstein's equations and the value of $G$ | induced by the one corrugation field, varied from one action: $G\Lambda^2 = 6\pi$, $\sigma = 9/4$; counting the modes under the wall gives the same $G$, and so does setting the leaf's two ceilings equal | Thm 34j.3, Prop 34j.13, Prop 34k.1, Thm 34k.10, Remarks 34j.11–34j.12 [113, 114, 165, 175, 201, 202, 210] |
+| a graviton to quantize | the stretch quantum: a corrugation pair bound through the leaf's own metric, which the area's square root integrates; massless because the tension is the zero-point energy, at $d = 3$ and no other $d$ | Remark 34k.4 [44] |
 | two polarizations of spin 2 | the corrugation sector is the tensor sector | §34ca [115] |
 | gravitational waves at $c$ with Newton's $G$ | only the corrugation's two modes radiate; Isaacson's flux, the quadrupole formula | §84 [136] |
 | free fall along geodesics | the Hamilton–Jacobi congruence: unit, irrotational, geodesic | Thm 9.1 [90] |
@@ -50,7 +50,7 @@ the assumptions, with sharper predictions where the numbers differ (derivation �
 | positive mass | negative ADM mass excluded near infinity; Penrose on the closed leaf | §64.3, §105.2 [19, 154] |
 | causal matter, $p \le \rho$ | sound within the four-speed budget | §76.1 |
 | **Cosmology** | | |
-| a cosmological constant with $w = -1$, stable under renormalization | the reflection leaf's well, $w = -1$ exactly; rungs cannot mix | §70.1, Prop 34d.1 [4] |
+| a cosmological constant with $w = -1$, stable under renormalization | required and positive, because a closed leaf that only goes forward stops without it; the reflection leaf's well, $w = -1$ exactly; rungs cannot mix | Prop 5.8, §70.1, Prop 34d.1 [4, 209] |
 | closed or open, as a parameter | closed, forced | Thm 14.1 [6] |
 | isotropy at the start | the first leaves are round; anisotropic homogeneous leaves are forbidden | §64, Thm 15.1 [94] |
 | a low-entropy start | the first leaves have no Weyl curvature to have | Cor 3.3, §64 |
@@ -61,28 +61,29 @@ the assumptions, with sharper predictions where the numbers differ (derivation �
 | the vacuum state of inflation (Bunch–Davies) | the reconstruction's state, for every $m^2 + 12\xi > 0$, and the only one: the measure's covariance is the unique inverse of $-\Delta + M^2$ on $S^4$, so every $\alpha$-vacuum is excluded | Prop 4a.2 [183] |
 | the closed universe's Casimir energy | $31/240a$, for every wall | Remark 34j.9 |
 | **Black holes and thermodynamics** | | |
-| the Hawking and Unruh temperatures | the Flamm profile's vertex curvature and the full turn in the plane of the advance; every stationary temperature, de Sitter's, Deser–Levin's and the hovering limit with them, one over its circle's circumference | Prop 30.1, Props 4a.2e–g, §46 [108, 179] |
+| the Hawking and Unruh temperatures | the curvature of a leaf at rest at its horizon, for a leaf of any shape, and the full turn in the plane of the advance; every stationary temperature, de Sitter's, Deser–Levin's and the hovering limit with them, one over its circle's circumference | Props 30.1, 30.3, Props 4a.2e–g, §46 [108, 179] |
 | $S = A/4G$ | the corrugation's entanglement | Prop 41.2 [122] |
 | the first and second laws for horizons | the ladder's chain rule and monotone Hadwiger | Props 34f.1–34f.4 [111] |
 | information loss, to be resolved | the Page curve on one leaf ($0.796\,M_0$), no remnant, no firewall | Props 41.3, 41.5, §64.3 [122] |
-| singularities, to be cut off by hand | none: the density cap from the kernel | Prop 40.3, §76 [107, 121] |
+| singularities, to be cut off by hand | none: the density cap from the kernel, and again from the leaf's shape alone | Prop 40.3, §76 [107, 121] |
 | cosmic censorship, as a conjecture | derived under the cap | §76 [134] |
 | a smooth horizon | nothing at the horizon reflects: no echoes | §105.5 [157] |
 | **Quantum theory** | | |
 | a Hilbert space with positive energy | reflection positivity for scalars of every mass, spinors and photons; the reconstruction builds it | §4a, §4b [84, 86] |
 | the Schrödinger equation | from the stack, with Madelung's ontology | Thm 43.1 [124] |
-| the Born rule and one outcome | the measure on the one leaf | Thm 43.1 [124] |
+| the Born rule and one outcome | the measure on the one leaf; a square because the leaf has two sides | Thms 43.1, 43.4 [124] |
 | a collapse postulate | the conditional wavefunction on the one leaf; no collapse rate, no noise | §43.3 [26] |
 | Heisenberg's uncertainty bound | Cramér–Rao from the Jacobian | §58 [142] |
 | the quantum potential | the Fisher information of the leaf's measure | §34n [29] |
 | Tsirelson's bound and no signalling | several nodes on one leaf: Fisher superadditivity | §108 [159] |
 | gravitational entanglement through a graviton | BMV entanglement, each configuration sourcing its own lift | §108 [160] |
 | **Fields and particles** | | |
-| CPT and spin–statistics | exact: $-I_4$ is a rotation of $E^4$ | §107 [158] |
+| identical particles are bosons or fermions (the symmetrization postulate) | the closed leaf is simply connected, so there are two statistics and no others | §108.6 [207] |
+| CPT and spin–statistics | exact: the half turn of $E^4$ and the quarter turn, at finite spacing | §107 [158] |
 | $\bar\theta$ small, and an axion to make it so | $\bar\theta = 0$ from the positive measure; no fundamental axion | Prop 40.5 [7, 8] |
 | the gauge group $(SU(3)\times SU(2)\times U(1))/\mathbb Z_6$, one generation's charges and one Higgs doublet | the algebra, from the Hopf structure and the quaternions on the leaf | §40.6 [42] |
 | a neutral universe and the charge sum $N_cy_Q + y_L = 0$ | the closed leaf's Gauss law | Remark 40.2a, §95 [21, 144] |
-| no magnetic monopoles, no NUT charge | the closed leaf has none | §40a [21] |
+| no net magnetic charge, no NUT charge | the closed leaf's Gauss law leaves none; a pair of opposite monopoles is not excluded | §40a [21] |
 | one chirality, consistently | one orientation of the advance everywhere | §4b, Remark 4b.3b [86] |
 | the sign of the baryon asymmetry | the boundary bias of the forward pole | Prop 4b.6 [49] |
 | a gauge gap, to be found | $2/a$ on the closed leaf, with no flat connections | Props 40.1–40.2 [120] |
@@ -114,17 +115,24 @@ Gravity in KS is one Euclidean action, one wall and the reconstruction, with no 
 ## 2. Forced
 
 - **The advance** [2]. The leaf advances along its normal, monotonically, from small leaves to large (Theorem 3.1).
-  Seven routes give it: the reconstruction's forward semigroup (Proposition 3.2, by Bernstein's theorem on complete
+  Seven routes give it, on four independent grounds: the reconstruction's forward semigroup (Proposition 3.2, by Bernstein's theorem on complete
   monotonicity); parallel hypersurfaces, which exist outward forever and focus inward ($dk/dd = -k^2$); nucleation,
   whose round leaf grows after continuation (Coleman; Coleman–Glaser–Martin); the soap bubble, which makes the history
   concentric spheres whose advance is the radius (Alexandrov; Theorem 25.4); the ladder's entropy, which grows exactly
   when the advance is outward (monotone Hadwiger, §34h); thermodynamic consistency (Alexandrov–Fenchel, §34g); and
-  the observed expansion, which with $w = -1$ never turns over (`test_622`, `test_612`).
+  the observed expansion, which with $w = -1$ never turns over (`test_622`, `test_612`). Parallel surfaces, the bubble, entropy
+  and thermodynamics are one route read four ways: the four rungs of a leaf of any shape move by one matrix of determinant 1, a
+  shear in $E^4$, and nucleation is its quarter turn (Proposition 94.4, `test_715`) [143].
+- **The cosmological term** [209]. A closed leaf that only goes forward would stop without it, so it is required and positive,
+  and what the leaf holds caps $\ell$: $\ell < 3\sqrt3\,GM$ for matter (Proposition 5.8, `test_724`). An expansion that will end
+  kills the framework.
 - **The tension** [113]. $\sigma = 9/4$ and $G\Lambda^2 = 6\pi$, from the causal ceiling and the step (Theorem 34j.3),
   by the rungs of the ladder, the equal-time correlator and the Fisher coefficient (`test_258`, `test_306`). The
   conformal Fisher coefficient $d^2/(d+1)$ is $9/4$ only in $E^4$ [130]. It meets the complete-graph tensor ladder
   $d^2/4$ only at $d = 3$, so OpenAI's exponent $\omega = 9/4$ is $\sigma$, and the price of one bit shared across the
-  leaf is its energy (`test_651`, `test_688`, [184]).
+  leaf is its energy (`test_651`, `test_688`, [184]). The leaf's two ceilings, its measure's and its shape's, agree only at
+  $d = 3$, and setting them equal gives $\sigma = \tfrac94$ again (Proposition 34j.13, `test_722`) [210]. Five quantities computed in
+  every dimension are one at $d = 3$ and at no other $d$ (§71.5).
 - **The flat ambient** [143]. Only in $E^4$ is the advance a change of scale, with leaves similar, curvature times
   radius $= 1$, $W_3$ constant, and the first law's temperature geometric (`test_633`).
 
@@ -148,8 +156,9 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
 - **The metric, the mode count and the field equations.** The matter kernel defines the metric; matter does not correct
   $G$, and only the corrugation induces it [114]. The gauge bosons leave $G$ unchanged [127]. Counting the modes under
   the step wall (Chamseddine–Connes spectral action) gives the exact same $G = 6\pi/\Lambda^2$ — half the zero-point
-  sum, matching uniquely at leaf dimension $d = 3$ and strictly mass-blind (Remark 34j.11, `test_659`) [165]. The sign comes from the count being the modes' entropy, one nat per mode under the wall: the induced action is
-  $-S_{\rm modes}$, attractive, with $G\Lambda^2 = 6\pi$, while $\ln Z$ alone gives half (`test_694`) [201]. Run in any
+  sum, matching uniquely at leaf dimension $d = 3$ and strictly mass-blind (Remark 34j.11, `test_659`) [165]. Its sign is $i^2$, one $i$ for each bend, since a bend is one derivative along the advance: one zero-point sum gives
+  the volume term and the curvature term, for any leaf and only at $G\Lambda^2 = 6\pi$ (`test_723`). The entropy gives the same term,
+  one nat per mode under the wall (`test_694`) [201]. Run in any
   dimension, the action and the energy give one $G$ only at $d = 3$: $G_{\rm action}/G_{\rm energy} = \frac{(d-2)(2d-3)}{2d}r(d)$,
   each factor one only there (turns against tilts, one nat per mode, Archimedes' sphere, the leaf a group), and on every
   closed leaf the energy is the Einstein–Hilbert term alone only at $d = 3$ (Remark 34j.12, `test_695`, `test_696`) [202]. Varying
@@ -158,14 +167,15 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   `test_669`) [175]. The corrugation sector is the tensor sector, with two polarizations and no preferred one
   [115, 169]. Its quantum is the stretch quantum, a corrugation pair bound through the leaf's own metric: the area's
   square root integrates that metric, the pairs give it the Einstein–Hilbert term, and its mass vanishes because the
-  tension is the pairs' zero-point energy, so the TT propagator is $32\pi G/k^2$, with the two-corrugon continuum
+  tension is the pairs' zero-point energy, at $d = 3$ and at no other $d$ (`test_717`), so the TT propagator is $32\pi G/k^2$, with the two-corrugon continuum
   above it [44] (`test_708`, `test_707`).
   $\mathrm{Tr}_\zeta(\delta^2J|_{TT}) = 0$, with the level-by-level trace identity (`test_3017` P4), and general
   relativity's constraint and realizability act on complementary sectors, conformal and TT [40].
 - **The quermassintegral ladder** [110]. $\frac{d}{da}\int\sigma_k = (k+1)\int\sigma_{k+1}$, ending at $2\pi^2$, with
   $w_k = -1 + k/3$. The $k = 1$ rung is the Gibbons–Hawking–York term, and in flat $E^4$ the whole gravitational action
   of a region is its boundary term; the collar's four-volume is the Steiner polynomial [39]. The ladder is
-  thermodynamics: the chain rule is the first law, monotone Hadwiger the second, the free energy the action [111];
+  thermodynamics: the chain rule is the first law, monotone Hadwiger the second, the free energy the action, and the leaf and its
+  horizon obey one law, one dimension apart: the rungs are averages of the observers' horizons (Propositions 30.5, 34f.12) [111];
   it is consistent iff the leaf is round, the Alexandrov–Fenchel equality case [112], which is the Steiner quartic's
   Newton inequalities with the round leaf its fourfold zero (Remark 34g.6, `test_661`) [168], and the Gauss map is a
   degree-one Skyrme field whose bound is saturated only on the round leaf (Remark 34g.7, `test_668`) [174].
@@ -185,20 +195,22 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   [173]. Every sector of the Einstein tensor is checked: radiation, rotation (Gravity Probe B, LARES 2) and the
   cosmological history [136]. The corrugation's scalar quantum couples to matter only in pairs, so a binary radiates
   no scalar ($10^{-282}$ of its quadrupole power for PSR B1913+16), and the density cap stops the hot bath before it can
-  bring the quantum into equilibrium: the corrugon adds no dark radiation, $\Delta N_{\rm eff} < 10^{-4}$
-  (§84.5, `test_704`) [203]. Gravitational-wave memory, BMS from placement (translations as $\ell \le 1$ placement
+  bring the quantum into equilibrium: from this channel $\Delta N_{\rm eff} < 10^{-4}$ (§84.5, `test_704`). An era of black holes before
+  nucleosynthesis is the exception, and a prediction: it leaves $\Delta N_{\rm eff} = 0.053$ to $0.113$ from gravity's two channels, twenty
+  times general relativity's, with nothing to choose (`test_713`) [203]. Gravitational-wave memory, BMS from placement (translations as $\ell \le 1$ placement
   modes, finite soft factor with gap $\sqrt6/a$), and black-hole ringdown follow from the classical sector: Bondi
   balance and Christodoulou's memory with §84.1's flux, Regge–Wheeler–Zerilli isospectrality, Leaver's spectrum and the
-  greybody factors [75, 181] (`test_3026`, `test_3029`). Negative ADM mass is excluded near infinity,
+  greybody factors [75, 181] (`test_3026`, `test_3029`). The leaf's placement operator restricts to Bondi's on every shell (`test_714`). Negative ADM mass is excluded near infinity,
   $\det\mathbb M = 2M^3/r^9$ [19].
 - **Maxwell and gravitoelectromagnetism** [21]. $F = d\sigma\wedge E + B$: electricity turns under OS and magnetism
-  does not; light has no clock; the two helicities are real and in balance, the lowest at $2/a$; the monopole and the
-  NUT charge are excluded together; the universe is electrically neutral; lift and slip are the gravitational
+  does not; light has no clock; the two helicities are real and in balance, the lowest at $2/a$; a net magnetic
+  charge and a NUT charge are excluded together; the universe is electrically neutral; lift and slip are the gravitational
   potentials, with $\mathbf B_g$ the vorticity exactly (§40a, `test_630`).
 - **Placement is gauge** [102]. No per-leaf functional places the leaf; the homogeneous history is forced; a
   restacking is a lapse-and-shift change (and the $\ell \le 1$ ideal of BMS [181]), with a residual linear in
   compactness; inhomogeneous matter slips.
-- **The Big Bang is the history's first position of the leaf**, and a horizon is the edge of a leaf [109].
+- **The Big Bang is the history's first position of the leaf**, exactly round and not degenerate, $1 < \Lambda a < \sqrt8$; a horizon is
+  the edge of a leaf [109]. A closed leaf at rest for every observer is round, whatever the matter (Proposition 14.3) [208].
 
 ## 4. Rotation
 
@@ -217,23 +229,31 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
 - The static leaf caps at the horizon; collapsing dust threads it — its ladder $W_0, W_1, W_2$ and Alexandrov–Fenchel
   deficit rising monotonically at pinned $W_3 = 2\pi^2$ (Proposition 29.4, `test_3033` P12) [182] — and is stopped by
   the density cap, with no singularity [107]. Under the cap the Kretschmann scalar stays below $192\pi^2\sigma^2$, a
-  sharp supremum [45].
+  sharp supremum [45]. The cap follows again from the shape of the leaf alone, for matter of any shape (Proposition 40.3a), and no
+  horizon at rest is lighter than $2M_{\rm end}$ (`test_721`).
 - **Censorship.** Spherical dust under the cap forms no naked singularity, and the visible ceiling region is below one
-  cutoff length [134]; simple connectivity of the leaf is topological censorship after OS [133].
-- **Penrose and Noether charges.** On the closed leaf, for a non-overhanging region with a convex or mean-convex
-  star-shaped throat, $\mathcal M_a(S_{\rm eq}) \ge \mathcal M_a(S_h) \ge \sqrt{A_h/16\pi}\,(1 - A_h/4\pi a^2)$ via
-  the Newton-flux identity [154] (`test_3024`); the general closed-leaf form is unsolved [57]. Wald's charge on the Flamm
+  cutoff length [134]; simple connectivity of the leaf is topological censorship after OS [133]. For a leaf at rest Thorne's hoop
+  conjecture is a theorem, for any matter: $4\pi GM \le C_{\max} \le 16\,GM$ (Proposition 76.6, `test_720`) [25].
+- **Penrose and Noether charges.** On the closed leaf, for any number of holes with convex or mean-convex
+  star-shaped edges, $\mathcal M_a(S_{\rm eq}) \ge \mathcal M_a(S_h) \ge \sqrt{A_h/16\pi}\,(1 - A_h/4\pi a^2)$ via
+  the Newton-flux identity [154] (`test_3024`), and the energy an
+  observer sees is written on the horizons (Theorem 105.2, `test_720`); edges of other shapes are row [57]. Wald's charge on the Flamm
   horizon is $TS = M/2$, and inside every static star the Komar charge is $F(m + 4\pi r^3p_r) = (m + 4\pi r^3p_r)/j$,
   exactly $m(r)$ for the uniform star [155] (`test_3020`).
-- **Thermodynamics.** The surface gravity is the Flamm profile's vertex curvature, and every stationary temperature —
+- **Thermodynamics.** The surface gravity is the leaf's curvature along the advance at its horizon, for a leaf of any shape,
+  $T$ following from the horizon's shape and the matter on it (Propositions 30.3 and 30.4, `test_719`), and every stationary
+  temperature —
   Hawking, Unruh, Gibbons–Hawking, Deser–Levin ($T = \sqrt{T_U^2 + T_{GH}^2}$) and the hovering limit — is one over
-  the circumference of the observer's Euclidean circle in the plane of the advance (`test_3021`) [108, 179]; an
+  the circumference of the observer's Euclidean circle in the plane of the advance (`test_3021`), and an observer is warm exactly
+  when the path closes [108, 179]; an
   accelerated detector sees finite excitation $a\tau_{\rm eff} \approx 2\ln(2\Lambda/a)$ under the leaf-frame wall
   (`test_3021` P7) [180].
 - **The bridge, evaporation and ringdown** [122, 156, 157]. The Einstein–Rosen bridge is one smooth leaf; area over $4G$
   is entanglement (matching round-ball modular flow via the $SO(4,1)$ Möbius map, `test_3021` P6); the Page curve turns
   at $\sqrt{\beta/(1+\beta)}\,M_0$ — **$0.796\,M_0$** on the leaf with photons, the $s = 0$ corrugon and the stretch quantum
-  ($t_{\rm Page} = 0.4955\,\tau$, evaporation time $0.335$ of GR's; `test_654`, `test_707`); 't Hooft's brick wall sits at
+  ($t_{\rm Page} = 0.4955\,\tau$, evaporation time $0.335$ of GR's for a hole colder than every
+  neutrino mass, $0.89$ for one ending today; `test_654`, `test_707`, `test_713`). The corrugon brings the information back, from
+  $0.651\,M_0$, and light alone never does (`test_716`). At fixed mass the next term of the entropy is $\tfrac{71}{30}\ln(A/4G)$ [204]; 't Hooft's brick wall sits at
   $T_H/N = \Lambda/2\pi = T_{\rm end}$ (`test_3033` P6); evaporation ends at $M = 1/4\Lambda$ with
   $M/T = -\zeta(-1)$ and leaves no remnant [122]. Horizon shear freezes at the wall,
   $\ell(\ell + 1) \le (2GM\Lambda)^2 = 6S$, so the quadrupole freezes at $S = 1$ nat and $M = 2\sqrt6\,M_{\rm end}$
@@ -249,13 +269,17 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   [95].
 - **The cosmological constant reduced** [129, 59]. The tension's sweep does not gravitate [59]; the observed $w = -1$
   cosmological term is the reflection leaf's well, $\Lambda_{\rm obs} = 3/\ell^2$ and
-  $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ [129]; what sets $\ell$ is unsolved [24].
+  $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ [129]; what sets $\ell$ is unsolved [24], and what is left to set is a count, 142 e-folds of
+  advance (Remark 5.9).
+- **Three DESI–CMB hints are one number** [206]. The leans to open space, to $w < -1$ in the past and to neutrinos below 0.059 eV
+  all vanish when the CMB's density of baryons and dark matter is lowered by 2.2%, and KS, which forbids all three, predicts that
+  they go together (`test_712`).
 - **Bunch–Davies uniqueness and the spectra** [183, 137, 11, 5]. With de Sitter's weight on compact $S^4(\ell)$, the
   measure's covariance is the unique inverse of $-\Delta + M^2$ ($M^2\ell^2 = m^2\ell^2 + 12\xi > 0$): **Bunch–Davies
   is the measure's only vacuum**, and every $\alpha$-vacuum is excluded (`test_670`) [183]. OS keeps a spectrum's tilt;
   the lift is $\mathcal R$ and $\delta N$; KS's own sector cannot make the CMB, so the scalar spectrum's source is the
-  inflaton, which is hosted [137, 46]. Primordial tensors are the stretch quantum's vacuum fluctuation, $r = 16\varepsilon$ [11]. An evolving total $w$ is
-  a hosted scalar on top of the cosmological term [5].
+  inflaton, which is hosted [137, 46]. Primordial tensors are the stretch quantum's vacuum fluctuation, $r = 16\varepsilon$, with $n_t \le 0$ whatever the inflaton [11]. An evolving total $w$ is
+  a hosted scalar on top of the cosmological term, and no number of such fields crosses $w = -1$ [5].
 - **De Sitter on the stack** [85]. Its time reflection is reflection through a position of the leaf, with the depth-2
   Pöschl–Teller well on the reflection leaf.
 
@@ -269,12 +293,13 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   coupling; the arrow makes fermion reconstruction positive; helicity is locked to chirality; the boundary bias is
   $\eta(0) = \tfrac12$, reduced $\tfrac14 \bmod \mathbb Z$ [86]. The neutrino oscillation phase is the advance's share of
   the four-speed budget, $-m\tau + Et = pL$ and $\Delta\phi = -\Delta m^2L/2E$, with focusing $\int F\,dr$ in a static
-  field [161] (`test_3027`). CPT is exact with the wall: $-I_4 \in W(F_4)$ is a rotation of $E^4$, with
-  $U_+(\pi) = \gamma_5$ and $U_+(\pi)U_-(\pi) = -I$, with Jost's step for interacting lattice fermions resting on row
-  163's overlap action [158] (`test_3022`).
-- **CP.** $\bar\theta = 0$ [7]. A fundamental axion is forbidden: its coupling is odd under the reflection, and the
-  positive measure excludes it [8]. A pseudoscalar coupled to $F\tilde F$ through a chiral fermion sector's anomaly
-  (KSVZ, DFSZ) is allowed [9]. Isotropic birefringence is $\beta = 0$ [10].
+  field [161] (`test_3027`). CPT is exact with the wall and at finite spacing: $-I_4 \in W(F_4)$ is a rotation of $E^4$, and
+  with the reflection it is an exact antiunitary symmetry of the transfer matrix. Equal masses for matter and antimatter need only
+  the rotation. The quarter turn is $i$, the half turn CPT and the full turn the exchange sign, so spin and statistics come from
+  the same rotation, for every spin [158] (`test_3022`, `test_710`).
+- **CP.** $\bar\theta = 0$ [7]. A fundamental axion is forbidden, KSVZ's and DFSZ's with it: its coupling is odd under the
+  reflection, and an elementary field that turns $\arg\det M$ gives the weight the same phase as $\bar\theta$ (`test_725`) [8]. A
+  pseudoscalar that is a bound state is allowed [9]. Isotropic birefringence is $\beta = 0$ [10].
 - **Gauge fields, QED and the Hurwitz lattice** [120, 121, 132, 162, 163]. The closed leaf's gauge gap is $2/a$, with
   no flat connections; the kernel caps the density below $\sigma$ and gives an instanton a size floor; Yang–Mills on
   every walled leaf is finite and reflection positive, with a unique vacuum and a gap. For all interacting hosted fields
@@ -297,7 +322,8 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
 
 - **Schrödinger and the conditional wavefunction** [124, 26]. Schrödinger's equation comes from the leaf's history, the
   Born rule is the bundle's crossing density, the particle is the node (forced by no signalling), and one leaf has one
-  outcome [124]. Measurement is the conditional wavefunction given the leaf's configuration (Dürr–Goldstein–Zanghì):
+  outcome [124]. The weight is a square because the leaf has two sides, each with the amplitude $\psi$ (Theorem 43.4,
+  `test_718`). Measurement is the conditional wavefunction given the leaf's configuration (Dürr–Goldstein–Zanghì):
   there is no fundamental collapse rate, no localising noise, no smearing length, and no spontaneous collapse radiation
   in underground experiments at any sensitivity (`test_655`) [26]. The node-to-lift Jacobian [123]: in $n = 3$,
   $W_2(\rho^2\gamma) = 3\int\rho + I_{\rm Fisher}[\rho]$, whose variation is Bohm's $Q$ [29]. Thomas–Fermi on the leaf
@@ -305,14 +331,17 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
 - **Several nodes on one leaf** [159, 160]. Fisher information is superadditive on $(\Sigma^3)^N$; Tsirelson's bound
   holds; sourcing the lift configuration by configuration prevents signalling (where a gravitating collapsing bundle
   would signal) and gives the closed-leaf Diósi–Penrose energy $\tfrac12(E - 2TS)[\Delta\zeta] = (G/3\pi a)\,\mathcal C_2[\Delta\zeta]$
-  [159] (`test_3023`). BMV gravitational entanglement is positive [160] (`test_3023`).
+  [159] (`test_3023`). BMV gravitational entanglement is positive [160] (`test_3023`), and full entanglement needs each mass held in
+  two places for longer than $\hbar/E_G$, for any two masses (Proposition 43.5, `test_718`). Identical nodes have two statistics and
+  no others, because the leaf is simply connected [207].
 - **The wall, Markov screening and free energy** [128, 142, 145, 146, 166, 167]. The wall is the step [128]: maximum
   entropy under the hard bound, with endpoint ratios $1/12 = -\zeta(-1)$ and $1/24$. Shannon and Dyson on the stack
   [142]: the Fisher bound, the Gaussian measure as maximum entropy, the Paneitz kernel as the four-dimensional Coulomb
   gas. The leaf's history is a Markov chain along the advance, $I(A; C\mid B) = 0$ (`test_660` P5–P7) [167]. The lift's
   fourth-order kernel has spectral dimension 2 at short scales [145] (`test_635`), and the leaf's free energy has closed
   form as a Bose or Fermi integral at the ladder's temperature [146] (`test_638`), linked to inter-position mutual
-  information by the exact harmonic-sum identity (`test_660` P1–P4) [166].
+  information by the exact harmonic-sum identity (`test_660` P1–P4) [166]. The regularised count of a field's modes, $0$ for the leaf's
+  own field, $1$ for light and $10$ for gravity, is the logarithm's coefficient in what two positions share (`test_711`) [205].
 
 ## 9. Number theory
 
@@ -390,21 +419,25 @@ from $\xi$ alone to $7\times10^{-19}$ [199]; the Stieltjes ladder has as many ne
 
 ## 11. What would kill it
 
-Each is excluded by a theorem (derivation §37). The first six are possibilities general relativity admits freely; the
-rest are possibilities other proposals for quantum gravity, strong CP and collapse admit.
+Each is excluded by a theorem (derivation §37, which also lists what each failure would take with it). The first seven are
+possibilities general relativity admits freely; the rest are possibilities other proposals for quantum gravity, strong CP and
+collapse admit.
 
 | observation | excluded by |
 |---|---|
 | a confirmed open universe ($\Omega_k > 0$ in Planck's sign convention) | Theorem 14.1 [6] |
+| an expansion that will end: a cosmological constant that is zero or negative | Proposition 5.8 (`test_712`, `test_724`) [209] |
 | order-one homogeneous shear | Theorem 15.1, Corollary 18.4 [94] |
 | detected non-trivial topology | Theorems 16.1, 16.3 [95] |
 | a rotating dust cosmology | Corollary 7.3; Theorem 26.3, Proposition 27.1 [88, 103] |
 | a confirmed net electric charge of the universe | Theorem 14.1 with the Gauss constraint (Remark 40.2a) [21] |
 | a non-Bunch–Davies primordial state (an $\alpha$-vacuum, or Planck's non-Bunch–Davies bispectrum) | Proposition 4a.2 (`test_670`) [183] |
-| any CPT violation | §107 (`test_3022`) [158] |
+| any CPT violation | §107 (`test_3022`, `test_710`) [158] |
 | gravitational-wave echoes after ringdown | §105.5 (`test_3029`) [157] |
 | no gravitational entanglement between two masses in a BMV experiment | §108 (`test_3023`) [160] |
 | $\bar\theta \ne 0$: a neutron electric dipole moment from strong CP | Proposition 40.5 [7] |
+| an elementary axion, KSVZ's and DFSZ's included, or a CP-odd Higgs particle that couples to quarks | Proposition 40.5 (`test_725`) [8] |
+| $w < -1$, with neither the dark matter's mass nor $G$ changing | Corollary 5.3 (`test_712`) [5] |
 | spontaneous collapse radiation in underground experiments | §43.3 (`test_655`) [26] |
 | a species-dependent speed of light, or any Lorentz violation before $O((E/\Lambda)^4)$ | §109.4 (`test_656`) [163] |
 

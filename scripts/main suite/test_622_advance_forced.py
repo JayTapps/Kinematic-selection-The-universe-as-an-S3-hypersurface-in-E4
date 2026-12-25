@@ -20,7 +20,7 @@
       positive for every chi iff |Vdot| < adot.
   P7  Observation. Closed FRW with w = -1 at Planck-like values (Omega_m = 0.315, Omega_Lambda = 0.685,
       Omega_k = -0.0009): H^2/H0^2 = Omega_m a^-3 + Omega_k a^-2 + Omega_Lambda stays positive for all a >= 1, so
-      the observed expansion never turns over; the tension keeps every later leaf growing.
+      the observed expansion never turns over; the vacuum term, w = -1, keeps every later leaf growing.
 
 Gates the derivation's Theorem 3.1 (the advance is forced), written 12 November 2026 when Jay agreed the single
 postulate: P2's monotone advance and its direction follow from the postulate, and P2 is retired as a postulate.

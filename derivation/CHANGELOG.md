@@ -1686,3 +1686,21 @@ the old Roman Parts are by section. v3 is kept as `working docs/superseded_worki
   is closed: …"; §92.3's item ended "(§101; ledger row 34; MA Open Problem 7)". MA's next version carries the result as
   Theorem 8.6 and drops the problem.
 
+
+## 25 December 2026: the check of the eighteen physics drafts brought in
+
+The items are 7, 24–72, o–y, aa, hh–kk and q of `working docs/current/physics_drafts_dec26/CANON_CHANGES_FROM_DRAFTS.md`, which gives each
+old wording beside the new one; the tests are 709 to 725. The lines that changed what they said:
+
+- **Proposition 40.5.** It allowed an axion coupled "through a chiral fermion sector's anomaly", KSVZ's and DFSZ's among them. Both
+  are elementary fields that turn $\arg\det M$, so the positive measure excludes them; a bound-state pseudoscalar is allowed.
+- **§107.** CPT at finite spacing went by "Jost's argument in $E^4$" and rested, for interacting fermions, on row 163. The two-line
+  identity with the half turn and the reflection replaces it.
+- **Theorem 34k.10's proof.** The sign was given by the modes' entropy alone. It is $i^2$, one $i$ for each bend; the entropy is a second route.
+- **Theorem 3.1, route 7.** The observed expansion "never turns over" as an observation; a positive cosmological term is now
+  required (Proposition 5.8). The seven routes are kept, on four independent grounds.
+- **Proposition 31.1.** The first leaf was called "degenerate"; it is round with $1 < \Lambda a < \sqrt8$.
+- **Proposition 41.3 and §84.5.** The evaporation time $0.335$ had no condition, and "the corrugon adds no dark radiation" no exception.
+- **§40a and the assumptions table.** "No magnetic monopoles" is no net magnetic charge. The table has 57 rows.
+- **§105.2 and §76.3.** The Penrose inequality was for one non-overhanging region, and the hoop open; it holds for any number of
+  holes with convex or mean-convex edges, and the hoop for a leaf at rest is Proposition 76.6.

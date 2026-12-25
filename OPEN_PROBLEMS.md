@@ -10,7 +10,9 @@ physics shares is not a gap in KS. The work the archive itself still owes is at 
 - **What sets the value of $\ell$**, de Sitter's radius (row 24). It is measured, as $H_0$ is. There is no vacuum-energy
   problem in KS: the tension is stiffness and does not gravitate (row 59, Proposition 34k.7); the hosted fields' vacuum
   energies enter the tension and need no condition (derivation §97); and the observed term is the multipole sum on the
-  leaf of radius $\ell$, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ with coefficient one (derivation §50, §70.1).
+  leaf of radius $\ell$, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ with coefficient one (derivation §50, §70.1). The term itself is required and
+  positive, and what the leaf holds caps $\ell$ (row 209). Nothing in the geometry picks it: the only length is the wall's, so what
+  is left to set is a count, 142 e-folds of advance (Remark 5.9).
 - **The Yang–Mills gap on a large leaf** (row 60). On every walled leaf the interacting measure is built: finite,
   reflection positive, a unique vacuum and a gap (§74). Whether the gap stays at $\Lambda_{\rm QCD}$ as the leaf
   grows, at the wall's measured coupling (row 50), is the open part.
@@ -20,13 +22,20 @@ physics shares is not a gap in KS. The work the archive itself still owes is at 
 These are definite; the data decide them (derivation §72.2).
 
 - $w = -1$ against DESI and DES (rows 4–5). Closed curvature absorbs none of the evolving-$w$ preference
-  (§85); the refit with Union3 and the full CMB likelihood is row 76.
+  (§85); the refit with the full CMB likelihood is row 76.
+- A cosmological constant that is zero or negative, so an expansion that will end, kills KS (row 209). Fits of a light field
+  over a negative constant are testing it now.
+- The three DESI–CMB hints go together: open space, $w < -1$ in the past and neutrinos below 0.059 eV are one 2.2% offset in
+  the CMB's matter density (row 206).
+- An era of black holes before nucleosynthesis leaves $\Delta N_{\rm eff} = 0.053$ to $0.113$, with nothing to choose (rows 122, 203).
+- No elementary axion, KSVZ's and DFSZ's included, and no CP-odd Higgs particle that couples to quarks (row 8).
 - $\beta = 0$ against ACT DR6's birefringence at 2.9σ (row 10).
 - A confirmed open universe kills KS (row 6).
 - No spontaneous collapse radiation in the underground experiments, at any sensitivity (row 26): collapse is the
   conditional wavefunction's, with no noise term.
 - No gravitational-wave echoes after ringdown (row 157).
-- BMV gravitational entanglement positive (row 160).
+- BMV gravitational entanglement positive (row 160), and never full before each mass has been held in two places for longer
+  than $\hbar/E_G$. A single isolated mass held that long tests the same thing sooner: it keeps its superposition.
 - CPT exact, with the wall (row 158).
 - No species-dependent speed of light; the first Lorentz violation at $O((E/\Lambda)^4)$ (row 163).
 - The primordial state is Bunch–Davies, with no $\alpha$-vacuum and no non-Bunch–Davies bispectrum (row 183).
@@ -49,7 +58,7 @@ These are definite; the data decide them (derivation §72.2).
 - the minimally coupled scalar's full action per unit advance on the de Sitter stack (row 48);
 - neutrino masses with the closed-curvature window: on the background distances it tightens $\sum m_\nu$ and favours the
   normal ordering; with CMB lensing and the full likelihood (row 74);
-- the refit with Union3 and the full CMB likelihood (row 76).
+- the refit with the full CMB likelihood (row 76); DESI's own compression and Union3 are done (§85.3).
 
 ### Matter and fields
 
@@ -65,9 +74,10 @@ These are definite; the data decide them (derivation §72.2).
 
 ### Gravity and black holes
 
-- the Penrose inequality with the throat's area on general closed leaves (row 57; derived for a non-overhanging region
-  with a convex throat, row 154);
-- censorship beyond spherical symmetry, the hoop form (row 25);
+- the Penrose inequality on a closed leaf for a horizon whose edge is neither convex nor mean-convex and star-shaped (row 57;
+  derived for every other, with any number of holes, row 154);
+- the hoop in collapse: without spherical symmetry, that the density cap is reached only behind a horizon (row 25). For a leaf
+  at rest the hoop conjecture is a theorem, for any matter (Proposition 76.6);
 - how a flow approaches the kernel's density cap (row 66);
 - the ceiling at a near-extremal Kerr horizon (row 80): at $O(a^2)$ the corrugation on the bridge carries
   $a^2M(8M - 3r)P_2/r^4$ of the radial metric, $a^2/8M^2$ at the throat (Proposition 32.7); whether it stays under

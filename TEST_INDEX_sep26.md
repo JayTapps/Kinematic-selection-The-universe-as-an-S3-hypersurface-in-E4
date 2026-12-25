@@ -4,7 +4,7 @@ What each numbered test checks, and where it is. The tests are the archive's ver
 explicit pass criteria outranks any prose statement of its result. The status of each result is in
 `STATUS_LEDGER.md`, whose rows name their tests; the deposits are listed in `README_sep26.md`.
 
-**Where the scripts are.** `scripts/main suite/` holds tests 15–355, 622–672 and 678–684 with the libraries they import; `scripts/gemini/` holds
+**Where the scripts are.** `scripts/main suite/` holds tests 15–355, 622–672 and 678–725 with the libraries they import; `scripts/gemini/` holds
 Gemini's tests, numbered from 3001, with their `RUN_LOG.txt`;
 `scripts/referee_tests/` holds 180–190; the MA and MB bundles (`papers/maths/MA/scripts/`,
 `papers/maths/MB/scripts/`) hold their papers' tests; each physics paper holds its own (600–621) in
@@ -668,6 +668,23 @@ use them, each with a `RUN_LOG.txt` beside its `scripts/`; 622–640 are in `scr
 | `test_706_doran_block_at_extremality` | main suite | Remark 32.10, row 80 (a lead): the $\theta$-free twist (D1); $H(\beta)$, $\det H = 1$ (D2); Smarr's meridian, $27/16$ (D3); the rank-one floor $8019/4496$, slope $0.885$ (D4); the equator (D5); control: the flat base's slope 1 at $a = M$ (C1); the base's flatness equation is the step left (from AI Studio's Exploration 5, 24 December) |
 | `test_707_the_metric_tensor_modes` | main suite | rows 44, 11, 122: the single-leaf metric's TT part is the composite (P1); two corrugons' TT weight grows as $s^2$, zero when collinear (P2); the composite cannot be GW170817's wave, $2\times10^{-43}$ of its weight in the window (P3), nor carry PSR B1913+16's power, $3\times10^{-282}$ (P4); pair exchange goes as $r^{-7}$ (P5); the induced action's TT part $+(1/64\pi G)(\partial h)^2$, pole $32\pi G/k^2$ (P6); the volume term is the only $k^0$ TT term, $m^2 = -16\pi G\sigma$ if the tension gravitated (P7); $r = 16\varepsilon$, $n_t = -2\varepsilon$ (P8); Proposition 41.3 with the stretch quantum, $\beta = 1.7305$, $M_{\rm Page} = 0.7961\,M_0$, lifetime $0.335$ (P9); controls C1–C3 |
 | `test_708_the_stretch_quantum` | main suite | row 44, Remark 34k.4: the leaf's area is the Polyakov form's stationary value over the leaf's own metric, a minimum along its shape and a maximum along its scale (P1, C1); the leaf (P2); TT parts of the pinning $+\sigma/4$ and of a vacuum term $-c_v/4$ (P3); the TT mass $(\sigma - c_v)/4$, zero at $c_v = \sigma$, and in four dimensions the remainder has no TT part at any scale (P4); $m^2 = 16\pi G(\sigma - c_v)$, $10.6\,m_P$ at $c_v = 0$ (P5); the conformal factor has no stationary point, the advance and the lift (P6); controls C2, C3 |
+| `test_709_the_entropy_of_a_dented_leaf` | main suite | §104, row 153 (from P8): the first law of a leaf with dents, $\Delta E = T\Delta S + E_G$ whatever is held fixed (P4), with $E_G/T$ constant along the advance (P8) |
+| `test_710_cpt_and_statistics_from_the_turns` | main suite | §107, rows 37, 158 (from P9): the quarter turn is $i$, the half turn CPT and the full turn the exchange sign (A1–A3, D1–D3); on the lattice the half turn with the reflection is an exact antiunitary symmetry of the transfer matrix, $K^2 = (-1)^N$ |
+| `test_711_the_count_of_modes_and_the_gap` | main suite | §86.2, rows 164, 167, 205 (from P11): $N = Z(0)$ is $0$ for the leaf's own field, $1$ for light and $10$ for gravity (P1–P4, P7); $\mathcal E$ strictly convex in $\ln u$, stationary only at $u = \pi$ (P5, P6, P8, P9); any number of positions share the sum over neighbours (P10) |
+| `test_712_desi_cmb_one_number_and_the_required_term` | main suite | §5, §85.3, rows 5, 11, 81, 206, 209 (from P12): the three DESI–CMB leans vanish together at a 2.2% lower matter density (P2–P6); no number of fields crosses $w = -1$ (P7); $n_t \le 0$ (P13, P14); the cosmological term is required and positive (P15) |
+| `test_713_fifteen_tests_and_black_hole_dark_radiation` | main suite | §37, §84.5, rows 122, 203 (from P13): which assumptions each test would take with it (P1); an era of holes leaves $\Delta N_{\rm eff} = 0.053$ to $0.113$ (P3–P5); lifetimes by what a hole can radiate (P6) |
+| `test_714_placement_lemma_and_stars` | main suite | §83.4–83.5, §106, rows 135, 181 (from P14): a function's trace-free Hessian along a shell is the shell's own (P2, P4); the restacking is set by $\rho + 3p$; Buchdahl's bound is the light cone of $dS_5$ |
+| `test_715_the_advance_as_a_shear` | main suite | Theorem 3.1, §94, rows 2, 143 (from P15): one matrix of determinant 1 moves the four rungs of any leaf, a shear in $E^4$, a turn in $S^4$, a boost in $H^4$ |
+| `test_716_which_quanta_turn_over_and_the_logarithm` | main suite | §41, rows 122, 204 (from F1): the corrugon turns the Page curve over and light alone never does; the next term of the entropy at fixed mass, $\frac{71}{30}$ for gravity (P9, P10) |
+| `test_717_the_graviton_and_the_sign` | main suite | §34k, rows 44, 201 (from F2): the TT mass$^2$ is $16\pi G\sigma\frac{d-3}{d-1}$, zero only at $d = 3$; the Einstein–Hilbert term's sign from the zero-point sum (P13) |
+| `test_718_the_square_the_statistics_and_one_form` | main suite | §43, §108, rows 26, 124, 159, 160, 207 (from F3): the leaf's two sides make the weight $\lvert\psi\rvert^2$ (P1–P3, P13); exactly two statistics (P4); one form for $E_G$ and the entangling rate, and the time full entanglement needs (P5–P10) |
+| `test_719_one_rotation_and_every_horizon` | main suite | §30, §46, rows 108, 111, 179, 180 (from F4): a steady observer is warm exactly when the path closes (P1, P2, P12); $\kappa = F\kappa_w$ for a leaf of any shape; the leaf and its horizon obey one law (P7–P11); 230 years at 1 $g$ to thermalise (P13) |
+| `test_720_what_an_observer_sees` | main suite | §14, §34f, §76.3, §105.2, rows 25, 57, 111, 154, 196, 208 (from F5): the energy an observer sees is written on the horizons (P1–P4, P7); the hoop at rest (P5, P6, P12); no privileged observer means round (P8); the rungs are averages of the observers' horizons (P9–P11, P13) |
+| `test_721_the_cap_from_the_shape` | main suite | §31, §34j, §40.3, rows 45, 109, 134 (from F6): every curvature of a leaf at rest is below $\Lambda$ (P1–P3); the density cap from the shape alone; no horizon at rest lighter than $2M_{\rm end}$; the first leaf is round with $1 < \Lambda a < \sqrt8$ (P8) |
+| `test_722_the_two_ceilings_and_the_nine_fourths` | main suite | §34j, §71.5, rows 113, 130, 210 (from F7): the measure's ceiling and the shape's have the ratio $(2d-3)(d+1)^2/48$, one only at $d = 3$ (P2–P5); the two ladders' ratio $(d+1)/4$ (P6–P9) |
+| `test_723_the_sign_is_i_squared` | main suite | Theorem 34k.10, Remark 34a.1, rows 110, 201: for any leaf the action's slope is Route 2's zero-point sum with one $i$ for each bend, at $G\Lambda^2 = 6\pi$ only |
+| `test_724_what_can_set_the_rest_radius` | main suite | Proposition 5.8, Remark 5.9, rows 24, 209: the caps $\ell < 3\sqrt3\,GM$ and $\ell < 2\sqrt R$ (P6–P11); the bubble problem picks no size, and the count is 142 e-folds |
+| `test_725_strong_cp_and_the_axions` | main suite | Proposition 40.5, rows 8, 9 (from P4): an elementary field that turns $\arg\det M$ gives the weight $\bar\theta$'s phase, KSVZ's and DFSZ's included (P2, P4); a bound-state pseudoscalar does not (C2) |
 
 ## Tests 3001–3033 — Gemini's extensions
 
@@ -815,6 +832,29 @@ All three exit 0 under `python3 -I` (7, 7 and 7 `[PASS]`). In canon: Proposition
 | `test_3064_pure_E4_S3_kerr_and_star_split` | gemini | Kerr's Doran slice over a round $S^3(a_c) \subset E^4$ base: the exact shortness identity $(\lambda_1 - 1)(\lambda_2 - 1) = b^4\kappa^2(1 - \kappa^2)/(1 + b^2) \ge 0$ and trace excess in $[0, b^2]$ (P1); the pure-gauge twist $w(r) \to a\sqrt{2M}r^{-5/2}$ and the monotone radial map (P2); the corrugation slope below $a/r_+ < 1$ for every sub-extremal spin, $1/\sqrt3$ at Smarr's spin (P3); a rotating star's split, the corrugation carrying the whole $Q$ and the drift $Q - Q_{\rm Kerr}$ (P4); controls: uniform scaling, no twist, prolate sign |
 | `test_3067_ks_E4_S3_multipole_tensor_and_ceiling` | gemini | every mass multipole's free-fall leaf, $R^{(M_\ell)} = 6\ell(\ell - 1)M_\ell P_\ell/(2\ell - 1)r^{\ell + 3}$ for $\ell = 1, 2, 3, 4, 6$, with row 176's $\ell = 2$ determinant exactly (P1); the spin dipole pure gauge and $S_3$, $S_5$ non-gauge scalar-flat twist-shear, Einstein–Cotton exchange (P2); Condition 18.1's slope over Step 1's base and the minimum radius it gives (P3–P4, a lead: base-dependent); controls |
 | `test_3070_ks_kerr_star_rivertz_ttwall_s3` | gemini | Kerr's equatorial $\mathbb M = (Ma^2/r^5)\,\mathrm{diag}(3, -3, 1)$ and the neutron star's split off the TT-characteristic wall on MA's Lorentzian branch (P1); the Rivertz tensors $W^{(16)}$ (total $Q^3$) and $W^{(17)}$ (zero for Kerr, reading $M Q^2\Delta M_2$) (P2); the round $S^3$ TT spectral chain with canon's normalisations (P3); the cosmological seam surface, rank 2, first at the poles at $(6\lvert Q\rvert R_0^2)^{1/5}$ (P4); controls |
+
+## Test 3080 — placement, for P14
+
+| test | where | checks |
+|---|---|---|
+| `test_3080_placement_adm_bms_ds5_markov` | gemini | §25a, §106, row 102: one leaf cannot see a rigid translation, and a restacking is an ADM lapse and shift (P1); BMS from placement; least slip as Hamilton's principle; $dS_5$ as the space of round leaves; Markov screening |
+
+## Tests 3104–3117 — cards G-37 to G-39
+
+*Each card has its write-up and Claude's review, with a check of its own, in `working docs/current/`:
+`row163_two_seas_24dec26/`, `n1_ladder_smooth_law_25dec26/`, `row80_extremal_base_25dec26/`.*
+
+| test | where | checks |
+|---|---|---|
+| `test_3104_row163_two_seas_slater` | gemini | row 163: the two seas' determinant identity and the exact reflections of the Hurwitz-unit overlap |
+| `test_3105_row163_gauge_avg_mc` | gemini | row 163: reflection positivity in a dynamical average over Celmaster's triangle action |
+| `test_3106_row163_projector_bridge_and_obstruction` | gemini | row 163: the projector bridge, the obstruction at finite spacing, and the distanced and domain-wall forms |
+| `test_3110_polya_smooth_ladder_law` | gemini | N1: Pólya's $\Xi^*$ as a Bessel function and its exact counting function; the ladder's smooth law, with sphere and power-law controls |
+| `test_3111_prime_ripple_discrete_transfer` | gemini | N1: the 140-rung ladders; why the continuum $J_0$ law fails as prime powers are added, and the discrete-transfer laws in its place |
+| `test_3112_attacks_and_bridges` | gemini | N1: attacks on both, with $L(s, \chi_4)$ out of sample |
+| `test_3115_extremal_doran_curved_base` | gemini | row 80, Remark 32.10: a smooth axisymmetric base in $E^4$ for extremal Kerr's infalling leaf |
+| `test_3116_row80_bl_bridge_short_base` | gemini | row 80: the Boyer–Lindquist bridge's polar cap for every spin below extremal, and the logarithmic horn at $a = M$ |
+| `test_3117_row80_attacks_and_bridges` | gemini | row 80: attacks on both |
 
 ## Retired — read `RETRACTIONS_sep26.md` first
 

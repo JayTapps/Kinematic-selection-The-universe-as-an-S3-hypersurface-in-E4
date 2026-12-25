@@ -13,14 +13,14 @@ PRE-REGISTERED:
           8 pi p = -(2 a a'' - a'^2 + a^2)/a^4; together dH/dt - 1/a^2 = -4 pi (rho + p) and
           (d^2a/dt^2)/a = -(4 pi/3)(rho + 3p).
   P2 [OS] Dust a = A(1 - cos eta) (rho a^3 constant, p = 0), radiation a = A sin eta (p = rho/3, rho a^4
-          constant) and the tension's de Sitter a = 1/(H0 cos eta) (p = -rho, rho constant) all solve them.
+          constant) and the reflection leaf's de Sitter a = 1/(H0 cos eta) (p = -rho, rho constant) all solve them.
   P3 [M]  The Weyl tensor vanishes for every a(eta), and the Euclidean stack a(s)^2 (ds^2 + dOmega_3^2)
           is (a(ln r)^2/r^2) delta on E^4 with s = ln r: the advance is the dilation, the leaves concentric
           spheres, and the conformal factor sits along the advance (a uniform star's sits on the leaf,
           L36.5).
   P4 [OS] Light in the stack: for radial null k, R_ab k^a k^b = 8 pi (rho + p)(u.k)^2 = 8 pi T_kk: the
           same rho + p focuses light here as in a star (L36), and it is what makes H fall (P1); for the
-          tension (rho + p = 0) neither happens.
+          vacuum term (rho + p = 0) neither happens.
 """
 import sys
 import sympy as sp
@@ -101,7 +101,7 @@ ok &= sp.simplify(addot_over_a + sp.Rational(4, 3) * sp.pi * (rho + 3 * p)) == 0
 check("H^2 + 1/a^2 = 8 pi rho/3; isotropic p; dH/dt - 1/a^2 = -4 pi (rho + p); a''/a = -(4 pi/3)(rho + 3p)", ok)
 
 # ---------------------------------------------------------------- P2
-print("P2  dust, radiation and the tension's de Sitter")
+print("P2  dust, radiation and the reflection leaf's de Sitter")
 A0, H0 = sp.symbols("A H_0", positive=True)
 cases = {"dust": (A0 * (1 - sp.cos(et)), 3, 0), "radiation": (A0 * sp.sin(et), 4, sp.Rational(1, 3)),
          "de Sitter": (1 / (H0 * sp.cos(et)), 0, -1)}
@@ -140,7 +140,7 @@ Rkk = sp.simplify(sum(geo["Ric"][i, i] * kv[i] ** 2 for i in range(4)))
 Tkk = (rho + p) * (a * k0) ** 2                                       # T_ab k^a k^b = (rho + p)(u_a k^a)^2, u_a = (-a, 0, 0, 0)
 ok = sp.simplify(Rkk - 8 * sp.pi * Tkk) == 0
 ok &= sp.simplify((rho + p).subs(a, 1 / (H0 * sp.cos(et))).doit()) == 0
-check("R_kk = 8 pi (rho + p)(u.k)^2 for radial light; zero for the tension", ok)
+check("R_kk = 8 pi (rho + p)(u.k)^2 for radial light; zero for the vacuum term", ok)
 
 print()
 print(f"test_321: {'ALL PASS' if not FAILURES else 'FAILURES: ' + ', '.join(FAILURES)}")

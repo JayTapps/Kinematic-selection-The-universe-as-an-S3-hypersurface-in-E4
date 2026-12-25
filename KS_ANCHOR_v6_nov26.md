@@ -30,7 +30,7 @@ Four things to hold before any of the machinery.
    are, one frame for facts usually taken as separate inputs, and the selection itself. It can be challenged on
    internal consistency or against observation, which is where the burden belongs.
 
-**What standard physics assumes and KS derives.** From this one postulate (P), the master derivation proves fifty-five
+**What standard physics assumes and KS derives.** From this one postulate (P), the master derivation proves fifty-seven
 standard assumptions across six groups (listed row by row at the top of `derivation/KS_complete_mathematical_derivation_v4.md`
 and `PROGRAMME_SUMMARY_sep26.md`):
 - *Spacetime and relativity:* Lorentzian signature, Lorentz invariance and universal $c$, the mass shell, time dilation
@@ -38,21 +38,22 @@ and `PROGRAMME_SUMMARY_sep26.md`):
   spectrum condition.
 - *Gravity:* Einstein's equations and $G = 6\pi/\Lambda^2$ (both from one induced action and from counting the modes
   under the wall, uniquely at $d = 3$), the graviton as the stretch quantum (a corrugation pair bound through the
-  leaf's own metric, massless because the tension is the zero-point energy), two polarizations of spin 2, gravitational waves at
+  leaf's own metric, massless because the tension is the zero-point energy, at $d = 3$ only), two polarizations of spin 2, gravitational waves at
   $c$, free fall along geodesics, PPN $\beta = \gamma = 1$, matter-independent $G$, non-gravitating Planck-scale
   tension, positive mass, and $p \le \rho$.
-- *Cosmology:* $w = -1$ from the reflection leaf's well (stable under renormalization), closed spatial sections, initial
+- *Cosmology:* a cosmological term that is required and positive (row 209), $w = -1$ from the reflection leaf's well (stable
+  under renormalization), closed spatial sections, initial
   isotropy and low Weyl entropy, trivial $S^3$ topology, no rotating universe, vorticity-free flow, first leaf instead
   of Big Bang singularity, Bunch–Davies as the measure's only vacuum (every $\alpha$-vacuum excluded), and Casimir
   energy $31/240a$.
-- *Black holes and thermodynamics:* Hawking, Unruh, Gibbons–Hawking, Deser–Levin and hovering temperatures from one
+- *Black holes and thermodynamics:* the surface gravity as the leaf's curvature along the advance, for a leaf of any shape; Hawking, Unruh, Gibbons–Hawking, Deser–Levin and hovering temperatures from one
   circumference law, $S = A/4G$, the first and second laws, the Page curve on one leaf ($0.796\,M_0$) with no remnant or
   firewall, no singularities, censorship under the cap, and no gravitational-wave echoes.
 - *Quantum theory:* positive-energy Hilbert space, Schrödinger's equation, the Born rule and one outcome, the
   conditional wavefunction with no collapse rate or noise, Heisenberg's bound, Bohm's quantum potential, Tsirelson's
-  bound and no signalling, and BMV entanglement positive.
-- *Fields and particles:* exact CPT and spin–statistics, $\bar\theta = 0$ with no fundamental axion, the Standard Model
-  fibre algebra, electric neutrality and $N_cy_Q + y_L = 0$, no monopoles or NUT charge, one chirality, baryon-asymmetry
+  bound and no signalling, and BMV entanglement positive. The weight is a square because the leaf has two sides.
+- *Fields and particles:* bosons and fermions and nothing else, exact CPT and spin–statistics at finite spacing, $\bar\theta = 0$ with no fundamental axion, the Standard Model
+  fibre algebra, electric neutrality and $N_cy_Q + y_L = 0$, no net magnetic or NUT charge, one chirality, baryon-asymmetry
   sign, gauge gap $2/a$, the finite reflection-positive gapped Yang–Mills measure on every walled leaf, the forced wall
   and Hurwitz lattice (no anisotropic operator through dimension 6), the neutrino oscillation phase, and Thomas–Fermi
   with its curvature correction.
@@ -61,12 +62,16 @@ What the postulate forces (ledger rows 2, 113 and 143):
 
 - **The advance.** The leaf advances along its normal, monotonically, from small leaves to large (Theorem 3.1), by
   seven routes: the reconstruction's forward semigroup, parallel hypersurfaces, nucleation, the soap bubble,
-  monotone Hadwiger, Alexandrov–Fenchel consistency, and the observed expansion. The advance becomes time under OS.
-- **The tension.** $\sigma = 9/4$ and $G\Lambda^2 = 6\pi$, from the causal ceiling and the step (Theorem 34j.3). Its
+  monotone Hadwiger, Alexandrov–Fenchel consistency, and the observed expansion. They stand on four independent grounds: one
+  matrix of determinant 1 moves the four rungs of any leaf, a shear in $E^4$ (Proposition 94.4). The advance becomes time under OS.
+- **The cosmological term.** A closed leaf that only goes forward stops without it, so it is required and positive, and what the
+  leaf holds caps $\ell$ (Proposition 5.8, row 209).
+- **The tension.** $\sigma = 9/4$ and $G\Lambda^2 = 6\pi$, from the causal ceiling and the step (Theorem 34j.3), and
+  again from the leaf's two ceilings, which agree only at $d = 3$ (Proposition 34j.13, row 210). Its
   stress is $-\sigma g_{ab}$ ($w = -1$, row 87), while its sweep counts $E^4$ distance (a boundary term in the history)
   and does not gravitate (Proposition 34k.7, row 59); the observed cosmological term is the reflection leaf's well,
   $\Lambda_{\rm obs} = 3/\ell^2$ with $w = -1$ exactly (rows 4, 129).
-- **The flat ambient.** Only in flat $E^4$ is the advance a similarity, with curvature times radius $= 1$, $W_3$
+- **The flat ambient.** Only in flat $E^4$ is the advance a similarity and its action on the ladder a shear, with curvature times radius $= 1$, $W_3$
   constant, and the first law's temperature geometric.
 
 The gravitational sector therefore has no free parameter.
@@ -110,24 +115,26 @@ The programme summary (`PROGRAMME_SUMMARY_sep26.md`) gives them by topic with th
   $u_{\rm crit}$, Noether's sixteen translation laws, Noether II on every rung (row 177), and the Gauss map as a Skyrme
   field (row 174); PPN $\beta = \gamma = 1$, far-leaf quadrupole and $O(J^2)$ radial flatness (row 176), rotation curve
   reading the static leaf (row 173); gravitational-wave memory, BMS from placement (row 181), and ringdown from the
-  classical sector; the stretch quantum, the TT pole $32\pi G/k^2$ (row 44); Maxwell and gravitoelectromagnetism on the advancing leaf, with a neutral
+  classical sector; the stretch quantum, the TT pole $32\pi G/k^2$, massless at $d = 3$ only (row 44); the sign of the
+  induced action as $i^2$, one $i$ for each bend (row 201); Maxwell and gravitoelectromagnetism on the advancing leaf, with a neutral
   universe.
 - **Rotation and black holes.** Hypersurface-orthogonal matter, vorticity conserved at zero; the exact Kerr leaf with
   no drift and $\det\mathbb M < 0$ everywhere for $a \ne 0$; collapsing dust tracked on the ladder (row 182) and stopped
-  by the density cap with no singularity; censorship under the cap; Penrose on the closed leaf for a non-overhanging
-  region with a convex throat; every stationary temperature from one Euclidean circumference law (row 179); Wald's
+  by the density cap with no singularity, the cap again from the leaf's shape alone (row 134); censorship under the cap; the hoop
+  conjecture for a leaf at rest (row 25); Penrose on the closed leaf for any number of holes with convex edges (row 154); every stationary temperature from one Euclidean circumference law (row 179); Wald's
   $TS = M/2$ and the static star's Komar charge; the Einstein–Rosen bridge as one smooth leaf, the Page curve turning at
-  $\sqrt{\beta/(1+\beta)}\,M_0 = 0.796\,M_0$ (evaporation time $0.335\,\tau_{\rm GR}$), 't Hooft's brick wall at
+  $\sqrt{\beta/(1+\beta)}\,M_0 = 0.796\,M_0$ (evaporation time $0.335\,\tau_{\rm GR}$ for a hole colder than
+  every neutrino mass, $0.89$ for one ending today; the corrugon brings the information back and light alone never does), 't Hooft's brick wall at
   $\Lambda/2\pi$, evaporation ending at $M = 1/4\Lambda$ with no remnant, horizon shear freezing at $S = 1$ nat, and no
   echoes.
 - **Cosmology.** A closed universe, $a_0/\ell \ge 17.3$, tightening $\sum m_\nu$ on the background distances and favouring
-  the normal ordering; the tension non-gravitating and the observed $w = -1$ cosmological term coming from the
+  the normal ordering; the three DESI–CMB hints as one number (row 206); the tension non-gravitating and the observed $w = -1$ cosmological term coming from the
   reflection leaf's well ($\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$); Bunch–Davies the measure's only vacuum on compact
   $S^4$, excluding every $\alpha$-vacuum (row 183); $r = 16\varepsilon$; the inflaton and any scalar rolling today hosted.
 - **Matter, quantum and number theory.** Reflection positivity for every mass; fermions with chirality conjugation as
-  the OS reflection; the neutrino oscillation phase from the four-speed budget; CPT exact with the wall ($-I_4 \in W(F_4)$,
-  Jost's step for interacting lattice fermions resting on row 163's overlap action); $\bar\theta = 0$ and a fundamental
-  axion forbidden (chiral-anomaly axions KSVZ/DFSZ allowed); for all interacting fields (Yang–Mills and QED) the wall is
+  the OS reflection; the neutrino oscillation phase from the four-speed budget; CPT exact with the wall and at finite
+  spacing ($-I_4 \in W(F_4)$), spin and statistics from the quarter turn (row 158), and two statistics only (row 207); $\bar\theta = 0$ and a fundamental
+  axion forbidden, KSVZ's and DFSZ's with it (bound-state pseudoscalars allowed); for all interacting fields (Yang–Mills and QED) the wall is
   the 4D Hurwitz lattice at $1/\Lambda$ with no anisotropic operator through dimension 6 (first Lorentz violation
   $O((E/\Lambda)^4)$), leaving precision QED unchanged to $O(m^2/\Lambda^2)$, its overlap fermions reflection positive
   along a Hurwitz unit, and only their gauge-averaged positivity unsolved (row 163); closed-leaf neutrality forcing $N_cy_Q + y_L = 0$; Schrödinger's equation, the Born rule, the
