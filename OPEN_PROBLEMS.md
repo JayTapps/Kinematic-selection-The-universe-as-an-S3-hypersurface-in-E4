@@ -110,7 +110,7 @@ These are definite; the data decide them (derivation §72.2).
 - the reflection amplitude that meets $\zeta$, the theta group's cusp scattering (row 52);
 - the step's half as Euler–Maclaurin's (row 55);
 - the primordial lift inside the ceiling down to the lumps' funnels (row 56);
-- an inhomogeneous slip's helicity as a quantized Chern–Simons level (row 72; the homogeneous slip has no leaf);
+- an inhomogeneous slip's helicity as a quantized Chern–Simons level (row 72; an even slip has a leaf only when its threads spiral);
 - the inflaton as the field that thaws today (row 81).
 
 ## Work the archive owes

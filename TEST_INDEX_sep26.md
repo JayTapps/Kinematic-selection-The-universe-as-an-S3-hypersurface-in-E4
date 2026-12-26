@@ -4,7 +4,7 @@ What each numbered test checks, and where it is. The tests are the archive's ver
 explicit pass criteria outranks any prose statement of its result. The status of each result is in
 `STATUS_LEDGER.md`, whose rows name their tests; the deposits are listed in `README_sep26.md`.
 
-**Where the scripts are.** `scripts/main suite/` holds tests 15–355, 622–672 and 678–725 with the libraries they import; `scripts/gemini/` holds
+**Where the scripts are.** `scripts/main suite/` holds tests 15–355, 622–672 and 678–729 with the libraries they import; `scripts/gemini/` holds
 Gemini's tests, numbered from 3001, with their `RUN_LOG.txt`;
 `scripts/referee_tests/` holds 180–190; the MA and MB bundles (`papers/maths/MA/scripts/`,
 `papers/maths/MB/scripts/`) hold their papers' tests; each physics paper holds its own (600–621) in

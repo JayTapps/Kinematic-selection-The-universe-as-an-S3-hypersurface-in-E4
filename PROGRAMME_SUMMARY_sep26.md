@@ -228,9 +228,10 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
 
 ## 5. Black holes and collapse
 
-- The static leaf caps at the horizon; collapsing dust threads it — its ladder $W_0, W_1, W_2$ and Alexandrov–Fenchel
-  deficit rising monotonically at pinned $W_3 = 2\pi^2$ (Proposition 29.4, `test_3033` P12) [182] — and is stopped by
-  the density cap, with no singularity [107]. Under the cap the Kretschmann scalar stays below $192\pi^2\sigma^2$, a
+- The static leaf caps at the horizon; collapsing dust threads it and is stopped by
+  the density cap, with no singularity [107]. For stars at rest, smaller and smaller, the ladder $W_0, W_1, W_2$ and the
+  Alexandrov–Fenchel deficit rise at pinned $W_3 = 2\pi^2$, and the heat of the leaf's first law is the binding energy
+  (Proposition 29.4, `test_709`) [182]. Under the cap the Kretschmann scalar stays below $192\pi^2\sigma^2$, a
   sharp supremum [45]. The cap follows again from the shape of the leaf alone, for matter of any shape (Proposition 40.3a), and no
   horizon at rest is lighter than $2M_{\rm end}$ (`test_721`).
 - **Censorship.** Spherical dust under the cap forms no naked singularity, and the visible ceiling region is below one

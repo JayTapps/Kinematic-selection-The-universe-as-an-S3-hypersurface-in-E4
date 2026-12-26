@@ -175,9 +175,9 @@ zero for dust and for every barotropic fluid, and a rotating body is structure w
 leaf carries tensor content with no drift and $\det\mathbb M < 0$ at every point for $a \ne 0$, so its content is
 corrugation [12]; on both of Kerr's leaves the corrugation stays under the ceiling at every spin below extremal, with one bound [80]; a star's drift is proportional to $Q - Q_{\rm Kerr}$ [13]. Van Stockum and Gödel carry no leaf [103].
 
-**Black holes.** The static leaf caps at the horizon; collapsing dust threads it — its ladder rising monotonically at
-pinned $W_3 = 2\pi^2$ [182] — and is stopped by the density cap, with no singularity [107], its Kretschmann scalar
-below $192\pi^2\sigma^2$ [45], and the cap follows again from the leaf's shape alone, for matter of any shape [134]. For a leaf at
+**Black holes.** The static leaf caps at the horizon; collapsing dust threads it and is stopped by the density cap, with no singularity [107], its Kretschmann scalar
+below $192\pi^2\sigma^2$ [45], and the cap follows again from the leaf's shape alone, for matter of any shape [134]. The more tightly a star at rest is
+bound, the more entropy its leaf has, and the heat is the binding energy [182]. For a leaf at
 rest Thorne's hoop conjecture is a theorem [25]. Spherical dust forms no naked singularity [134], and simple connectivity of the leaf is
 topological censorship after OS [133]. The surface gravity is the leaf's curvature along the advance at its horizon,
 for a leaf of any shape, and every stationary temperature — Hawking, Unruh, Gibbons–Hawking, Deser–Levin and the hovering limit — is one over the
@@ -406,7 +406,7 @@ kinematic-selection-archive/
 │   │                                     papers R1–W8, G2, S6 and S7 as <ID>_bundle/
 │   └── maths papers/                     MA and MB with their bundles, and mathematics papers 1–5
 ├── scripts/
-│   ├── main suite/                       tests 15–355, 622–672 and 678–725, legacy and scope tests, helpers, _SILENT_SCRIPTS.txt
+│   ├── main suite/                       tests 15–355, 622–672 and 678–729, legacy and scope tests, helpers, _SILENT_SCRIPTS.txt
 │   ├── gemini/                           tests 3001–3117 (with RUN_LOG.txt)
 │   ├── referee_tests/                    tests 180–190
 │   ├── libraries/                        bijet, ratjets, ks_jlib, ks_speclib, ks_pathlib

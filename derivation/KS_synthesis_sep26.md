@@ -671,14 +671,14 @@ minimum, the throat a two-sphere, and $Z$ the Euclidean cigar radius. *§28, §3
 
 ## Collapse and the Big Bang
 
-**Collapsing dust threads the horizon — its ladder $W_0, W_1, W_2$ and Alexandrov–Fenchel deficit rising monotonically
-at pinned $W_3 = 2\pi^2$ *(Proposition 29.4, row 182, `test_3033` P12)* — and is stopped by the density cap, with no
+**Collapsing dust threads the horizon and is stopped by the density cap, with no
 singularity**; under the cap its Kretschmann scalar stays below $192\pi^2\sigma^2$, and spherical dust forms no naked
 singularity. **The walled cap is reached only behind a horizon:** the measure needs the kernel positive on the walled
 modes alone, untrapped spherical dust takes at most $0.173\sigma$ of the advance stiffness from any of them, and the
 kernel fails only once a sphere of radius about $4.5\pi\ell$ is trapped, so **the maximal density is never visible** *(§76,
 row 134, `test_703`; paper W6)*. **The cap follows again from the leaf's shape alone**, for matter of any shape *(Proposition 40.3a,
-`test_721`)*, and for a leaf at rest Thorne's hoop conjecture is a theorem *(Proposition 76.6, row 25)*. *§29, §76.* **The Big Bang is where the leaf's history begins, its first position**: a time, not a place,
+`test_721`)*, and for a leaf at rest Thorne's hoop conjecture is a theorem *(Proposition 76.6, row 25)*. *§29, §76.* **For stars at rest the ladder keeps the books**: the smaller a star of given mass, the higher $W_0, W_1, W_2$ at pinned
+$W_3 = 2\pi^2$, and the heat of the leaf's first law is the binding energy *(Proposition 29.4, row 182, `test_709`)*. **The Big Bang is where the leaf's history begins, its first position**: a time, not a place,
 with nothing singular about the surrounding geometry; and a horizon is the edge of a leaf. *Proposition 31.1, Corollary
 31.2.*
 

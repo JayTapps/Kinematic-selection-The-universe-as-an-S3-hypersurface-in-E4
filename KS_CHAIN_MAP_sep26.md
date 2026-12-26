@@ -576,7 +576,6 @@ The full list, with the leads, is `OPEN_PROBLEMS.md`. By chain:
 | C4 | indefinite to convex; §26a across the degenerate locus; Sbrana–Cartan; almost-rigidity; conformal factors outside $O(2)$ on $S^3$ (a solution with a proper triaxial region) | 67, 68, 79, 78, 36 |
 | C5 | what sets $\ell$; the approach to the cap | 24, 66 |
 | C8 | the inflaton's potential; the minimally coupled action; neutrino masses with CMB lensing and the full likelihood; the refit with Union3 | 46, 48, 74, 76 |
-| C9 | the ceiling beyond $O(a^2)$ near extremality | 80 |
 | C10 | the hoop in collapse; the Penrose inequality for edges of other shapes; a binary black hole | 25, 57, 71 |
 | C11 | generations; the Yang–Mills gap's scale; the baryon asymmetry's size; the Hurwitz lattice's overlap fermions after the gauge average | 20, 60, 49, 163 |
 | C13 | the zeros as free-fermion nodes | 54 |
