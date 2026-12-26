@@ -1359,7 +1359,22 @@ horizon is out of perpendicular. A second route to the round leaf, beside Theore
 
 **Corollary 14.2 (kill condition).** A confirmed open universe falsifies the framework: negative spatial
 curvature, which is $\Omega_k > 0$ in the standard sign convention $\Omega_k = -k/(a_0H_0)^2$ (Planck's).
-The framework requires $\Omega_k \le 0$: a closed universe, with flat as the limiting case.
+The framework requires $\Omega_k \le 0$: a closed universe, with flat as the limiting case. Density perturbations as large as
+the horizon move the value one patch reads by about $1.5\times10^{-5}$, either way (Waterhouse and Zibin 2008), so the falsifying
+measurement is $\Omega_k > 0$ confirmed well above $10^{-4}$.
+
+**Remark 14.4 (what closed looks like after OS).** [E4/OS] *Closed is forced, light alone cannot show it, and matter's rulers can.*
+- *Forced.* Matter lies on the leaf by (P), the axis is the leaf's normal and there is one (Theorem 3.1), the leaf is a round
+  $S^3$ (Theorems 14.1, 25.4), and the reconstruction returns closed Friedmann with isometry group $SO(4)$ (Proposition 4.3).
+- *What OS turns.* The normal, and nothing on the leaf. The rotations in planes that contain the advance become boosts, so the sphere
+  of directions at a point becomes the hyperboloid of velocities (Remark 2.6). The leaf's own rotations stay rotations, and its metric is
+  untouched. Milne's hyperboloids (Proposition 4a.2f) are that local picture of velocities; they are not leaves.
+- *Light.* Every Friedmann universe is conformally flat, closed or not (Proposition 4a.2), so light by itself carries no mark of the
+  leaf's curvature.
+- *Matter.* A length fixed by matter, such as the acoustic scale, seen across the leaf, subtends an angle set by
+  $D_M = a_0\sin(\chi/a_0)$. That is where the curvature shows, and at $\Omega_k = -0.0023$ it shortens the distance to last scattering by $0.4\%$.
+- *How flat it may be.* Nothing fixes $a_0$, so exactly flat to any precision is allowed, and there KS's late universe is flat
+  $\Lambda$CDM. (`o21` in `working docs/current/opus_5.6_december_work/`; `test_728` P11)
 
 ---
 
@@ -2345,7 +2360,7 @@ quadrupole (§33).
 | 12 | the exact Kerr leaf: no drift, three squares, $R = -4Ma^2rP_2/\Sigma^3$, not conformally flat, and $\det\mathbb M < 0$ at every point for $a \ne 0$, so its content is corrugation | derived | own Christoffels; untwisted BL; vacuum Hamiltonian constraint; Cotton tensor; $\mathbb M$ in closed form |
 | 13 | the star's drift is $\propto Q - Q_{\rm Kerr}$ | derived | Hartle–Thorne in one chart |
 | 176 | the star's far leaf reads the quadrupole: at $O(1/r^5)$, $\mathbb M = Q\,\mathbb M_{\rm closed}$ for every slowly rotating body, $R = 4QP_2/r^5$; the free-fall leaf stays radially flat at $O(J^2)$ | derived | the eikonal with $g_{tt}g_{rr} = -1$; the Hartle–Thorne and Doran leaves at $O(1/r^5)$ |
-| 80 | Kerr at fast spin: Kerr's two leaves are Schwarzschild's plus spin. The infalling leaf crosses every horizon and carries Smarr's metric there; it is outside the Gauss gate at every spin, so all of its spin is corrugation. The bridge's throat is Smarr's horizon, totally geodesic, with $\det\mathbb M = \tfrac14K_S^2(K_S - R)$ there and $K_S^3/4$ at its poles, so the bridge is inside the Gauss gate for $a \le (\sqrt3/2)M$ and a polar cap leaves it above; at $O(a^2)$ about Flamm one function is left for the corrugation, $a^2M(8M - 3r)P_2/r^4$ | derived; open: the ceiling beyond $O(a^2)$ at a near-extremal horizon (§72) | Doran's leaf at $r_+$; the Boyer–Lindquist slice through its throat; Gauss for a totally geodesic surface; the lift along Flamm's normal |
+| 80 | Kerr at fast spin: Kerr's two leaves are Schwarzschild's plus spin. The infalling leaf crosses every horizon and carries Smarr's metric there; it is outside the Gauss gate at every spin, so all of its spin is corrugation. The bridge's throat is Smarr's horizon, totally geodesic, with $\det\mathbb M = \tfrac14K_S^2(K_S - R)$ there and $K_S^3/4$ at its poles, so the bridge is inside the Gauss gate for $a \le (\sqrt3/2)M$ and a polar cap leaves it above; at $O(a^2)$ about Flamm one function is left for the corrugation, $a^2M(8M - 3r)P_2/r^4$ ; on both leaves the corrugation stays under Condition 18.1 at every $a < M$, with one bound, slope $\le V a/r \le a/r_+$, $V$ the free-fall speed (Props 32.8, 32.10) | derived | Doran's leaf at $r_+$; the Boyer–Lindquist leaf through its throat; Gauss for a totally geodesic surface; the lift along Flamm's normal; the oblate–Flamm base |
 | 14 | the truncated metric's $O(J^2)$ drift | artefact | — |
 | 103 | van Stockum and Gödel carry no leaf, and are excluded twice over, independently of their closed timelike curves | forbidden | vorticity; causality |
 
@@ -2487,8 +2502,8 @@ function, and Smarr's spin is where the leaf itself changes. Its throat is Smarr
 surface's Gauss curvature is the normal eigenvalue of $\mathbb M$; and the poles carry no scalar curvature, so there
 $\det\mathbb M = K_S^3/4$. The horizon surface alone embeds in $E^4$ at every spin (Frolov 2006); what Smarr's sign
 marks in $E^4$ is the Gauss gate of the leaf whose throat it is. On the infalling leaf the corrugation stays under
-Condition 18.1 at every spin below $a = M$ (Proposition 32.8); in the bridge's polar cap above $(\sqrt3/2)M$, beyond
-$O(a^2)$, it is ledger row 80's open part (§72).
+Condition 18.1 at every spin below $a = M$ (Proposition 32.8), and on the bridge it stays under it too, polar cap
+included, by the same bound (Proposition 32.10).
 
 **Proposition 32.8 (the infalling leaf under the ceiling at every spin).** *Pull the flat base back by the radial map
 and the twist*
@@ -2522,21 +2537,29 @@ $\bar q = 1$–$8$.* (`test_3064` P4, C3.) Over this base, Condition 18.1 bounds
 the slope reaches 1 at $R = 2.47M$–$3.69M$ for the four neutron-star models of `test_3067` P3–P4 (Gemini's Step 4,
 Theorem 3, in `working docs/current/kerr_pappas_14dec26/`).
 
-**Remark 32.10 (toward $a = M$ on a curved base: a lead).** *Over the flat base the slope touches the ceiling at
-$a = M$, on the horizon's equator (Proposition 32.8). A curved base can lower it. The pure-$r$ twist
-$d\hat\phi = d\tilde\phi - \tfrac12\,a\sqrt{2Mr}\,(r^2 + a^2)^{-3/2}\,dr$ is independent of $\theta$, because
-$\beta e_1^0 = a\sqrt{2Mr}\,(r^2 + a^2)^{-3/2}\,dr$ times $e_3^0/d\tilde\phi$, and it takes Proposition 112.1's shear form to
-$H_{ab}(\beta)\,\hat e^a\hat e^b + (e_2^0)^2$ on the $(e_1^0, \hat e_3)$ block, with*
-$$H(\beta) = \begin{pmatrix}1 - \tfrac34\beta^2 + \tfrac14\beta^4 & \tfrac12\beta(\beta^2 - 1)\\[2pt]
-\tfrac12\beta(\beta^2 - 1) & 1 + \beta^2\end{pmatrix},\qquad \det H = 1,$$
-*unsheared at $\beta = 1$. Take an axisymmetric base in $E^4$ whose azimuthal radius is $c$ times Smarr's, with
-$c^2 = 16/27$, the largest for which its meridian fits ($\max(R'_{\rm Smarr})^2/\Sigma_+ = 27/16$ at $\cos^2\theta = 1/3$),
-and which matches $h$ along $\theta$ and along the lower $(r, \hat\phi)$ direction. The deficit is then rank one, with
-stretch $1/D(\beta^2)$, $D(u) = \tfrac{16}{27}\big(1 - \tfrac4{11}u(1 - u)^2\big)$, at most $8019/4496$: slope
-$\sqrt{3523/4496} = 0.885$ at $a = M$. Such a base needs the $(r, \theta)$ metric less $dR^2$ to be flat, one more
-equation, which is the step left; with it the infalling leaf sits strictly inside Condition 18.1 at $a = M$ itself.*
-(`test_706`; the bridge's polar cap is row 80's open part. From AI Studio's Exploration 5,
-`working docs/current/ai_studio_audit_24dec26/`.)
+**Proposition 32.10 (the bridge under the ceiling at every spin).** *Over the base*
+$$X = \big(\sqrt{r^2 + a^2}\,\sin\theta\cos\phi,\ \sqrt{r^2 + a^2}\,\sin\theta\sin\phi,\ r\cos\theta,\ W(\rho)\big),$$
+*flat space in Kerr's oblate spheroidal coordinates lifted by*
+$W'^2 = 8Mr^3/((\rho^2 + r_+ - r_-)(r^2 + a^2))$ *(Flamm's paraboloid at $a = 0$), Proposition 32.7's bridge is short, with*
+$$\lambda_\theta = 1,\qquad \lambda_\rho - 1 = \frac{2Mra^2\cos^2\theta}{\Delta\Sigma + 2Mr^3},\qquad
+\lambda_\phi - 1 = \frac{2Mra^2\sin^2\theta}{(r^2 + a^2)\Sigma},$$
+*so the corrugation's slope obeys $s \le a/r \le a/r_+ < 1$ at every $0 \le a < M$, on the whole bridge and its polar cap:
+the infalling leaf's own bound (Proposition 32.8).* (`test_3116`, `test_3117` A1; checked independently in
+`claude_check_g39`, 6/6.)
+
+*In one line.* Let $V^2 = 2Mr/(r^2 + a^2)$, the speed of a body dropped from rest far away. Then
+$$\lambda_\rho = \frac1{1 - V^2a^2\cos^2\theta/\Sigma},\qquad \lambda_\phi = 1 + \frac{V^2a^2\sin^2\theta}{\Sigma},\qquad
+s \le V\,\frac ar \quad (V \le 1).$$
+The meridian's stretch is a Lorentz factor squared, and $Va/r$ is $b$ of Proposition 32.8. **Both of Kerr's leaves obey one
+pointwise bound**: the corrugation's slope is at most the free-fall speed times $a/r$. (`test_729`)
+
+*At $a = M$.* The base becomes a logarithmic horn with $s \le M/r$ at every finite $\rho$. On the infinite NHEK throat a
+translation-invariant base cannot go below 1, and a meander of curvature $23/M$ reaches 0.857.
+
+**Remark 32.11 (the infalling leaf at $a = M$).** *Over the flat base the slope touches the ceiling at $a = M$, on the
+horizon's equator (Proposition 32.8). A curved axisymmetric base in $E^4$, built numerically on that proposition's and checked on a
+grid to $r = 1000M$, lowers it to $s_{\max} = 0.796$.* A rank-one base with $c^2 = 16/27$ (`test_706`) does not exist: where $c^2$ fits the
+meridian, $R_\theta^2 = \Sigma$, and the residual $(r, \theta)$ metric has $\det q = -8/81$ at $r = M$, $\cos^2\theta = 1/3$. (`test_3115`)
 
 ---
 
@@ -2660,7 +2683,7 @@ frames, and the same factor $F$ appears in both, once as a product and once as a
 | 107 | the static leaf caps at the horizon; collapsing dust threads it and is stopped by the density cap, with no singularity | derived | — |
 | 108 | the surface gravity is the leaf's curvature along the advance at its horizon, $\kappa = F\kappa_w$, for a leaf of any shape (Flamm's vertex curvature is the round case); $T = F\lvert1 - g - 2G\int_S\rho\,dA\rvert/\int_SH\,dA$ from the horizon's shape and the matter on it; the temperature is the full turn of the advance plane | derived | the leaf at rest at its edge; Gauss–Bonnet; Visser 1992 for the round case |
 | 109 | the Big Bang is the stack's first leaf, not degenerate: exactly round, with $1 < \Lambda a < \sqrt8$; a horizon is the edge of a leaf | derived | — |
-| 182 | the collapse's ladder: on the closed leaf every rung rises with $W_3 = 2\pi^2$; the first law at the dust cap's temperature $1/2\pi a_{\rm in}$; the Alexandrov–Fenchel deficit rises; the entropy rung gains more than $4\pi GM^2$ | derived | the three-piece leaf (cosmic cap, Flamm collar, dust cap) in closed form; the ladder (§81) |
+| 182 | the ladder of stars at rest: as a uniform star at rest on the closed leaf is made smaller every rung rises with $W_3 = 2\pi^2$; the first law at the star's temperature $1/2\pi a_{\rm in}$, its heat the binding energy, $T\,dS = 2\,dB$; the Alexandrov–Fenchel deficit rises; the entropy rung gains more than $4\pi GM^2$; dust in free fall takes another path and barely changes it | derived | the three-piece leaf (cosmic cap, Flamm collar, star's cap) in closed form; the ladder (§81) |
 
 ## §28. The leaf boundary at a horizon
 
@@ -2712,24 +2735,34 @@ peaks and the lump's pull equals the cosmic push. `test_261`.
 
 **Corollary 29.3 (the two families).** Theorem 28.2 and Proposition 29.1 concern different matter, at rest or falling, distinguished by whether matter is present to define proper time. A static exterior has static matter and caps at the horizon; collapsing dust threads it and is stopped by the density cap, with no singularity (Corollary 29.2). Definition 1.1 tells the two apart.
 
-**Proposition 29.4 (the collapse's ladder).** [E4] *Let dust of mass $M$ collapse on the closed leaf $S^3(a)$
-(Oppenheimer–Snyder). At each stage the leaf is three pieces: the cosmic cap of $S^3(a)$ outside the dust's shell at
-areal radius $R_0 = (2Ma^2)^{1/3}$, the Flamm collar from $R_0$ down to the star's surface $R_s$, and the dust's own cap
+**Proposition 29.4 (the ladder of stars at rest).** [E4] *Compare uniform stars of mass $M$, each at rest on the closed leaf $S^3(a)$
+in the hollow left by gathering its matter (Einstein and Straus 1945), at smaller and smaller surface radius $R_s$, down to
+$2M$. The leaf is three pieces: the cosmic cap of $S^3(a)$ outside the hollow of
+areal radius $R_0 = (2Ma^2)^{1/3}$, the Flamm collar from $R_0$ down to the star's surface $R_s$, and the star's own cap
 of $S^3(a_{\rm in})$, $a_{\rm in} = 2M/x^3$ with $x = \sqrt{2M/R_s}$. As $R_s$ falls:*
 1. *$W_3 = 2\pi^2$ throughout, the leaf staying $S^3$, and every other rung rises: $dW_k/dx = C_kg(x)$ with
    $C_0 = 48\pi M^3/x^7$, $C_1 = 48\pi M^2/x^4$, $C_2 = 12\pi M/x$ and one common factor*
    $$g(x) = \frac2{\sqrt{1 - x^2}} - \frac{3(\arcsin x - x\sqrt{1 - x^2})}{x^3} > 0;$$
-2. *the ladder's first law holds along the collapse at the dust cap's ladder temperature,
-   $dE/dS = (dW_2/4\pi G)/(dW_1/4G) = 1/2\pi a_{\rm in}$ (§81);*
+2. *the ladder's first law holds from star to star at the cap's ladder temperature,
+   $dE/dS = (dW_2/4\pi G)/(dW_1/4G) = 1/2\pi a_{\rm in}$ (§81), and the heat is the binding energy: $T_{\rm in}\,dS = dE = 2\,dB$, with
+   $B = M_* - M$ and $M_* = \int\rho\,dV$ over the star;*
 3. *the Alexandrov–Fenchel deficit rises, $d(W_2^2 - 3W_1W_3)/dx = 12\pi^2(dW_2/dx)(\bar h - a_{\rm in}) > 0$ with
    $\bar h = W_2/6\pi^2$;*
-4. *by the time the surface reaches $r = 2M$, the leaf's entropy rung has gained more than the hole's area entropy,
-   $\Delta W_1/4G > 4\pi GM^2$.*
+4. *from the smooth leaf to $R_s = 2M$ the leaf's entropy rung gains more than the hole's area entropy,
+   $\Delta W_1/4G > 4\pi GM^2$; for $a \gg M$ the ratio is $\tfrac65(a/2GM)^{1/3}$.*
 
-(`test_3033` P12: the collar's integrals in closed form, checked by quadrature; the derivatives at six stages.) The
-collapse carries the ladder's thermodynamics with it: the collar's contributions share the dust cap's factor, so the
-first law reads the dust cap's temperature, the leaf moves away from round as the lump forms, and the entropy it gains
-on the way down exceeds what the horizon will carry.
+*Proof of 1 and 2 in two lines.* Two such leaves agree outside the star and along the collar, so they differ by a displacement
+$\varphi$ on the cap alone, where $\sigma_1, \sigma_2, \sigma_3$ are the constants $3/a_{\rm in}, 3/a_{\rm in}^2, 1/a_{\rm in}^3$. With $\Phi = \int\varphi\,dV$,
+$(\delta W_0, \delta W_1, \delta W_2) = 3\Phi\,(1/a_{\rm in},\ 2/a_{\rm in}^2,\ 1/a_{\rm in}^3)$. $\square$
+
+(`test_3033` P12: the collar's integrals in closed form, checked by quadrature; the derivatives at six radii. `test_709` P5, P6,
+C3.) The stars carry the ladder's thermodynamics: the first law reads the star's own temperature, the leaf is further from round
+the more tightly the star is bound, and binding the matter gains the leaf more entropy than the horizon at the end of it.
+
+**Free fall is another path.** [E4] Dust released from rest and falling freely keeps its cap's half-angle and shrinks, on the leaves of
+Proposition 29.1. On its leaf, from $R_s = 10GM$ to $2GM$, the entropy falls by $0.77\,GM^2$ and the energy rises by $0.04\,M$, where between
+stars at rest they gain $55.6\,GM^2$ and $2.58\,M$. So the ladder above is the ladder of stars at rest, the states a star passes through when it
+contracts slowly and radiates its binding energy; dust that falls sheds no heat and does not climb it. (`test_709` P7)
 
 ---
 
@@ -2857,9 +2890,10 @@ question of §37.*
 | 112 | thermodynamic consistency holds iff the leaf is round (the Alexandrov–Fenchel equality case) | derived | — |
 | 115 | the corrugation sector is the tensor sector: two polarizations, no preferred one | derived | — |
 | 168 | the Steiner quartic in the advance: its Newton inequalities are Brunn–Minkowski's and Alexandrov–Fenchel's; its fourfold zero is the round leaf | derived | row 39; Remark 34g.5 |
-| 169 | the leaf's one normal field is the lift at first order and the corrugation at second; the second variation at fixed volume is the dent operator; $n^2 - s^2$ helicity-$s$ modes per chirality | derived | one normal in $E^4$ |
+| 169 | the leaf's one normal field is the lift at first order and the corrugation at second; the second variation at fixed volume is the dent operator; $n^2 - s^2$ helicity-$s$ modes per chirality; summed over a dent of any shape, $\Delta S = -1, +1, +2$ times $E_G/T$ at fixed energy, volume and four-volume | derived | one normal in $E^4$ |
 | 174 | the Gauss map is a degree-one Skyrme field whose quartic term is $\lvert G\rvert^2$; Faddeev's bound through $J$, saturated only by the round leaf | derived | Weingarten; Gauss; MB Proposition 5.1 |
-| 153 | the Steiner ladder at every amplitude: $W_2^2 - 3W_1W_3 = 6\pi^2a^2\int\zeta(B^2 - 4)\zeta$, $E - 2TS = \int\zeta\,\delta\rho\,dV$, the $W_1^2 - 3W_0W_2$ identity; the advance's second charge $\mathcal C_3 = \int\det L_{\tilde f}$ beside $\mathcal C_2$; $W_1 = 0$ at $u_{\rm crit} = (2G/3\pi)\sqrt{\mathcal C_2}$; Noether's sixteen translation laws; the first law of a leaf with dents, $\Delta E = T\Delta S + E_G$ whatever is held fixed, with $E_G/T$ constant along the advance | derived | $L_\zeta$ Codazzi ($T_1$ and adj divergence-free); S5's dent law; the depressed Steiner cubic |
+| 153 | the Steiner ladder at every amplitude: $W_2^2 - 3W_1W_3 = 6\pi^2a^2\int\zeta(B^2 - 4)\zeta$, $E - 2TS = -2\int\zeta\rho\,dV$ at every size and $\int\zeta\,\delta\rho\,dV$ to leading order, the $W_1^2 - 3W_0W_2$ identity; the advance's second charge $\mathcal C_3 = \int\det L_{\tilde f}$ beside $\mathcal C_2$; $W_1 = 0$ at $u_{\rm crit} = (2G/3\pi)\sqrt{\mathcal C_2}$; Noether's sixteen translation laws; the first law of a leaf with dents, $\Delta E = T\Delta S + E_G$ whatever is held fixed, with $E_G/T$ constant along the advance | derived | $L_\zeta$ Codazzi ($T_1$ and adj divergence-free); S5's dent law; the depressed Steiner cubic |
+| 212 | the leaf's entropy is the first moment of its mass: $S = 2\pi\int h\rho\,dV$ on any closed leaf at rest, convex or not, and $\delta S = 4\pi\int\varphi\rho\,dV$; $S = D/T_\sigma$, the charge of the dilation over its temperature | derived | Minkowski and Hsiung's integral; the advance as the dilation (§4a.2), $aT = 1/2\pi$; Wald's form (§105.3) |
 | 177 | Noether's second theorem on every rung: on $\mathcal U$ the entropy rung $W_1 = \int\mathrm{tr}\,\tilde K$ is a functional of the metric, its fourth-order gradient divergence-free, and $(\nabla W_1)\cdot K = R/2$ gives Steiner's step $\delta W_1 = 2\int\sigma_2\varphi$ | derived | $\tilde K = \sqrt{\det\mathbb M}\,\mathbb M^{-1}$ with the advance's orientation; diffeomorphism invariance |
 | 178 | the ladder in the tensor directions: the four rungs' TT Hessians at the round leaf; both Alexandrov–Fenchel deficits have Hessian $\tfrac34(n^2 - 1)^2$, strictly stable, agreeing because $\lambda_0 - \lambda_1 + \lambda_2 - \lambda_3 = 0$; $\zeta$-traces $-5, -9, -4, 0$ and $+3$ | derived | analytic TT eigentensors on $S^3$; the advance's cubic at the focal point |
 
@@ -3435,8 +3469,18 @@ $W_k = \int_{S^3}\sigma_{3-k}(L_h)\,d\nu$; $E = W_2/4\pi G$, $S = W_1/4G$, $T = 
 
 - **The first deficit, exactly.** $L_\zeta$ is Codazzi, so $T_1(L_\zeta)$ is divergence-free, and
   $$W_2^2 - 3W_1W_3 = 6\pi^2a^2\int\zeta(B^2 - 4)\zeta\,d\nu = 6\pi^2a^2\sum_{\ell\ge2}(\ell - 1)(\ell + 3)\lVert\zeta_\ell\rVert^2$$
-  at every amplitude. With S5's dent law $(B^2 - 4)\zeta = 4\pi Ga^2\,\delta\rho$ the prefactors cancel:
-  $E - 2TS = (W_2^2 - 3W_1W_3)/4\pi GW_2 = \int_{S^3(a)}\zeta\,\delta\rho\,dV$.
+  at every amplitude, and $E - 2TS = (W_2^2 - 3W_1W_3)/4\pi GW_2$. In terms of the matter, the form exact at every size is
+  $$E - 2TS = 2(M_p - TS) = -2\int_\Sigma\zeta\,\rho\,dV \ge 0,\qquad \zeta = h/\bar h - 1,\quad M_p = \int\rho\,dV,$$
+  with equality only for the round leaf (`test_709` P3, C2). S5's dent law $(B^2 - 4)\zeta = 4\pi Ga^2\,\delta\rho$ is linear, and with it the
+  prefactors cancel to give the leading order, $E - 2TS = \int_{S^3(a)}\zeta\,\delta\rho\,dV = 2E_G$.
+- **The leaf's entropy is the first moment of its mass** (`test_709` P1, P2, C1; ledger row 212). *On any closed leaf at rest, convex or
+  not, and about any origin,*
+  $$S = 2\pi\int_\Sigma h\,\rho\,dV,\qquad E = 2\int_\Sigma\rho\,dV,\qquad \delta S = 4\pi\int_\Sigma\varphi\,\rho\,dV,$$
+  *with $R/16\pi G$ in place of $\rho$ off rest.* It is Minkowski and Hsiung's integral $W_1 = \int h\,\sigma_2\,dV$: $T_1 = \sigma_1g - K$ is divergence-free, and
+  $\mathrm{div}(T_1X^T) = 2\sigma_1 - 2h\sigma_2$. So the area law, usually an integral over curvature, is a sum over the matter, $2\pi h$ for each unit of
+  energy, and empty stretches of the leaf add nothing however they bend. $D = \int h\rho\,dV$ is the charge of the advance measured in
+  $\sigma = \ln r$, and $aT = 1/2\pi$ is the temperature in that unit, so $S = D/T_\sigma$: Wald's form, with the dilation where a horizon has its boost
+  (§105.3). The two advances of §4a.2 are the two charges.
 - **The second deficit, exactly.** $\mathrm{adj}\,L_\zeta$ is divergence-free (MA Lemma 4.6(2)), so
   $\int\det L_\zeta\,d\nu = \tfrac13\int\zeta\,\sigma_2(L_\zeta)\,d\nu$, and
   $$W_1^2 - 3W_0W_2 = a^2(W_2^2 - 3W_1W_3) - 18\pi^2a^4\int\det L_\zeta\,d\nu + \frac{(W_2^2 - 3W_1W_3)^2}{36\pi^4}.$$
@@ -3453,7 +3497,9 @@ $W_k = \int_{S^3}\sigma_{3-k}(L_h)\,d\nu$; $E = W_2/4\pi G$, $S = W_1/4G$, $T = 
 - **The first law of a leaf with dents** (`test_709` P4, P8). With $E_G = \tfrac12(E - 2TS)$ the dents' self-energy,
   $$\Delta E = T\,\Delta S + E_G,$$
   whatever is held fixed: $\Delta E = 0, 1, 2, 3$ times $E_G$ at fixed energy, entropy, volume $W_0$ and enclosed four-volume, for a
-  dent of any shape, to leading order (exact at fixed energy for a convex leaf). And $E_G/T = \tfrac{2G}3\mathcal C_2$ is constant along the
+  dent of any shape, to leading order (exact at fixed energy for a convex leaf). From the round leaf that is
+  $\Delta S = -E_G/T,\ +E_G/T,\ +2E_G/T$ at fixed energy, volume and four-volume, whatever the dent's shape: one energy and one temperature
+  hold the modes' $\pm(n^2 - 4)$ of §34ca. And $E_G/T = \tfrac{2G}3\mathcal C_2$ is constant along the
   advance, so the price of a dent in entropy is fixed when it is made.
 - **Noether's first theorem.** Translations shift $h$ by a pure $\ell = 1$ function, which $L$ annihilates, so
   $\int\nu\,\sigma_{3-k}(L_h)\,d\nu = 0$ for every $k$ (sixteen laws; at $k = 1$ the zero mass dipole of Proposition 42.1).
@@ -4388,19 +4434,19 @@ admit.
 
 | observation | excluded by |
 |---|---|
-| confirmed open universe ($\Omega_k > 0$, Planck's sign) | Theorem 14.1 (Corollary 14.2) |
+| confirmed open universe ($\Omega_k > 0$, Planck's sign, well above the $1.5\times10^{-5}$ that one patch can read by chance) | Theorem 14.1 (Corollary 14.2) |
 | order-one homogeneous shear | Theorem 15.1, Corollary 18.4 |
 | detected non-trivial topology | Theorems 16.1, 16.3 (Corollary 16.4) |
 | rotating dust cosmology | Corollary 7.3; Theorem 26.3, Proposition 27.1 |
 | confirmed net electric or magnetic charge of the universe | Theorem 14.1 with the Gauss constraint on a closed leaf (Remark 40.2a) |
 | a non-Bunch–Davies primordial state: an $\alpha$-vacuum, or the folded bispectrum of Planck's non-Bunch–Davies templates (consistent with zero in Planck 2018, the largest about $2\sigma$ before the look-elsewhere correction) | Proposition 4a.2 (`test_670`; ledger row 183) |
-| any CPT violation | §107 (`test_3022`; ledger row 158) |
+| any CPT violation. The sharpest tests so far: the $K^0$ and $\bar K^0$ masses equal to $6\times10^{-19}$ (PDG); the antiproton's charge-to-mass ratio to $1.6\times10^{-11}$ (BASE); antihydrogen's 1S–2S line to $2\times10^{-12}$ and its ground-state hyperfine splitting to $4\times10^{-6}$ (ALPHA 2018, 2026) | §107 (`test_3022`; ledger row 158) |
 | gravitational-wave echoes after ringdown | §105.5 (`test_3029`; ledger row 157) |
 | no gravitational entanglement between two masses in a BMV experiment | §108 (`test_3023`; ledger row 160) |
-| $\bar\theta \ne 0$: a neutron electric dipole moment from strong CP | Proposition 40.5 (ledger row 7) |
+| $\bar\theta \ne 0$: a neutron electric dipole moment above the weak force's $10^{-32}$ to $10^{-31}\,e$ cm that comes from strong CP | Proposition 40.5 (ledger row 7) |
 | spontaneous collapse radiation in the underground experiments | §43.3 (`test_655`; ledger row 26) |
-| a species-dependent speed of light, or any Lorentz violation before $O((E/\Lambda)^4)$ | §109.4 (`test_656`; ledger row 163) |
-| an elementary axion, KSVZ's and DFSZ's included, or a CP-odd Higgs particle that couples to quarks | Proposition 40.5 (`test_725`; ledger rows 8, 9) |
+| a species-dependent speed of light, or any Lorentz violation before $O((E/\Lambda)^4)$; astrophysical neutrino flavours that depart from the measured mixing below about $5\times10^{18}$ eV | §109.4 (`test_656`, `test_728` P4; ledger row 163) |
+| an elementary axion, KSVZ's and DFSZ's included, a CP-odd Higgs particle that couples to quarks, or a CP-odd coupling of the Higgs boson to a fermion | Proposition 40.5 (`test_725`; ledger rows 8, 9) |
 | dark energy with $w < -1$, with neither the dark matter's mass nor $G$ changing | Corollary 5.3 (`test_712`; ledger row 5) |
 | an expansion that will end: a cosmological constant that is zero or negative | Proposition 5.8 (`test_712` P15; ledger row 209) |
 
@@ -5472,8 +5518,8 @@ the ledger gives them.*
 
 | row | result | status | routes |
 |---|------------------------------|------------|--------------------------|
-| 7 | $\bar\theta = 0$ | derived | the positive $E^4$ measure (Vafa–Witten premise) |
-| 8 | a fundamental axion (elementary $aF\tilde F$ coupling), KSVZ's and DFSZ's included; a CP-odd Higgs particle that couples to quarks | forbidden | the coupling is odd under the reflection, so a phase; the positive measure excludes it; an elementary field that turns $\arg\det M$ gives the weight the same phase as $\bar\theta$ |
+| 7 | $\bar\theta = 0$ | derived | (P) makes $E^4$'s weights probabilities, so the measure is positive (Vafa and Witten's premise); proved at a finite cutoff for overlap quarks |
+| 8 | a fundamental axion (elementary $aF\tilde F$ coupling), KSVZ's and DFSZ's included; a CP-odd Higgs particle that couples to quarks; a CP-odd coupling of the Higgs boson to a fermion | forbidden | the coupling is odd under the reflection, so a phase; the positive measure excludes it; an elementary field that turns $\arg\det M$ gives the weight the same phase as $\bar\theta$ |
 | 9 | a pseudoscalar coupled to $F\tilde F$ that is a bound state ($\pi^0$, a composite axion) | allowed | the fermion determinant's phase after bosonisation (Fujikawa; Wess–Zumino) |
 | 10 | isotropic birefringence $\beta = 0$ from the base and the Standard Model | derived | #8 |
 | 20 | generations | open | five gates (§48), the fifth: the OS reflection kernel along the advance has rank one per mode, so profiles along the advance cannot multiply species; the triality route closed (row 43, §98) |
@@ -5481,7 +5527,7 @@ the ledger gives them.*
 | 42 | the Standard Model fibre algebra on $(\Sigma^3 \subset E^4)$: $U(2)$ from the Hopf structure, $U(3)$ two ways, the 16-plet with anomalies cancelling, the $\mathbb Z_6$ quotient, one Higgs doublet, quaternion Yukawas | the algebra derived; the identification a lead (unsoldered internal bundle) | quaternions; Pati–Salam; $O(6)\cap Sp(6) = U(3)$ |
 | 43 | triality on $T\oplus T^*E^4$ relates one generation, its mirror and a vector | derived | space $\times$ internal: matter, mirror matter, a vector (§98) |
 | 48 | the minimally coupled scalar's full action per unit advance on the de Sitter stack | open | — |
-| 49 | the size of the baryon asymmetry | open; its sign derived (Prop 4b.6, Prop 38.3) | — |
+| 49 | the size of the baryon asymmetry | open; its sign derived (Prop 4b.6, Prop 38.3) | heavy neutrinos can supply it only through the light neutrinos' own phases (row 211) |
 | 50 | the gauge couplings at the cutoff, $\alpha_s$ among them | hosted (measured, §97); the charges and their ratios derived (row 42) | two-loop running |
 | 51 | the curvature correction to the fermion Jacobian: $E = E_{\rm TF} - \tfrac5{48}\int R\rho$ (§42.3) | derived | the exact shell sums (row 32) |
 | 60 | the Yang–Mills gap on a large walled leaf stays at $\Lambda_{\rm QCD}$, at the wall's actual coupling | open; finite, reflection positive, unique vacuum and a gap on every leaf derived | the Hurwitz lattice (§109.4); Osterwalder–Seiler |
@@ -5489,12 +5535,13 @@ the ledger gives them.*
 | 121 | the density cap $\rho < \sigma$ from the kernel; the instanton floor | derived | the kernel's positivity |
 | 127 | the gauge bosons leave $G$ unchanged | derived | — |
 | 129 | the cosmological constant reduced: the reflection leaf's well is the coefficient-one de Sitter vacuum energy, $w = -1$, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ | derived as a reduction | — |
-| 132 | Yang–Mills on every walled leaf: finite, reflection positive, a unique vacuum and a gap | derived | the Hurwitz lattice with Celmaster's triangle action (§109.4); Osterwalder–Seiler's site reflection; the transfer matrix (Lüscher) |
+| 132 | Yang–Mills on every walled leaf, the lattice built exactly on the closed $S^3$: finite, reflection positive, a unique vacuum and a gap | derived | the Hurwitz lattice with Celmaster's triangle action (§109.4); Osterwalder–Seiler's site reflection; the transfer matrix (Lüscher) |
 | 144 | the charge sum $N_cy_Q + y_L = 0$ from neutrality and the admitted sectors | derived | the weak step's charge; Remark 40.2a; Prop 40.2; $\mathrm{tr}(B-L) = 0$ |
 | 61 | the Higgs quartic at the wall; the wall's vacuum energy through $\mathrm{Str}\,M^2$ and $\mathrm{Str}\,M^4$ | hosted (measured, §97); the Hurwitz lattice's matching moves it by $6.8\times10^{-4}$ | two-loop running |
-| 161 | the neutrino oscillation phase is the advance's share of the four-speed budget: $-m\tau + Et = pL$, $\Delta\phi = -\Delta m^2L/2E$; in a static field $\frac{\Delta m^2}{2E_\infty}\int F\,dr$ | derived | §2's budget; §83's focusing |
+| 161 | the neutrino oscillation phase is the advance's share of the four-speed budget: $-m\tau + Et = pL$, $\Delta\phi = -\Delta m^2L/2E$; in any gravitational field $-\tfrac12\Delta m^2\lambda$, with $\lambda$ the light ray's affine length: flat space, stars and the universe | derived | §2's budget; the $E^4$ kernel at fixed frequency, $\kappa^2 = \omega^2 + m^2$; §83's focusing |
+| 211 | heavy neutrinos have no CP violation of their own: the positive measure needs their couplings real up to CP parities, $Y = VRd$, so their decays' matter excess summed over flavours is zero; the light neutrinos' phases stay free | derived | the seesaw's weight depends on $Y^\dagger Y$ alone (Prop 40.5); real for $Y = VRd$, positive for $Y^\dagger Y$ real, complex otherwise |
 | 162 | QED on the walled leaf: a sharp cut gives the photon a mass of order $e\Lambda$, so §74.2's lattice is the wall for abelian fields too; tree amplitudes, the optical theorem, $g - 2$ and the Lamb shift unchanged to $O(m^2/\Lambda^2)$ | derived | the Ward identity at one loop; §74.2 |
-| 163 | the wall for interacting hosted fields is the Hurwitz lattice ($\mathbb H$'s integers, $D_4$, point group $W(F_4)$) at $1/\Lambda$, the corrugation kept continuous: its symmetry forbids every anisotropic operator through dimension 6, so loops induce no species-dependent speed of light and the first Lorentz violation is $O((E/\Lambda)^4)$; a lattice on the leaf alone shifts $c$ by $O(\alpha)$ (Collins, Perez, Sudarsky, Urrutia and Vucetich 2004), and the hypercubic lattice's dimension-6 terms exceed the cosmic-ray bounds; with the advance along a Hurwitz unit its scalars and gauge fields are reflection positive, and so is the overlap Dirac fermion on its 24 units for $0 < M_0 < 0.58852587$, free and in every reflection-symmetric background tried | derived; open: positivity after the gauge average (the overlap's kernel is not of finite range) | the invariant tensors of $W(F_4)$ (characters, Molien); the 24-cell a 5-design; Osterwalder–Seiler's site reflection; Celmaster's triangle action; Wilson's term lifts its 71 doublers; Neuberger's overlap |
+| 163 | the wall for interacting hosted fields is the Hurwitz lattice ($\mathbb H$'s integers, $D_4$, point group $W(F_4)$) at $1/\Lambda$, the corrugation kept continuous: the only four-dimensional lattice whose symmetry forbids every anisotropic operator through dimension 6 (Dade's nine groups), so loops induce no species-dependent speed of light and the first Lorentz violation is $O((E/\Lambda)^4)$; a lattice on the leaf alone shifts $c$ by $O(\alpha)$ (Collins, Perez, Sudarsky, Urrutia and Vucetich 2004), and the hypercubic lattice's dimension-6 terms exceed the cosmic-ray bounds; with the advance along a Hurwitz unit its scalars and gauge fields are reflection positive, and so is the overlap Dirac fermion on its 24 units for $0 < M_0 < 0.58852587$, free and in every reflection-symmetric background tried | derived; open: positivity after the gauge average (the overlap's kernel is not of finite range) | the invariant tensors of $W(F_4)$ (characters, Molien); the 24-cell a 5-design; Osterwalder–Seiler's site reflection; Celmaster's triangle action; Wilson's term lifts its 71 doublers; Neuberger's overlap |
 
 ## §40. Gauge fields on the leaf
 
@@ -5576,10 +5623,25 @@ kernel it would soften rather than stiffen, which is the wrong reading. The floo
 **Proposition 40.5 (strong CP, and weak CP).** [E4]
 $Q = \frac1{8\pi^2}\int\mathrm{Tr}\,F\wedge F = CS(\sigma_2) - CS(\sigma_1)$ is a boundary
 term along the advance, odd under the reflection, and the weight $e^{i\theta Q}$ is a phase.
+- **What (P) says of the weights.** $E^4$ is space, and its configurations are what there is, so their weights are probabilities:
+  *with the weak fields $W$ and $Z$ off, the weight of every configuration of the remaining fields, fermions integrated out, is
+  real and positive.* The corrugation's measure is of this kind (§34j). In standard field theory the Euclidean measure is
+  reached by continuing from real time, and nothing asks its weights to be probabilities. The weak force acts on one handedness
+  only, so its fermion determinant is complex as soon as the weak field is on. That phase is fixed by the charges and the mixing,
+  it is what parity violation looks like in $E^4$, and it cannot be adjusted. $\bar\theta$ is a different thing, an extra phase that is
+  there with the weak field off. Reflection positivity does not supply this statement, as the third point shows.
 - The $E^4$ measure of the vector-like QCD sector is real and positive in every winding sector at
   $\bar\theta = 0$, Vafa and Witten's premise. So *the positive QCD measure fixes
-  $\bar\theta = \theta - \arg\det(M_uM_d) = 0$.* No axion is needed, and QCD contributes nothing
-  to the neutron's electric dipole moment. ($\theta = \pi$ is real but not positive.)
+  $\bar\theta = \theta - \arg\det(M_uM_d) = 0$ at the wall.* No axion is needed. ($\theta = \pi$ is real but not positive.)
+- **Proved at a finite cutoff.** For overlap quarks, in every gauge field, a quark whose mass varies as $0 < \mu(x) < 2M_0$, as it does
+  with any positive Higgs profile, has a strictly positive determinant; with constant mass matrices the determinant is a positive
+  number times $e^{i\nu\arg\det(M_uM_d)}$, $\nu = n_+ - n_-$. So the weight is positive if and only if $\bar\theta = 0$ modulo $2\pi$. On the Hurwitz
+  lattice the quarks' zero modes count the winding exactly, $n_- - n_+ = Q$, at $M_0 = 0.45$ and $0.58$, inside the reflection-positive
+  range (§109.4). Neither statement uses reflection positivity. (`test_725` P2, P7, P8, C4)
+- **The neutron's moment.** Below the wall the weak force gives back $\bar\theta \sim 10^{-16}$ (Ellis and Gaillard 1979; its logarithm starts at
+  fourteenth order in the weak coupling, Khriplovich and Vainshtein 1994), and it acts on the neutron directly. So the electric dipole
+  moment is expected at $10^{-32}$ to $10^{-31}\,e$ cm (Seng 2015; Mannel and Uraltsev 2012), five orders below the present limit, and a
+  larger one from $\bar\theta$ would kill the premise.
 - The positivity doing the work is the measure's: an advance boundary term is a phase on each leaf's states and
   cancels in $\langle\Theta F, F\rangle$, so reflection positivity alone is blind to it.
 - **No fundamental axion.** A fundamental pseudoscalar $a$ coupled to photons or gluons enters the $E^4$ action
@@ -5592,6 +5654,16 @@ term along the advance, odd under the reflection, and the weight $e^{i\theta Q}$
   the quark determinant, so if phases from there were allowed, $\bar\theta = 0$ would fail. What is allowed is a pseudoscalar
   that is a **bound state**: $\pi^0 \to \gamma\gamma$ is the standard case, and a composite axion is of this kind. A second Higgs
   doublet's CP-odd particle that couples to quarks is excluded by the same phase. (`test_725` P2, P4, C2)
+- **The Higgs boson is CP-even.** A single doublet passes, since its one CP-odd component is the $Z$'s, and its boson then couples
+  to every fermion without a phase. For the tau the mixing angle is measured at $9° \pm 16°$ (ATLAS 2023) and $7° \pm 16°$ (CMS 2026); it
+  should be zero. One doublet is also what the fibre algebra gives (§40.6). (`test_725` P4, C2, C3)
+- **Heavy neutrinos have no CP violation of their own.** In the seesaw, $h\,\bar\nu_LYN + \tfrac12N^T\mathcal CMN$, the weight sees only
+  $Y^\dagger Y$. It is real for every Higgs profile when $Y = VRd$, with $V$ unitary, $R$ real and $d$ diagonal with entries $1$ or $i$: the heavy
+  partners' couplings are real up to their CP parities. For $Y^\dagger Y$ real it is also proved positive. Otherwise its leading CP-odd part is
+  proportional to $\mathrm{Im}[(Y^\dagger Y)_{12}^2]$. So the premise sets the matter excess of heavy-neutrino decay, summed over flavours, to
+  zero. The phases of the light neutrinos' mixing matrix stay free, and with them the asymmetry flavour by flavour. If heavy
+  neutrinos made the matter, the phases that did it are the ones oscillations and double beta decay measure (ledger rows 49, 211).
+  (`test_728` P5, P6, P7, P10, C2, C3)
 - **Weak CP survives.** The CKM phase sits in the relative rotation of the up and down mass
   bases, which has unit determinant and never enters $\det M$. For three generations
   $\det[M_uM_u^\dagger, M_dM_d^\dagger]$ is purely imaginary and proportional to the Jarlskog
@@ -5687,7 +5759,7 @@ $\pm m/a$, $m \ge 2$, each with multiplicity $m^2 - 1$ (`test_630` P3). So:
 - No flat connections or Aharonov–Bohm phases ($\pi_1(S^3) = 0$), and no net magnetic monopole and no
   gravitomagnetic NUT charge ($H^2(S^3;\mathbb Z) = 0$), excluded together (Proposition 40.2; `test_277`).
 - No net electric charge: the Gauss constraint integrates to $\oint_{S^3}\rho\,dV = 0$, so the universe is neutral and
-  every state is a global colour singlet (Remark 40.2a; `test_302`).
+  every state is a global colour singlet (Remark 40.2a; `test_310` P6, `test_634`, `test_3077` P5).
 - The caps: $(E^2 + B^2)/2 < \sigma$ and $B^2/2 < \sigma$ (Proposition 40.3). [OS] The tension continued is Born–Infeld's
   Lagrangian, real only below the wall, so Condition 18.1 is Born–Infeld's maximal field (Remark 5.5).
 - No fundamental axion; an anomaly-induced pseudoscalar coupling is allowed (Proposition 40.5).
@@ -5728,13 +5800,17 @@ the uniform monopole field, whose filled lowest Landau level is the $\beta = 2$ 
 (§67.5; `test_310` P4). The monopole lives on the base $S^2$, where $H^2(S^2;\mathbb Z) = \mathbb Z$; on the leaf the total
 space has none.
 
-**The slip's helicity.** [E4] A homogeneous Hopf slip $A = \Omega\alpha$ has helicity $\int A\wedge dA = 4\pi^2\Omega^2$, one
-unit at $\Omega = 1$ (`test_3025` P7). The leaf it threads is the constant-$\sigma$ slice of §40a.6's form,
+**The slip's helicity.** [E4] A homogeneous Hopf slip $A = \Omega\alpha$ over a round space of threads has helicity
+$\int A\wedge dA = 4\pi^2\Omega^2$, one unit at $\Omega = 1$ (`test_3025` P7). The leaf it threads, at constant $\sigma$ in §40a.6's form, is
 $\gamma + \Omega^2\alpha\otimes\alpha$: a Berger sphere with $\lambda^2 = 1 + \Omega^2$, in $\mathcal U$ only for $\Omega^2 < \tfrac13$
-(where $\det\mathbb M$ meets zero) and realizable only at $\Omega = 0$ (Theorem 15.1, Theorem 102.3). So no leaf carries a
-homogeneous slip, as no leaf rotates rigidly (Corollary 7.3), and its spectral invariants are §102.2's with
-$\lambda^2 - 1 = \Omega^2$, $\eta_{\rm sig} = -\tfrac23\Omega^4$. An inhomogeneous slip's helicity as a quantized Chern–Simons level
-is the lead (ledger row 72).
+(where $\det\mathbb M$ meets zero) and realizable only at $\Omega = 0$ (Theorem 15.1, Theorem 102.3). So no leaf carries it over
+a round space of threads, as no leaf rotates rigidly (Corollary 7.3), and its spectral invariants are §102.2's with
+$\lambda^2 - 1 = \Omega^2$, $\eta_{\rm sig} = -\tfrac23\Omega^4$.
+**A round leaf carries one when the threads spiral.** Let them advance as $X = e^\sigma\exp(\sigma W\xi)\,x$, with $\xi$ the Hopf rotation.
+Every leaf is then round, the lift is the constant $\tfrac12\ln(1 + W^2)$, and the slip is
+$$A = \frac W{1 + W^2}\,\alpha,\qquad \int A\wedge dA = \frac{4\pi^2W^2}{(1 + W^2)^2} \le \pi^2,$$
+a quarter of a unit at most, at $W = 1$ (`test_698` P2, P3; `test_726` P2, C2). An uneven slip's helicity as a quantized Chern–Simons
+level is the lead (ledger row 72).
 
 **§40a.9 Electroweak, and the Higgs.** The frame group's real split and the custodial pattern are §40.6.
 
@@ -5852,12 +5928,13 @@ Higgs; the count of generations is ledger row 20.
     (Proposition 40.5), so the base and the Standard Model give $\beta = 0$.
   - The data: ACT DR6 gives $\beta = 0.215° \pm 0.074°$ (2.9σ, arXiv 2509.13654), consistent
     with the Planck reanalyses at about $0.3°$; the joint ACT–Planck value is $0.277° \pm 0.057°$.
-    Confirmed, it would need a pseudoscalar coupled to photons through a chiral fermion sector,
-    the only coupling the positive measure allows. A sharp test.
+    Confirmed, it would need a pseudoscalar that is a bound state, the only kind the positive measure
+    allows. A sharp test.
 - **One spin structure — Holds.** $\Sigma \cong S^3$ (§§14–16, §26a) and
   $H^1(S^3;\mathbb Z_2) = 0$.
 - **Baryogenesis — the sign derived, the size open (ledger row 49).** KS fixes the sign of an asymmetry
-  (Proposition 4b.6's sign-definite bias; Proposition 38.3's one orientation); its size is ledger row 49.
+  (Proposition 4b.6's sign-definite bias; Proposition 38.3's one orientation); its size is ledger row 49. Heavy neutrinos can
+  supply it only through the light neutrinos' own phases (Proposition 40.5; ledger row 211).
 - **On one leaf the entanglement entropy is the area of $\partial B$ itself** (§34l). Ryu–Takayanagi minimises over
   surfaces in a bulk; the single leaf gives the area law directly.
 - **Dimensional transmutation — Holds, as hosted running.** Standard Model running from
@@ -5903,6 +5980,9 @@ transmutation and §64's #7. Standard theorems are cited where they carry a step
   - Its bivectors' second moment is a multiple of the identity, so expanded in $\varepsilon$ it gives
     $\frac1{2g^2}\mathrm{tr}\,F_{\mu\nu}F_{\mu\nu}$ with the quadratic, cubic and quartic terms above.
   - On the leaf's curvature the lattice is local, at $1/\Lambda$; the curvature enters at $(\Lambda a)^{-2}$.
+  - It is built exactly on a closed $S^3$: the boundary of a four-cube cut into $n^4$ cells, its vertices the integer layers and the
+    centres of its $8n^3$ cubes the half-integer ones, with the same bonds. Every centre has 24 neighbours, and so has every vertex off
+    the four-cube's 32 edges, where the curvature is gathered. (`test_727` P3)
 - **Abelian fields too.** A sharp cut on the leaf's momenta breaks the Ward identity even for QED, giving the photon a
   mass of order $e\Lambda$; the Hurwitz lattice of §74.2, which discretises the advance with the leaf, removes it (§109.2, §109.4). So the wall
   is this lattice for every gauge field.
@@ -5915,7 +5995,9 @@ lies in two adjacent layers (`test_656` P5). So no plaquette has sites strictly 
 The action splits as $A_+ + \Theta A_+$ for the reflection $\Theta$ through a layer (Proposition 4a.2c, §40.1's
 equator), with $\Theta$ acting on links by complex conjugation and the plaquettes inside the layer shared
 half and half. Then $\langle\Theta F, F\rangle = \int d\mu({\rm layer})\,\big\lvert\int F\,e^{-A_+}\big\rvert^2 \ge 0$. **The
-measure is reflection positive** (Osterwalder and Seiler's site reflection, 1978). The two-layer transfer
+measure is reflection positive** (Osterwalder and Seiler's site reflection, 1978), on the closed leaf as on the flat one: with the
+advance along a Hurwitz unit every triangle across a layer is its own mirror image, whatever the leaf's shape, and the couplings
+may vary over the leaf as long as they are constant along the advance (`test_727` P3, P4, C2). The two-layer transfer
 matrix $T$ is positive and self-adjoint, and OS's reconstruction returns $H = -\tfrac1{2\varepsilon}\ln T$ on the
 gauge-invariant Hilbert space (Lüscher 1977). The free scalar on the same lattice passes the same test
 (`test_656` P5).
@@ -5959,8 +6041,10 @@ Commun. Math. Phys. 54, 283 (1977); Osterwalder and Seiler, Ann. Phys. 110, 440 
 
 ## §95. The charge sum from the closed leaf's neutrality and the admitted sectors — Holds (`test_634`)
 
-[E4], with the measured hypercharges hosted. A unit step of the weak Chern–Simons level creates one of each
-left-handed doublet per generation, so it creates hypercharge, and electric charge, $2N_{\rm gen}(N_cy_Q + y_L)$. Every
+[E4], with the measured hypercharges hosted. A unit step of the weak Chern–Simons level creates one
+fermion for each left-handed doublet ('t Hooft's count: nine quarks and three leptons for three generations, $\Delta B = \Delta L = 3$).
+What appears is a weak singlet, so its electric charge is its hypercharge, $N_{\rm gen}(N_cy_Q + y_L)$: one generation's step
+makes $uud\,e$ or $udd\,\nu$. Every
 leaf has zero net charge (Remark 40.2a) and every sector is admitted (Proposition 40.2). Together:
 $$N_c\,y_Q + y_L = 0 .$$
 With $y_Q = \tfrac16$, $y_L = -\tfrac12$ that is $N_c = 3$, the statement $Q(uud) + Q(e) = 0$. It is the mixed
@@ -6007,7 +6091,9 @@ and Higgs masses; here none is put in.
 (§109.4). Its 24-neighbour Laplacian is isotropic through $k^4$, $p^2 = k^2 - (k^2)^2/24 + O(k^6)$, where the
 hypercubic one is not ($-1/12$ on an axis, $-1/48$ on a diagonal). Its one-loop bubble's matching constant is
 $C = 6.06$ (hypercubic: $3.79$), so matching the running above to the lattice at the wall moves the quartic uniformly
-by $(C/2)\,\beta_\lambda(\Lambda) = 6.8\times10^{-4}$, a fifth of its uncertainty. The near-criticality is the
+by $(C/2)\,\beta_\lambda(\Lambda) = 6.8\times10^{-4}$, a fifth of its uncertainty. That gives every loop the scalar bubble's
+constant; with each loop its own the shift is $+0.0014$ (`o14` in `working docs/current/opus_5.6_december_work/`), inside the
+uncertainty too. The near-criticality is the
 measured fact in either scheme; $\lambda(\Lambda) = 0$ needs $M_t = 171.0$ GeV in both.
 
 **The gauge couplings at the wall** (`test_682` P1–P4, Gemini's `test_3060`; ledger row 50). [OS], hosted numbers. The
@@ -6049,8 +6135,22 @@ boson–fermion relation. Generations: ledger row 20, with five gates.
 ### §109.1 The oscillation phase [OS]
 Over a baseline $L$ a mass eigenstate has $t = LE/p$ and proper time $\tau = Lm/p$, so its phase is $-m\tau + Et = pL$
 exactly, and $\Delta\phi_{ij} = -\Delta m^2_{ij}L/2E$: the phase is the advance's share of the four-speed budget ($u_w = m/E$,
-§2), with no factor-of-two ambiguity. Packets separate at $L_{\rm coh} = 2\sqrt2\,\sigma_x/\lvert\Delta v_{ij}\rvert$. In a static field the phase
-is $\frac{\Delta m^2}{2E_\infty}\int F\,dr$, with the focusing factor of §83 ($F = 1$ in vacuum, $1/j$ inside matter).
+§2), with no factor-of-two ambiguity. Packets separate at $L_{\rm coh} = 2\sqrt2\,\sigma_x/\lvert\Delta v_{ij}\rvert$.
+
+**The phase from $E^4$, with no trajectory.** [E4] Between two lines along the advance a distance $L$ apart, the kernel at fixed
+frequency is $\int dw\,e^{i\omega w}G(w, L) = e^{-\kappa L}/4\pi L$ with $\kappa^2 = \omega^2 + m^2$: frequency and mass are two legs at right angles.
+[OS] The quarter turn $\omega \to -iE$ makes it $e^{ipL}/4\pi L$, and the phase above follows. It is Grimus and Stockinger's (1996) field-theory
+result, reached before there is any time. (`test_728` P1)
+
+**One law for flat space, stars and the universe.** [OS] *To leading order in $m^2/E^2$, in any gravitational field,*
+$$\Delta\phi = -\tfrac12\,\Delta m^2\,\lambda,$$
+*with $\lambda$ the affine length of the light ray, its tangent the momentum* (Cardall and Fuller 1997 for the form).
+- Flat space: $\lambda = L/E$.
+- A static star: $\lambda = \frac1{E_\infty}\int F\,dr$, with the focusing factor of §83 ($F = 1$ in vacuum, $1/j$ inside matter). For the
+  uniform star of compactness $C = 2GM/R$, $\chi_R = \arcsin\sqrt C$, it is exact:
+  $E_\infty\lambda = \tfrac32\cos\chi_R\,\ell - \tfrac12R$, $\ell = R\chi_R/\sqrt C$, which is $0.758\,R$ at $C = 0.4$. The deficit is structural: in a
+  proto-neutron star the matter potential is about $10^{10}$ times the mass term, so oscillations do not show it.
+- The universe: $\lambda = \frac1{E_0}\int_0^z\frac{dz'}{(1 + z')^2H(z')}$, which converges, so the phase saturates with distance. (`test_728` P2, P3)
 
 ### §109.2 QED needs the lattice too [E4]
 A sharp cut on the leaf's momenta breaks the Ward identity at one loop even for an abelian field: the photon gets a
@@ -6091,9 +6191,10 @@ $0 < M_0 < M_0^* = 0.58852587$, free across the leaf zone and in every reflectio
   - Continued with the advance as time, that gives $E^2 = p^2 - \tfrac{a^2}{12}(E^4 + \sum_ip_i^4)$, so
     $\eta = -(a^2M_{\rm Pl}^2/12)(1 + \sum_in_i^4)$. At $a = 1/\Lambda$, with $G\Lambda^2 = 6\pi$, $\lvert\eta\rvert$ lies between
     $1/54\pi$ and $1/36\pi$, that is $5.9$–$8.8\times10^{-3}$.
-  - The cosmic rays bound the dimension-6 proton coefficient at $10^{-6}$ in Planck units, $10^{-3}$ in a narrow band
-    (Maccione, Taylor, Mattingly and Liberati 2009). So the hypercubic lattice at the wall is excluded unless its
-    dimension-6 terms are tuned away at every order. (P2, P4, C2)
+  - The cosmic rays bound the dimension-6 proton coefficient at $10^{-6}$ in Planck units, and at $10^{-3}$ in a narrow band where the
+    proton's and the pion's are both negative and nearly equal (Maccione, Taylor, Mattingly and Liberati 2009). The lattice gives
+    every species the same negative coefficient, so it sits in the band and exceeds the bound by a factor of 5.9 to 8.8. It is
+    excluded unless its dimension-6 terms are tuned away at every order. (P2, P4, C2; `test_727` P5)
 - **The Hurwitz lattice passes.** $\mathbb H$'s integers are canon's $E^4$ as the quaternions (§46, §48). Their 24 units
   ($\pm1, \pm i, \pm j, \pm k, \tfrac12(\pm1 \pm i \pm j \pm k)$, the 24-cell and the binary tetrahedral group) have the
   point group $W(F_4)$, order 1152.
@@ -6101,11 +6202,22 @@ $0 < M_0 < M_0^* = 0.58852587$, free across the leaf zone and in every reflectio
     every antisymmetric pair (characters and Molien's series: $N_2, N_4, N_6 = 1, 3, 16$, against $O(4)$'s
     $1, 3, 15$).
   - So **no anisotropic operator exists through dimension 6**. This is exact, at every loop order, with nothing
-    tuned.
+    tuned. It holds with parity broken too: the 576 rotations alone have $1, 4, 26$ against $SO(4)$'s $1, 4, 25$, the same single
+    symmetric extra.
+  - **It is the only lattice that passes.** A lattice's point group lies in one of Dade's nine maximal ones (1965), and a larger group has
+    fewer invariants. Of the nine lattices only $D_4$ has $(N_2, N_4) = (1, 3)$; the hypercubic one, $A_4$ and its dual have $(1, 4)$, and the
+    rest more. An extra tensor of rank 4 allows an anisotropic fermion operator of dimension 6, so every other
+    four-dimensional lattice fails by dimension 6. (`test_727` P1, P2, C1)
   - The 24 units are a spherical 5-design and not a 6-design, so the free dispersion is
     $p^2 - \tfrac{a^2}{24}(p^2)^2 + O(a^4p^6)$. Its $p^4$ term is $O(4)$-invariant, so after OS it is a function of
     the four-momentum squared and on shell shifts $m^4$ only.
   - The first anisotropy is at dimension 8, $O((E/\Lambda)^4)$: below $10^{-34}$ at $10^{20}$ eV. (P1–P4)
+  - That this lattice delays Lorentz violation was used before for scalar fields and the bound on the Higgs mass (Neuberger 1987; Bhanot, Bitar,
+    Heller and Neuberger 1990, 1991).
+  - **Neutrino flavour tests it hardest**, because a term that depends on flavour shifts the phase over the whole path. IceCube's limits
+    (2022) exclude such a term of dimension 5 at the wall by $10^{14}$ and are just reaching dimension 6; the lattice has neither. Its leading
+    term is the same for every flavour and cancels. So the flavours of astrophysical neutrinos follow the measured mixing alone up to about
+    $5\times10^{18}$ eV. (`test_728` P4)
 - **Reflection positivity.**
   - Right multiplication by $(1 + i)/\sqrt2$ maps the Hurwitz units onto the $D_4$ roots. With the advance along a
     $D_4$ axis the layers are its leaves, and every bond joins a layer to itself or a neighbour.
@@ -6124,7 +6236,8 @@ $0 < M_0 < M_0^* = 0.58852587$, free across the leaf zone and in every reflectio
     (Nielsen–Ninomiya). In the continuum the advance is a line and splits chirality cleanly (§4b); discretizing it
     for isotropy makes it a circle.
   - The Hurwitz lattice has 71 doublers, with indices summing to zero (Celmaster and Krausz, Phys. Rev. D 28, 1527 (1983), found the doubling).
-    A Wilson term on its 24 bonds gives every doubler a mass between $2/a$ and $2.67/a$, at the wall. The resulting
+    A Wilson term on its 24 bonds gives every doubler a mass between $4/a$ and $5.33/a$, with $a$ the bond length, at the wall (`test_727` P6; it is
+    $2$ to $2.67$ in the $D_4$ roots' coordinates of `test_657`). The resulting
     Wilson–Dirac operator is $O(4)$-covariant through order $a^3$, while the hypercubic one carries
     $-\tfrac16\sum_\mu\gamma_\mu p_\mu^3$. (P2–P3)
   - *Positivity.* Wilson's hypercubic action at $r = 1$ is reflection positive, exactly (Lüscher 1977; P1). No
@@ -7703,7 +7816,7 @@ is the gravitational wave's energy (Proposition 38.7, ledger row 70).
   Remark 4b.3a's one $\mathbb Z_2$.
 - [OS] Then the Slater determinant is the Vandermonde at $\beta = 2$ (§58.6, `test_305`), with Pauli
   and Thomas–Fermi's $\rho^{5/3}$ (`test_296` P4).
-- The particle is a thick bundle (Theorem 43.1) carrying the spinor's frame (§4b), so exchanging two bundles is a
+- The particle is the node, and the bundle it guides (Theorem 43.1) carries the spinor's frame (§4b), so exchanging two bundles is a
   $2\pi$ twist of one relative to the other (Finkelstein–Rubinstein; cell 23.4, §67.6): the extended-object proof
   applies.
 
@@ -7910,11 +8023,30 @@ bound on it.
 *Checked here: Gemini's solver reproduces §85's refit ($\Delta\chi^2(\Omega_k = -0.002) = 3.25$ against the logged 3.22).*
 
 Closed curvature shrinks the distance to last scattering $D_M(z_*)$ as extra neutrino mass does, so the closed window
-cannot absorb a larger $\sum m_\nu$: it tightens it. On §85's data (DESI DR2 BAO with Planck 2018's distance priors, a
-Fermi–Dirac transition for the neutrinos), with §85's free-curvature distance priors and a flat prior on $\sum m_\nu \ge 0$, the 95% bound falls from $0.111$ eV at $\Omega_k = 0$ to $0.079$ eV at
-$\Omega_k = -0.0015$. The normal ordering ($\sum m_\nu \ge 0.059$ eV) is favoured over the inverted ($\ge 0.099$ eV), and an
-inverted ordering would tighten the window to $\lvert\Omega_k\rvert < 0.0019$, $a_0 > 1.91\times10^{62}\,\ell_p$. Ledger row 74; with the lensing and the full
-likelihood, rows 74 and 76.
+cannot absorb a larger $\sum m_\nu$: it tightens it. On §85's data (DESI DR2 BAO with Planck 2018's distance priors, exact
+Fermi–Dirac densities for the neutrinos), with the free-curvature distance priors and a flat prior on $\sum m_\nu \ge 0$, the 95% limits are:
+
+| curvature | $\sum m_\nu$, 95% (eV) |
+|---|---|
+| flat | 0.195 |
+| closed, $\Omega_k = -0.0010$ | 0.157 |
+| closed, $\Omega_k = -0.0020$ | 0.128 |
+| averaged over the closed side, $-0.006 < \Omega_k < 0$ | **0.167** |
+| averaged over both signs, $-0.006 < \Omega_k < 0.008$ | 0.396 |
+
+Closing the universe more than halves the limit. The preference for the normal ordering ($\sum m_\nu \ge 0.059$ eV; NuFIT 6.0, Esteban et al. 2024) over the inverted
+($\ge 0.099$ eV) is mild, the inverted minimum having 0.62 of its weight, and an
+inverted ordering would tighten the window to $\lvert\Omega_k\rvert < 0.0019$, $a_0 > 1.91\times10^{62}\,\ell_p$. (`test_728` P8, C4; with the priors derived for a
+flat universe, `test_3027`'s, the limits are $0.111$ eV flat and $0.079$ eV at $-0.0015$.)
+
+**One number moves it.** With DESI's own compression of the microwave background the limits are $0.098$ eV (flat), $0.080$ ($-0.001$) and $0.068$
+($-0.002$) as the data stand, and $0.196$ eV (flat) once the 2.2 per cent offset of §85.3 is removed. So the limit is as good as that number.
+(`test_712` P9)
+
+**Where the full data stand.** With the microwave background's lensing and the shape of its spectrum, in flat models, $\sum m_\nu < 0.064$ eV (DESI DR2,
+Elbers et al. 2025), and $0.059$ eV with the newest Lyman-$\alpha$ data (DESI 2026), against oscillations' floor of $0.059$ eV; the same data prefer
+$10^3\Omega_k = 2.1 \pm 1.1$. Both lean against a closed universe with a cosmological constant. The missing fit is the full likelihood, with lensing, at
+$\Omega_k < 0$: if it excluded $0.059$ eV, KS would need a hosted field that evolves. Ledger rows 74 and 76.
 
 ---
 
@@ -8301,7 +8433,7 @@ The classical sector is GR's (§84), so memory and ringdown are GR's, and they a
 | 63 | a wall-adapted displaced stack (cell 35.7 uses fixed observations of the free kernel) | open | — |
 | 64 | whether the advance's angular transfer (the four-ball's Poisson kernel) carries material density | open | — |
 | 65 | whole-leaf branch weights for absolute curvature (row 36) | open | — |
-| 72 | the slip's helicity $\int A\cdot B$ as a Chern–Simons level (Moffatt; the Hopf rotation as a Beltrami field) | lead | the homogeneous Hopf slip: helicity $4\pi^2\Omega^2$, its leaf Berger with $\lambda^2 = 1 + \Omega^2$, realizable only at $\Omega = 0$, so no leaf carries it (§40a.8, `test_3025` P7) |
+| 72 | the slip's helicity $\int A\cdot B$ as a Chern–Simons level (Moffatt; the Hopf rotation as a Beltrami field) | lead | the homogeneous Hopf slip: helicity $4\pi^2\Omega^2$, its leaf Berger with $\lambda^2 = 1 + \Omega^2$, realizable only at $\Omega = 0$, so no leaf carries it over a round space of threads; a round leaf carries a spiralling one, helicity $4\pi^2W^2/(1 + W^2)^2 \le \pi^2$ (§40a.8, `test_3025` P7, `test_698`) |
 | 130 | the conformal Fisher coefficient $d^2/(d+1)$ is $\sigma$'s 9/4 only in $E^4$; one leaf, one number | derived | the conformal Fisher ladder $d^2/(d+1)$ (§69.3); Route 2 in every dimension and the bathtub principle (§71.2–§71.3); the tilt's information read two ways (§71.4); the $d$-leg star's length less its effective resistance, crossing the complete-graph tensor ladder $d^2/4$ only at $d = 3$ (§69.3, `test_651`, `test_688`, `test_3093`); the two ladders are one space's scale and lowest note |
 | 131 | the octality matrix: thirty-seven objects in thirteen fields; every cell of rows 1–30 in fields 1–8 read; four cells of rows 31–37 there have no reading; fields 9–13 (twistors, optimal transport, contact geometry, quantum information, elasticity): 114 cells checked by name, 3 proved, 32 stated, 21 leads, 15 without a reading | derived | the stage operator $\sqrt{D_0}$ under every row (§78.1); the cells rederived from KS's own objects (§65–§67); the matrix as a graph (§86); fields 9–13 by `test_3071`, `test_3072`, `test_3073`, `test_685` |
 | 164 | cell 35.8 at the self-dual point: $E_4(i)$'s lemniscatic values, $\sum\sigma_3(m)(1/m + 1/2\pi m^2)e^{-2\pi m} = \pi/1440$, and $\pi^{-s}\mathcal M[\mathcal E](s) = \tfrac18(s^2 - 1)\Lambda(2 + s)\Lambda(2 - s)$; $\mathcal E$ is strictly convex in $\ln u$, so $u = \pi$ is its only stationary point; the duality exists only for $d = 3$ and only for the leaf's own field | derived | Ramanujan's self-dual identity; $\sum\sigma_3(m)m^{-w} = \zeta(w)\zeta(w - 3)$; duplication and the functional equation |
@@ -9696,10 +9828,10 @@ change to any object has to be checked against every line it carries.
 | **$\ell = 1$** | Obata's diffeomorphism, GR's gauge mode; restacking; de Sitter's four boosts (Proposition 4a.2c); the tie's zero (§24.8); the missing mass and density dipoles (`test_271`); the bounce (`test_265`); Theorem E's canal drift, its amplitude free (§24, §90); Szekeres's whole angular budget (Corollary 21.5); the harmonic mass cannot source on a closed leaf, as $\ell = 0$ is for charge (Remark 40.2a); moving between observers' patches (§46); the ideal of BMS and the zero of Bondi's memory operator (§106) |
 | **the Flamm leaf** | the horizon; the surface gravity (Proposition 30.1); ER=EPR as one leaf with two sheets (Proposition 41.1); the throat as the only closed minimal surface; the Page curve, turning at $\sqrt{\beta/(1+\beta)}\,M_0$ (Proposition 41.3); with a lump on the round leaf, GR's static radius in Kottler (Remark 28.4); least slip as Hamilton's principle, $\Phi_N = -\tfrac12\lvert\nabla w\rvert^2$ (Remark 25.8); Penrose on the closed leaf (§105.2); Wald's charge $TS = M/2$ (§105.3); no echoes (§105.5) |
 | **Gauss and Codazzi** | realizability; chiral flatness of $A^\pm$ (Theorem 38.1); the scalar/tensor divide (Paper VI); the Standard Model fibre algebra (§40.6); generalized Killing spinors (Bär–Gauduchon–Moroianu, Remark 38.4); the coset parallel with the Higgs vacuum manifold (§48); Bianchi IX excluded by algebra alone (Theorem 15.1(a′)); one parallel spinor (§93.1); TT-ellipticity wherever $R \ge 0$ (§88.2); the rotation curve reading the static leaf (§39.4); the Gauss map as a Skyrme field (Remark 34g.7); the Kerr leaf's $\det\mathbb M < 0$ (Theorem 32.4a); $(df\otimes df)^{TT} = 0$ as a Codazzi condition (§100) |
-| **the Steiner ladder** | gravity's terms as rungs (§34); only the even rungs in the measure (§34a); the four thermodynamic quantities and $E - TS - F = 0$ (§34f); the round leaf from Alexandrov–Fenchel equality (§34g); the arrow, $dW_k/da \ge 0$ (§34h); Alexandrov–Fenchel as the Hodge index theorem, the form of Weil's positivity on the stack (§54.8, §69.5, ledger row 53); the flat ambient forced (§94); Alexandrov–Fenchel as the Steiner quartic's Newton inequalities (Remark 34g.6); the deficits at every amplitude and Noether's two theorems (§104); the collapse's ladder (Proposition 29.4) |
+| **the Steiner ladder** | gravity's terms as rungs (§34); only the even rungs in the measure (§34a); the four thermodynamic quantities and $E - TS - F = 0$ (§34f); the round leaf from Alexandrov–Fenchel equality (§34g); the arrow, $dW_k/da \ge 0$ (§34h); Alexandrov–Fenchel as the Hodge index theorem, the form of Weil's positivity on the stack (§54.8, §69.5, ledger row 53); the flat ambient forced (§94); Alexandrov–Fenchel as the Steiner quartic's Newton inequalities (Remark 34g.6); the deficits at every amplitude and Noether's two theorems (§104); the ladder of stars at rest (Proposition 29.4); the entropy rung as the first moment of the mass (§104) |
 | **the corrugation as one field** | $G$ (Route 2); both tensor polarizations (Remark 34j.8); the area law as entanglement, $S = A/4G$ (§34l, Proposition 41.2); the stretch quantum, massless because the tension is the zero-point energy (Remark 34k.4); Weinberg–Witten not applicable, Lorentz invariance being reconstructed below the wall (§109.4); corrugations at exactly $c$ (Remark 34j.7); Riemann's $\zeta$ in its spectrum (Proposition 44.2); the only radiation, two helicity-2 modes, with the quadrupole formula and the binary pulsars (§84); counting its modes gives $G$ (Remark 34j.11); one normal field with the lift, at second order (§34ca); evaporation's gravitational channel, which with the photons sets the Page turnover (Proposition 41.3); the induced action to Einstein's equations (Theorem 34k.10); BMV with no graviton pole (§108); memory and ringdown (§106) |
 | **the lift** | Newton (Proposition 42.1); the gravitoelectric potential, the clock rate after OS (§42.4); the Liouville field (§42.1); Diósi–Penrose's energy as the Dirichlet energy of two lifts (§43.3); the field conjugate to $s$ (§54.7); the comoving curvature perturbation and $\delta N$ (§63); the dents' energy $E - 2TS$ (§104); spectral dimension 2 (§96); its Lévy measure, with the trivial zeros as the curvature shift (§54.10) |
-| **the slip** | the gravitomagnetic potential, the velocity after OS (§42.4); the vorticity of the congruence (§42.4); the wavefunction's phase, $u_\flat = -dS$ (Theorem 43.1); frame dragging is half its curl, and it is constrained, so it never radiates (§84); a homogeneous Hopf slip has no leaf (§40a.8); around a star, the drift reading $Q - Q_{\rm Kerr}$ (Theorem 33.2) |
+| **the slip** | the gravitomagnetic potential, the velocity after OS (§42.4); the vorticity of the congruence (§42.4); the wavefunction's phase, $u_\flat = -dS$ (Theorem 43.1); frame dragging is half its curl, and it is constrained, so it never radiates (§84); a homogeneous Hopf slip has a leaf only when its threads spiral (§40a.8); around a star, the drift reading $Q - Q_{\rm Kerr}$ (Theorem 33.2) |
 | **the node map's Jacobian** | the quantum pressure (Fisher information); the Fermi pressure and Pauli exclusion; Das–Jevicki's cubic term; Thomas–Fermi on the leaf (Theorem 42.2); with the crossing density, Schrödinger, Born and Madelung (Theorem 43.1); the node as the particle, forced by no signalling (§108.3); the conditional wavefunction (§43.3); Tsirelson's bound (§108) |
 | **the closed leaf** | no net charge (Remark 40.2a); no monopoles, no NUT charge (Proposition 40.2); the gauge gap $2/a$ (Proposition 40.1); the dent law as GR's closed-FRW operator (Remark 31.3); the quantum Jeans threshold (`test_298`); one spin structure (§53); the charge sum $N_cy_Q + y_L = 0$ (§95); the closed window on $\sum m_\nu$ (§110); Weinberg's soft factor finite (§106); simple connectivity as causality (§75) |
 | **de Sitter's weight and its reflection leaf** | Euclidean de Sitter as $S^4$ with the leaf as its equator (Proposition 4a.2c); Yang–Mills on the stack as Yang–Mills on $S^4$ (§40.1); the inflaton's home, the Pöschl–Teller well (Proposition 4a.2d); the static horizon at $\chi = \pi/2$ (§46); the scalar side of $G$'s field content (§50); Bunch–Davies the only vacuum (Proposition 4a.2); the inflaton's positivity with a mass (Proposition 4a.2g); the observed cosmological term, $\Lambda_{\rm obs} = 3/\ell^2$ (§70.1, Theorem 34k.10) |
@@ -9756,7 +9888,7 @@ fields 9–13. Rows 1–30 carry a reading in every cell of the first; the cells
 | **3. the wall** (Condition 18.1, §34j; $a = 1/\Lambda$) | $\lvert\nabla f\rvert < 1$; every configuration smooth (`test_301`); below $\Lambda a = \sqrt8$ only $E^4$'s dilation and translations fit under it, so the first leaves are round (row 24) | $G = 6\pi/\Lambda^2$ and $\sigma = 9/4$ for the step (§62); Ceiling–Flamm (Remark 34j.10); a firewall at the ceiling density would turn the leaf edge-on outside itself (row 25); horizon shear freezes at the wall, $\ell(\ell + 1) \le 6S$, so the quadrupole freezes at one nat (§105.4; `test_3028`) | reflection-positive cutoff (Remark 34j.7); the photon's $2\lambda_m$, no Einstein–Hilbert term (§49); the caps (Prop 40.3); for interacting fields the wall is the Hurwitz lattice at $1/\Lambda$ ($D_4$, $W(F_4)$): no anisotropic operator through mass dimension 6 (its lowest anisotropic invariant is totally symmetric of rank 6, entering first at mass dimension 8), the first Lorentz violation at $O((E/\Lambda)^4)$, gauge fields and scalars reflection positive by site reflection (§109.4, §74; `test_656`); a sharp cut gives the photon a mass of order $e\Lambda$, so QED takes the lattice too (§109.2); the wall's vacuum energy sees hosted masses through $\mathrm{Str}\,M^2$ and $\mathrm{Str}\,M^4$, Veltman's combination $-0.152$ there, and the Higgs quartic there is measured, $-0.0099 \pm 0.0036$ (§97; `test_636`, `test_665`); an accelerated detector clicks at Unruh's rate while its modes stay under the wall, so its total excitation is finite (Remark 4.3a; `test_3021` P7) | no pointwise cap: near a simple node $\lvert\mathbf v\rvert = \hbar/mr$ for any smooth $\psi$; the wall keeps $\psi$ smooth and caps circulation on great circles at $N - 1$ (8.4) (§67; `test_310` P9) | [OS] continued, the tension is $\sigma\sqrt{1 - \lvert\nabla f\rvert^2}$: a spacelike brane's area and Born–Infeld's electrostatic Lagrangian, real only below the wall, so Condition 18.1 is Born–Infeld's maximal field (Remark 5.5) *(§42.1's Liouville wall is the tension's volume term, row 15)* | the step is the maximum-entropy weighting under the hard bound (§62); the gravitational configuration space starts at dimension zero (row 24); the local temperature one cutoff length from every horizon is $\Lambda/2\pi$, 't Hooft's brick wall (Proposition 41.5; `test_3033` P6) | smooth and discrete at once (§58.4); the step as Shannon's maximum under a bound (§62) | with the step, the end of evaporation sits at $-\zeta(-1)$ (row 13, §62) |
 | **4. the lift** $\zeta = \delta\ln a$ (§42.1, §42.4, §63) | the leaf's conformal factor $e^{2(\sigma+\zeta)}$; the radial dent; the leaf's one normal field is the lift at first order and the corrugation at second, and at fixed four-volume its second variation is the dent operator (§34ca; `test_662`) | Newton near each node (Prop 42.1); the gravitoelectric potential (§42.4); **the comoving curvature perturbation $\mathcal R$: the dent law is $\delta^{(3)}R = -(4/a^2)(\nabla^2 + 3K)\mathcal R$, and the lift is $\delta N$ (§63)**; the microwave sky's $\mathcal R \approx 4.6\times10^{-5}$ is a lift pattern (§64.1); inside matter too, where the Flamm tilt is the inner mass's potential and the outer shells add the rest (§82, §83) | [OS] the inflaton's fluctuation written on the leaf by $\delta N$, $\mathcal R = -H\,\delta\phi/\dot\phi$: the inflaton is the source and the lift the carrier (§63, §64.1) | the collective field of the node density; Bohm's $(\rho, S)$ tied to it through $\rho$ (§59) | the Liouville field (§42.1); Das–Jevicki's collective field (§42.3) | $\ln a$ is conjugate to $s$: $\xi'/\xi = \langle\ln a\rangle$ (§54.6) | a continuous field that encodes discrete node positions; a lift $\varepsilon f$ is read through the native measure with Fisher information $\tfrac23n^2$ per level, $\tfrac23$ per shape mode (§69; `test_311` P2); across the band, levels two apart add $\tfrac43(n+1)^2$ to the joint information, $I_N = \tfrac23\sum n^2 + \tfrac43\sum(n+1)^2$ (§78; `test_314` P7) | $a^s$ as exponentials of the lift on $\mathrm{Re}\,s = \tfrac12$ (§54.7); the counterterm $P(w)$ as the lift's response (Proposition 44.4) |
 | **5. the nodes and the Jacobian** (§42.3, Thm 42.2, Thm 43.1) | worldline crossings, $\dim\Gamma + \dim\Sigma - 4 = 0$ | the source $\delta\rho$ of the closed-leaf Gauss law (row 28); the quantum Jeans threshold: with GR's local gravity the $\ell = 2$ mode is stable for $\rho_0 < 4\hbar^2/\pi Gm^2a^4$ (`test_298` P4) | $\psi = \sqrt\rho\,e^{iS}$; Pauli exclusion, with Fermi statistics fixed by forward positivity (row 23); Thomas–Fermi $\rho^{5/3}$; Thomas–Fermi on the leaf exact to $25/12K^2$, with the curvature correction $-\tfrac5{48}\int R\rho$ (§42.3; `test_609` P8) | the bundle's worldlines are Bohm's trajectories and the node moves along one; $Q$ is the Jacobian (§59); the node is the particle, forced by no signalling: a gravitating, collapsing bundle would signal by $\tfrac14(F_L - F_R)^2$ (§108.3); a measurement's outcome is the conditional wavefunction given the leaf's one configuration, with no rate and no noise (§43.3; `test_655`) | the $c = 1$ string's free fermions; Das–Jevicki's $\rho^3$ (Theorem 42.2) | quantum and Fermi pressure as Jacobians of the measure | $J = dH/dt$ (de Bruijn); Cramér–Rao gives Heisenberg (§58.1–2); several nodes: Fisher superadditivity on $(\Sigma^3)^N$, and Tsirelson's bound (§108; `test_3023`) | (target, RH) the Vandermonde at $\beta = 2$: Montgomery–Dyson, if the zeros' heights are the nodes (§58.6) |
-| **6. Frobenius and the slip** $\mathbf A$ (§§7–9, Remark 25.8, §42.4) | $u_\flat \wedge du_\flat = 0$ with $u_\flat = -dS$; the tangential shift; a homogeneous Hopf slip $A = \Omega\alpha$ makes the leaf Berger with $\lambda^2 = 1 + \Omega^2$, realizable only at $\Omega = 0$, so no leaf carries it, as none rotates rigidly (§40a.8; Corollary 7.3) | $\omega = 0$ for dust and radiation (§53); $\mathbf B = \nabla\times\mathbf A$, the vorticity; least slip as Hamilton's principle; the microwave dipole, $\lvert\dot V\rvert < \dot a$ (Remark 25.8); $\lvert\dot V\rvert < \dot a$ is the timelike condition in the space of leaves (§77.6(b)), and concentric placement is also where two leaves share the least information (row 35); the three are one principle, the native measure's conformal invariance (§80); around a star the free-fall drift reads $Q - Q_{\rm Kerr}$, and in Kerr there is none (Theorem 33.2; `test_619`, `test_621`) | $\pi_1(S^3) = 0$: no Aharonov–Bohm phases; no NUT charge (Prop 40.2); the homogeneous slip's helicity is $\int A\wedge dA = 4\pi^2\Omega^2$ (`test_3025` P7); (lead) an inhomogeneous slip's helicity as a quantized Chern–Simons level (row 72) | the guidance velocity $\mathbf v = \nabla S/m$, and continuity (§59) | the velocity potential conjugate to the collective field, Das–Jevicki's $\tfrac12\rho(\partial\Pi)^2$ (§42.3) | rigid rotations never decay (§45.1) | the phase part of the momentum: $\lvert\nabla\psi\rvert^2 = \rho\lvert\nabla S\rvert^2 + \lvert\nabla\rho\rvert^2/4\rho$ (Theorem 43.1) | least slip keeps the reflection exact (§44.5) |
+| **6. Frobenius and the slip** $\mathbf A$ (§§7–9, Remark 25.8, §42.4) | $u_\flat \wedge du_\flat = 0$ with $u_\flat = -dS$; the tangential shift; a homogeneous Hopf slip $A = \Omega\alpha$ makes the leaf Berger with $\lambda^2 = 1 + \Omega^2$, realizable only at $\Omega = 0$, so no leaf carries it over a round space of threads, as none rotates rigidly, while a round leaf carries a spiralling one with helicity at most $\pi^2$ (§40a.8; Corollary 7.3) | $\omega = 0$ for dust and radiation (§53); $\mathbf B = \nabla\times\mathbf A$, the vorticity; least slip as Hamilton's principle; the microwave dipole, $\lvert\dot V\rvert < \dot a$ (Remark 25.8); $\lvert\dot V\rvert < \dot a$ is the timelike condition in the space of leaves (§77.6(b)), and concentric placement is also where two leaves share the least information (row 35); the three are one principle, the native measure's conformal invariance (§80); around a star the free-fall drift reads $Q - Q_{\rm Kerr}$, and in Kerr there is none (Theorem 33.2; `test_619`, `test_621`) | $\pi_1(S^3) = 0$: no Aharonov–Bohm phases; no NUT charge (Prop 40.2); the homogeneous slip's helicity is $\int A\wedge dA = 4\pi^2\Omega^2$ (`test_3025` P7); (lead) an inhomogeneous slip's helicity as a quantized Chern–Simons level (row 72) | the guidance velocity $\mathbf v = \nabla S/m$, and continuity (§59) | the velocity potential conjugate to the collective field, Das–Jevicki's $\tfrac12\rho(\partial\Pi)^2$ (§42.3) | rigid rotations never decay (§45.1) | the phase part of the momentum: $\lvert\nabla\psi\rvert^2 = \rho\lvert\nabla S\rvert^2 + \lvert\nabla\rho\rvert^2/4\rho$ (Theorem 43.1) | least slip keeps the reflection exact (§44.5) |
 | **7. the Paneitz kernel and the well** (Prop 4a.2d, §50, §58.6) | $D(D+2)$ is the Paneitz operator; the depth-2 Pöschl–Teller well on the reflection leaf; on one leaf its covariance is $(A_P/4)P_3^{-1}$ with $P_3 = \sqrt{D_0}(D_0 - 1)$, Branson's order-three operator (§78.1); on TT tensors $P_3/\sqrt2$ is the realizability obstruction's singular value (31.8) and $-P_1P_3/16$ is $J$'s Hessian (36.8) (§79); the lift's fourth-order kernel has spectral dimension 2 at short scales, the 2 of the triangulations and asymptotic safety (§96; `test_635`) | the inflaton's home, $n_s - 1 = 2(1-s)$ (§45.3): the observed tilt is written through it (§64.1); a minimal scalar's Einstein–Hilbert-shaped term (§50); the observed cosmological term is this well, $\Lambda_{\rm obs} = 3/\ell^2$ with coefficient one and $w = -1$, the tension not gravitating (§70.1, Theorem 34k.10; `test_669` P3) | Riegert's anomaly action; $G_{\min} = G_{\rm conf} + 2G_P$; with de Sitter's weight the covariance is Bunch–Davies for every $m^2 + 12\xi > 0$ (Props 4a.2, 4a.2g; `test_670`) | the Paneitz lift pushed through the Gauss map: $C_{\rho,n} = A_Pc^2(n^2-4)^2/4n(n^2-1)$; $\delta E_F/\delta\rho = Q$, so $C_{Q,n} \propto (n^2-1)(n^2-4)^2/n$; the amplitude is the primordial one, $A_P = 8\pi^2A_s = 1.7\times10^{-7}$ (§45.3, §63) (§66, §67; `test_309` P1) | the four-dimensional Coulomb gas; Dyson's circular log-gas on a great circle (§58.6); $P_3$'s critical Liouville equation, $P_3\omega + 2 = 2e^{3\omega}$, is solved by the log of the leaf's conformal family (Beckner–Onofri; row 12, §78.2) | the leaf is Haldane's monopole bundle: its holomorphic level-$n$ harmonics are the lowest Landau level on the Hopf base, and filling it gives the $\beta = 2$ plasma, $\lvert u_iv_j - u_jv_i\rvert^2 = (1 - n_i\cdot n_j)/2$; the field is the vorticity of a Clifford rotation, curl $\xi = 2\xi$ (§67; `test_310` P4) | on a great circle the Paneitz energy is minus Voiculescu's free entropy of a unitary, $\iint\ln\lvert e^{is} - e^{it}\rvert$, zero (maximal) for the uniform measure (§67; `test_310` P5) | (target, RH) a log kernel among the zeros' heights, if they are nodes (§58.6) |
 | **8. ignitions minus the continuum** (Remark 34j.9, Prop 44.3, §54.2–3) | harmonics igniting at $\Lambda a_n = n$, steps $\ln n$ | the $R^2$ rung's $1/(8a)$ lives below the lowest mode (§51) | the conformal zero-point sum, $\tfrac12\sum n^3 \to \zeta(-3)/2a$; $31/(240a)$ by Euler–Maclaurin (§51, row 27); it is the vacuum energy of the advance's oscillators $d\Gamma(\sqrt{D_0})$ (§78.3) | a band-limited $\psi$ winds at most $N - 1$ times on a great circle; there is no general nodal or loop bound: six hyperplanes give 52 nodal domains at degree six on $S^3$ (§65; `test_308` P10) | the $c = 1$ genus-two coefficient, $-1/240 = B_4/8$ (§42.2) | Stefan–Boltzmann's $\zeta(4)$ through the functional equation (Proposition 44.2); the information two leaves share is $\tfrac12\ln Z(2u)$ of those oscillators, and without the wall it is Stefan–Boltzmann's $\pi^4/720u^3$ at small separation (§78.3; `test_314` P4); with the full field the expansion stops after it, at $-\zeta(3)/8\pi^2 + u/240$ (35.8, §86) | each ignition adds $n^2$ degrees of freedom; the count to the wall is $\approx(\Lambda a)^3/3$ (§58.4) | $\zeta(w)$ as the discrete sum minus its continuum (§54.2); the zeros' Bragg peaks at $\ln p^m$: Dyson's quasicrystal (§54.3, §58.7); the lift's second variation is the pairs and the ignitions minus the continuum, a positive Lévy measure, and the trivial zeros' term is Proposition 44.3's curvature offset (§54.10; `test_663`) |
 | **9. the Steiner ladder** (§34) | quermassintegrals; $dW_k/da = (k+1)W_{k+1}$; Alexandrov–Fenchel, equality at the round leaf (§34g); in support form $W_k = \int\sigma_{3-k}(\nabla^2h + h\gamma)\,d\Omega$ (row 33); only in $E^4$ is the advance a change of scale, the leaves similar, so the flat ambient is forced (§94; `test_633`); Alexandrov–Fenchel is the Steiner quartic's Newton inequalities, all equalities at the round leaf's fourfold zero (Remark 34g.6; `test_661`) | gravity's terms as rungs (§34); the round leaf selected (§34g); positive mass and Penrose as boundary terms, with Minkowski's inequality on the throat (row 29); at every amplitude $W_2^2 - 3W_1W_3 = 6\pi^2a^2\int\zeta(B^2 - 4)\zeta$, and every rung's gradient is conserved by Noether's second theorem (§104; `test_3017`, `test_3020`); collapsing dust on the closed leaf raises every rung but $W_3$ by one common factor (Prop 29.4; `test_3033` P12) | the bulk/boundary parity grading (§34a, §34i) | $W_3$ is topological: one leaf, no Many-Worlds (Prop 43.2) | the tension rung, $\propto e^{4\sigma}$, is the Liouville wall: Liouville's cosmological term (§42.1) | $E - TS - F = 0$; the second law as monotone Hadwiger, from a start with no shape (row 24); $T = 3\int\sigma_3/(2\pi\int\sigma_2)$ (§§34f–h); along the advance $T$ falls as $1/a$ while $S$ grows as $a^2$, all heat, and a bath of evenly spaced modes cools in step: $T_{\rm bath}/T$ is a constant of the advance (§81); the first law's temperature is geometric only in the flat ambient (§94) | the entropy rung $S = \int\sigma_1dV/4G$ (§34f) *(§34l's area law is entanglement across a 2-surface, a different object)*; it is $(W_0/4G)\,dH_{\rm uniform}/d\delta$, the leaf's volume times the first variation of a uniform density's entropy (37.7) | Alexandrov–Fenchel, the Hodge index theorem, as Weil's positivity: Weil's form is the deficit of the stack's form of pairs and ignitions, Pólya's kernel the round leaf (§69.4–§69.5, ledger row 53) |
@@ -9778,7 +9910,7 @@ fields 9–13. Rows 1–30 carry a reading in every cell of the first; the cells
 | **25. horizons** ($\theta = 90°$; §46, Prop 30.1, Remark 34j.10) | where the leaf's normal is at $90°$ to mine: the Flamm turning point, the slope wall, the ceiling ball; a relative angle, not a curvature spike (§46) | Schwarzschild's $r = 2M$ and de Sitter's static horizon at $\chi = \pi/2$; surface gravity is the vertex curvature (Prop 30.1); Ceiling–Flamm, $R_{\rm crit} = 1/\Lambda$; no firewall (§64.3 #6) | [OS] the Euclidean angle about the horizon is the turning in §46's plane, and its period gives $T = \kappa/2\pi$ (§30); for the round leaf itself $aT = 1/2\pi$ in advance units, the de Sitter temperature of the space of leaves (§81); the observer hovering at a horizon sees $T_U/(T_H/N) \to 1$: one circumference for every stationary temperature (§46; `test_3021` P4) | the infalling leaf threads $r = 2M$ (§29); the guidance field is regular across it | → 13.5: not Liouville's reflection (§67) | $\beta = 8\pi M$; the Page turnover (Prop 41.3); a ceiling-density layer on the horizon outweighs the hole by $6\Lambda M$, so it would turn the leaf edge-on outside itself (`test_307` P6) | past my horizon is $E^4$ for me (§46): no channel from there; the Page curve returns the information (Prop 41.3) | → 13.8, 26, 27, 30.8 |
 | **26. the stage operator and its heat trace** (Prop 4a.2d, Prop 42.1, Prop 44.2, §62) | $-\Delta + 1$ on the unit $S^3$: levels $n^2$, degeneracy $n^2$; conjugated by $\sin\chi$, $-d^2/d\chi^2$ (Prop 42.1); $\sqrt{D_0}$ is Branson's order-one conformal operator, and $2\sigma a^2\sqrt{D_0}$ is the native measure's one-leaf precision, the two-sided Dirichlet-to-Neumann map (§66; `test_309` P3); every operator of rows 4, 7, 12, 22, 28 and 33 is a function of it (§78.1) | the $+1$ is $R/6$: the heat kernel's first coefficient, and the curvature shift in $\lambda = n^2 - 1$ that makes $G$ (`test_307` P4); with it the wave equation on the Einstein static universe obeys Huygens' principle: $\partial_t^2 + D_0$ carries a flash as a sharp shell that refocuses at the antipode at $t = \pi$, where $-\Delta$ alone leaves a tail (`test_705` F2) | Schwinger's $\ln\det = -\int\frac{dt}t\,\mathrm{Tr}\,e^{-tD}$; four-dimensional conformal coupling is $R/6$; the zonal determinant is $2\pi$ (§62) | the zonal quantum potential is $Q = -\frac{\hbar^2}{2ma^2}(u''/u + 1)$ with $u = \sin\chi\sqrt\rho$: the stage operator's conjugation (§65; `test_308` P4); Fock's hydrogen (1935): in stereographic momentum space the Coulomb kernel is $E^4$'s Green function on $S^3$, which is $(2\sqrt{D_0})^{-1}$, eigenvalue $1/2n$ on level $n$, so $E_n = -1/2n^2$, with Laplace–Runge–Lenz's $SO(4)$ and the shells $2n^2$ (`test_705` F1) | the zonal reduction carries the $c = 1$ relation onto the leaf (Prop 42.1, row 16) | the trace $\sum n^2e^{-n^2t}$ is a partition function whose high-temperature series stops at the Weyl term, $(\sqrt\pi/4)t^{-3/2}$ up to terms of order $t^{-5/2}e^{-\pi^2/t}$ (`test_307` P4; the prefactor, §86.4 and `test_323` P9); the shared information stops for the same reason, a modular transformation, $E_4$'s rather than theta's (35.8); its generator is $D_0$, while the many-occupation trace of $d\Gamma(\sqrt{D_0})$ is row 20's Bose partition function (§78.3); the leaf's free energy in closed form, $F(\nu) = \zeta(3)/4\pi^2 - \pi\nu^3/6 - \pi\int_0^\nu t^2dt/(e^{2\pi t} - 1)$, a Bose integral at the ladder's temperature (§99; `test_638`), and what two leaves of the history share is a sum of one-leaf free energies over the harmonics of the doubled gap, $\sigma_3(m)$ counting harmonic times winding (§99; `test_660`) | the native measure's one-leaf entropy: $\zeta_P(s) = (2\sigma a^2)^{-s}\zeta(s-2)$ vanishes at $0$, so its finite part is $\tfrac12\zeta'(-2) = -\zeta(3)/8\pi^2$ for every leaf, $\sigma$ and normalisation, and the walled sum's constant (Glaisher) (§67; `test_310` P2); the same constant is the information two leaves share at small separation, less its leading term (35.8, §86), and the $\zeta(3)$ of Ramanujan's formula, whose twice-differentiated form that expansion is (§86.4; `test_323` P8) | the zonal trace's Mellin transform is $\Gamma(s)\zeta(2s)$: Riemann's $\Gamma$ (§62); the spectral zeta $a^{2s}\zeta(2s-2)$ (Prop 44.2); Pólya's kernel is $(\partial_u^2 - \tfrac14)$ of its half-density trace, and $\Phi$ is the ignition comb convolved with one mode's kernel, so every zero is the comb's (§69; `test_311` P4); $\Phi$ is the one positive direction of the pairs-and-ignitions form, $P(\Phi, f) = 2A(\Phi)A(f)$ and $P(\Phi, \Phi) = \tfrac12$ (§69.4; `test_664`) |
 | **27. Bernoulli numbers** ($B_2 = 1/6$, $B_4 = -1/30$; §49, §51, §62) | Euler–Maclaurin on the mode sums: $31/(240a) = 1/(240a) + 1/(8a)$, the boundary term plus $[0, 1]$ (§51) | the curvature shift $R/6$, with $B_2 = 1/6$; the end of evaporation at $1/12 = -\zeta(-1)$ (§62) | $\zeta(-3) = 1/120 = -B_4/4$: the conformal Casimir $1/(240a)$; the photon's $11/120$ and $-19/120$ (§49) | uniform Casimir terms are phases only, so no direct force; their shape dependence is Riegert's anomaly action (7.3), acting through the metric (→ 17.4) (§67) | the $c = 1$ genus expansion's Bernoulli coefficients; genus two's $-1/240 = B_4/8$ (§42.2) | $S_{\rm end} = 1/24$ nat; Stefan–Boltzmann's $\zeta(4) = \pi^4/90$ (Proposition 44.2) | the hole's last entropy, $1/24$ nat $= -\zeta(-1)/2$ (§58.5, §62) | $\zeta(1 - 2k) = -B_{2k}/2k$; Euler–Maclaurin's constant in $\sum ne^{-\epsilon n}$ is $-1/12$ (`test_307` P4) |
-| **28. the closed-leaf Gauss law** (Prop 42.1, Remark 31.3, §108.4) | $(-\Delta - 3)\zeta = 4\pi Ga^2\,\delta\rho$, with $\ell = 1$ projected out; $\mathcal G$ in closed form (Prop 42.1); in support coordinates the same operator is the leaf's area Jacobian, $\delta\ln\det(\nabla^2h + h\gamma) = -4\pi Ga^2\,\delta\rho$ (row 33); $E - 2TS = \int\zeta\,\delta\rho\,dV$, the dents' energy (§104) | Newton on small scales; the closed-universe operator $(\nabla^2 + 3K)$ (Remark 31.3); the closed-leaf Diósi–Penrose energy, $\tfrac12(E - 2TS)[\Delta\zeta] = (G/3\pi a)\,\mathcal C_2[\Delta\zeta]$ (§108.4) | no net charge on a closed leaf (Remark 40.2a) | displacing one body costs the standard Diósi–Penrose energy; restacking costs nothing (§108.4); $E_G$ is a cost, read in BMV's phases, not a rate (§108.4–108.5) | on the closed leaf $-\Delta G = \delta - 1/2\pi^2$: the uniform background is forced, the one-component plasma's jellium and Remark 40.2a's neutrality (§67; `test_310` P6) | the quantum Jeans threshold, $\rho_0 < 4\hbar^2/\pi Gm^2a^4$ at $\ell = 2$ (`test_298` P4) | the density's Fisher information pulled back to the lift, $J^{(2)} = \frac{c^2}{\rho_0a^2}\sum\lambda(\lambda-3)^2\lvert\zeta_{\ell\mu}\rvert^2$ with $c = 1/4\pi Ga^2$ (§65; `test_308` P5) | the two shifted harmonic sums' logarithms cancel, leaving $\mathcal G$ in closed form (`test_303` P5); $\ln\det_\zeta(-\Delta - 3)$ on $n \ge 3$ is $0.7686154466\ldots$ (Theorem 42.2; reproduced, `test_314` P6) |
+| **28. the closed-leaf Gauss law** (Prop 42.1, Remark 31.3, §108.4) | $(-\Delta - 3)\zeta = 4\pi Ga^2\,\delta\rho$, with $\ell = 1$ projected out; $\mathcal G$ in closed form (Prop 42.1); in support coordinates the same operator is the leaf's area Jacobian, $\delta\ln\det(\nabla^2h + h\gamma) = -4\pi Ga^2\,\delta\rho$ (row 33); $E - 2TS = \int\zeta\,\delta\rho\,dV$ to leading order, twice the dents' energy, and $-2\int\zeta\rho\,dV$ exactly (§104) | Newton on small scales; the closed-universe operator $(\nabla^2 + 3K)$ (Remark 31.3); the closed-leaf Diósi–Penrose energy, $\tfrac12(E - 2TS)[\Delta\zeta] = (G/3\pi a)\,\mathcal C_2[\Delta\zeta]$ (§108.4) | no net charge on a closed leaf (Remark 40.2a) | displacing one body costs the standard Diósi–Penrose energy; restacking costs nothing (§108.4); $E_G$ is a cost, read in BMV's phases, not a rate (§108.4–108.5) | on the closed leaf $-\Delta G = \delta - 1/2\pi^2$: the uniform background is forced, the one-component plasma's jellium and Remark 40.2a's neutrality (§67; `test_310` P6) | the quantum Jeans threshold, $\rho_0 < 4\hbar^2/\pi Gm^2a^4$ at $\ell = 2$ (`test_298` P4) | the density's Fisher information pulled back to the lift, $J^{(2)} = \frac{c^2}{\rho_0a^2}\sum\lambda(\lambda-3)^2\lvert\zeta_{\ell\mu}\rvert^2$ with $c = 1/4\pi Ga^2$ (§65; `test_308` P5) | the two shifted harmonic sums' logarithms cancel, leaving $\mathcal G$ in closed form (`test_303` P5); $\ln\det_\zeta(-\Delta - 3)$ on $n \ge 3$ is $0.7686154466\ldots$ (Theorem 42.2; reproduced, `test_314` P6) |
 | **29. curvature as a boundary term** (Prop 34b.1a, §34b.1) | in a flat ambient the action is the boundary term $\frac1{8\pi G}\int H\,dV$ (Prop 34b.1a); for a graph leaf $R = \partial_iV_i$ itself (Lam; `test_307` P1); with a restricted parallel spinor the boundary term is $(4\pi GC)^{-1}\int\mathrm{Re}\langle\psi, D\psi\rangle\,dV$ (row 37) | Gibbons–Hawking–York is the $k = 1$ rung (§34b.1); $M_{\rm ADM}$ is $V$'s flux over $16\pi$; positive mass and Penrose for graph leaves, Flamm saturating (§64.3 #1) | a minimal scalar's heat coefficient carries $\int R + 2\oint K$, the Einstein–Hilbert–GHY ratio (Jacobson–Satz); in flat $E^4$ only the boundary rung is left (§65); nothing is left to match: $R = 0$ in $E^4$, Route 2 is the native coefficient, and Remark 34j.7 rules out a covariant regulator (§67) | → 17.4: the boundary geometry fixes the induced $h$ that guidance uses (§65) | $\int R\,dV_h = a\int e^\zeta(6 + 2\lvert\nabla\zeta\rvert^2)\,dV_\gamma$ for the conformal lift (§65; `test_308` P9) | the boundary rungs carry the entropy and the temperature's numerator (§34f) | the boundary data fix the action and the mass exactly; $\int R\,dx$ is a flux in the base measure, not $\int R\,dV_h$ (§65) | $\sigma_2(K) = \tfrac12[(\mathrm{tr}K)^2 - \mathrm{tr}K^2] = \tfrac12R = \tfrac12\partial_iV_i$: Newton's identity, Gauss and the flux (§65) |
 | **30. the charged throat** (Prop 30.1 with charge; `test_307` P5) | the Reissner–Nordström slice is a graph in $E^4$ outside $r_+$; vertex curvature $(r_+ - r_-)/2r_+^2$, zero at extremality, where the throat is infinitely deep | the vertex curvature is the surface gravity; $T \to 0$ at extremality | with no remnant (Prop 41.5), a state with $q/(m\sqrt G) > 1$ must exist: weak gravity; the electron has $2\times10^{21}$ (§64.3 #5) | guidance on the regular infalling leaf, with the charged metric and $\mathcal A$ (17.4, 18.4; §65) | → 13.5 with the charged profile: not Liouville's reflection (§67) | a near-extremal hole cools toward $T = 0$ and cannot reach the ceiling ending without shedding charge | at fixed charge $T \to 0$ while $S \to \pi GM^2$: the area entropy survives the cooling, so discharge is needed (§65; `test_308` P8) | on the ceiling family $\kappa = \Lambda$, $S = \delta^2/24 = -\zeta(-1)\delta^2/2$; $\delta = 1$ is Prop 41.5's end (§65; `test_308` P8) |
 | **31. the realizability operator** $F(g) = \mathrm{Cod}(\tilde K)$ (§11, §13, §38; MA) | $\mathbb M = \mathrm{adj}\,K$; $\tilde K = \sqrt{\det\mathbb M}\,\mathbb M^{-1}$ solves Gauss and Codazzi decides, rigidly (Beez–Killing); the branch-free $P = \mathrm{adj}\,\mathbb M = (\det K)K$ (Remark 11.4c, Proposition 11.4d) loses only the degenerate locus (row 14); the support Hessian $\nabla^2h + h\gamma$ is a Codazzi tensor on the sphere (row 33; Ferus); $R \ge 0$ makes the first Newton tensor definite, so every time-symmetric leaf with $\rho \ge 0$ is TT-elliptic wherever $\det\mathbb M > 0$ (§88.2; `test_666`); $DF_\gamma(df\otimes df) = \mathrm{Cod}_\gamma(-\mathrm{adj}_\gamma L_f + \tfrac12\sigma_2(L_f)\gamma)$, so $(df\otimes df)^{TT} = 0$ is a Codazzi condition (§100; `test_639`), involutive locally with six functions of one variable (§102.3); Rivertz's six equalities span $W$ (§101; `test_640`) | at the round leaf $\ker DF = \{f\gamma\} + \{\mathcal L_V\gamma\}$, overlapping in Obata's first harmonics (row 12), and on TT tensors $DF = \mathrm{Cod}\circ\tfrac12(-\Delta + 2)$: the smooth TT obstruction (§13) | after Gauss, $F(A^+) = F(g) = -F(A^-)$: realizability is chiral flatness (§38, row 10) | the scalar density, dent and quantum-potential channel is first-order conformal: a mode $\delta\rho_n = (n^2-4)\zeta_n/4\pi Ga^2$ with $\delta Q_n = \hbar^2(n^2-1)\delta\rho_n/4m\rho_0a^2$ comes with $h = 2\zeta\gamma$, in the round kernel (31.2), so it needs no TT deformation; the exact graph adds $d\zeta\otimes d\zeta$ at second order (§87; `test_324` P7) | the conformal lift is admissible to first order: the round kernel holds every $f\gamma$, and the exact graph departs from the conformal ansatz only at second order (row 32) | — | — | on TT tensors $DF^*DF = P_3^2/2$, since $\mathrm{Cod}^*\mathrm{Cod} = 2(\mu + 3) = 2n^2$ there: the obstruction's singular values are Branson's $P_3/\sqrt2 = n(n^2-1)/\sqrt2$, the operator whose inverse is the leaf Paneitz covariance (row 7); the TT sector's regularized mode count is $\zeta(0) = 10 = \dim SO(4,1)$, the leaf's conformal Killing fields, as the scalar shape sector's is $-5$, minus row 24's five modes; $\ln\det_\zeta P_3\vert_{TT} = -14.0371968\ldots$ (§79; `test_315` P1, P2, P4) |
@@ -9833,7 +9965,7 @@ for every helicity (26.12).
 | **23. spin and statistics** | the CPT rotation $-I_4$ (§107) acts linearly on $\mathbb{CP}^3$ as $-H: (\omega, \pi) \mapsto (-\omega, \pi)$, $\gamma_5$ in $\mathrm{Spin}(4)$ (`test_3072` B2a) | — | — | — | the Finkelstein–Rubinstein phase $(-1)^B = -1$ of the charge-one Skyrmion (21.13): fermionic exchange from the leaf's topology (`test_3071` P11) |
 | **24. the first leaves** | helicity-2 Penrose cohomology $H^1(\mathbb{CP}^3, \mathcal O(-6))$ has dimension $n^2 - 4$ on shell $n$: none at $n = 1, 2$, below $\Lambda a = \sqrt8$, and $10 = 5_+\oplus5_-$ at $n = 3$ (`test_3071` P1) | below $\Lambda a = \sqrt8$ the leaf's $W_2$ transport reduces to the four-parameter Möbius ball $\mathbb H^4$, with no shape cost (→ 24.1, 12.10) | — | below $\sqrt8$ the gravitational code space is one-dimensional, zero qubits: Penrose's Weyl hypothesis in information terms; at $N = 3$ nine modes ignite, sharing $I = -\tfrac92\ln(1 - e^{-6u}) \approx \tfrac92\ln\tfrac1{6u}$ (`test_3072` B2d; `test_685` P1) | the shell spectrum $E(n) = \tfrac\sigma2(n^2 - 4) + \tfrac{\kappa_b}{2a^2}(n^2 - 4)^2$ vanishes at the translations $n = 2$, so nothing buckles below $\sqrt8$, and nine quadrupolar buckling modes ignite at $n = 3$ (`test_3071` P10) |
 | **25. horizons** | → 13.9, 30.9: the horizon Levi traces of Flamm and Reissner–Nordström (`test_3073` P9a; `test_3072` B3a) | the meridional Ricci curvature $R_{ss} = -f'/r$ rises outward from its minimum $-2\kappa/r_+$ at the neck, on Flamm and Reissner–Nordström (→ 13.10, 30.10; `test_3071` P3; `test_685` P4) | $\theta = 90°$, $N\cdot\hat w = 0$, is contact tangency, $\hat w \in \ker\alpha$, and the Kubota shadow boundary of M6 | (lead) the horizon's Kubota mean shadow boundary area $\bar A = \tfrac{8G}{3\pi}S$ (9.12) as a Ryu–Takayanagi cut bounding the leaf's code entropy | — |
-| **26. the stage operator and its heat trace** | the twistor Hilbert–Poincaré trace $\sum n^2e^{-2nu}$ and the helicity-$s$ degeneracies $n^2 - s^2$ are the stage operator's spectrum (→ 8.9; `test_3071` P1) | with $\mathrm{Ric} = 2\gamma$ the heat semigroup contracts $W_2$ by $e^{-2t}$, and the advance's Poisson transfer $e^{-u(B - 1)}$ by $e^{-2u}$ on $n \ge 3$ (von Renesse–Sturm 2005) | the curl ${\star}d$ on the unit $S^3$ has eigenvalues $\pm(m + 1)$, multiplicity $m(m + 2)$ per chirality, the Hopf frames $3_+\oplus3_-$ at $\pm2$ (`test_3071` P7) | every helicity's shared information in the $(E_4, E_2)$ hierarchy: the photon's $+\tfrac{11}{120}u$; the graviton's $-5\ln u$ and $-\tfrac12\ln\det_\zeta(2P_1\vert_{TT})$, its $\ln u$ cancelled in total (ledger row 40); the clock's Fisher information $I^{(0)\prime\prime} - \sum n^4/(e^{2nu} - 1) \sim \tfrac34(2\zeta(4) - \zeta(5))/u^5$ (`test_3072` B1d; `test_3073` P8a, P8b) | the shell dispersion $\tfrac\sigma2(n^2 - 4) + \tfrac{\kappa_b}{2a^2}(n^2 - 4)^2$ fixes the membrane's fluctuation spectrum on $S^3(a)$ (`test_3071` P10) |
+| **26. the stage operator and its heat trace** | the twistor Hilbert–Poincaré trace $\sum n^2e^{-2nu}$ and the helicity-$s$ degeneracies $n^2 - s^2$ are the stage operator's spectrum (→ 8.9; `test_3071` P1) | with $\mathrm{Ric} = 2\gamma$ the heat semigroup contracts $W_2$ by $e^{-2t}$, and the advance's Poisson transfer $e^{-u(B - 1)}$ by $e^{-2u}$ on $n \ge 3$ (von Renesse–Sturm 2005) | the curl ${\star}d$ on the unit $S^3$ has eigenvalues $\pm(m + 1)$, multiplicity $m(m + 2)$ per chirality, the Hopf frames $3_+\oplus3_-$ at $\pm2$ (`test_3071` P7) | every helicity's shared information in the $(E_4, E_2)$ hierarchy: the photon's $+\tfrac{11}{120}u$; the graviton's $-5\ln u$ and $-\tfrac12\ln\det_\zeta(2P_1\vert_{TT})$, its $\ln u$ cancelled in total with two scalar shape towers beside it, $10 - 5 - 5$ (row 40, a lead); the clock's Fisher information $I^{(0)\prime\prime} - \sum n^4/(e^{2nu} - 1) \sim \tfrac34(2\zeta(4) - \zeta(5))/u^5$ (`test_3072` B1d; `test_3073` P8a, P8b) | the shell dispersion $\tfrac\sigma2(n^2 - 4) + \tfrac{\kappa_b}{2a^2}(n^2 - 4)^2$ fixes the membrane's fluctuation spectrum on $S^3(a)$ (`test_3071` P10) |
 | **27. Bernoulli numbers** | the Todd class of $\mathbb{CP}^3$, $(x/(1 - e^{-x}))^4 = 1 + 2x + \tfrac{11}6x^2 + x^3 + \tfrac{251}{720}x^4 + \cdots$, built from $B_2$ and $B_4$, gives $\chi(\mathbb{CP}^3, \mathcal O(k)) = \binom{k+3}3$ (`test_3071` P1) | — | — | $B_4$ fixes the shared information's linear tail, $u/240 = -B_4u/8$ (→ 8.12; `test_3071` P9) | the closed membrane's outward Casimir pressure, $-dE_{\rm Cas}/dW_0 = 31/1440\pi^2a^4$ (`test_3072` B2e; `test_3071` P10) |
 | **28. the closed-leaf Gauss law** | → 4.9: the fibre mean of the Levi shift is $\tfrac{2\pi Ga}3\delta\rho$ (`test_3072` B1a) | the linearised $W_2^2$ of $\delta\rho_n = c(n^2 - 4)\zeta_n$ is $\tfrac{c^2}{\rho_0}\sum\tfrac{(n^2 - 4)^2}{n^2 - 1}\lVert\zeta_n\rVert^2$, which carries 7.4's amplitude; the Diósi–Penrose energy is $W_2^2$'s up to $\tfrac{n^2 - 1}{n^2 - 4} \to 1$ (`test_3072` B1b) | the contact Hamiltonian $\varepsilon a\zeta$ (4.11) makes the Gauss law a surface-pressure balance with no net dipole force (→ 28.13; `test_3071` P6; `test_3072` B1e) | the Gauss law ties the matter's energy to the mean-width price $\bar w = \tfrac{4G}{3\pi}E$ (9.12) and to the $W_2^2$ self-energy (28.10; `test_683` P5; `test_3072` B1b) | → 4.13: the membrane's Young–Laplace load $9\pi Ga\,\delta\rho$ (`test_3072` B1e) |
 | **29. curvature as a boundary term** | (lead) Penrose's quasi-local mass: with the bulk flat, the charge sits in the 2-surface twistor integral (→ 9.9, 13.9) | (lead) Kantorovich duality evaluates the transport cost on the boundary marginals, $\int\phi\,d\mu_0 + \int\phi^c\,d\mu_1$, as the action is a boundary term | Kelvin and Stokes: interior vorticity and curvature flux equal the boundary circulation of $\alpha = N\cdot dX$ | (lead) the flat bulk (Prop 34b.1a) and the Reilly–Newton flux (M6; §105.1) as a codimension-two holographic encoding of the leaf's energy on a 2-surface | (lead) the bulk–boundary correspondence of a 4D topological insulator: the flat bulk pushes charge and anomaly inflow to the boundary (→ 16.13, 19.13) |
@@ -10135,7 +10267,15 @@ cited from a secondary source are in §36d and marked as such.*
   Goodhew, Thavanesan and Wall, SciPost Phys. 20 (2026) 049. *The square and collapse:* Zambrini, Phys. Rev. A 33 (1986) 1532;
   Nelson, J. Funct. Anal. 12 (1973) 97; Sorkin, Mod. Phys. Lett. A 9 (1994) 3119; Kauten et al., 1508.03253; Trillo and
   Navascués, 2411.02287; XENONnT, 2506.05507. *Shape:* McKean, J. Differential Geom. 4 (1970) 359; Bernstein, Mém. Acad. Roy.
-  Belgique 4 (1912) 1.
+  Belgique 4 (1912) 1; Minkowski, Math. Ann. 57 (1903) 447; Hsiung, Math. Scand. 2 (1954) 286; Einstein and Straus, Rev. Mod. Phys. 17 (1945) 120.
+- *Neutrinos:* Grimus and Stockinger, Phys. Rev. D 54 (1996) 3414; Cardall and Fuller, Phys. Rev. D 55 (1997) 7960; Esteban et al.,
+  JHEP 12 (2024) 216; IceCube, Nature Phys. 18 (2022) 1287, 2111.04654; Elbers et al., 2503.14744; DESI, 2607.27410; Chebat et al., 2507.12401;
+  Covi, Roulet and Vissani, Phys. Lett. B 384 (1996) 169; Pascoli, Petcov and Riotto, Nucl. Phys. B 774 (2007) 1. *The size of the leaf:*
+  Waterhouse and Zibin, 0804.1771.
+- *Strong CP:* Ellis and Gaillard, Nucl. Phys. B 150 (1979) 141; Khriplovich and Vainshtein, Nucl. Phys. B 414 (1994) 27; Seng,
+  Phys. Rev. C 91 (2015) 025502; Mannel and Uraltsev, Phys. Rev. D 85 (2012) 096002; ATLAS, Eur. Phys. J. C 83 (2023) 563; CMS, JHEP 10
+  (2026) 084. *The lattice:* Dade, Illinois J. Math. 9 (1965) 99; Neuberger, Phys. Lett. B 199 (1987) 536; Bhanot, Bitar, Heller and
+  Neuberger, Nucl. Phys. B 343 (1990) 467 and 353 (1991) 551.
 
 ## §96. The spectral dimension of the lift's kernel is 2 — Holds (`test_635`)
 
@@ -10191,7 +10331,7 @@ A mass on one leaf and a separation between two leaves are one variable, $\nu u 
 | 24 | what sets the cutoff length $\ell$ | open | — |
 | 25 | the hoop conjecture in the base's form | derived for a leaf at rest; open in collapse | Newton's flux through a surface at constant height; its mean circumference; Alexandrov–Fenchel |
 | 71 | a binary black hole as one leaf: a closed $S^3$ with two throats, of Brill–Lindquist type (Misner's data join the throats to each other, a handle, and the leaf is $S^3$, §75) | open | — |
-| 74 | neutrino masses with the closed-curvature window (DESI's $\sum m_\nu$ against the oscillation minimum) | open with CMB lensing and the full likelihood; on the background distances derived: the closed window tightens $\sum m_\nu$ (95%: 0.111 eV at $\Omega_k = 0$, 0.079 eV at $\Omega_k = -0.0015$) and favours the normal ordering | §85's refit (DESI DR2, Planck 2018 distance priors) |
+| 74 | neutrino masses with the closed-curvature window (DESI's $\sum m_\nu$ against the oscillation minimum) | open with CMB lensing and the full likelihood; on the background distances derived: the closed window tightens $\sum m_\nu$ (95%: 0.195 eV flat, 0.167 eV averaged over the closed side), with a mild preference for the normal ordering | §85's refit (DESI DR2, Planck 2018 distance priors) |
 | 78 | quantitative almost-rigidity: a leaf within $\varepsilon$ of realizable is within $f(\varepsilon)$ of round | open | Kupferman–Maor–Shachar; Cheeger–Colding |
 
 ## §72. Open problems
@@ -10237,8 +10377,8 @@ These are definite; the data decide them.
 **Cosmology and the early leaf.**
 - the inflaton's potential from the geometry (§45.3; ledger row 46);
 - the minimally coupled scalar's full action per unit advance on the de Sitter stack (§50; ledger row 48);
-- neutrino masses with the closed-curvature window: on the background distances it tightens $\sum m_\nu$ and favours the
-  normal ordering (§110); with CMB lensing and the full likelihood (ledger row 74);
+- neutrino masses with the closed-curvature window: on the background distances it tightens $\sum m_\nu$ to $0.167$ eV
+  over the closed side (§110); with CMB lensing and the full likelihood (ledger row 74);
 - the refit with Union3 and the full CMB likelihood (§85; ledger row 76).
 
 **Matter and fields.**
@@ -10252,10 +10392,6 @@ These are definite; the data decide them.
   row 154);
 - the hoop in collapse: without spherical symmetry, that the density cap is reached only behind a horizon (§76.3; ledger
   row 25), the hoop for a leaf at rest being Proposition 76.6; and how a flow approaches the kernel's cap (ledger row 66);
-- the ceiling at a near-extremal Kerr horizon: at $O(a^2)$ the corrugation on the bridge carries
-  $a^2M(8M - 3r)P_2/r^4$ of the radial metric, $a^2/8M^2$ at the throat (Proposition 32.7); whether it stays under
-  Condition 18.1 beyond that order in the bridge's polar cap above $(\sqrt3/2)M$, up to $a = M$ (ledger row 80; on
-  the infalling leaf it stays below $a/r_+$ at every spin, Proposition 32.8);
 - a binary black hole as one leaf, a closed $S^3$ with two throats of Brill–Lindquist type (ledger row 71).
 
 **Mathematics of the realizable set.**

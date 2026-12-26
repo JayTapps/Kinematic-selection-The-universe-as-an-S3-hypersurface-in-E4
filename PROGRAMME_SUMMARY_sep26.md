@@ -181,11 +181,12 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   degree-one Skyrme field whose bound is saturated only on the round leaf (Remark 34g.7, `test_668`) [174].
   Alexandrov–Fenchel is concavity along the advance [28]; $E^3/V \ge 27\pi/16G^3$ with equality on the ball [27];
   $dE/da = 3\pi\chi/2$ [15]. The throat's vacuum energy is its free energy [30]. At every amplitude on a strictly
-  convex leaf [153], $W_2^2 - 3W_1W_3 = 6\pi^2a^2\int\zeta(B^2 - 4)\zeta$ and $E - 2TS = \int\zeta\,\delta\rho\,dV$,
+  convex leaf [153], $W_2^2 - 3W_1W_3 = 6\pi^2a^2\int\zeta(B^2 - 4)\zeta$ and $E - 2TS = -2\int\zeta\rho\,dV$,
   with the $W_1^2 - 3W_0W_2$ identity; the advance carries a second invariant charge $\mathcal C_3 = \int\det L_{\tilde f}$
   beside $\mathcal C_2$, reaching $W_1 = 0$ at $u_{\rm crit} = (2G/3\pi)\sqrt{\mathcal C_2}$, translations give
   Noether's sixteen laws (`test_3017`, `test_3019`, `test_3020`), Noether's second theorem makes every rung's gradient
-  conserved [177], and both Alexandrov–Fenchel deficits have TT Hessian $\tfrac34(n^2-1)^2$ [178].
+  conserved [177], and both Alexandrov–Fenchel deficits have TT Hessian $\tfrac34(n^2-1)^2$ [178]. The leaf's entropy is the first
+  moment of its mass, $S = 2\pi\int h\rho\,dV$, the charge of the dilation over its temperature (`test_709`) [212].
 - **The tests of general relativity.** PPN $\beta = \gamma = 1$ and light deflection $4M/b$, against Nordström's scalar
   theory's $\gamma = -1$: the one scalar lift stretches the leaf while the tilt slows the clock, and Cassini's bound is
   met [41]. The uniform star is general relativity's exactly, and inside matter the lapse is the tilt times
@@ -220,7 +221,8 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   geodesic, fixed by its data on one position of the leaf [90].
 - **Kerr** [12]. The exact Kerr leaf has no drift; its three-metric is a sum of three squares, with
   $R = -4Ma^2rP_2/\Sigma^3$, it is not conformally flat, and $\det\mathbb M < 0$ at every point for $a \ne 0$, so its
-  content is corrugation (§32, `test_621`, `test_3014`, `test_3015`). A rotating star's drift is proportional
+  content is corrugation (§32, `test_621`, `test_3014`, `test_3015`). On both of Kerr's leaves it stays under the ceiling at every spin
+  below extremal, with one bound: slope at most the free-fall speed times $a/r$ (`test_689`, `test_3116`, `test_729`) [80]. A rotating star's drift is proportional
   to $Q - Q_{\rm Kerr}$, in one Hartle–Thorne chart [13], while the far leaf reads the full quadrupole $Q$ [176].
 - **Forbidden:** van Stockum and Gödel, twice over, independently of their closed timelike curves [103].
 
@@ -263,8 +265,8 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
 
 - **The universe is closed** [6], and today's leaf has $a_0/\ell \ge 17.3$ ($|\Omega_k| < 0.0023$, DESI DR2 with the
   CMB) and $\ge 27.9$ with Lyman-$\alpha$ [31]. On the background distances, the closed-curvature window tightens
-  $\sum m_\nu$ (95%: 0.111 eV at $\Omega_k = 0$, 0.079 eV at $\Omega_k = -0.0015$) and favours the normal ordering [74]
-  (`test_3027`); CMB lensing and the full likelihood await analysis [74, 76].
+  $\sum m_\nu$ (95%: 0.195 eV flat, 0.167 eV over the closed side), with a mild preference for the normal ordering [74]
+  (`test_3027`, `test_728`); CMB lensing and the full likelihood await analysis [74, 76].
 - **Forbidden:** anisotropic homogeneous (Bianchi) leaves [94]; compact flat leaves and non-trivial spherical quotients
   [95].
 - **The cosmological constant reduced** [129, 59]. The tension's sweep does not gravitate [59]; the observed $w = -1$
@@ -292,12 +294,14 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
 - **Fermions and CPT** [86, 158, 161]. The OS reflection is chirality conjugation; mass is the unique chirality
   coupling; the arrow makes fermion reconstruction positive; helicity is locked to chirality; the boundary bias is
   $\eta(0) = \tfrac12$, reduced $\tfrac14 \bmod \mathbb Z$ [86]. The neutrino oscillation phase is the advance's share of
-  the four-speed budget, $-m\tau + Et = pL$ and $\Delta\phi = -\Delta m^2L/2E$, with focusing $\int F\,dr$ in a static
-  field [161] (`test_3027`). CPT is exact with the wall and at finite spacing: $-I_4 \in W(F_4)$ is a rotation of $E^4$, and
+  the four-speed budget, $-m\tau + Et = pL$ and $\Delta\phi = -\Delta m^2L/2E$; in any gravitational field it is
+  $-\tfrac12\Delta m^2$ times the light ray's affine length [161] (`test_3027`, `test_728`). CPT is exact with the wall and at finite spacing: $-I_4 \in W(F_4)$ is a rotation of $E^4$, and
   with the reflection it is an exact antiunitary symmetry of the transfer matrix. Equal masses for matter and antimatter need only
   the rotation. The quarter turn is $i$, the half turn CPT and the full turn the exchange sign, so spin and statistics come from
   the same rotation, for every spin [158] (`test_3022`, `test_710`).
-- **CP.** $\bar\theta = 0$ [7]. A fundamental axion is forbidden, KSVZ's and DFSZ's with it: its coupling is odd under the
+- **CP.** (P) makes the weights on $E^4$ probabilities, so $\bar\theta = 0$, proved at a finite cutoff, with the neutron's electric dipole
+  moment at the weak force's $10^{-32}$ to $10^{-31}\,e$ cm [7]. The Higgs boson is CP-even [8], and heavy neutrinos, if they exist, have
+  no CP violation of their own (`test_728`) [211]. A fundamental axion is forbidden, KSVZ's and DFSZ's with it: its coupling is odd under the
   reflection, and an elementary field that turns $\arg\det M$ gives the weight the same phase as $\bar\theta$ (`test_725`) [8]. A
   pseudoscalar that is a bound state is allowed [9]. Isotropic birefringence is $\beta = 0$ [10].
 - **Gauge fields, QED and the Hurwitz lattice** [120, 121, 132, 162, 163]. The closed leaf's gauge gap is $2/a$, with
@@ -432,14 +436,14 @@ collapse admit.
 | a rotating dust cosmology | Corollary 7.3; Theorem 26.3, Proposition 27.1 [88, 103] |
 | a confirmed net electric charge of the universe | Theorem 14.1 with the Gauss constraint (Remark 40.2a) [21] |
 | a non-Bunch–Davies primordial state (an $\alpha$-vacuum, or Planck's non-Bunch–Davies bispectrum) | Proposition 4a.2 (`test_670`) [183] |
-| any CPT violation | §107 (`test_3022`, `test_710`) [158] |
+| any CPT violation; so far the $K^0$ and $\bar K^0$ masses agree to $6\times10^{-19}$ and the antiproton's charge-to-mass ratio to $1.6\times10^{-11}$ | §107 (`test_3022`, `test_710`) [158] |
 | gravitational-wave echoes after ringdown | §105.5 (`test_3029`) [157] |
 | no gravitational entanglement between two masses in a BMV experiment | §108 (`test_3023`) [160] |
-| $\bar\theta \ne 0$: a neutron electric dipole moment from strong CP | Proposition 40.5 [7] |
-| an elementary axion, KSVZ's and DFSZ's included, or a CP-odd Higgs particle that couples to quarks | Proposition 40.5 (`test_725`) [8] |
+| $\bar\theta \ne 0$: a neutron electric dipole moment above $10^{-31}\,e$ cm from strong CP | Proposition 40.5 [7] |
+| an elementary axion, KSVZ's and DFSZ's included, a CP-odd Higgs particle that couples to quarks, or a CP-odd coupling of the Higgs boson | Proposition 40.5 (`test_725`) [8] |
 | $w < -1$, with neither the dark matter's mass nor $G$ changing | Corollary 5.3 (`test_712`) [5] |
 | spontaneous collapse radiation in underground experiments | §43.3 (`test_655`) [26] |
-| a species-dependent speed of light, or any Lorentz violation before $O((E/\Lambda)^4)$ | §109.4 (`test_656`) [163] |
+| a species-dependent speed of light, or any Lorentz violation before $O((E/\Lambda)^4)$; neutrino flavours off the measured mixing below $5\times10^{18}$ eV | §109.4 (`test_656`, `test_728`) [163] |
 
 The homogeneous-shear row fails twice: a confirmed departure from roundness breaks Theorem 15.1 and the ladder's
 thermodynamic consistency. The causal ceiling binds order-one content of any type on its own. The predictions under

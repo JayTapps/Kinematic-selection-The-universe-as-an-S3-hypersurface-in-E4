@@ -1704,3 +1704,23 @@ old wording beside the new one; the tests are 709 to 725. The lines that changed
 - **§40a and the assumptions table.** "No magnetic monopoles" is no net magnetic charge. The table has 57 rows.
 - **§105.2 and §76.3.** The Penrose inequality was for one non-overhanging region, and the hoop open; it holds for any number of
   holes with convex or mean-convex edges, and the hoop for a leaf at rest is Proposition 76.6.
+
+## 26 December 2026: the rest of the drafts' items, on Jay's yes
+
+Items 1–6, 8–23, 33, 75, a, c–f and h–n of `working docs/current/physics_drafts_dec26/CANON_CHANGES_FROM_DRAFTS.md`; tests 726 to 729. The
+lines that changed what they said:
+
+- **Remark 32.10** was a lead: a rank-one curved base taking the infalling leaf's slope to $0.885$ at $a = M$. That base does not exist
+  ($\det q = -8/81$). Proposition 32.10 puts the bridge under the ceiling at every spin below extremal, and Remark 32.11 gives $0.796$.
+- **Proposition 29.4** was "the collapse's ladder", of Oppenheimer–Snyder dust "at each stage". Its three-piece leaves are those of uniform stars
+  at rest; dust in free fall keeps its cap's half-angle and takes another path.
+- **§95.** A weak step made "one of each left-handed doublet", charge $2N_{\rm gen}(N_cy_Q + y_L)$. It makes one fermion per doublet, and half the charge.
+- **§40a.8.** "No leaf carries a homogeneous slip" holds over a round space of threads; a round leaf carries a spiralling one.
+- **§104.** $E - 2TS = \int\zeta\,\delta\rho\,dV$ was stated at every amplitude; it is the leading order, and $-2\int\zeta\rho\,dV$ is exact.
+- **§110.** The limits $0.111$ and $0.079$ eV were said to use the free-curvature priors; they use the flat ones. With the right set they are $0.195$ and
+  $0.141$ eV, and $0.167$ eV over the closed side.
+- **Proposition 40.5.** "QCD contributes nothing to the neutron's electric dipole moment" is $\bar\theta = 0$ at the wall, with the weak force giving back
+  about $10^{-16}$. What the positive measure rests on is now stated.
+- **§53.** A confirmed birefringence "would need a pseudoscalar coupled to photons through a chiral fermion sector"; it would need a bound state.
+- **§109.4.** The hypercubic lattice was measured against $10^{-6}$; the band's $10^{-3}$ is the bound that applies. The doublers' $2/a$ to $2.67/a$ were in the
+  $D_4$ roots' coordinates.

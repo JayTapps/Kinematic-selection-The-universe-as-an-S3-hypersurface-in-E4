@@ -62,12 +62,14 @@ Pre-registered claims:
      dchi2(Ok=-0.002) in 3.24 +/- 0.15); closed Ok < 0 strictly tightens dchi2(0 -> NO)
      and dchi2(0 -> IO) across Ok in {0, -0.001, -0.002}; dchi2 = 4 closed-leaf floor
      |Ok|_max shrinks (0 > NO > IO) and a_0 / l_p rises (0 < NO < IO); flat-prior
-     95% CL upper limit on sum m_nu tightens from Ok = 0 to Ok = -0.0015.
+     95% CL upper limit on sum m_nu tightens from Ok = 0 to Ok = -0.0015. (These limits use the
+     distance priors derived for a flat universe; with the free-curvature priors, test_728 P8.)
   P7 [numeric, tol 1e-10] Cosmological oscillation baseline saturation & hard step
      wall (Rem. 4.3a / 34j.7): Simpson quadrature of L_eff H_0 on exact de Sitter
      at z = 3 matches 3/4 (tol 1e-10), and closed LCDM (Om=0.30, Ode=0.702, Ok=-0.002)
      satisfies 0.4 < L_eff(1) < L_eff(10) < L_eff(1e6) < 1; Lambda / M_P = sqrt(6 pi)
-     matches 4.341607527 (tol 1e-6) with zero LV phase shift below the hard wall.
+     matches 4.341607527 (tol 1e-6) with zero LV phase shift below the wall: the Hurwitz
+     lattice's symmetry forbids every LV operator through dimension 6 (§109.4).
 
 Controls (must violate the claimed identity/bound):
   C1 [control] Omitting arrival-time lag +E(t_2 - t_1) (using only clock phase
@@ -84,7 +86,7 @@ Controls (must violate the claimed identity/bound):
      95% CL sum m_nu limit relaxes above the Ok = 0 bound.
   C5 [control] Replacing the hard step cutoff with a smooth Planck-suppressed LV
      dispersion E^2 = p^2 + m^2 + p^3 / Lambda at E = 100 TeV over L = 1 Gpc
-     induces delta_phi_LV >> 1 rad (vs 0 for the hard step wall).
+     induces delta_phi_LV >> 1 rad (the Hurwitz lattice has no such term).
 """
 
 import cmath

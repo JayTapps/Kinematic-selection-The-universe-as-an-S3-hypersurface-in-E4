@@ -693,12 +693,13 @@ threading theorem of §8, so Condition (A) still holds.
 
 **Kerr's two leaves are Schwarzschild's two smooth leaves plus spin.** The infalling (Doran) leaf crosses every
 horizon and is outside the Gauss gate at every spin, so all of its spin is corrugation. The bridge, the Boyer–Lindquist
-slice, has Smarr's horizon as a totally geodesic throat, with $\det\mathbb M = K_S^3/4$ at its poles: **Smarr's spin
+leaf, has Smarr's horizon as a totally geodesic throat, with $\det\mathbb M = K_S^3/4$ at its poles: **Smarr's spin
 $(\sqrt3/2)M$ is where the bridge's throat leaves the $E^4$ Gauss gate.** At $O(a^2)$ about Flamm one function is left
 for the corrugation, $a^2M(8M - 3r)P_2/r^4$. *Proposition 32.7, row 80, `test_679`.* **On the infalling leaf the corrugation stays under the ceiling at every spin
 below $a = M$:** over a flat base pulled back by a radial map and the pure-gauge twist its slope is at most $a/r_+$, the
 shear bound of Proposition 112.1, reaching 1 only at the extremal horizon's equator *(Proposition 32.8, rows 12 and 80,
-`test_3064`, `test_689`)*; row 80's open part is the bridge's polar cap beyond $O(a^2)$. Every multipole reaches the
+`test_3064`, `test_689`)*. **The bridge obeys the same bound**, polar cap included: on both leaves the slope is at most the
+free-fall speed times $a/r$ *(Proposition 32.10, row 80, `test_3116`, `test_729`)*. Every multipole reaches the
 free-fall leaf, the mass multipoles through the slip with $R = 6\ell(\ell - 1)M_\ell P_\ell/(2\ell - 1)r^{\ell + 3}$ and
 the spin multipoles beyond the dipole as a scalar-flat twist-shear *(Proposition 33.5, row 176, `test_690`)*.
 
@@ -746,8 +747,9 @@ transfer matrix. **One rotation has three outputs**: the quarter turn is $i$, th
 sign, so spin and statistics come with it *(§107, row 158, `test_3022`, `test_710`)*. That there are two kinds of particle and no
 more is the leaf's simple connectivity *(§108.6, row 207, `test_718`)*.
 
-**CP.** The positive $E^4$ measure gives $\bar\theta = 0$, and **a fundamental axion is forbidden**: its coupling is odd
-under the reflection, and KSVZ's and DFSZ's are forbidden with it *(row 8, `test_725`)*. A pseudoscalar that is a bound state is
+**CP.** $E^4$ is space and its configurations are what there is, so their weights are probabilities. The positive measure gives $\bar\theta = 0$, and **a fundamental axion is forbidden**: its coupling is odd
+under the reflection, and KSVZ's and DFSZ's are forbidden with it *(row 8, `test_725`)*. Heavy neutrinos, if they exist, have no CP
+violation of their own *(row 211, `test_728`)*. A pseudoscalar that is a bound state is
 allowed, and
 isotropic birefringence is $\beta = 0$. *Proposition 40.5.* The fermion's OS reflection is chirality conjugation, and
 mass is the unique chirality coupling. *§4b.*
@@ -845,8 +847,8 @@ which is the same fact as Gauss becoming overdetermined. *§34, Remarks 34.2a–
 | any CPT violation | §107 (`test_3022`; row 158) |
 | gravitational-wave echoes after ringdown | §105.5 (`test_3029`; row 157) |
 | no gravitational entanglement between two masses in a BMV experiment | §108 (`test_3023`; row 160) |
-| $\bar\theta \ne 0$: a neutron electric dipole moment from strong CP | Proposition 40.5 (row 7) |
-| an elementary axion, or a CP-odd Higgs particle that couples to quarks | Proposition 40.5 (`test_725`; row 8) |
+| $\bar\theta \ne 0$: a neutron electric dipole moment above $10^{-31}\,e$ cm from strong CP | Proposition 40.5 (row 7) |
+| an elementary axion, a CP-odd Higgs particle that couples to quarks, or a CP-odd coupling of the Higgs boson | Proposition 40.5 (`test_725`; row 8) |
 | $w < -1$, with neither the dark matter's mass nor $G$ changing | Corollary 5.3 (`test_712`; row 5) |
 | spontaneous collapse radiation in underground experiments | §43.3 (`test_655`; row 26) |
 | a species-dependent speed of light, or any Lorentz violation before $O((E/\Lambda)^4)$ | §109.4 (`test_656`; row 163) |

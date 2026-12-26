@@ -112,7 +112,7 @@ Gravity in KS is one Euclidean action, one wall and the reconstruction, with no 
 
 | file | what it holds |
 |---|---|
-| `STATUS_LEDGER.md` | the status of every result (210 rows: 176 derived, forced or forbidden; 22 unsolved and 5 leads), with its routes, its checks and every place it is stated; every other document is written from it |
+| `STATUS_LEDGER.md` | the status of every result (212 rows: 178 derived, forced or forbidden; 22 unsolved and 5 leads), with its routes, its checks and every place it is stated; every other document is written from it |
 | `OPEN_PROBLEMS.md` | the problems the programme has not solved and its leads, each a ledger row, and the work the archive carries |
 | `RETRACTIONS_sep26.md` | the ideas that failed, why they fail, and what stands in their place; the deposits that carry one |
 | `derivation/KS_complete_mathematical_derivation_v4.md` | the master derivation: every result with its proof |
@@ -158,7 +158,7 @@ its horizon obey one law [111]; it
 is consistent iff the leaf is round [112, 168], with the Gauss map a degree-one Skyrme field whose bound is saturated
 only on the round leaf [174]. At every amplitude on a strictly convex leaf, the ladder gives exact deficit identities,
 the advance's second charge $\mathcal C_3$ beside $\mathcal C_2$, $W_1 = 0$ at $u_{\rm crit} = (2G/3\pi)\sqrt{\mathcal C_2}$,
-Noether's sixteen translation laws [153], Noether's second theorem on every rung [177], and the TT ladder Hessian
+Noether's sixteen translation laws [153], the leaf's entropy as the first moment of its mass [212], Noether's second theorem on every rung [177], and the TT ladder Hessian
 $\tfrac34(n^2-1)^2$ [178]. PPN $\beta = \gamma = 1$, and light is deflected by $4M/b$ [41]; the uniform star is general
 relativity's exactly [135]; the far leaf reads the quadrupole at $O(1/r^5)$ and stays radially flat at $O(J^2)$ [176];
 the rotation curve reads the static leaf [173]; every sector of the Einstein tensor is checked against radiation,
@@ -173,7 +173,7 @@ Negative ADM mass is excluded near infinity [19].
 **Rotation.** The matter congruence is hypersurface-orthogonal, so rigid rotation is excluded [88]; vorticity stays
 zero for dust and for every barotropic fluid, and a rotating body is structure within the leaf [89]. The exact Kerr
 leaf carries tensor content with no drift and $\det\mathbb M < 0$ at every point for $a \ne 0$, so its content is
-corrugation [12]; a star's drift is proportional to $Q - Q_{\rm Kerr}$ [13]. Van Stockum and Gödel carry no leaf [103].
+corrugation [12]; on both of Kerr's leaves the corrugation stays under the ceiling at every spin below extremal, with one bound [80]; a star's drift is proportional to $Q - Q_{\rm Kerr}$ [13]. Van Stockum and Gödel carry no leaf [103].
 
 **Black holes.** The static leaf caps at the horizon; collapsing dust threads it — its ladder rising monotonically at
 pinned $W_3 = 2\pi^2$ [182] — and is stopped by the density cap, with no singularity [107], its Kretschmann scalar
@@ -193,7 +193,7 @@ at $M = 1/4\Lambda$ with no remnant [122]; horizon shear freezes at the wall, th
 there are no gravitational-wave echoes [157].
 
 **Cosmology.** The universe is closed [6], and today's leaf has $a_0/\ell \ge 17.3$ ($27.9$ with Lyman-$\alpha$) [31];
-the closed-curvature window tightens $\sum m_\nu$ on the background distances and favours the normal ordering [74]. The
+the closed-curvature window tightens $\sum m_\nu$ on the background distances, to $0.167$ eV over the closed side [74]. The
 Big Bang is the history's first position of the leaf, exactly round and not degenerate, and a horizon is the edge of a leaf [109]. Anisotropic
 homogeneous leaves [94], compact flat leaves and non-trivial topology [95] are forbidden. The cosmological constant
 reduces to the cutoff length through the reflection leaf's well, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ [129].
@@ -210,10 +210,10 @@ leaf, and on an expanding leaf through the turn in the plane of the advance, whe
 leaf; with de Sitter's weight it holds for every $m^2 + 12\xi > 0$, the massive inflaton included [84, 77]; de Sitter's
 symmetry lives on the stack through the reflection leaf [85]. For fermions the OS reflection is chirality conjugation,
 and mass is the unique chirality coupling [86]. $i$ is the quarter turn in the advance–leaf plane [37], and mass is
-reach along the advance [126]; the neutrino oscillation phase is the advance's share of the four-speed budget [161].
+reach along the advance [126]; the neutrino oscillation phase is the advance's share of the four-speed budget, one law for flat space, stars and the universe [161].
 CPT is exact with the wall and at finite spacing: $-I_4 \in W(F_4)$ is a rotation of $E^4$, equal masses need only that
 rotation, and the quarter turn gives spin and statistics [158]. $\bar\theta = 0$ [7]; a fundamental axion is forbidden, KSVZ's
-and DFSZ's with it [8], while a pseudoscalar that is a bound state is allowed [9]; isotropic birefringence
+and DFSZ's with it, and the Higgs boson is CP-even [8], while a pseudoscalar that is a bound state is allowed [9]; heavy neutrinos, if they exist, have no CP violation of their own [211]; isotropic birefringence
 is $\beta = 0$ [10]. The closed leaf's gauge gap is $2/a$ [120]; the kernel caps the density below $\sigma$ and gives
 an instanton a size floor [121]; Yang–Mills on every walled leaf is finite and reflection positive, with a unique
 vacuum and a gap [132]. For interacting hosted fields — Yang–Mills and QED alike — the wall is the 4D Hurwitz lattice
@@ -280,7 +280,7 @@ corrugation [96]. The octality matrix sets thirty-seven objects in thirteen fiel
 a rotating dust cosmology [88, 103], a confirmed net electric charge of the universe [21], a non-Bunch–Davies
 primordial state (an $\alpha$-vacuum, or Planck's non-Bunch–Davies bispectrum) [183], any CPT violation [158],
 gravitational-wave echoes after ringdown [157], no gravitational entanglement in a BMV experiment [160],
-$\bar\theta \ne 0$ (a neutron EDM from strong CP) [7], an elementary axion or a CP-odd Higgs particle that couples to quarks [8],
+$\bar\theta \ne 0$ (a neutron EDM above the weak force's $10^{-32}$ to $10^{-31}\,e$ cm) [7], an elementary axion or a CP-odd Higgs particle that couples to quarks [8],
 $w < -1$ with neither the dark matter's mass nor $G$ changing [5], spontaneous collapse radiation in underground experiments [26],
 and a species-dependent speed of light or any Lorentz violation before $O((E/\Lambda)^4)$ [163]. The predictions under
 test are listed in `OPEN_PROBLEMS.md`.

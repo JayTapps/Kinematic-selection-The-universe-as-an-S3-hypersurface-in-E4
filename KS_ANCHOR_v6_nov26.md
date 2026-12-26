@@ -112,7 +112,7 @@ The programme summary (`PROGRAMME_SUMMARY_sep26.md`) gives them by topic with th
   $G_{\mu\nu} + \Lambda_{\rm obs}g_{\mu\nu} = 8\pi G\,T_{\mu\nu} + O(R/\Lambda^2)$ with vacuum exactness and
   $I_E = -iS_L$ (Theorem 34k.10, row 175); the quermassintegral ladder as the whole gravitational action and as
   thermodynamics, consistent iff the leaf is round, with exact deficit identities, $\mathcal C_3$ beside $\mathcal C_2$,
-  $u_{\rm crit}$, Noether's sixteen translation laws, Noether II on every rung (row 177), and the Gauss map as a Skyrme
+  $u_{\rm crit}$, Noether's sixteen translation laws, Noether II on every rung (row 177), the entropy as the first moment of the mass (row 212), and the Gauss map as a Skyrme
   field (row 174); PPN $\beta = \gamma = 1$, far-leaf quadrupole and $O(J^2)$ radial flatness (row 176), rotation curve
   reading the static leaf (row 173); gravitational-wave memory, BMS from placement (row 181), and ringdown from the
   classical sector; the stretch quantum, the TT pole $32\pi G/k^2$, massless at $d = 3$ only (row 44); the sign of the
@@ -134,7 +134,8 @@ The programme summary (`PROGRAMME_SUMMARY_sep26.md`) gives them by topic with th
 - **Matter, quantum and number theory.** Reflection positivity for every mass; fermions with chirality conjugation as
   the OS reflection; the neutrino oscillation phase from the four-speed budget; CPT exact with the wall and at finite
   spacing ($-I_4 \in W(F_4)$), spin and statistics from the quarter turn (row 158), and two statistics only (row 207); $\bar\theta = 0$ and a fundamental
-  axion forbidden, KSVZ's and DFSZ's with it (bound-state pseudoscalars allowed); for all interacting fields (Yang–Mills and QED) the wall is
+  axion forbidden, KSVZ's and DFSZ's with it (bound-state pseudoscalars allowed), the Higgs boson CP-even, and heavy neutrinos with no
+  CP violation of their own (row 211); for all interacting fields (Yang–Mills and QED) the wall is
   the 4D Hurwitz lattice at $1/\Lambda$ with no anisotropic operator through dimension 6 (first Lorentz violation
   $O((E/\Lambda)^4)$), leaving precision QED unchanged to $O(m^2/\Lambda^2)$, its overlap fermions reflection positive
   along a Hurwitz unit, and only their gauge-averaged positivity unsolved (row 163); closed-leaf neutrality forcing $N_cy_Q + y_L = 0$; Schrödinger's equation, the Born rule, the

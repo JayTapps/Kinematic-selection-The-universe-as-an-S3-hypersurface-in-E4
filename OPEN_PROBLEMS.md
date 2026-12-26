@@ -56,8 +56,9 @@ These are definite; the data decide them (derivation §72.2).
 
 - the inflaton's potential from the geometry (row 46);
 - the minimally coupled scalar's full action per unit advance on the de Sitter stack (row 48);
-- neutrino masses with the closed-curvature window: on the background distances it tightens $\sum m_\nu$ and favours the
-  normal ordering; with CMB lensing and the full likelihood (row 74);
+- neutrino masses with the closed-curvature window: on the background distances it tightens $\sum m_\nu$ to $0.167$ eV
+  over the closed side. The step is the full likelihood, with CMB lensing, at $\Omega_k < 0$ (row 74), where flat models now give
+  $0.064$ and $0.059$ eV against oscillations' floor of $0.059$;
 - the refit with the full CMB likelihood (row 76); DESI's own compression and Union3 are done (§85.3).
 
 ### Matter and fields
@@ -79,11 +80,6 @@ These are definite; the data decide them (derivation §72.2).
 - the hoop in collapse: without spherical symmetry, that the density cap is reached only behind a horizon (row 25). For a leaf
   at rest the hoop conjecture is a theorem, for any matter (Proposition 76.6);
 - how a flow approaches the kernel's density cap (row 66);
-- the ceiling at a near-extremal Kerr horizon (row 80): at $O(a^2)$ the corrugation on the bridge carries
-  $a^2M(8M - 3r)P_2/r^4$ of the radial metric, $a^2/8M^2$ at the throat (Proposition 32.7); whether it stays under
-  Condition 18.1 beyond that order in the bridge's polar cap above $(\sqrt3/2)M$, up to $a = M$ (on the infalling leaf
-  it stays below $a/r_+ < 1$ at every spin, Proposition 32.8, and a curved base would keep it at $0.885$ at $a = M$
-  itself if its $(r, \theta)$ flatness equation is solved, Remark 32.10);
 - a binary black hole as one leaf, a closed $S^3$ with two throats (row 71).
 
 ### Mathematics of the realizable set
