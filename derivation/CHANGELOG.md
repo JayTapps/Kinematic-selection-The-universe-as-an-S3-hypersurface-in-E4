@@ -1724,3 +1724,12 @@ lines that changed what they said:
 - **§53.** A confirmed birefringence "would need a pseudoscalar coupled to photons through a chiral fermion sector"; it would need a bound state.
 - **§109.4.** The hypercubic lattice was measured against $10^{-6}$; the band's $10^{-3}$ is the bound that applies. The doublers' $2/a$ to $2.67/a$ were in the
   $D_4$ roots' coordinates.
+
+## 26 December 2026, later: the last lines in §55 and §61
+
+- **§55, the corrugation as one field.** It ended "BMV with no graviton pole (§108)". The entanglement is carried by the stretch quantum's
+  Newtonian field (Remark 34k.4).
+- **§61, the modular exchange.** It was said to fix the information two leaves share "for every helicity". It does so for the leaf's own
+  field and at $d = 3$ only (§86.4, `test_711`); light and gravity have its pieces. Cell 26.12 gains the count of modes.
+- **§61, cells.** 9.2 had "collapsing dust on the closed leaf raises every rung but $W_3$"; Proposition 29.4 is the ladder of stars at rest.
+  16.3 had "no monopoles" for no net magnetic charge. 13.10, 30.1 and 30.10 had "slice" for the leaf. 23.3 gains finite spacing.

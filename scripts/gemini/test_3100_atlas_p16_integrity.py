@@ -5,33 +5,45 @@ test_3100_atlas_p16_integrity.py — Integrity, parser, and sync checks for the
 
 Verifies every fix from working docs/current/intake_revision_briefs_21dec26/
 S6_P16_atlas_revision_brief.txt and G-35 (21 December 2026):
-  - byte-for-byte sync between p16_matrix_atlas_13col_16dec26/ and S6_bundle/supplement/
+  - S6_bundle/supplement/ is byte for byte the working copy, or S6 version 1.1 as deposited (26 December: the working
+    copy moves with canon, and the deposited supplement follows with S6's next version)
   - zero row references > 37 and zero split 3-digit ledger row references
   - zero theorem-number cell references (e.g. 32.3/32.4 from 11.2; 7.8/7.9 from 34.1)
   - zero false-positive hub memberships (steiner, n_6pi, n_m5, n_bern, Q, n_sb)
   - dark-theme CSS variables (--f9..--f13) and removal of dead S.anim block
-  - 21 Dec content syncs and zero superseded wordings
+  - 21 and 26 December content syncs, and zero wording that STATUS_LEDGER.md lists as superseded
+  - every cell of the atlas is the cell of derivation §61 today (P8, 26 December, Claude)
   - failing controls verifying the validator catches injected regressions.
 """
+import contextlib
+import hashlib
 import importlib.util
+import io
 import json
 import re
 import sys
+import tempfile
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 P16_DIR = REPO / "working docs" / "current" / "p16_matrix_atlas_13col_16dec26"
 GRAPH_DIR = P16_DIR / "graph_13col"
 S6_SUPP = REPO / "papers" / "physics papers" / "S6_bundle" / "supplement"
+DERIVATION = REPO / "derivation" / "KS_complete_mathematical_derivation_v4.md"
+S6_DEPOSITED = {  # sha256 of S6 version 1.1's supplement (22 December 2026)
+    "P16.md": "6b7a749d9fc533fbba4345bbd06bb0f455b8a7586a0dc75ce05734efa6cf6493",
+    "atlas_13col.html": "c2431f73312ee56bf77aad816ce7dfc9aaf79ab3a780d95cabf718f954dcc62a",
+}
 
 CLAIMS = [
-    ("P1", "P16.md and atlas_13col.html are byte-for-byte identical in working docs and S6_bundle/supplement"),
+    ("P1", "S6_bundle/supplement holds the working P16.md and atlas_13col.html, or S6 version 1.1's as deposited, byte for byte"),
     ("P2", "Embedded atlas DATA matches graph_13col.json with 481 cells (462 filled, 19 blanks: 4 in 1-8, 15 in 9-13)"),
     ("P3", "Zero row refs > 37 and zero bogus split 3-digit ledger row refs in DATA and P16.md"),
     ("P4", "Zero theorem-number cell refs (11.2->32.3/32.4, 34.1->7.8/7.9) in DATA and P16.md compositions"),
     ("P5", "Zero false-positive hubs (steiner on W2, n_6pi on 16pi, n_m5 on -5, n_bern on Bernoulli pressure, Q on 14.2/19.12, n_sb on 10.6)"),
     ("P6", "atlas_13col.html dark theme defines --f9..--f13 without duplication and omits dead S.anim block"),
-    ("P7", "P16.md and atlas_13col.html carry all 21 Dec brief fixes and zero superseded d-leg / legacy wordings"),
+    ("P7", "P16.md and atlas_13col.html carry the fixes of 21 and 26 December and no superseded wording of the ledger"),
+    ("P8", "Every cell of the atlas equals the cell parsed from derivation §61 today, and P16.md carries the 26 December readings"),
     ("C1", "Failing control: row-ref validator catches injected row 184 / split [4,18] while build_graph_13col.find_refs strips it"),
     ("C2", "Failing control: cell-ref validator catches injected theorem numbers while build_graph_13col.find_refs strips them"),
     ("C3", "Failing control: hub validator catches injected false hubs while build_graph_13col.HUBS rejects them"),
@@ -144,11 +156,14 @@ def main():
     p16_bytes_s = p16_supp.read_bytes()
     atlas_bytes_w = atlas_work.read_bytes()
     atlas_bytes_s = atlas_supp.read_bytes()
+    same = p16_bytes_w == p16_bytes_s and atlas_bytes_w == atlas_bytes_s
+    deposited = (hashlib.sha256(p16_bytes_s).hexdigest() == S6_DEPOSITED["P16.md"]
+                 and hashlib.sha256(atlas_bytes_s).hexdigest() == S6_DEPOSITED["atlas_13col.html"])
     check(
         "P1",
-        p16_bytes_w == p16_bytes_s and atlas_bytes_w == atlas_bytes_s and len(p16_bytes_w) > 100000,
-        f"P16 ({len(p16_bytes_w)} B) identical={p16_bytes_w == p16_bytes_s}, "
-        f"atlas ({len(atlas_bytes_w)} B) identical={atlas_bytes_w == atlas_bytes_s}",
+        (same or deposited) and len(p16_bytes_w) > 100000,
+        f"P16 {len(p16_bytes_w)} B, atlas {len(atlas_bytes_w)} B; the supplement is "
+        + ("the working copy" if same else "S6 version 1.1 as deposited" if deposited else "neither"),
     )
 
     # P2: Embedded atlas DATA == graph_13col.json & counts
@@ -236,6 +251,8 @@ def main():
         r"mean 2D shadow",
         r"Kubota 2D shadow",
     ]
+    sec = REPO.joinpath("STATUS_LEDGER.md").read_text(encoding="utf-8").split("## Superseded wordings", 1)[1].split("\n## ", 1)[0]
+    superseded_pats += re.findall(r"^- `([^`]+)` -> ", sec, flags=re.M)
     stale_hits = []
     for name, txt in (("P16.md", p16_text), ("atlas_13col.html", atlas_text)):
         for pat in superseded_pats:
@@ -253,6 +270,11 @@ def main():
         ("atlas_13col.html", "1.21601"),
         ("atlas_13col.html", "two-level (zero/one-excitation) truncation"),
         ("atlas_13col.html", "d^2/4"),
+    ] + [
+        (name, phr)
+        for name in ("P16.md", "atlas_13col.html")
+        for phr in ("16\\varepsilon" if name == "P16.md" else "16\\\\varepsilon", "test_705", "test_707", "test_709", "test_710", "Huygens",
+                    "Fock", "advance}")
     ]
     missing_req = [
         (name, phr)
@@ -265,8 +287,22 @@ def main():
         f"stale_hits={stale_hits}, missing_req={missing_req}",
     )
 
-    # Load live builder for failing controls
+    # Load live builder for P8 and the failing controls
     builder = load_builder()
+
+    # P8: the atlas is canon's §61 today
+    with tempfile.TemporaryDirectory() as tmp, contextlib.redirect_stdout(io.StringIO()):
+        builder.main(str(DERIVATION), str(DERIVATION), tmp)
+        live = {c["id"]: c for c in json.loads(Path(tmp, "graph_13col.json").read_text(encoding="utf-8"))["cells"]}
+    moved = [k for k in live if live[k]["text"] != cells_map[k]["text"] or live[k]["evidence"] != cells_map[k]["evidence"]]
+    badges = dict(re.findall(r"^- \*\*(\d+\.\d+) — [^*]+\*\* `\[([a-z]+)\]`", p16_text, flags=re.M))
+    off = [k for k in live if badges.get(k) != live[k]["evidence"]]
+    probe = dict(live["11.3"], text="one field induces $G$; no graviton pole")
+    check(
+        "P8",
+        not moved and not off and len(live) == 481 and probe["text"] != cells_map["11.3"]["text"],
+        f"cells that differ from §61: {moved}; P16 badges off: {off}",
+    )
 
     # C1: Failing control for bogus row refs (>37 and split 184 -> 4,18)
     injected_rows = {"15.7": {"refs_rows": [4, 18, 184]}}

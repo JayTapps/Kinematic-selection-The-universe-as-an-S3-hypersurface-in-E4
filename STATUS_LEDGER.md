@@ -277,6 +277,10 @@ docstrings, CHANGELOG files, RETRACTIONS and intake folders.
 - `fifty-(five|six) (assumptions|items|of|standard)|\b5[56] (assumptions|items)` -> fifty-seven, with the symmetrization postulate (row 207)
 - `[Mm]onopole and (the )?NUT( charge)? (are )?excluded` -> no net magnetic charge and no NUT charge; a pair of opposite monopoles is not excluded (row 21)
 - `general closed-leaf form is unsolved|general closed leaves \(row 57` -> the Penrose inequality is derived for any number of holes with convex or mean-convex edges; edges of other shapes are row 57 (row 154)
+- `no (one-|one-particle )?graviton pole|without a (fundamental )?graviton pole|no graviton in (the|KS)` -> the stretch quantum: the TT pole $32\pi G/k^2$, massless at $d = 3$ only (row 44, Remark 34k.4)
+- `\br \\approx 0(?![.\d])` -> $r = 16\varepsilon$ with the hosted inflaton's $\varepsilon$ (row 11, Remark 37.2)
+- `0\.797\\,M_0|\\beta = 1\.744|0\.347\$? of (GR|general relativity)` -> with the stretch quantum's channel: $\beta = 1.7305$, $0.796\,M_0$, $0.335$ of GR's time (row 122, Prop 41.3, `test_707`)
+- `[Cc]ollapsing dust[^.|]{0,60}raises every rung|[Cc]ollapsing dust[^.|]{0,60}ladder[^.|]{0,40}rising` -> the ladder of stars at rest (Prop 29.4, row 182)
 
 ## Clean files
 
@@ -320,7 +324,8 @@ Files that pass the lint. `--gate` fails the commit if any of them picks up a hi
 ## Lint exceptions
 
 A line in the named file matching the regex is physics, not history or hedging. For MA and MB: the supersession
-notices and Appendix C (the errata of the deposited papers they replace), topological "open", and genuine open problems.
+notices and Appendix C (the errata of the deposited papers they replace), topological "open", and genuine open problems. The lines for
+W1, W5, W7 and W8 on the graviton and the Page numbers stand only until those papers' next versions carry row 44's wording.
 
 - `derivation/KS_complete_mathematical_derivation_v4.md` `^\| \d+ \| |^\*\*Part 25 — What is open\*\*$|^# Part 25 — What is open$`
 - `derivation/KS_complete_mathematical_derivation_v4.md` `\(ledger rows? \d+|ledger rows? \d+\)|\(ledger$|§72|open problem that standard physics|shared open problem, not a conflict|does not forbid repeated images|marks a reading not yet tested|MA [Oo]pen [Pp]roblem|MB open problem|conjectured sharp value|Each open problem and lead`
@@ -342,3 +347,9 @@ notices and Appendix C (the errata of the deposited papers they replace), topolo
 - `papers/physics/W5/paper/W5.md` `what sets \$\\ell\$ is open|with open questions about the|are open, as they are in standard|^2 November 2026\.\*$|Where the data stand \(2 November 2026\)`
 - `papers/physics/W6/paper/W6.md` `That is left open|How a flow approaches them is not derived`
 - `derivation/KS_complete_mathematical_derivation_v4.md` `the Kogut.Susskind form\) has symmetry`
+- `TEST_INDEX_sep26.md` `test_235_two_quantum_no_pole`
+- `RETRACTIONS_sep26.md` `^\*\*F36\. `
+- `papers/physics/W1/paper/W1.md` `graviton pole`
+- `papers/physics/W5/paper/W5.md` `r \\approx 0|graviton pole`
+- `papers/physics/W7/paper/W7.md` `0\.797|1\.744|0\.347`
+- `papers/physics/W8/paper/W8.md` `graviton pole`
