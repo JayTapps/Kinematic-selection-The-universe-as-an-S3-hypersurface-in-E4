@@ -398,6 +398,65 @@ def run_kernel_replay(
     return results["ok"], results
 
 
+# Files whose change can alter any challenge's statement or how every entry is checked: when one of them differs from
+# the base, every active entry runs (G-43, 26 Dec).
+_SHARED_PREFIXES = ("KS/Defs", "scripts/", "lakefile.toml", "lake-manifest.json", "lean-toolchain")
+
+
+def _module_paths(module: str) -> tuple[str, str]:
+    """`KS.MA.Shells` -> ("KS/MA/Shells.lean", "KS/MA/Shells/"), relative to the Lean package directory."""
+    rel = module.replace(".", "/")
+    return rel + ".lean", rel + "/"
+
+
+def select_changed_entries(
+    entries: list[dict[str, Any]],
+    changed: list[str],
+    base_entries: dict[str, dict[str, Any]] | None,
+) -> tuple[list[dict[str, Any]], str]:
+    """Choose the active entries a branch push touched.
+
+    `changed` lists paths relative to the Lean package directory. An entry is chosen when its challenge or solution
+    module's file (or a file under the module's own directory) changed, or when its manifest entry differs from the
+    base's (new entries included). Any shared file, or an unreadable base manifest, chooses every entry.
+    """
+    if base_entries is None:
+        return entries, "base manifest unreadable: all entries"
+    shared = sorted(p for p in changed if p.startswith(_SHARED_PREFIXES))
+    if shared:
+        return entries, f"shared files changed ({', '.join(shared[:3])}{', ...' if len(shared) > 3 else ''}): all entries"
+    chosen = []
+    for e in entries:
+        hit = base_entries.get(e.get("id")) != e
+        for mod in (e.get("challenge_module", ""), e.get("solution_module", "")):
+            f, d = _module_paths(mod)
+            hit = hit or any(p == f or p.startswith(d) for p in changed)
+        if hit:
+            chosen.append(e)
+    return chosen, f"{len(chosen)} of {len(entries)} active entries changed"
+
+
+def changed_since(lean_dir: Path, base_ref: str) -> tuple[list[str], dict[str, dict[str, Any]] | None]:
+    """Paths under `lean_dir` that differ between `base_ref` and HEAD (relative to `lean_dir`), and the base manifest's
+    entries by id (None if it cannot be read)."""
+    top = subprocess.run(["git", "rev-parse", "--show-toplevel"], cwd=lean_dir, capture_output=True, text=True, check=True).stdout.strip()
+    prefix = os.path.relpath(lean_dir.resolve(), top).replace(os.sep, "/").rstrip("/") + "/"
+    out = subprocess.run(
+        ["git", "diff", "--name-only", base_ref, "HEAD", "--", "."],
+        cwd=lean_dir, capture_output=True, text=True, check=True,
+    ).stdout.split()
+    changed = [p[len(prefix):] for p in out if p.startswith(prefix)]
+    try:
+        raw = subprocess.run(
+            ["git", "show", f"{base_ref}:{prefix}Challenge/manifest.json"],
+            cwd=lean_dir, capture_output=True, text=True, check=True,
+        ).stdout
+        base = {e.get("id"): e for e in (json.loads(raw).get("challenges") or []) if e.get("status", "active") != "draft"}
+    except (subprocess.CalledProcessError, json.JSONDecodeError):
+        base = None
+    return changed, base
+
+
 def run_self_test() -> int:
     fails: list[str] = []
 
@@ -462,6 +521,22 @@ def run_self_test() -> int:
         and "--inadvisably-no-sandbox" not in build_lake_check_cmd(),
     )
 
+    e1 = {"id": "A", "status": "active", "challenge_module": "Challenge.MAProp71", "solution_module": "KS.MA.Shells"}
+    e2 = {"id": "B", "status": "active", "challenge_module": "Challenge.MBProp515", "solution_module": "KS.MB"}
+    base = {"A": dict(e1), "B": dict(e2)}
+    sel, _ = select_changed_entries([e1, e2], ["KS/MA/Shells.lean"], base)
+    check("P7: a changed solution file selects only its entry", sel == [e1])
+    sel, _ = select_changed_entries([e1, e2], ["KS/MB/FoldBirth.lean"], base)
+    check("P8: a file under the solution module's directory selects its entry", sel == [e2])
+    sel, _ = select_changed_entries([e1, e2], ["KS/Defs/MA.lean"], base)
+    check("P9: a shared definitions change selects every entry", sel == [e1, e2])
+    sel, _ = select_changed_entries([e1, e2], ["Challenge/manifest.json"], {"A": dict(e1)})
+    check("P10: an entry new to the manifest is selected", sel == [e2])
+    sel, _ = select_changed_entries([e1, e2], ["AUDIT.md"], base)
+    check("C3 [control]: a docs-only change selects no entry", sel == [])
+    sel, _ = select_changed_entries([e1, e2], [], None)
+    check("C4 [control]: an unreadable base manifest selects every entry", sel == [e1, e2])
+
     return 1 if fails else 0
 
 
@@ -482,6 +557,12 @@ def main() -> int:
     ap.add_argument("--skip-replay", action="store_true")
     ap.add_argument("--json-out", type=Path, default=None)
     ap.add_argument("--self-test", action="store_true")
+    ap.add_argument(
+        "--only-changed-vs",
+        default=None,
+        metavar="REF",
+        help="Run the comparator only on active entries changed since REF (branch pushes; main always runs every entry).",
+    )
     args = ap.parse_args()
 
     if args.self_test:
@@ -499,6 +580,10 @@ def main() -> int:
         entries = [json.loads(args.config_json.read_text(encoding="utf-8"))]
     elif manifest_path.is_file():
         entries = [e for e in (mdata.get("challenges") or []) if e.get("status", "active") != "draft"]
+        if args.only_changed_vs:
+            changed, base_entries = changed_since(args.lean_dir, args.only_changed_vs)
+            entries, why = select_changed_entries(entries, changed, base_entries)
+            print(f"[select] comparator vs {args.only_changed_vs}: {why}", flush=True)
 
     comp_results: list[dict[str, Any]] = []
     all_ok = True
