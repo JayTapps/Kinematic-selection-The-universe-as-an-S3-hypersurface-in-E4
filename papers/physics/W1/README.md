@@ -9,7 +9,7 @@
 | path | what |
 |---|---|
 | `paper/W1.pdf`, `paper/W1.md` | the paper and its source |
-| `scripts/` | the verification scripts: tests 259, 262, 312, 611, 659 and 669 |
+| `scripts/` | the verification scripts: tests 259, 262, 312, 611, 654, 659, 669, 707, 708 and 717 |
 | `RUN_LOG.txt` | the output of the final run of every script |
 | `README.md` | this file |
 
@@ -24,4 +24,4 @@ Python 3.10 or later with numpy, sympy, scipy and mpmath. The run log was produc
 
 Each script states its checks in its docstring before computing, prints PASS or FAIL for each from the computed
 values, and exits non-zero if any fails. Where a check had to be re-posed after its first run, the docstring records
-the first run, what failed and why. Every script here runs in under a minute.
+the first run, what failed and why. Every script here runs in about a minute or less; `test_707` needs `test_654` beside it.

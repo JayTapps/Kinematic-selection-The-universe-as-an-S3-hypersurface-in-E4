@@ -356,6 +356,233 @@
       "definition_names": [
         "KS.Defs.embed78"
       ]
+    },
+    {
+      "id": "T1-MB-Prop515",
+      "status": "active",
+      "challenge_module": "Challenge.MBProp515",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_prop515_diagonal_eigenvalues",
+        "KS.Challenge.mb_prop515_double_eigenvalue"
+      ],
+      "definition_names": [
+        "KS.Defs.symMatS",
+        "KS.Defs.sigma2"
+      ]
+    },
+    {
+      "id": "T1-MB-Prop518",
+      "status": "active",
+      "challenge_module": "Challenge.MBProp518",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_prop518_einstein_density",
+        "KS.Challenge.mb_prop518_myers_cubic_eq",
+        "KS.Challenge.mb_prop518_myers_density_eq"
+      ],
+      "definition_names": [
+        "KS.Defs.myersCubic",
+        "KS.Defs.myersDensity",
+        "KS.Defs.kTildeMB"
+      ]
+    },
+    {
+      "id": "T1-MB-Cor520a",
+      "status": "active",
+      "challenge_module": "Challenge.MBCor520a",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_cor520a_af_deficit"
+      ],
+      "definition_names": [
+        "KS.Defs.su2P1",
+        "KS.Defs.su2P2",
+        "KS.Defs.su2P3",
+        "KS.Defs.su2M",
+        "KS.Defs.su2W1",
+        "KS.Defs.su2W2",
+        "KS.Defs.su2W3",
+        "KS.Defs.sigma2",
+        "KS.Defs.traceFree",
+        "KS.Defs.frobNormSq"
+      ]
+    },
+    {
+      "id": "T1-MB-Thm32",
+      "status": "active",
+      "challenge_module": "Challenge.MBTheorem32",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_theorem32_farthest_point_core",
+        "KS.Challenge.mb_theorem32_sphere_equality",
+        "KS.Challenge.mb_cor33_jung_bound"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T1-MB-Prop81",
+      "status": "active",
+      "challenge_module": "Challenge.MBProp81",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_prop81_steiner_derivs",
+        "KS.Challenge.mb_prop81_newton_identities"
+      ],
+      "definition_names": [
+        "KS.Defs.parallelMeanCurv",
+        "KS.Defs.powerSum"
+      ]
+    },
+    {
+      "id": "T2-MB-HomogTable",
+      "status": "active",
+      "challenge_module": "Challenge.MBHomogeneousTable",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_milnor_ric_and_M",
+        "KS.Challenge.mb_thurston_table_rows",
+        "KS.Challenge.mb_e2_and_e11_closed_forms",
+        "KS.Challenge.mb_cor46_unimodular_rank_le_one"
+      ],
+      "definition_names": [
+        "KS.Defs.milnorMu",
+        "KS.Defs.milnorRic",
+        "KS.Defs.milnorM"
+      ]
+    },
+    {
+      "id": "T2-MB-Ex49",
+      "status": "active",
+      "challenge_module": "Challenge.MBExample49",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_example49_sol"
+      ],
+      "definition_names": [
+        "KS.Defs.milnorRic",
+        "KS.Defs.milnorM",
+        "KS.Defs.kTildeMB",
+        "KS.Defs.milnorCod",
+        "KS.Defs.milnorCodNormSq"
+      ]
+    },
+    {
+      "id": "T2-MB-Ex411",
+      "status": "active",
+      "challenge_module": "Challenge.MBExample411",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_example411_berger_M",
+        "KS.Challenge.mb_example411_berger_codazzi"
+      ],
+      "definition_names": [
+        "KS.Defs.bergerLam",
+        "KS.Defs.milnorM",
+        "KS.Defs.milnorCod",
+        "KS.Defs.milnorCodNormSq"
+      ]
+    },
+    {
+      "id": "T2-MB-BianchiIX",
+      "status": "active",
+      "challenge_module": "Challenge.MBBianchiIX",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_su2_milnor_bridge",
+        "KS.Challenge.mb_bianchi_ix_convexity_threshold"
+      ],
+      "definition_names": [
+        "KS.Defs.su2Lam",
+        "KS.Defs.milnorM",
+        "KS.Defs.su2M"
+      ]
+    },
+    {
+      "id": "T2-MB-Ex54",
+      "status": "active",
+      "challenge_module": "Challenge.MBExample54",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_example54_berger_J_formula",
+        "KS.Challenge.mb_example54_berger_J_max",
+        "KS.Challenge.mb_example54_berger_J_critical"
+      ],
+      "definition_names": [
+        "KS.Defs.bergerLam",
+        "KS.Defs.milnorM",
+        "KS.Defs.bergerJ"
+      ]
+    },
+    {
+      "id": "T2-MB-Ex62",
+      "status": "active",
+      "challenge_module": "Challenge.MBExample62",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_example62_curvatures",
+        "KS.Challenge.mb_example62_indefinite_iff"
+      ],
+      "definition_names": [
+        "KS.Defs.radGraphR",
+        "KS.Defs.radGraphR'",
+        "KS.Defs.radGraphR''",
+        "KS.Defs.radGraphKSph",
+        "KS.Defs.radGraphKMer",
+        "KS.Defs.radGraphN",
+        "KS.Defs.radGraphZStar"
+      ]
+    },
+    {
+      "id": "T2-MB-Thm520",
+      "status": "active",
+      "challenge_module": "Challenge.MBTheorem520",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_theorem520_no_indefinite_branch",
+        "KS.Challenge.mb_theorem520_J_le_two_pi_sq"
+      ],
+      "definition_names": [
+        "KS.Defs.su2P1",
+        "KS.Defs.su2P2",
+        "KS.Defs.su2P3",
+        "KS.Defs.su2S",
+        "KS.Defs.su2M",
+        "KS.Defs.su2J"
+      ]
+    },
+    {
+      "id": "T2-MB-Prop521",
+      "status": "active",
+      "challenge_module": "Challenge.MBProp521",
+      "solution_module": "KS.MB",
+      "theorem_names": [
+        "KS.Challenge.mb_prop521_chern_simons_range"
+      ],
+      "definition_names": [
+        "KS.Defs.su2X",
+        "KS.Defs.su2Y",
+        "KS.Defs.su2Z",
+        "KS.Defs.su2M",
+        "KS.Defs.su2CSPont",
+        "KS.Defs.su2CSNorm"
+      ]
+    },
+    {
+      "id": "T3-MB-Thm64",
+      "status": "draft",
+      "challenge_module": "Challenge.MBTheorem64",
+      "solution_module": "KS.MB.FoldBirth",
+      "theorem_names": [
+        "KS.Challenge.mb_theorem64_normal_form_constants",
+        "KS.Challenge.mb_theorem64_x0_limit",
+        "KS.Challenge.mb_theorem64_excess_limit"
+      ],
+      "definition_names": [
+        "KS.Defs.radGraphX0",
+        "KS.Defs.radGraphDeltaBeta",
+        "KS.Defs.radGraphExcess"
+      ]
     }
   ]
 }

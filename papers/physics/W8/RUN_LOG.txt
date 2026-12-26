@@ -1,4 +1,4 @@
-# W8 run log — final run, 2026-12-09
+# W8 run log — final run, 2026-12-26
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
@@ -6,7 +6,7 @@ Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 |---|---|---|---|---|---|
 | test_3023_ext10_multinode_bell_decoherence | 23 | 23 | 0 | 0 | 1 s |
 | test_618_collapse_closed_leaf | 4 | 4 | 0 | 0 | 1 s |
-| test_655_the_conditional_wavefunction | 9 | 9 | 0 | 0 | 25 s |
+| test_655_the_conditional_wavefunction | 9 | 9 | 0 | 0 | 19 s |
 
 Total: 36 checks, 0 failures.
 
@@ -59,7 +59,7 @@ P4  [exact] the non-local factor at l = 2
 run time 0.1 s
 test_618: ALL PASS
 
-################ test_655_the_conditional_wavefunction.py   (exit 0, 25 s)
+################ test_655_the_conditional_wavefunction.py   (exit 0, 19 s)
 === test_655: the conditional wavefunction ===
 [PASS] P1 the lift sourced by the actual configuration carries no signal; the node is the particle  --  node reading |d<F>|, |d<F^2>| <= 2.2e-16
 [PASS] C1 [control] a gravitating collapsing bundle signals: d<F^2> = (F_L - F_R)^2/4  --  d<F^2> = 1.102500, (F_L - F_R)^2/4 = 1.102500

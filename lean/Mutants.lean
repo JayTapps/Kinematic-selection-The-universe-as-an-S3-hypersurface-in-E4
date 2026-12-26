@@ -13,6 +13,20 @@ import Mutants.MATheorem86
 import Mutants.MATheorem91
 import Mutants.MACor92
 import Mutants.MAProp93
+import Mutants.MBProp515
+import Mutants.MBProp518
+import Mutants.MBCor520a
+import Mutants.MBTheorem32
+import Mutants.MBProp81
+import Mutants.MBHomogeneousTable
+import Mutants.MBExample49
+import Mutants.MBExample411
+import Mutants.MBBianchiIX
+import Mutants.MBExample54
+import Mutants.MBExample62
+import Mutants.MBTheorem520
+import Mutants.MBProp521
+import Mutants.MBTheorem64
 
 /-
 Root module for the mutation suite (`Mutants/<Name>.lean`).

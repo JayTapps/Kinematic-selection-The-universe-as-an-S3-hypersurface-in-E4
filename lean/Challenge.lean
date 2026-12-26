@@ -25,6 +25,21 @@ import KS.MA.SymbolProlong
 import KS.MA.Shells
 import KS.MA.PolyForms
 import KS.MA.Chiral
+import Challenge.MBProp515
+import Challenge.MBProp518
+import Challenge.MBCor520a
+import Challenge.MBTheorem32
+import Challenge.MBProp81
+import Challenge.MBHomogeneousTable
+import Challenge.MBExample49
+import Challenge.MBExample411
+import Challenge.MBBianchiIX
+import Challenge.MBExample54
+import Challenge.MBExample62
+import Challenge.MBTheorem520
+import Challenge.MBProp521
+import Challenge.MBTheorem64
+import KS.MB.FoldBirth
 
 /-
 Root module for standalone headline challenge statements (`Challenge/<Name>.lean`).

@@ -1,20 +1,24 @@
-# W1 run log — final run, 2026-12-08
+# W1 run log — final run, 2026-12-26
 
-Python 3.12.16, numpy 2.5.5, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_259_G_with_matter | 4 | 4 | 0 | 0 | 3 s |
-| test_262_primordial_tensor_conformal_stack | 6 | 6 | 0 | 0 | 4 s |
-| test_312_conformal_fisher_and_sigma | 15 | 15 | 0 | 0 | 4 s |
-| test_611_one_wall | 17 | 17 | 0 | 0 | 13 s |
-| test_659_the_count_gives_G | 13 | 13 | 0 | 0 | 2 s |
-| test_669_action_to_einstein | 8 | 8 | 0 | 0 | 92 s |
+| test_259_G_with_matter | 4 | 4 | 0 | 0 | 1 s |
+| test_262_primordial_tensor_conformal_stack | 6 | 6 | 0 | 0 | 1 s |
+| test_312_conformal_fisher_and_sigma | 15 | 15 | 0 | 0 | 1 s |
+| test_611_one_wall | 17 | 17 | 0 | 0 | 4 s |
+| test_654_the_page_turnover | 11 | 11 | 0 | 0 | 48 s |
+| test_659_the_count_gives_G | 13 | 13 | 0 | 0 | 1 s |
+| test_669_action_to_einstein | 8 | 8 | 0 | 0 | 26 s |
+| test_707_the_metric_tensor_modes | 12 | 12 | 0 | 0 | 57 s |
+| test_708_the_stretch_quantum | 9 | 9 | 0 | 0 | 5 s |
+| test_717_the_graviton_and_the_sign | 16 | 16 | 0 | 0 | 4 s |
 
-Total: 63 checks, 0 failures.
+Total: 111 checks, 0 failures.
 
 ```
-################ test_259_G_with_matter.py   (exit 0, 3 s)
+################ test_259_G_with_matter.py   (exit 0, 1 s)
   [E4] n_eff = sqrt(lambda*sigma_s/sigma_a + 1)
 [PASS] P1 [E4] matter enters each harmonic's decay rate only through gamma = sigma_s/sigma_a
    gamma    W2 coefficient / vacuum value    cosh(ln(gamma)/2)
@@ -40,7 +44,7 @@ shifts it by -(rho+p)^2/(8 sigma^2) -- a medium effect suppressed by the square 
 (density / Planck density). Corollary 34k.2 holds in the leaf-by-leaf measure to
 first order, with that second-order correction.
 
-################ test_262_primordial_tensor_conformal_stack.py   (exit 0, 4 s)
+################ test_262_primordial_tensor_conformal_stack.py   (exit 0, 1 s)
   [E4] Vol(S^3) = 19.7392088022;  Rayleigh quotients l=1,2,3: 3.00000000, 8.00000000, 15.00000000
 [PASS] P0 [E4] round-S^3 background (ks_speclib)
   [E4] -d_a(a^3 d_a f) + lambda a f = -ft'' + (lambda + 1) ft;  general b(eta): + b''/b;  e^eta: b''/b = 1
@@ -79,7 +83,7 @@ second-order sourcing by the scalar perturbations. Starobinsky's r = 12/N^2 ~ 0.
 reach of planned experiments, and a detection at that level would falsify this sector.
 The scalar spectrum must come from a non-conformal field; this test does not touch it.
 
-################ test_312_conformal_fisher_and_sigma.py   (exit 0, 4 s)
+################ test_312_conformal_fisher_and_sigma.py   (exit 0, 1 s)
 P1  Route 2 on the S^d stack
   [PASS] mode sums give c0 and c2 for d = 2..5 and two wall shapes  -- worst 8.3e-05
   [PASS] saturating the ceiling gives sigma = c0 Lambda^(d+1): every wall, every d  -- worst 2.1e-05
@@ -104,7 +108,7 @@ P6  the tilt's two informations
 
 test_312: ALL PASS
 
-################ test_611_one_wall.py   (exit 0, 13 s)
+################ test_611_one_wall.py   (exit 0, 4 s)
 P1  [exact] the flat ceiling
   [PASS] <|grad f|^2> = Lambda^4/(16 pi^2 sigma)  -- Lambda**4/(16*pi**2*sigma)
 P2  [exact] conformal coupling on the stack is automatic
@@ -134,10 +138,29 @@ P11 [numeric] the physical leaf: bumps split the levels, and the sharp cut has t
 P12 [exact] the staircase averaged with weight X^p: K^2 coefficient (3 - p)/24, and p = q under the expansion
   [PASS] weight X^p: K^4/8 + ((3 - p)/24) K^2 + (p-1)(p-2)(p+12)/1440, P10's at p = 0, -1  -- K^2: -(p - 3)/24; K^0: (p - 2)*(p - 1)*(p + 12)/1440
   [PASS] weight dt/da = 1/(aH) has exponent q; G = 6/(3 - q) x 6 pi/Lambda^2; today 1.70, Gdot/G, G_BBN/G_0  -- q0 = -0.5275, G_eff/G today 1.701, Gdot/G = -1.897e-11/yr, G_BBN/G_0 = 1.764
-run time 12.1 s
+run time 3.5 s
 test_611: ALL PASS
 
-################ test_659_the_count_gives_G.py   (exit 0, 2 s)
+################ test_654_the_page_turnover.py   (exit 0, 48 s)
+=== test_654: the Page turnover ===
+[PASS] P1 M_Page = sqrt(beta/(1+beta)) M_0; beta = 1 gives M_0/sqrt2; t_Page/tau = 1 - (beta/(1+beta))^(3/2)  --  M_Page = M_0*sqrt(beta)/sqrt(beta + 1), t_Page/tau = -beta**(3/2)/(beta + 1)**(3/2) + 1
+[PASS] P2 s(Gamma n) > Gamma n x mode by mode (bosons and fermions, 0 < Gamma <= 1): Sdot > P/T, beta > 1 strictly  --  identities to 5.6e-17; s'' = -1/n(1+n), -1/n(1-n); min relative excess B 1.667e-02, F 1.667e-02
+[PASS] P3 blackbody beta = 4/3 (bosons and fermions); M_Page = sqrt(4/7) M_0  --  beta_B = 4/3, beta_F = 4/3, M_Page = 0.7559 M_0
+[PASS] C1 [control] amplification Gamma = 50 violates s(Gamma n) > Gamma n x  --  s - Gamma n x = -24.711
+[PASS] P4 greybody factors: flux conservation, Gamma_0 -> 16 M^2 w^2, capture 27 pi M^2, reading radius  --  max|Gamma+|R|^2-1| = 1.1e-09; Gamma_0/16w^2 = 1.00158 at Mw = 0.00025, slope 6.317 (2 pi = 6.283); sigma/27piM^2 = 0.9729; reading-radius drift 1.7e-06
+... computing the four channels' spectra
+    M^2 P: scalar 7.4387e-05, photon 3.3639e-05, graviton 3.8367e-06, neutrino (one two-component) 4.0918e-05
+    beta : scalar 1.8543, photon 1.5003, graviton 1.3482, neutrino 1.6390
+[PASS] P5 Page's fluxes and entropy ratios reproduced (photon, graviton, neutrino)  --  photon 3.364e-05/1.5003, graviton 3.837e-06/1.3482, neutrino 4.092e-05/1.6390; massless scalar 7.439e-05/1.8543
+[PASS] P6 the leaf (photons + one corrugation field) against GR (photons + gravitons)  --  leaf: beta 1.7441, M_Page 0.7972 M_0, t_Page/tau 0.4933; GR: beta 1.4847, M_Page 0.7730 M_0, t_Page/tau 0.5381, area lost 0.4025
+[PASS] P7 with massless neutrinos; the leaf's power and evaporation time  --  one massless flavour: leaf beta 1.6988 (0.7934 M_0), GR 1.5905 (0.7836 M_0); three massless flavours: leaf beta 1.6711 (0.7910 M_0), GR 1.6186 (0.7862 M_0); M^2 P leaf 1.0803e-04 vs GR 3.7475e-05, tau_leaf/tau_GR = 0.3469
+[PASS] C2 [control] the idealised saddle (beta = 1) gives M_0/sqrt2 and fails P2's strict bound  --  M_Page(beta = 1) = 0.707107 M_0
+[PASS] C3 [control] unit greybody for s = 0 overshoots the scalar power by > 10x  --  ratio 137.2
+[PASS] C4 [control] adding a TT channel beside the corrugation moves beta by > 0.01  --  beta with both 1.7305 vs 1.7441
+
+11 checks, 11 pass, 0 fail
+
+################ test_659_the_count_gives_G.py   (exit 0, 1 s)
 PASS  P1 count per unit advance = X^4/(16a), one term
 PASS  P1 Route 2's zero-point sum = X^4/(8a), one term
 PASS  P2 count = Lambda^4 a^3/16 + Lambda^2 a/8 + 1/(16a)
@@ -158,7 +181,7 @@ PASS  P8 the two ratios agree at d = 3 only (d = 2..12)
 
 ALL PASS
 
-################ test_669_action_to_einstein.py   (exit 0, 92 s)
+################ test_669_action_to_einstein.py   (exit 0, 26 s)
       at {tau: 1/3, r: 1/2}: EL_A = 1.06873423803
       at {tau: -2/5, r: 7/4}: EL_A = 0.963543247054
 PASS  P1 Hilbert: the Euler-Lagrange expressions of sqrt(g) R are -sqrt(g) G^ab (A, B, C, D, two points)
@@ -173,4 +196,61 @@ PASS  P6(b) R^2 and Ric^2 vary to zero on S^4 and on Euclidean Schwarzschild: GR
 PASS  P6(c) inside matter the correction is O(R/Lambda^2): about 1e-79 at nuclear density
 
 ALL PASS
+
+################ test_707_the_metric_tensor_modes.py   (exit 0, 57 s)
+=== test_707: the metric's tensor modes ===
+[PASS] P1 the conformal piece (1+h)^2 gamma has no TT part: the single-leaf metric's TT part is (dh x dh)^TT  --  P_TT(phi delta) = 0 componentwise
+[PASS] P2 two corrugons: s >= 0, zero only collinear; TT norm^2 = s^2/24 exactly in K's rest frame  --  24*ratio in [1.000000000000, 1.000000000000] over 2000 random pairs
+[PASS] P3 the composite cannot be GW170817's wave: TT weight inside |dv| <= 3e-15 is (6e-15)^3; on the stack TT level L starts at L+4 > sqrt(L(L+2)) + 3  --  fraction 2.16e-43
+[PASS] P4 PSR B1913+16: corrugation pairs alone give (hbar Omega/M_Pl c^2)^6 of the quadrupole power; observed 0.9983 +- 0.0016 excludes that by > 500 sigma  --  pair/quadrupole = 3.20e-282; 624 sigma
+[PASS] P5 corrugation-pair exchange between static masses goes as r^-7, not Newton's r^-1  --  Int ds (d_s^2 G)^2 = 3/(64*pi**3*r**7); exponent -7
+[PASS] P6 -(1/16 pi G) sqrt(g) R at second order in a TT wave = +(1/64 pi G) Sum (d h)^2: the weight e^{-I_E} gives <hh> = 32 pi G P_TT/k^2  --  period-averaged quadratic action k**2/(64*pi*G) vs k**2/(64*pi*G)
+[PASS] P7 sqrt(det(1 + eps h)) = 1 - (eps^2/4) Sum h^2 is the only k^0 TT term; a gravitating tension would give m^2 = -16 pi G sigma; Proposition 34k.7 removes it: massless  --  averaged volume O(eps^2) = -1/4; EH at k=0: 0; m^2 = -36*pi = -113.1, |m| = 10.63 m_P
+[PASS] P8 residue 32 pi G gives P_t = 16 G H^2/pi = 2H^2/(pi^2 Mbar^2); r = 16 eps; n_t = -2 eps  --  P_t = 16*G*H**2/pi, r = 16*epsilon
+... computing the channels' spectra with test_654's greybody code
+    photons + corrugation (canon)            beta 1.7441  M_Page 0.7972 M_0  t_Page/tau 0.4933  M^2 P 1.0803e-04  tau/tau_GR 0.3469
+    photons + corrugation + graviton         beta 1.7305  M_Page 0.7961 M_0  t_Page/tau 0.4955  M^2 P 1.1186e-04  tau/tau_GR 0.3350
+      ... + one massless neutrino flavour    beta 1.6918  M_Page 0.7928 M_0  t_Page/tau 0.5017  M^2 P 1.9370e-04  tau/tau_GR 0.1935
+      ... + three massless flavours          beta 1.6676  M_Page 0.7907 M_0  t_Page/tau 0.5057  M^2 P 3.5737e-04  tau/tau_GR 0.1049
+    GR: photons + gravitons                  beta 1.4847  M_Page 0.7730 M_0  t_Page/tau 0.5381  M^2 P 3.7475e-05  tau/tau_GR 1.0000
+[PASS] P9 Proposition 41.3 with a helicity-2 channel: beta, M_Page, t_Page and the lifetime  --  beta 1.7305, M_Page 0.7961 M_0, t_Page 0.4955 tau, lifetime 0.3350 of GR's
+[PASS] C1 [control] the composite-only reading fails both GW170817 and PSR B1913+16  --  2.2e-43, 3.2e-282
+[PASS] C2 [control] a gravitating tension makes the TT mode a Planck-mass tachyon  --  m^2 = -113.1 m_P^2
+[PASS] C3 [control] the pair-exchange exponent differs from Newton's  --  7 vs 1
+
+12 checks, 12 pass, 0 fail
+
+################ test_708_the_stretch_quantum.py   (exit 0, 5 s)
+=== test_708: the stretch quantum ===
+[PASS] P1 gamma = g is stationary with value sigma sqrt(det g) (n = 3, 4)  --  value gap 4.4e-16, gradient 1.1e-08 over 24 random g; symbolic first variation 0
+[PASS] C1 [control] off g the form rises along traceless directions and falls along the scale  --  min shape curvature 2.354, max scale curvature -0.750
+[PASS] P2 the leaf: det(delta + grad f grad f) = 1 + |grad f|^2, so the stationary value is sigma sqrt(1 + |grad f|^2); f enters only through (sigma/2) sqrt(gamma) gamma^{mn} d_m f d_n f
+[PASS] P3 TT quadratic parts: pinning +(sigma/4) tr h^2, vacuum term -(c_v/4) tr h^2 (n = 3, 4)  --  n=3: sigma/4, -c_v/4; n=4: sigma/4, -c_v/4
+[PASS] P4 TT mass (sigma - c_v)/4: zero at c_v = sigma (the tension is the pairs' zero-point energy); in n = 4 the remainder (sigma/2) sqrt(gamma) gamma^{mn} delta_mn has no TT quadratic part  --  total -c_v/4 + sigma/4; n=4 remainder 0; n=3 remainder sigma/8
+[PASS] P5 gamma's TT propagator 32 pi G/k^2 at c_v = sigma; m^2 = 16 pi G (sigma - c_v) otherwise  --  m^2 = 16*pi*G*(-c_v + sigma); at c_v = 0: 113.1 m_P^2 = (10.63 m_P)^2
+[PASS] C2 [control] c_v = sigma/2 leaves m^2 = 8 pi G sigma > 0  --  8*pi*G*sigma
+[PASS] P6 [recorded] trace sector at c_v = sigma in n = 4: V(lambda) = 2 sigma lambda, no stationary point; the conformal factor is the advance and the lift, not the stretch quantum  --  V = 2*lambda*sigma
+[PASS] C3 [control] n = 3 at c_v = sigma: the TT coefficient depends on the scale (zero only at lambda = 1)  --  coefficient sqrt(lambda)*sigma*(1 - lambda)/8
+
+9 checks, 9 pass, 0 fail
+
+################ test_717_the_graviton_and_the_sign.py   (exit 0, 4 s)
+[PASS] P1 the area is the stationary value of the form, n = 3..7
+[PASS] P2 second order for every component, n = 3, 4, 5
+[PASS] P3 the flat state and one mass for every component  --  lam = sigma/mu, mass^2 = 16 pi G mu, mu = sigma - 2c/(n-2)
+[PASS] P4 in gamma's own units the form returns with sigma -> mu  --  (mu/2) sqrt(g)[g^{mn} delta_mn - (n - 2)]
+[PASS] P5 at the flat state the mass does not depend on how h is written; at gamma = delta, c = sigma it does  --  off the flat state, n = 4: 0 sigma (delta + h), 1/4 sigma (e^h)
+[PASS] P6 at the ceiling the tension is the zero-point energy, in every dimension and for every wall  --  d = 3: sigma = Lambda^4/16 pi^2; random walls 2e-16
+[PASS] P7 mu/sigma = (d - 3)/(d - 1)  --  d = 2..6: -1, 0, 1/3, 1/2, 3/5; flat state at lam = -1, none finite, 3, 2, 5/3
+[PASS] P8 the curvature term and the potential share one tensor; its inverse is general relativity's  --  gauge 5e-15, quadratic form 1e-13, inverse 1e-15
+[PASS] P9 two static masses  --  -G m m'/r
+[PASS] P10 the graviton's mass  --  |mu|/sigma < 2.19e-104; with no cancellation 10.63 m_P
+[PASS] P11 one Newton constant only at d = 3  --  d = 2..6: 0.000, 1.000, 2.945, 5.600, 8.836
+[PASS] P12 another field's vacuum energy only changes the tension  --  the constant is -(n - 2) times the kinetic coefficient again
+[PASS] P13 one sum gives both terms, with i for each bend, only at G Lambda^2 = 6 pi  --  curvature coefficient over Lambda^2/24 pi^2: 1.000006 round, 1.000002 on S^2 x line
+[PASS] C1 [control] any other zero-point term leaves a Planck-size mass  --  c = 1/2 sigma: 7.5 m_P, c = -1/8 sigma: 11.3 m_P, c = -3/8 sigma: 12.5 m_P
+[PASS] C2 [control] the Fierz-Pauli tensor jumps by 4/3 as the mass goes to zero, this one does not  --  static response: 1.00000 here, 1.33333 with Fierz-Pauli
+[PASS] C3 [control] without the turn the curvature term repels, and no positive G fits
+
+16 checks, 16 pass, 0 fail
 ```

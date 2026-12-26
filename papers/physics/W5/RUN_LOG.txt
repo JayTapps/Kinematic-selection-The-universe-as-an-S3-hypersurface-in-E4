@@ -1,20 +1,23 @@
-# W5 run log — final run, 2026-12-22
+# W5 run log — final run, 2026-12-26
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_322_ks_cosmology_refit | 6 | 6 | 0 | 0 | 17 s |
-| test_613_closed_leaf_cosmology | 9 | 9 | 0 | 0 | 2 s |
-| test_653_the_tension_does_not_gravitate | 12 | 12 | 0 | 0 | 2 s |
-| test_670_bunch_davies_is_the_measures_vacuum | 7 | 7 | 0 | 0 | 48 s |
-| test_678_row47_drifting_throat_os | 7 | 7 | 0 | 0 | 81 s |
+| test_322_ks_cosmology_refit | 6 | 6 | 0 | 0 | 15 s |
+| test_613_closed_leaf_cosmology | 9 | 9 | 0 | 0 | 1 s |
+| test_653_the_tension_does_not_gravitate | 12 | 12 | 0 | 0 | 1 s |
+| test_654_the_page_turnover | 11 | 11 | 0 | 0 | 48 s |
+| test_670_bunch_davies_is_the_measures_vacuum | 7 | 7 | 0 | 0 | 35 s |
+| test_678_row47_drifting_throat_os | 7 | 7 | 0 | 0 | 68 s |
 | test_681_row73_fnl_from_the_lift | 7 | 7 | 0 | 0 | 2 s |
+| test_707_the_metric_tensor_modes | 12 | 12 | 0 | 0 | 48 s |
+| test_712_desi_cmb_one_number_and_the_required_term | 19 | 19 | 0 | 0 | 52 s |
 
-Total: 48 checks, 0 failures.
+Total: 90 checks, 0 failures.
 
 ```
-################ test_322_ks_cosmology_refit.py   (exit 0, 17 s)
+################ test_322_ks_cosmology_refit.py   (exit 0, 15 s)
 P1  the pipeline
   [PASS] r_d ~ 147 Mpc, z_* ~ 1090; flat LCDM fit to DESI+CMB in range  -- r_d = 147.06, z_* = 1091.9; Omega_m = 0.3031, H0 = 68.66, chi2 = 13.63
 P2  DESI's preference for w0waCDM
@@ -27,7 +30,7 @@ P3-P6  the KS window
 
 test_322: ALL PASS
 
-################ test_613_closed_leaf_cosmology.py   (exit 0, 2 s)
+################ test_613_closed_leaf_cosmology.py   (exit 0, 1 s)
 P1  [exact] the tension's stress (w = -1; sweep counts E^4 distance and does not gravitate, see test_653)
   [PASS] T = -sigma g: p = -rho, w = -1; proper-time sweep -S_E(tau = it) = i S_L
 P2  [exact] the lift is the closed-slice curvature perturbation
@@ -46,10 +49,10 @@ P8  [exact] the selection rule: two corrugations reach TT level L only from l1 +
   [PASS] min l1 + l2 = L + 2 for L = 2..60, so n1 + n2 >= L + 4 > sqrt(L(L + 2))  -- L = 2, 3, 10, 60: 4, 5, 12, 62
 P9  [exact] no elementary axion: eps F F is odd under the reflection, and the coupling is a phase
   [PASS] eps F F odd under x4 -> -x4; the reflected two-point kernel is positive; the coupling is the phase i  -- eps F F = 8*(F01*F23 - F02*F13 + F03*F12)
-run time 1.2 s
+run time 1.1 s
 test_613: ALL PASS
 
-################ test_653_the_tension_does_not_gravitate.py   (exit 0, 2 s)
+################ test_653_the_tension_does_not_gravitate.py   (exit 0, 1 s)
 [PASS] P1 kernel: K = (sigma+c)I gives g = (sigma+c)I, flat; control c0 + c1 x1 curves it   (R = 0; control R = 3*c1**2/(2*(c0 + c1*x1 + sigma)**3))
 [PASS] P2 first-order form gives (sigma + c) delta
 [PASS] P3 null equation: lambda g_ab gives T_kk = 0; fluid gives (rho+p)(u.k)^2; control dust > 0   (T_kk(vacuum) = 0; dust control = 0.582406)
@@ -65,7 +68,26 @@ test_613: ALL PASS
 
 12/12 checks passed
 
-################ test_670_bunch_davies_is_the_measures_vacuum.py   (exit 0, 48 s)
+################ test_654_the_page_turnover.py   (exit 0, 48 s)
+=== test_654: the Page turnover ===
+[PASS] P1 M_Page = sqrt(beta/(1+beta)) M_0; beta = 1 gives M_0/sqrt2; t_Page/tau = 1 - (beta/(1+beta))^(3/2)  --  M_Page = M_0*sqrt(beta)/sqrt(beta + 1), t_Page/tau = -beta**(3/2)/(beta + 1)**(3/2) + 1
+[PASS] P2 s(Gamma n) > Gamma n x mode by mode (bosons and fermions, 0 < Gamma <= 1): Sdot > P/T, beta > 1 strictly  --  identities to 5.6e-17; s'' = -1/n(1+n), -1/n(1-n); min relative excess B 1.667e-02, F 1.667e-02
+[PASS] P3 blackbody beta = 4/3 (bosons and fermions); M_Page = sqrt(4/7) M_0  --  beta_B = 4/3, beta_F = 4/3, M_Page = 0.7559 M_0
+[PASS] C1 [control] amplification Gamma = 50 violates s(Gamma n) > Gamma n x  --  s - Gamma n x = -24.711
+[PASS] P4 greybody factors: flux conservation, Gamma_0 -> 16 M^2 w^2, capture 27 pi M^2, reading radius  --  max|Gamma+|R|^2-1| = 1.1e-09; Gamma_0/16w^2 = 1.00158 at Mw = 0.00025, slope 6.317 (2 pi = 6.283); sigma/27piM^2 = 0.9729; reading-radius drift 1.7e-06
+... computing the four channels' spectra
+    M^2 P: scalar 7.4387e-05, photon 3.3639e-05, graviton 3.8367e-06, neutrino (one two-component) 4.0918e-05
+    beta : scalar 1.8543, photon 1.5003, graviton 1.3482, neutrino 1.6390
+[PASS] P5 Page's fluxes and entropy ratios reproduced (photon, graviton, neutrino)  --  photon 3.364e-05/1.5003, graviton 3.837e-06/1.3482, neutrino 4.092e-05/1.6390; massless scalar 7.439e-05/1.8543
+[PASS] P6 the leaf (photons + one corrugation field) against GR (photons + gravitons)  --  leaf: beta 1.7441, M_Page 0.7972 M_0, t_Page/tau 0.4933; GR: beta 1.4847, M_Page 0.7730 M_0, t_Page/tau 0.5381, area lost 0.4025
+[PASS] P7 with massless neutrinos; the leaf's power and evaporation time  --  one massless flavour: leaf beta 1.6988 (0.7934 M_0), GR 1.5905 (0.7836 M_0); three massless flavours: leaf beta 1.6711 (0.7910 M_0), GR 1.6186 (0.7862 M_0); M^2 P leaf 1.0803e-04 vs GR 3.7475e-05, tau_leaf/tau_GR = 0.3469
+[PASS] C2 [control] the idealised saddle (beta = 1) gives M_0/sqrt2 and fails P2's strict bound  --  M_Page(beta = 1) = 0.707107 M_0
+[PASS] C3 [control] unit greybody for s = 0 overshoots the scalar power by > 10x  --  ratio 137.2
+[PASS] C4 [control] adding a TT channel beside the corrugation moves beta by > 0.01  --  beta with both 1.7305 vs 1.7441
+
+11 checks, 11 pass, 0 fail
+
+################ test_670_bunch_davies_is_the_measures_vacuum.py   (exit 0, 35 s)
 [PASS] P1 G_E solves the S^4 equation off the diagonal (5 masses, 4 points each)   (max residual 3.87e-41)
 [PASS] P2 G_E -> 1/(4 pi^2 s^2) at short distance   (max |ratio - 1| 5.46e-9)
 [PASS] P3 G_E finite at the antipode Z = -1   (0.357569, 0.0139702, 0.00633257, 0.000786165, 2.18523e-5)
@@ -75,7 +97,7 @@ test_613: ALL PASS
 [PASS] P7 M^2 l^2 = 2 (m = 0, xi = 1/6): G_E = 1/(8 pi^2 l^2 (1 - Z)), the conformal vacuum   (max dev 1.14e-39)
 ALL PASS
 
-################ test_678_row47_drifting_throat_os.py   (exit 0, 81 s)
+################ test_678_row47_drifting_throat_os.py   (exit 0, 68 s)
 [PASS] P1  z = sech^nu: z''/z = nu^2 - nu(nu+1)sech^2; H_n sech^nu = (n^2 - 1) sech^nu   (eigenvalue n**2 - 1)
 [PASS] P2  sigma = iT gives the closed-slicing MS equation with z = sec^nu T; late time Hankel index 3/2 + delta; n_s - 1 = -2 delta   (n_s - 1 = -2*delta)
 [PASS] P3  G_n(0,0; delta) Gamma closed form against own ODE integration; delta = 0 gives n/(2(n^2-1))   (max rel err 1.84e-31)
@@ -94,4 +116,50 @@ OVERALL: PASS
 [PASS] C1  [control] without vertex 3 the squeezed limit holds but the equilateral moves; without vertex 2 the squeezed breaks   (equilateral shift -10*epsilon/27, squeezed shift without vertex 2 -5*epsilon/8)
 [PASS] C2  [control] a non-Bunch-Davies admixture grows as 1/(k1 + k2 - k3) toward the folded shape; Bunch-Davies has none   (|I| = 10, 100, 1000)
 OVERALL: PASS
+
+################ test_707_the_metric_tensor_modes.py   (exit 0, 48 s)
+=== test_707: the metric's tensor modes ===
+[PASS] P1 the conformal piece (1+h)^2 gamma has no TT part: the single-leaf metric's TT part is (dh x dh)^TT  --  P_TT(phi delta) = 0 componentwise
+[PASS] P2 two corrugons: s >= 0, zero only collinear; TT norm^2 = s^2/24 exactly in K's rest frame  --  24*ratio in [1.000000000000, 1.000000000000] over 2000 random pairs
+[PASS] P3 the composite cannot be GW170817's wave: TT weight inside |dv| <= 3e-15 is (6e-15)^3; on the stack TT level L starts at L+4 > sqrt(L(L+2)) + 3  --  fraction 2.16e-43
+[PASS] P4 PSR B1913+16: corrugation pairs alone give (hbar Omega/M_Pl c^2)^6 of the quadrupole power; observed 0.9983 +- 0.0016 excludes that by > 500 sigma  --  pair/quadrupole = 3.20e-282; 624 sigma
+[PASS] P5 corrugation-pair exchange between static masses goes as r^-7, not Newton's r^-1  --  Int ds (d_s^2 G)^2 = 3/(64*pi**3*r**7); exponent -7
+[PASS] P6 -(1/16 pi G) sqrt(g) R at second order in a TT wave = +(1/64 pi G) Sum (d h)^2: the weight e^{-I_E} gives <hh> = 32 pi G P_TT/k^2  --  period-averaged quadratic action k**2/(64*pi*G) vs k**2/(64*pi*G)
+[PASS] P7 sqrt(det(1 + eps h)) = 1 - (eps^2/4) Sum h^2 is the only k^0 TT term; a gravitating tension would give m^2 = -16 pi G sigma; Proposition 34k.7 removes it: massless  --  averaged volume O(eps^2) = -1/4; EH at k=0: 0; m^2 = -36*pi = -113.1, |m| = 10.63 m_P
+[PASS] P8 residue 32 pi G gives P_t = 16 G H^2/pi = 2H^2/(pi^2 Mbar^2); r = 16 eps; n_t = -2 eps  --  P_t = 16*G*H**2/pi, r = 16*epsilon
+... computing the channels' spectra with test_654's greybody code
+    photons + corrugation (canon)            beta 1.7441  M_Page 0.7972 M_0  t_Page/tau 0.4933  M^2 P 1.0803e-04  tau/tau_GR 0.3469
+    photons + corrugation + graviton         beta 1.7305  M_Page 0.7961 M_0  t_Page/tau 0.4955  M^2 P 1.1186e-04  tau/tau_GR 0.3350
+      ... + one massless neutrino flavour    beta 1.6918  M_Page 0.7928 M_0  t_Page/tau 0.5017  M^2 P 1.9370e-04  tau/tau_GR 0.1935
+      ... + three massless flavours          beta 1.6676  M_Page 0.7907 M_0  t_Page/tau 0.5057  M^2 P 3.5737e-04  tau/tau_GR 0.1049
+    GR: photons + gravitons                  beta 1.4847  M_Page 0.7730 M_0  t_Page/tau 0.5381  M^2 P 3.7475e-05  tau/tau_GR 1.0000
+[PASS] P9 Proposition 41.3 with a helicity-2 channel: beta, M_Page, t_Page and the lifetime  --  beta 1.7305, M_Page 0.7961 M_0, t_Page 0.4955 tau, lifetime 0.3350 of GR's
+[PASS] C1 [control] the composite-only reading fails both GW170817 and PSR B1913+16  --  2.2e-43, 3.2e-282
+[PASS] C2 [control] a gravitating tension makes the TT mode a Planck-mass tachyon  --  m^2 = -113.1 m_P^2
+[PASS] C3 [control] the pair-exchange exponent differs from Newton's  --  7 vs 1
+
+12 checks, 12 pass, 0 fail
+
+################ test_712_desi_cmb_one_number_and_the_required_term.py   (exit 0, 52 s)
+[PASS] P1: distances against CAMB 4.2e-07; evolving w gains 8.08 (published 8.0), 2.37 sigma, at (-0.44, -1.65); Omega_k = 0.00255, gain 4.48; mnu = -0.130 eV, gain 4.89
+[PASS] P2: best chi^2 with the mass free, s = 0..4: [10.339 10.339 10.317 10.312 10.313]; at fixed mass [15.23 12.17 10.57 10.44 11.77]; cosines with the shift {'Ok': -0.9136, 'mnu': 1.0, 'w0': 0.6321, 'wa': 0.7506}
+[PASS] P3: BAO alone: Omega_m = 0.2972, chi^2 = 10.28. BAO and theta_*: Omega_m = 0.2954, h r_d = 101.65 Mpc, h = 0.6901; omega_m = 0.14068 against omega_bc = 0.14208, so mnu = -0.130 eV (fit -0.130); per unit s, +0.067 eV by (4), fit +0.071
+[PASS] P4: curvature vanishes at s = 2.70, the mass is 0.06 eV at s = 2.59; at s = 2.6 evolving w gains 2.47 (1.06 sigma)
+[PASS] P5: best shift 2.59 (omega_bc = 0.1389 for 0.1421), gain 4.92 = 2.22 sigma; chi^2 left 10.31, BAO alone 10.28
+[PASS] P6: (mnu, Omega_k) for s = 0..4: (-0.130, 0.00255), (-0.063, 0.00160), (0.019, 0.00066), (0.088, -0.00028), (0.154, -0.00120); largest distance from the line 1.0e-04
+[PASS] P7: gain with w >= -1: 0.0000; exponential potential, chi^2 cost at lambda = 0.3, 0.7, 1.1: [np.float64(0.04), np.float64(0.89), np.float64(5.71)]
+[PASS] P8: |Omega_k| < 0.00095 (a_0 > 2.71e+62 Planck lengths); offset removed 0.00228 (1.74e+62); at -0.0045 Delta chi^2 = 30.1
+[PASS] P9: 95% bounds [0.0978 0.0802 0.0678 0.1962] eV
+[PASS] P10: shift needed without z = 0.295: 2.78 (gain 5.3), 0.51: 2.93 (gain 5.9), 0.706: 2.12 (gain 3.1), 0.934: 2.49 (gain 4.2), 1.32: 2.55 (gain 4.7), 1.48: 2.64 (gain 5.1), 2.33: 2.61 (gain 5.0)
+[PASS] P11: CMB alone h = 0.6723; +0.0080 is s = 1.44, evolving w 1.54 sigma, Omega_k = 0.00119
+[PASS] P12: per mode n/(8*pi**2*l**4); summed to n = Lambda l: Lambda**2/(16*pi**2*l**2) = 3/(8 pi G l^2)
+[PASS] P13: P_T/P_zeta at k = 1e-4, 2e-3, 1e-2, 5e-2 per Mpc: 5.0e-07, 2.0e-08, 1.6e-09, 1.7e-11; radiation-era constant 0.8222; Omega_GW h^2 at 1 nHz, 1 mHz, 1 Hz: 1.9e-23, 7.1e-24, 4.4e-24; linear tensors at r = 0.003: 4.3e-18
+[PASS] P14: 60 e-folds before the end r = 0.00301 (16 eps = 0.00308), n_t = -0.000390 (-2 eps = -0.000386); 50 e-folds before the end r = 0.00425 (16 eps = 0.00438), n_t = -0.000555 (-2 eps = -0.000549)
+[PASS] P15: grows for ever at 1.01, 0.99, 0.99 with radiation, and without the term: [True, False, True, False]; Omega_m = 0.294, 3 sqrt3 GM/l = 5831, Omega_L > 2.1e-08
+[PASS] C1: s = -2: gains [13.6 15.4 16.2] against [4.5 4.9 8.1]
+[PASS] C2: omega_b lowered by 2.6 of its own errors: Omega_k = 0.0029, mnu = -0.156
+[PASS] C3: free (w0, wa) gains 8.08 and crosses -1 at z = 0.51
+[PASS] C4: a negative term turns the leaf back, with radiation too
+
+ALL PASS
 ```

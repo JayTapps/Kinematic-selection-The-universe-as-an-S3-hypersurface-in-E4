@@ -474,7 +474,10 @@ ratio $E/F = d - 1$ uniquely on a three-dimensional leaf, and it is strictly mas
 fixes the stiffness. For any wall profile $\sigma G^2 = \tfrac92M_1/M_0^2$, and by the bathtub principle this is at
 least $\tfrac94$, with equality only for the hard wall. In Planck units $\Lambda = \sqrt{6\pi}$ and $\sigma = \tfrac94$,
 the least stiffness any wall allows. At saturation the cosmological coefficient equals $\sigma$ for every wall: the
-tension is the corrugation's own zero-point energy. Gauge bosons add nothing to $G$, because their multiplicity
+tension is the corrugation's own zero-point energy. That identity also makes the graviton massless: the area's square
+root, written out, integrates the leaf's own metric, and its transverse-traceless part is a pole $32\pi G/k^2$ with
+general relativity's residue, a corrugation pair bound through the leaf's metric (the stretch quantum), massless on a
+three-dimensional leaf and on no other. Gauge bosons add nothing to $G$, because their multiplicity
 $2(m^2 - 1)$ cancels the curvature shift in the wall. The gravity sector has no free parameters.
 
 ## W2: The Weyl curvature hypothesis from a wall: the first leaves of the universe have no shape to have
@@ -561,8 +564,9 @@ three-sphere (whose history is the stack), cosmology is not fitted but restricte
 - the curvature perturbation is the sphere's radial lift, so the $\delta N$ formalism is native;
 - the inflaton's state on the expanding leaf is the Bunch–Davies vacuum, the unique vacuum the measure allows (every
   $\alpha$-vacuum is excluded);
-- there are no inflationary tensor modes at observable scales, since the metric is induced and its tensor composite
-  lies above the one-graviton level, so $r \approx 0$;
+- the primordial tensors are the vacuum fluctuation of the stretch quantum, the transverse-traceless pole of the
+  leaf's own metric, massless with general relativity's residue, so $r = 16\varepsilon$ and $n_t = -2\varepsilon$ with
+  the inflaton's $\varepsilon$, and $n_t \le 0$ whatever the inflaton;
 - the base's own fields are parity-even, and its positive Euclidean measure forbids an elementary axion coupling to
   photons, so the isotropic birefringence angle is $\beta = 0$.
 
@@ -578,12 +582,14 @@ We set each restriction against current data:
 - **Evolving dark energy.** The preference stands at 2–3σ in most combinations (up to 4.2σ in one). The well's
   $w = -1$ is fixed. If the preference is confirmed, it is a field taken over from standard physics, rolling on top of
   the cosmological term.
-- **Tensors.** $r < 0.034$ is consistent with $r \approx 0$; LiteBIRD will decide against $r = 12/N^2$.
+- **Tensors.** $r < 0.034$ bounds the inflaton's $\varepsilon$ below $0.0021$; LiteBIRD's $\delta r \sim 10^{-3}$ measures
+  it, Starobinsky's $r = 12/N^2 \approx 0.003$ included, and the base excludes a tensor spectrum rising with
+  frequency.
 - **Birefringence.** A joint ACT–Planck analysis reports $\beta = 0.277° \pm 0.057°$. If that is confirmed it requires
   a pseudoscalar coupled to photons through a chiral fermion sector's anomaly, the only coupling the base allows.
 
 Nothing in current data is significant against the base. Its sharpest tests are a confirmed open universe, a primordial
-$B$-mode at Starobinsky's level, and any non-Bunch–Davies primordial state.
+tensor spectrum rising with frequency or off $n_t = -r/8$, and any non-Bunch–Davies primordial state.
 
 ## W6: Censorship from a causal ceiling: no singularity forms, and the maximal density is never visible
 
@@ -626,9 +632,10 @@ the eternal Schwarzschild geometry has a simple form.
 - **Two saddles.** With the radiation carrying entropy $\beta$ per unit of area entropy lost ($\beta > 1$ strictly
   mode by mode for free evaporation into empty space), the empty cut and the throat exchange at
   $A = \beta A_0/(1 + \beta)$: the Page point is $M_{\rm Page} = \sqrt{\beta/(1 + \beta)}\,M_0$, peaking at
-  $\beta A_0/4G(1 + \beta)$. Because gravity is induced by one scalar corrugation field with no separate helicity-2
-  graviton channel, a hole radiating photons and the corrugation has $\beta = 1.744$, $M_{\rm Page} = 0.797\,M_0$,
-  $t_{\rm Page} = 0.493\,\tau$, and evaporation time $0.347$ of general relativity's.
+  $\beta A_0/4G(1 + \beta)$. Gravity is induced by one corrugation field, which radiates in two ways: its single
+  quanta, a massless $s = 0$ channel, and the stretch quantum, a corrugation pair bound through the leaf's own metric,
+  a massless helicity-2 channel. A hole radiating photons and both has $\beta = 1.7305$,
+  $M_{\rm Page} = 0.7961\,M_0$, $t_{\rm Page} = 0.4955\,\tau$, and evaporation time $0.335$ of general relativity's.
 - **The thermofield double.** It is prepared by the reconstruction around the throat, at the inverse temperature
   $8\pi M$ set by the leaf's own vertex curvature. $Z \mapsto -Z$ exchanges the sheets, and with complex conjugation it
   is the modular conjugation.

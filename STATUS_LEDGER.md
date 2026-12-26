@@ -324,8 +324,7 @@ Files that pass the lint. `--gate` fails the commit if any of them picks up a hi
 ## Lint exceptions
 
 A line in the named file matching the regex is physics, not history or hedging. For MA and MB: the supersession
-notices and Appendix C (the errata of the deposited papers they replace), topological "open", and genuine open problems. The lines for
-W1, W5, W7 and W8 on the graviton and the Page numbers stand only until those papers' next versions carry row 44's wording.
+notices and Appendix C (the errata of the deposited papers they replace), topological "open", and genuine open problems.
 
 - `derivation/KS_complete_mathematical_derivation_v4.md` `^\| \d+ \| |^\*\*Part 25 — What is open\*\*$|^# Part 25 — What is open$`
 - `derivation/KS_complete_mathematical_derivation_v4.md` `\(ledger rows? \d+|ledger rows? \d+\)|\(ledger$|§72|open problem that standard physics|shared open problem, not a conflict|does not forbid repeated images|marks a reading not yet tested|MA [Oo]pen [Pp]roblem|MB open problem|conjectured sharp value|Each open problem and lead`
@@ -349,7 +348,3 @@ W1, W5, W7 and W8 on the graviton and the Page numbers stand only until those pa
 - `derivation/KS_complete_mathematical_derivation_v4.md` `the Kogut.Susskind form\) has symmetry`
 - `TEST_INDEX_sep26.md` `test_235_two_quantum_no_pole`
 - `RETRACTIONS_sep26.md` `^\*\*F36\. `
-- `papers/physics/W1/paper/W1.md` `graviton pole`
-- `papers/physics/W5/paper/W5.md` `r \\approx 0|graviton pole`
-- `papers/physics/W7/paper/W7.md` `0\.797|1\.744|0\.347`
-- `papers/physics/W8/paper/W8.md` `graviton pole`
