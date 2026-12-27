@@ -5475,20 +5475,25 @@ the ledger gives them.*
   none of the six four-dimensional space forms.* (`test_3054`; `test_687` P3 for Sol.)
 
 ### §112.6 Darboux–Egorov in every dimension (rows 36, 147, 151, 192)
-- **Theorem 112.12 (Piece 5, Theorems 1.1–4.1).** *For a Codazzi tensor with distinct eigenvalues in every dimension
-  $n \ge 3$: the flat metric $P(L) = p'(L)$ has alternating signature $(\lceil n/2\rceil, \lfloor n/2\rfloor)$ and the
-  Pythagorean law $\sum(-1)^{n-i}h_i^2 = 0$ holds; the closed-Lamé system has rank $n - 2$ with a universal Lagrange
+- **Theorem 112.12 (Piece 5, Theorems 1.1–4.1; M2 Proposition 8.1).** *For a Codazzi tensor with distinct eigenvalues in
+  every dimension $n \ge 3$: pointwise, $P(L) = p'(L)$ has alternating signature $(\lceil n/2\rceil, \lfloor n/2\rfloor)$
+  and the Pythagorean law $\sum(-1)^{n-i}h_i^2 = \sum 1/p'(\lambda_i) = 0$ holds (Lagrange); when the gap-weighted coframes
+  $\eta^i = H_i\theta^i$, $H_i^2 = |p'(\lambda_i)|$, are closed (at $n = 3$ what $\mathrm{Cod}_g S(L) = 0$ gives, M2 Theorem 4.2(1)),
+  $P(L) = \sum(-1)^{n-i}\eta^i\otimes\eta^i$ is flat, and without that it need not be ($L = \mathrm{diag}(x, 0, 1)$ on
+  $\mathbb R^3$, `test_731`); the closed-Lamé system has rank $n - 2$ with a universal Lagrange
   syzygy; the single quadratic companion $S_2(L)$ of M2 is a Codazzi companion only at $n = 3$; a closed manifold with
   finite fundamental group carries no everywhere-distinct solution (the cover is $T^n$, of degree at most $2^n$); and the
-  pair $(\eta^{-1}, g^{-1})$ is a Dubrovin flat pencil only for constant eigenvalues.* (`test_3055`.)
+  pair $(\eta^{-1}, g^{-1})$ is a Dubrovin flat pencil only for constant eigenvalues.* (`test_3055`, `test_731`.)
 
 ### §112.7 Kubota and the quermassintegral floors in every dimension (rows 196, 197)
-- **Theorem 112.13 (Piece 6, Theorems 1.1–4.1).** *M6's signed non-convex Kubota formulas, fold excess
-  $2\binom{n-1}{r}\omega_{n-1}$ and branch-sign parity hold in every $E^{n+1}$, by a generating-function Newton–Schur
-  identity. On the smoothed $SO(p)\times SO(q)$ hyperboloids $m$-convexity interpolates linearly with a strictly increasing
+- **Theorem 112.13 (Piece 6, Theorems 1.1–4.1; M6 Theorem 6.3).** *M6's signed non-convex Kubota formulas hold in every
+  $E^{n+1}$ with the constants $n|S^n|/((r + 1)|S^{n-1}|)$, by the generating-function Newton–Schur identity
+  $\det(I + tK)\langle(I + tK)^{-1}\hat w, K\hat w\rangle = \kappa_{\hat w}\det(I + tK_{\rm proj})$; the $W_1$ and top-rung fold
+  excesses are integral identities as in $E^4$, on the rotational dumbbell the unsigned shadow integral exceeds the signed one
+  by $2\binom{n-1}{r}|S^{n-1}|$, and the branch-sign parity holds in every dimension. On the smoothed $SO(p)\times SO(q)$ hyperboloids $m$-convexity interpolates linearly with a strictly increasing
   waist ladder, and strictly star-shaped $(n - 2)$-convex hypersurfaces break the top-pair inequality
   $\widetilde W_{n-1}^2 \ge \widetilde W_{n-2}\widetilde W_n$ in $E^4$ to $E^8$:* Guan–Li's and Li–Li's
-  $(n - 1)$-convexity is sharp. M7's problem 1 is as row 197 states it. (`test_3056`.)
+  $(n - 1)$-convexity is sharp. M7's problem 1 is as row 197 states it. (`test_3056`, `test_730`.)
 
 ### §112.8 Witten spinors on asymptotically flat leaves, and Grassmannian Skyrmions (rows 140, 174, 190, 193)
 - **Theorem 112.14 (M10's problem 2; Piece 7, Theorems 2.1–3.1).** *On an asymptotically Schwarzschild spin exterior

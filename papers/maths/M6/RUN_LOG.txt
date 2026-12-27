@@ -1,16 +1,17 @@
-# M6 run log — final run, 2026-12-22
+# M6 run log — final run, 2026-12-26
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_3047_m6_signed_kubota_R4 | 13 | 13 | 0 | 0 | 30 s |
-| test_3056_signed_kubota_and_simons_cones | 8 | 8 | 0 | 0 | 6 s |
+| test_3047_m6_signed_kubota_R4 | 13 | 13 | 0 | 0 | 25 s |
+| test_3056_signed_kubota_and_simons_cones | 8 | 8 | 0 | 0 | 5 s |
+| test_730_m6_signed_kubota_every_dimension | 9 | 9 | 0 | 0 | 5 s |
 
-Total: 21 checks, 0 failures.
+Total: 30 checks, 0 failures.
 
 ```
-################ test_3047_m6_signed_kubota_R4.py   (exit 0, 30 s)
+################ test_3047_m6_signed_kubota_R4.py   (exit 0, 25 s)
 === test_3047_m6_signed_kubota_R4.py ===
 [PASS] P1a: Symbolic Schur-complement & Reilly identities <T_r w, Kw> = kappa_w * sigma_r(K_proj) (r=0,1,2)  (all 6 polynomial differences identically 0)
 [PASS] P1b: Exact S^2_x averages give (1/3)sigma_1, (2/3)sigma_2, sigma_3  (avgs = (k1/3 + k2/3 + k3/3, 2*k1*k2/3 + 2*k1*k3/3 + 2*k2*k3/3, k1*k2*k3))
@@ -28,7 +29,7 @@ Total: 21 checks, 0 failures.
 
 SUMMARY: 13 PASS, 0 FAIL
 
-################ test_3056_signed_kubota_and_simons_cones.py   (exit 0, 6 s)
+################ test_3056_signed_kubota_and_simons_cones.py   (exit 0, 5 s)
 === test_3056_signed_kubota_and_simons_cones.py ===
 [PASS] P1_theorem_1_1_generating_function_and_newton_schur :: n=2 symbolic (r=0..1); n=3 symbolic (r=0..2); n=4 symbolic (r=0..3); n=5 exact rational
 [PASS] P2_theorem_2_1_stokes_bridge_signed_kubota_dumbbell_and_parity :: rotational primitive exact (n=2..5); dumbbell bulge kw=12*sqrt(5)/5, waist kw=-2, fold excess=2*C(n-1,r)*om_{n-1}; S^n Kubota exact (n=2..6)
@@ -39,4 +40,16 @@ SUMMARY: 13 PASS, 0 FAIL
 [PASS] C2_control_below_waist_threshold_and_bad_interpolation_weight :: c_{n-2}(u<u_th)<0 (n=3:-0.149<0, n=4:-0.185<0, n=5:-0.410<0, n=6:-1.225<0); s^2 weight residual != 0
 [PASS] C3_control_round_sphere_saturation_and_large_mu_disk_satisfaction :: S^n saturates AF=1 (n=3,4,5); n=3 mu=10 thin-disk AF=1.208187 > 1
 Summary: 8/8 checks passed.
+
+################ test_730_m6_signed_kubota_every_dimension.py   (exit 0, 5 s)
+[PASS] P1a generating identity det(I+tK)<(I+tK)^-1 w, Kw> = k det(I+tK_proj), n = 2..6
+[PASS] P1b <T_r(K) w, K w> = k sigma_r(K_proj), every r, n = 2..4
+[PASS] P2 fint_{S^n} <nu,w>_+ = |S^{n-1}|/(n|S^n|), n = 2..7; n = 3 gives 2/(3 pi)  c_3 = 2/(3*pi)
+[PASS] P3 fint_{S^{n-1}} <T_r w, K w> = (r+1) sigma_{r+1}(K)/n (second moments 1/n), n = 2..6
+[PASS] P4 C_{n,r} = n|S^n|/((r+1)|S^{n-1}|) reproduces W_{r+1}(S^n(a)), n = 2..7; n = 3 gives 3pi/(2(r+1))
+[PASS] P5 fold-excess constants: 2n/|S^{n-1}| (3/(2pi) at n = 3); top-rung factor 1
+[PASS] P6 Route A and Route B give the same constant, every n and r
+[PASS] C1 [control] the slot <(I+tK)^-1 w, w> fails the identity (1 at t = 0, not k)  at t = 0: 1 vs 2
+[PASS] C2 [control] M6's n = 3 constant misses the round S^4  ratios [9*pi/32, 9*pi/32, 9*pi/32, 9*pi/32]
+Summary: 9/9 checks passed.
 ```
