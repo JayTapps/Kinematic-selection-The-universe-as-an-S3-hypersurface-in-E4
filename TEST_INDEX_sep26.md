@@ -4,7 +4,7 @@ What each numbered test checks, and where it is. The tests are the archive's ver
 explicit pass criteria outranks any prose statement of its result. The status of each result is in
 `STATUS_LEDGER.md`, whose rows name their tests; the deposits are listed in `README_sep26.md`.
 
-**Where the scripts are.** `scripts/main suite/` holds tests 15–355, 622–672 and 678–729 with the libraries they import; `scripts/gemini/` holds
+**Where the scripts are.** `scripts/main suite/` holds tests 15–355, 622–672 and 678–734 with the libraries they import; `scripts/gemini/` holds
 Gemini's tests, numbered from 3001, with their `RUN_LOG.txt`;
 `scripts/referee_tests/` holds 180–190; the MA and MB bundles (`papers/maths/MA/scripts/`,
 `papers/maths/MB/scripts/`) hold their papers' tests; each physics paper holds its own (600–621) in
@@ -691,6 +691,9 @@ use them, each with a `RUN_LOG.txt` beside its `scripts/`; 622–640 are in `scr
 | `test_729_the_bridge_slope_is_a_speed` | main suite | Proposition 32.10, row 80: on both of Kerr's leaves the corrugation's slope is at most the free-fall speed times $a/r$; the meridian's stretch is a Lorentz factor squared; it fails between the horizons (C1) |
 | `test_730_m6_signed_kubota_every_dimension` | main suite; M6 bundle | M6 Theorem 6.3, §112.7, rows 196, 197: the Newton–Schur generating identity $\det(I + tK)\langle(I + tK)^{-1}\hat w, K\hat w\rangle = \kappa_{\hat w}\det(I + tK_{\rm proj})$ for $n = 2$ to $6$ (P1a) and $\langle T_r\hat w, K\hat w\rangle = \kappa_{\hat w}\sigma_r(K_{\rm proj})$ (P1b); the lit average $|S^{n-1}|/(n|S^n|)$ (P2); the $S^{n-1}$ average $(r + 1)\sigma_{r+1}/n$ (P3); the constants $n|S^n|/((r + 1)|S^{n-1}|)$ on round spheres, $n = 2$ to $7$ (P4); the fold-excess constants (P5); Routes A and B agree (P6); controls: the other slot fails, the $n = 3$ constant misses $S^4$ (C1–C2). 9 checks |
 | `test_731_m2_prop81_closed_lame_hypothesis` | main suite; M2 bundle | M2 Proposition 8.1, §112.6, rows 36, 147: Lagrange's identity $\sum 1/p'(\lambda_i) = 0$ (P1); the alternating signature (P2); $P(L) = \sum(-1)^{n-i}\eta^i\otimes\eta^i$ (P3); the counterexample $L = \mathrm{diag}(x, 0, 1)$, Codazzi with $P(L)$ curved, $R^y{}_{zyz} = 1/4x^2(x - 1)$ (P4), for which the closed-Lamé hypothesis fails (P5); control: constant coefficients are flat (C1). 6 checks |
+| `test_732_sn9_heat_flow_keeps_the_convex_branch` | main suite | §113.1, rows 186, 187: Claude's independent check of side note 9's Theorem 1. $\mathbb M_u$ from the ambient formulas against the conformal change of $-G$ by finite differences (P1); 60 random conformal factors started at the boundary of $\mathcal U_+$ stay in it under the heat flow (P2), the least eigenvalue rising at once at rate $\ge \tfrac12$ (P3); control: the backward flow leaves (C1) |
+| `test_733_sn14_quartics_are_zonal` | main suite | §113.2, row 192: Claude's independent check of side note 14, with its own Codazzi operator from the ambient formulas. Zonal quartics solve it (P1); the Jacobian on the 35 coefficients has rank 26 at all four zonal types (P2); searches from 16 random starts land only on zonal quartics (P3); control: a triaxial quartic does not solve it (C1) |
+| `test_734_one_nat_ceiling_and_higher_spin_counts` | main suite | §113.7, rows 191, 201: the Möbius-bubble entropy ceiling is the Beta divergence (P1), exactly one nat on $S^3$ and on no other sphere (P2); the Yamabe density's rates, $\tfrac n2L - \ln L$ at $n = 4$ (the side note's coefficient corrected) and $nL$ at $n = 5$ (P3); the $TT_s$ multiplicities on $S^5$ (P4); $\zeta_{TT_s}(0)$ is the rank-$(s - 1)$ conformal Killing count on $S^5$ (P5) and on $S^3$ (P6), for every $s$; controls C1–C2 |
 
 ## Tests 3001–3033 — Gemini's extensions
 
@@ -861,6 +864,22 @@ All three exit 0 under `python3 -I` (7, 7 and 7 `[PASS]`). In canon: Proposition
 | `test_3115_extremal_doran_curved_base` | gemini | row 80, Remark 32.10: a smooth axisymmetric base in $E^4$ for extremal Kerr's infalling leaf |
 | `test_3116_row80_bl_bridge_short_base` | gemini | row 80: the Boyer–Lindquist bridge's polar cap for every spin below extremal, and the logarithmic horn at $a = M$ |
 | `test_3117_row80_attacks_and_bridges` | gemini | row 80: attacks on both |
+
+## Tests 3118–3125 — the web-app side notes (12–21 December)
+
+*Gemini web-app scripts from `rh/gemini_dec26/scripts/` (where they keep their `explore_` names), numbered here for
+canon's §113; reviewed in `rh/gemini_dec26/REVIEW_27dec26.md`. All eight pass under `python3 -I` (57 checks).*
+
+| test | where | checks |
+|---|---|---|
+| `test_3118_sn9_conformal_heat_flow_Uplus` | gemini | side note 9, §113.1: the conformal $\mathbb M_u$ and the zonal and $O(2)\times O(2)$ classes (P1); the commutator and $du\otimes du$ evolution on $S^3$ (P2); Hamilton's maximum principle for $\kappa \le 0$, reaction $\ge \tfrac12$ (P3); the $O(2)\times O(2)$ floor 32 (P4); the two-cap counterexample to monotonicity (P5); $\kappa > 0$ fails (C1) |
+| `test_3119_sn14_quartics` | gemini | side note 14, §113.2: the biquadratic five-line proof (P1) and its degenerate strata (P2); zonal and ambient validation (P3); the 9-dimensional kernel (P4); the second-order obstruction on all four zonal strata (P5); 60 global starts (P6); non-zonal controls (C1) |
+| `test_3120_sn13_sn11_plebanski_lovelock` | gemini | side notes 13 and 11, §113.3: $n = 4$ uniqueness and the null ray (P1); constant-curvature rigidity (P2); the $H^n$ family in every dimension (P3); the electric Weyl tensor and the Benenti dual (P4); the odd-sphere Lovelock expansion at $n = 3, 5, 7$ (P5); the flat-pencil defect (P6); the rank-one identity and the multiplicity strata (P7); $S^5$ rigidity with controls (P8) |
+| `test_3121_easy_wins_batch2_hierarchy_and_wick` | gemini | the second batch, §113.3 and §113.8: lens spaces $S^5/\mathbb Z_p$ (P1–P3, not carried into canon); the Gelfand–Dikii Codazzi hierarchy (P4) and its $\sigma_2^2$ obstruction (P5); Abel–Plana's $31/240a$ (P6); $t = 0$ and the plough (P7); $T_{\rm Wick} = \tfrac i4S$ (P8); the Chern–Simons difference $\beta(3 - \beta^2)/2$ (P9); controls (C1) |
+| `test_3122_sn15_kconvex_thresholds` | gemini | side note 15, §113.4: the cone-and-cap $W_2$ and M7's barrier (P1); Lawson's surfaces (P2); two cones in $E^4$ (P3); star-shaped refutations in $E^5$, $E^6$ (P4) and with $R > 0$ in $E^6$, $E^7$ (P5); the Simons cone in $E^8$ (P6); sub-threshold controls (C1) |
+| `test_3123_row78_almost_rigidity` | gemini | row 78, §113.5: the three-dimensional curvature identities (P1); almost-Schur and the volume floor (P2); the $L^{3/2}$ scaling (P3); the Berger family's $J$ (P4); the constant $\tfrac1{64}$ (P5); the Berger collapse (C1) |
+| `test_3124_sn10_dtn_network_rates` | gemini | side note 10, §113.6: the closed forms (P1); $O(h^2)$ convergence on $B^2$ (P2) and $B^3$ (P3); the Hilbert simplex and the variational principle (P4); the hub-and-clique law (P5); the $d \ge 4$ crossover (P6); controls (C1) |
+| `test_3125_kubota_tensor_price` | gemini | the first batch's item 4, §113.8: the shared-bit price as $W_2/4\pi$ (P1, Proposition 34f.8 again); $W_2$'s submodularity under convex hulls (P2); kernel bridges (P3, P4); the odd-sphere determinant matrix (P5, not carried); controls (C1) |
 
 ## Retired — read `RETRACTIONS_sep26.md` first
 

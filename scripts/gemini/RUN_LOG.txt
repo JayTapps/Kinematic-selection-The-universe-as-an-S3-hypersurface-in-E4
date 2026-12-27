@@ -696,3 +696,106 @@ ALL PASS
 [PASS] C5 [control] T = T_max_wall violates Prop. 40.3 stiffness cap and T = Lam breaks large-x blackbody asymptotics   (rho(T_max)/sigma_0=3.56 > 3.0; deficit(x=1)=0.965 > 0.90 (asymp err=0.061 > 0.05))
 
 ALL PASS
+
+####################################################################################################
+# tests 3118-3125: the web-app side notes of 12-21 December (from rh/gemini_dec26/scripts, renumbered), run by Claude
+# (Opus 5.5) on 27 December 2026 under python3 -I, each from its own clean folder, Python 3.13.18. Eight scripts, 57 checks,
+# all PASS, all exit 0.
+####################################################################################################
+
+====================================================================================================
+test_3118_sn9_conformal_heat_flow_Uplus.py
+====================================================================================================
+[PASS] P1_conformal_Mu_zonal_and_O2xO2 :: zonal 1-F^2 & -F' exact (J===2pi^2); m_eta == f_+*f_-; reaction-free drift-diffusion PDEs for f_+/- exact
+[PASS] P2_3D_commutator_and_du_tensor_evolution :: [Hess, Delta]u == -6 Hess u + 2(Delta u)gamma & (d_s - Delta_rough)(du*du) == -2 H^2 - 4 du*du exact on S^3
+[PASS] P3_hamilton_max_principle_kappa_le_0 :: R_{kappa=0} == both SOS forms; at Z=0 equals (X+1+Y)^2/2 >= 1/2; B_kap(0)=1/2 => R_kap >= 1/2 - kappa
+[PASS] P4_O2xO2_spectral_floor_32 :: 3 O(2)xO(2) profiles stay in U_+ with J'(s)>0 and min (dJ/ds)/(2pi^2-J) = 33.4906 >= 32
+[PASS] P5_two_cap_monotonicity_disproof :: deficit 1-J/(2pi^2): s=0.005->1.16e-13, s=0.040->9.17e-10 (7887x growth!), s=0.200->1.32e-12; min_eig=0.620
+[PASS] C1_negative_controls_kappa_gt_0 :: Wasserstein (kappa=1) R=-2 < 0; Yamabe (kappa=1/2) R=-32 < 0
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+====================================================================================================
+test_3119_sn14_quartics.py
+====================================================================================================
+[PASS] P1_biquadratic_distinct_5line_proof :: 5-line proof exact: L23===0, P0/P1 perfect squares -> b03=b13; b13=0 boundary (8 branches) all degenerate
+[PASS] P2_biquadratic_degenerate_strata_complete :: Case B1 (9 branches) closed; Case B2 pure-4th exact rational rank=6/6; cross-remnant unique 0
+[PASS] P3_zonal_and_ambient_validation :: zonal Cod_gamma S == 0 identically at q1; Hopf quadric body-center exact=[-4, 4]
+[PASS] P4_35param_kernel_9D_exact :: all 4 zonal strata: exact rank=26/35 (9D kernel), min spectral gap=3.22e+13
+[PASS] P5_kuranishi_O2_obstruction_all_strata :: all 4 strata: max||K_2(h_rot)||=6.76e-15, min||K_2(v_p0+v_q1)||=4.044, unique zero at theta_rot
+[PASS] P6_35param_global_LM_60starts :: 60/60 converged (max|Cod_S|=8.88e-15), 60/60 zonal (max triaxiality=2.18e-13)
+[PASS] C1_negative_controls_non_zonal :: O(2)xO(2) quartic max|Cod|=5.59; triaxial quadric=15.54; Hopf body-center=[-4, 4]
+SUMMARY: ALL CHECKS PASSED (7/7)
+
+====================================================================================================
+test_3120_sn13_sn11_plebanski_lovelock.py
+====================================================================================================
+[PASS] P1_sn13_n4_uniqueness_and_codim2_null_ray :: tr proportional to (n-4); shift-inv at n=4; all-n null ray diag(0,0,b,...,b)=0; widens to (a,a,b,b) uniquely at n=4
+[PASS] P2_sn13_const_curv_rigidity_U_and_warped :: n=4 U => flat R^{2,2} only; n=5 even c0 non-const; (1,n-1) killed on H^n, S^n, R^n for all n>=4
+[PASS] P3_sn13_all_n_Hn_codim2_rational_survival :: S_alpha^(n)(L_f)=0 identically on H^n (n=3,4,5,6) at E=0; arbitrary E survives uniquely at n=4
+[PASS] P4_sn13_weyl_benenti_hierarchy_g_vs_dual :: g: deg<=1 W=R=0, deg<=2 W=0; dual \tilde{g}: deg<=4 flat, deg=5 Einstein Ric=-3/4 c5, deg=6 W=0 R=-9/2 sum x, deg=7 W!=0
+[PASS] P5_sn11_lovelock_Os2_expansion_n357 :: K^(n)_end(1/2 I + sE + s^2 Q) = I + sE + s^2(Q + K_2^(n)(E)) exact for n=3, 5, 7
+[PASS] P6_sn11_flat_pencil_grothendieck_defect_commutator :: sum(eq_i)=0 for n=3,5,7; Grothendieck defect = 2*a1/(l2-l1); [e1,e2] rank=4, obs=0
+[PASS] P7_sn11_ferus_rank1_and_multiplicity_strata :: all-n K_2^(n)(psi I + alpha v otimes v) = -psi L + psi^2/2 I; S^5 cone=0; (2,1,1,1),(3,1,1),(2,2,1)->0, (4,1) free
+[PASS] P8_sn11_S5_quadric_cubic_rigidity_and_controls :: quadric rank=9/10 (1D null=ones -> zonal/const); 6-axis cubic rank=15/15; controls z=(0,0), nz=(26,35)
+SUMMARY: ALL CHECKS PASSED (8/8)
+
+====================================================================================================
+test_3121_easy_wins_batch2_hierarchy_and_wick.py
+====================================================================================================
+[PASS] P1_5D_lens_character_trace_and_N1_padding :: L(7;1,2,3) & L(11;1,2,3): exact match to brute-force C^3 harmonic monomials N=1..7 & N=1 zero-padding
+[PASS] P2_sasakian_5D_motivic_and_Cl3_cancellation :: p=2,3,4,5 closed forms max_err=2.92e-62 (L(4;1,1,1) pure motivic, L(5;1,1,1) Cl_3 exact)
+[PASS] P3_ikeda_5D_isospectral_digamma_identities :: p=11: |dC|=3.9e-62, multiset_diff=0.178; p=13: |dC|=3.9e-62, multiset_diff=0.422
+[PASS] P4_gelfand_dikii_beta_codazzi_hierarchy :: exact Cod_g(S_beta^{(n,r)})=0 & Cayley-Hamilton S_beta^{(n,n)}=p(L) verified for n=3,4,5, r=2..n
+[PASS] P5_nonlinear_sigma2_sq_obstruction_law :: coeff(sigma_2^2 * L^{r-4}) == -(r-3)(n-r)/(2(n-1)^2) exact for n=5,6,7, r=4,5
+[PASS] P6_abel_plana_bernoulli_and_31_over_240a :: k=1..5 Planck moments match (-1)^(k-1)B_(2k)/(4k) to 0.0; 1/240 + 1/8 == 31/240
+[PASS] P7_debruijn_newman_s0_and_plough :: Phi heat-trace exact; H_0(10) err=4.86e-63; z_1=[28.327, 28.269, 28.212, 27.98]; Im^2=0.3959<=0.4
+[PASS] P8_wick_quarter_turn_W1_and_rigid_stack :: T_Wick=3*I*pi**2*a**2/(8*G) == i*S/4 (pi cancels); 4*T_Wick=i*S; curved stack int tr(K)dV = (d ln a/ds) W_1
+[PASS] P9_extension4_chern_simons_transgression :: CS(A^+)-CS(A^-) = beta*(3 - beta**2)/2; at beta=1 -> 1 (F=0), at beta=i -> 2i (F=-2 b^b)
+[PASS] C1_negative_controls :: L(13;1,2,5) |dC|=0.0599; linear-sigma (5,4) sol=[]; w=1 smearing -> roots [-sqrt(3)*I, sqrt(3)*I]
+SUMMARY: ALL CHECKS PASSED (10/10)
+
+====================================================================================================
+test_3122_sn15_kconvex_thresholds.py
+====================================================================================================
+[PASS] P1_R4_general_cone_cap_and_clifford_barrier :: W2_diff=0.00e+00; R^4 (2,2,Gamma_1): c_min=1.08850 > c_A=1.02037
+[PASS] P2_lawson_genus_g_negative_W2 :: Lawson xi_{2,1}: Q_A <= 0.51458 < 1; xi_{6,1}: W_2 <= -8.0903 < 0
+[PASS] P3_R4_multicone_obstruction :: K1 n K2 (c=1.09): V_frac=0.2026, edge_cone=+8pi=25.133, 3face_vtx=30.429, Q_A=23.298 >> 1
+[PASS] P4_R5_R6_starshaped_Gamma1_refutations :: R^5: QA_a=0.87898, QA_f=0.9542, min_s1=1.147, gb=7.5e-15; R^6: QA_a=0.54195==4(43/60)^6, QA_f=0.6244, min_s1=2.000, gb=7.0e-15
+[PASS] P5_R6_R7_starshaped_Gamma2_refutations :: R^6 G2: c_min=1.04154<c_A=1.17448, QA=0.6358; R^7 G2: QA_a=0.55781, QA_f=0.6574, min_s2=3.258>0, gb=2.2e-14
+[PASS] P6_R8_simons_cone_minimal_leaf :: R^8 Simons (4,4): c_min=1.0000 < c_A=1.0926; Q_A=0.7575 < 1, Q_B=0.5987 < 1
+[PASS] C1_negative_controls_subthreshold :: R^5 c=9/10 waist sigma_1=-1539/5000 < 0; R^7 c=1 waist sigma_2=-1 < 0
+SUMMARY: ALL CHECKS PASSED (7/7)
+
+====================================================================================================
+test_3123_row78_almost_rigidity.py
+====================================================================================================
+[PASS] P1_3D_exact_curvature_identities :: |E|^2=|M-(R/6)g|^2, |Rm|^2=4|E|^2+R^2/3, R^2-|Rm|^2=8*sigma_2(M) >= 0 (sharp C_0=1)
+[PASS] P2_almost_schur_and_J_volume_floor :: almost-Schur=(2*sqrt(6), 3, sqrt(3)); sqrt(det M)=1-|E|^2/4+O(|E|^3); AM-GM coeff=2/3; J(S^3/Gamma)<=pi^2
+[PASS] P3_3D_L3_2_einstein_gap_scaling :: p=3/2, 2*=6, diss=-4/3, Holder=1, scale=Q^0, blowup=Q^0
+[PASS] P4_berger_sphere_J_and_ricci_monotonicity :: J(g_r)=2pi^2 r^3 sqrt(4-3r^2); ||F||^2=-384*pi**2*r**3*(r - 1)**2*(r + 1)**2/(3*r**2 - 4); dJ/ds=(sqrt(4-3r^2)/4)||F||^2 > 0
+[PASS] P5_sharp_1_over_64_codazzi_stability :: max_{n>=3} 1/(8(n^2-1)) = 1/64; Berger lim_{r->1} (2pi^2 - J)/||F||^2 = 1/64
+[PASS] C1_negative_controls_berger_collapse :: as r->0^+: D_{3/2}->0, int|F|^{3/2}->0, J->0; p=2 scales as lam^-1!=0
+SUMMARY: ALL CHECKS PASSED (6/6)
+
+====================================================================================================
+test_3124_sn10_dtn_network_rates.py
+====================================================================================================
+[PASS] P1_continuum_dtn_closed_forms :: d=1..5: E_{B_d} & E_in exact through r^20; E_{B_d}=2r^2+O(r^4) (1*g_H), E_in=(d+1)r^2+O(r^4)
+[PASS] P2_B2_fem_O_h2_convergence :: rel_errs=['1.207e-02', '2.952e-03', '7.345e-04'], O(h^2) orders=(2.03, 2.01)
+[PASS] P3_B3_fv_interior_and_doubled_B2_convergence :: Lambda_in err=9.33e-05 (ord=2.00); B_2 err=1.04e-04 (ord=2.00)
+[PASS] P4_hilbert_simplex_and_variational_identities :: d=3..6 non-star K_(d+4): max identity err=4.44e-16, acute M>0, Renyi-2 variational max verified
+[PASS] P5_hub_clique_exact_crosstalk_law :: d=3..6: Kf_B/D_* = d^2/(d*alpha + d + 1) strictly drops with alpha, while P_0 M P_0 = (1+d*alpha)^-1 P_0 => R_Gauss(Y) invariant
+[PASS] P6_op1a_sharp_d4_crossover_refutation :: R_Gauss(2)=1, R_Gauss(3)=2, R_Gauss(4)=3.288536 > 3.2, R_Gauss(5)=4.851305 > 4.1667; Wheel W_4 Kf_B/D_*=2.1443
+[PASS] C1_negative_controls :: non-M-matrix PD M>0 gives Kf_B/D_* = 45/17 > 9/4; Lambda_in/B_d Hessian ratio = (d+1)/2 != 1 for d>=2
+SUMMARY: ALL CHECKS PASSED (7/7)
+
+====================================================================================================
+test_3125_kubota_tensor_price.py
+====================================================================================================
+[PASS] P1_kubota_tensor_price_E4 :: D=2..8 exact; N_3=4*pi; W(B^4(a))=3*pi*a/2; W([0,L])=L; W([-1,1]^4)=8
+[PASS] P2_E4_W2_convex_hull_submodularity :: 10 configs x 20k dirs: max pointwise violation=0.00e+00, min strict gap=0.8405
+[PASS] P3_bose_pressure_vs_KS_I1 :: +I_1''(u) == 2*Bose(2u) exact; series err=1.34e-51
+[PASS] P4_scored_exterior_powers_vs_clock_I :: FT[(1/4)sech^2(x/2)] == pi*u/sinh(pi*u) err=3.58e-44; E[Z^2]=pi**2/3, E[Z^4]=7*pi**4/15
+[PASS] P5_odd_sphere_determinant_transcendence_matrix :: d_1(n)=n**2; M_6 lower-tri det=-1/4398046511104; M_11=1/4; -zeta'(-2) err=0.0
+[PASS] C1_negative_controls :: disjoint W(AuB)=1>0; N_3!=4pi breaks unit wire; S^2 zeta(0)=0.08333!=0 vs S^3 zeta(-2)=0
+SUMMARY: ALL CHECKS PASSED (6/6)

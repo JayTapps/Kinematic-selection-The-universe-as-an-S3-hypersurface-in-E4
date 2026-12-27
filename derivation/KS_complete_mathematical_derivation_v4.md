@@ -5515,6 +5515,120 @@ the ledger gives them.*
   three-manifold, as Theorem 112.7's coefficient does on every leaf.* (`test_3058`; `test_687` P4 for the Casimir
   energies and the $S^9$ coefficient.)
 
+## §113. The side notes of 12–21 December: the conformal heat flow, quartics, the Codazzi hierarchies in every dimension, the quermassintegral floors above four dimensions, the Dirichlet-to-Neumann network rates, one nat on $S^3$, and the higher-spin counts — Holds (`test_3118`–`test_3125`, `test_732`–`test_734`)
+*Side notes from the December work with the Gemini web app (`rh/gemini_dec26/`), checked against canon
+(`rh/gemini_dec26/REVIEW_27dec26.md`, which also lists what is not carried and why). Every script passes under
+`python3 -I` (57 checks), and `test_732`–`test_734` recompute the headline claims by routes of their own. Each result
+extends the rows named in its heading, at the status the ledger gives them.*
+
+### §113.1 The conformal heat flow keeps the convex branch (rows 186, 187)
+- **Theorem 113.1 (side note 9, Theorem 1).** *On the unit $S^3$ write $\mathbb M_u := e^{2u}\mathbb M(e^{2u}\gamma) =
+  \gamma + \nabla^2u - (\Delta u)\gamma - du\otimes du$; the $\lvert\nabla u\rvert^2\gamma$ terms cancel in three dimensions and
+  $J(e^{2u}\gamma) = \int\sqrt{\det\mathbb M_u}\,dV_\gamma$. Under $\partial_su = \Delta u + \kappa\lvert\nabla u\rvert^2$, at a null
+  vector $v$ of $\mathbb M_u$ the third derivatives cancel and the reaction is $R_0 - 2\kappa[\lvert H\rvert^2 - \lvert Hv\rvert^2
+  + 2b_1^2 + s_\perp^2]$, with $H = \nabla^2u$, $b_1 = du(v)$, $s_\perp^2 = \lvert\nabla u\rvert^2 - b_1^2$, $Z$ the sum of the other
+  two eigenvalues, and $R_0 = \tfrac12(b_1^2 + 1 + s_\perp^2 - Z)^2 + 2Z(1 + s_\perp^2) \ge \tfrac12$. So for every $\kappa \le 0$
+  Hamilton's maximum principle keeps $[\gamma]\cap\mathcal U_+$, and $u(s) = e^{s\Delta}u_0$ contracts it,
+  $SO(4)$-equivariantly, onto the round metrics: the convex branch of the conformal class is contractible. For $\kappa > 0$
+  (Wasserstein $\kappa = 1$, the Yamabe power $\kappa = \tfrac12$) the null-vector condition fails.* (`test_3118` P2, P3, C1;
+  `test_732`: 60 flows started at the boundary stay in $\mathcal U_+$, the least eigenvalue rising at once, at least 7.9.)
+- *Remark 113.2 ($J$ along the flow).* Zonal conformal metrics have $J = 2\pi^2$ exactly, as revolution hypersurfaces. On the
+  $O(2)\times O(2)$ profiles computed, $J$ rises along the flow, with $(dJ/ds)/(2\pi^2 - J) \ge 32 = 4\lambda_2$.
+  On the whole class it is not monotone: two disjoint zonal caps give a realizable metric with $J = 2\pi^2$, the flow makes it
+  non-zonal at once, and $J$ dips below $2\pi^2$ (a deficit of $9\times10^{-10}$ at $s = 0.04$) before rising again. So the
+  heat flow does not reach row 187's global bound by monotonicity. (`test_3118` P1, P4, P5.)
+
+### §113.2 Quartics (row 192)
+- **Theorem 113.3 (side note 14).** *On the unit $S^3$, for $F$ homogeneous of degree 4, $L_f = D^2F - 3F$ on the tangent
+  frame, and $\mathrm{Cod}_\gamma S_f = B(c, c)$ is a quadratic map on the 35 coefficients. Every $(\mathbb Z_2)^4$-invariant
+  (biquadratic) quartic solving it is constant or zonal: the four-distinct-pole case closes because the pole equations become
+  perfect squares, and every degenerate pole stratum closes in exact arithmetic. At every nonconstant zonal quartic the
+  linearisation has rank 26: a 9-dimensional kernel, three more than the zonal family's tangent space, since the dipole
+  modes $x_ix_3^3$ and $\lvert x\rvert^2x_ix_3$ pass first order separately. The second-order obstruction vanishes only on the
+  rotations on every direction tested, so the zonal family is isolated at second order, and searches over all 35
+  coefficients find only zonal solutions.* So the quartics behave as the cubics do (M2 Theorem 3.2). (`test_3119`; `test_733`
+  recomputes the zonal solutions, the rank 26 at all four zonal types and the searches.)
+
+### §113.3 The Codazzi companions in every dimension (rows 151, 191, 192)
+- **Theorem 113.4 (side note 13).** *$\mathrm{tr}\,S_\alpha^{(n)}(L) = -(n - 4)\big((n - 3)\sigma_1^2 - 2(n - 2)\sigma_2\big)/4(n - 2)$, so
+  $n = 4$ is the one dimension where $S_\alpha^{(n)} = (L^{\rm tf})^2 - \tfrac14\lvert L^{\rm tf}\rvert^2g$ is both trace-free and
+  shift-invariant; $L = \mathrm{diag}(0, 0, b, \ldots, b)$ is a null ray in every dimension, widened at $n = 4$ to the
+  $(2, 2)$ plane. On the distinct-eigenvalue locus at $n = 4$ the only constant-curvature solution is flat $\mathbb R^{2,2}$, and
+  the $(1, n - 1)$ stratum carries no nontrivial potential on $H^n$, $S^n$ or $\mathbb R^n$. On $H^n$, for every $n \ge 3$,
+  $f = (A(y_1^2 + y_2^2) + By_1 + C)/y_2 + E$ gives $L_f = \mathrm{diag}(-2Ay_2 - E, \ldots, -2Ay_2 - E, -E, -E)$, on the null ray,
+  so M2's global $H^3$ family survives in every dimension. In four dimensions the Weyl tensor of $g$ and of its
+  Stäckel–Benenti dual is purely electric, so half-flatness there is conformal flatness.* (`test_3120` P1–P4.)
+- **Theorem 113.5 (side note 11).** *On the odd spheres the Lovelock endomorphism expands along a conformal ray as
+  $I + sE + s^2(Q + K_2^{(n)}(E)) + O(s^3)$, $K_2^{(n)}(E) = \frac1{n - 2}\big(E^2 - \sigma_1(E)E + \frac{\sigma_2(E)}{n - 1}I\big)$
+  ($n = 3, 5, 7$ exactly). For every $n$, $K_2^{(n)}(\psi I + \alpha\,v\otimes v) = -\psi L + \tfrac12\psi^2I$: row 151's rank-one (Ferus)
+  identity in every dimension (at $n = 3$, $K_2^{(3)} = -S_f$). Along an eigenspace of multiplicity $2 \le m \le n - 2$ the Codazzi pair forces
+  the eigenvalues constant along it; only the rank-one stratum stays free. On $S^5$ the diagonal quadrics and the six-axis
+  cubics that solve it are zonal, in exact arithmetic.* (`test_3120` P5–P8.)
+- **Theorem 113.6 (side note 12).** *On the constant-trace branch, with $p(z) = \det(z - L)$ and $\mathcal P = (n + 1)\int_0^zp$,
+  every Gelfand–Dikii fractional power $S^{(n, r)}_\beta(L) = \frac1{r + 1}\frac{d}{dz}\big[\mathcal P^{(r + 1)/(n + 1)}\big]_+\big|_{z = L}$
+  is a Codazzi companion, ending at $r = n$ by Cayley–Hamilton. From $r = 4$ a $\sigma_2^2$ term with coefficient
+  $-(r - 3)(n - r)/2(n - 1)^2$ is forced, so for $n \ge 5$ no companion linear in the $\sigma_j$ exists at degree $r \ge 4$.*
+  (`test_3121` P4, P5, C1.)
+
+### §113.4 The quermassintegral floors above four dimensions (row 197)
+- **Theorem 113.7 (side note 15).** *For a domain $K \subset S^3$ with boundary $M$, the capped cone has
+  $W_2 = 3\mathrm{Vol}_3(K) + \mathrm{Area}(M) + \int_MH + 2\pi\chi(M)$; it gives M7's Clifford asymptotes exactly, and the star-shaped
+  barrier slope comes out $c_{\min} = 1.0885$ (M7's numerical value 1.0887), above $c_A = 1.02037$. On Lawson's $\xi_{g,1}$ (area below $8\pi$), $W_2 < 3\pi^2 + 12\pi - 4\pi g$, negative for $g \ge 6$
+  on a mean-convex domain that is not star-shaped (sharpening M7 Theorem 4.3). In $E^4$ two intersected star-shaped Clifford
+  cones only raise $Q_A$. In $E^5$ to $E^8$ smoothed hyperboloids that are strictly star-shaped and mean-convex, and in $E^6$
+  and $E^7$ also 2-convex ($R > 0$), have $Q_A < 1$ and $Q_B < 1$: Formulation A fails inside Regime IIa in five to eight
+  dimensions, so M7's problem 1 is a four-dimensional question.* (`test_3122`.)
+
+### §113.5 Quantitative almost-rigidity: a route (row 78)
+- *Remark 113.8 (row 78).* In three dimensions $\lvert\mathrm{Rm}\rvert^2 = 4\lvert E\rvert^2 + R^2/3$ and $R^2 - \lvert\mathrm{Rm}\rvert^2 =
+  8\sigma_2(\mu) \ge 0$ on $\mathcal U_+$; the almost-Schur constants are $2\sqrt6$, 3 and $\sqrt3$ (De Lellis–Topping);
+  $\sqrt{\det\mathbb M} \le (R/6)^{3/2}$ bounds $J$ by the curvature's $L^{3/2}$ norm; $J(S^3/\Gamma) = 2\pi^2/\lvert\Gamma\rvert$, so $J > \pi^2$
+  excludes every quotient; the collapsing Berger spheres show a floor on $J$ is needed; and at the round sphere, to second
+  order, $(2\pi^2 - J)/\lVert F\rVert^2 = 1/8(n^2 - 1)$ on the TT level $n$ (MB's $Q = -(\mu + 2)(\mu + 3)/16$ against
+  $\lVert DF_\gamma h\rVert^2 = (\mu + 2)^2(\mu + 3)/2$, $\mu = n^2 - 3$), at most $\tfrac1{64}$, reached along the Berger family. The route: the
+  $L^{3/2}$ Einstein-gap flow argument carried to three dimensions with $J$'s floor in place of Gauss–Bonnet; its scaling
+  (the exponents balance and the blow-up cancels) is checked, the analysis is to be done. (`test_3123`.)
+
+### §113.6 The Dirichlet-to-Neumann network rates (rows 130, 184, 195)
+- **Theorem 113.9 (side note 10).** *For the half-sum $B_d$ on $S^d$ ($\nu_\ell = \ell + \frac{d - 1}2$) the multiplicity
+  cancels, and $\int(1 - P_b)B_d^{-1}(1 - P_b)\,d\mu = \frac2{d - 1}\big((1 - r^2)^{-(d - 1)} - 1\big) = \frac2{d - 1}\big(\cosh^{2(d - 1)}\frac\rho2 - 1\big)$,
+  $\rho$ the hyperbolic distance of the Poisson point $b$ from the centre; the interior map alone has Hessian ratio
+  $\frac{d + 1}2$ at $b = 0$, equal only at $d = 1$; meshes converge at $O(h^2)$. A network's terminals embed as an acute
+  simplex with $R_{\rm eff}(o, B)$ the squared altitude, and $D_*$ obeys a Rényi-2 variational principle; the hub-and-clique
+  network has $\mathrm{Kf}_B/D_* = d^2/(d\alpha + d + 1)$. For $d \ge 4$ the Gaussian clique bound exceeds $d^2/(d + 1)$
+  ($3.2885 > 3.2$ at $d = 4$), so the resistor ladder is not the clique tensor's rate there:* a second route to §69.3's
+  tensor ladder $d^2/4$ (row 195). (`test_3124`.)
+
+### §113.7 One nat on $S^3$, and the higher-spin counts (rows 191, 201)
+- **Theorem 113.10 (Gemini's first batch, item 1; corrected).** *On $S^n$ with the uniform measure, the density
+  $u_b^p/\int u_b^p$ of the Möbius factor $u_b = (1 - b^2)/(1 - 2b\cos\chi + b^2)$ has, as $b \to 1$, entropy tending to
+  $\mathrm{KL}\big(\mathrm{Beta}(\frac n2 - p, \frac n2)\,\Vert\,\mathrm{Beta}(\frac n2, \frac n2)\big)$ for $p < \frac n2$; at $p = 1$ this is
+  $\ln\frac{n - 2}{2(n - 1)} + \psi(n - 1) - \psi(\frac n2 - 1)$, exactly one nat on $S^3$ and on no other sphere. The Yamabe density
+  $u_b^{n - 2}$ is below the critical power only at $n = 3$; at $n = 4$ it is critical and its entropy grows as
+  $\frac n2L - \ln L$, $L = \ln\frac1{1 - b}$ (the side note's coefficient 1 is corrected to $\frac n2$), and at $n \ge 5$ it
+  concentrates, $nL$.* The same one nat as the mode count under the wall (row 201) and the freeze-out (§105.4).
+  (`test_734` P1–P3, C2.)
+- **Theorem 113.11 (Gemini's first batch, item 3).** *On $S^5$ the transverse-traceless rank-$s$ harmonics are the $SO(6)$
+  irreps $(\ell, s, 0)$ with $B = N = \ell + 2$ and multiplicity $\frac{(s + 1)^2}{12}N^2\big(N^2 - (s + 1)^2\big)$, so
+  $\zeta_{B|TT_s}(0) = \frac{s(s + 1)^3(s + 2)(2s + 1)(2s + 3)}{360}$: the dimension of the $so(7)$ irrep $(s - 1, s - 1, 0)$, the
+  rank-$(s - 1)$ conformal Killing tensors of $S^5$ (1, 21, 168, ...). On $S^3$ likewise $\zeta_{B|TT_s}(0) = s(4s^2 - 1)/3$ is the
+  $so(5)$ irrep $(s - 1, s - 1)$ (1, 10, 35, ...). Both sides are polynomials in $s$ and agree at twelve values, so for every
+  $s$. So on $S^3$ and $S^5$ the count of ten (row 191) is the spin-2 case of one rule: the regularised count of a rank-$s$
+  field is the number of conformal Killing tensors of rank $s - 1$, its gauge parameters' zero modes. The determinants carry no
+  Glaisher–Kinkelin constants (M4 Theorem 4.1).* (`test_734` P4–P6, C1.)
+
+### §113.8 The quarter turn's generator, and two smaller items (§46, rows 184, 196)
+- *Remark 113.12 (Gemini's second batch, item 4).* The canonical generator of $(E^a_i, K^i_a) \mapsto (iE^a_i, -iK^i_a)$ is
+  $T_{\rm Wick} = \frac{i\pi}2\cdot\frac1{8\pi G}\int K^i_aE^a_i = \frac i{16G}W_1 = \frac i4S$ on the rigid similarity stack, with $S = W_1/4G$
+  (§34f). On the unit $S^3$, for $A^\pm(\beta) = (1 \pm \beta)\theta^iT_i$, $\mathrm{CS}(A^+) - \mathrm{CS}(A^-) = \frac{\beta(3 - \beta^2)}2$: 1 at
+  $\beta = 1$, the Gauss map's degree with both connections flat (Theorem 38.1), and $2i$ at $\beta = i$, Ashtekar's connection,
+  which is curved on $S^3$. (`test_3121` P8, P9.)
+- *Remark 113.13.* For finite $A, B \subset E^4$ with $A \cap B \ne \emptyset$,
+  $W_2(\partial\mathrm{conv}(A\cup B)) + W_2(\partial\mathrm{conv}(A\cap B)) \le W_2(\partial\mathrm{conv}A) + W_2(\partial\mathrm{conv}B)$, since
+  $W_2/4\pi$ is the shared-bit price (Proposition 34f.8) and the maximum is submodular. (`test_3125` P2, C1.) The Abel–Plana
+  split of $31/240a$ and the selection of $t = 0$ by the stage's heat trace are §34j and N1 Proposition 5.3 again
+  (`test_3121` P6, P7).
+
 ---
 
 # Part 15 — Gauge fields and matter
