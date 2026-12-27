@@ -565,13 +565,13 @@ three-sphere (whose history is the stack), cosmology is not fitted but restricte
   $E^4$ distance — a boundary term along the leaf's history — and does not gravitate; the observed vacuum term
   $\Lambda_{\rm obs} = 3/\ell^2$ is the reflection leaf's well, with $w = -1$ exactly and no dynamical degree of freedom;
 - the curvature perturbation is the sphere's radial lift, so the $\delta N$ formalism is native;
-- the inflaton's state on the expanding leaf is the Bunch–Davies vacuum, the unique vacuum the measure allows (every
-  $\alpha$-vacuum is excluded);
+- the inflaton's state on the expanding leaf is the Bunch–Davies vacuum, the unique vacuum the measure allows on de
+  Sitter's stack (every $\alpha$-vacuum is excluded), and so at leading order in slow roll;
 - the primordial tensors are the vacuum fluctuation of the stretch quantum, the transverse-traceless pole of the
-  leaf's own metric, massless with general relativity's residue, so $r = 16\varepsilon$ and $n_t = -2\varepsilon$ with
-  the inflaton's $\varepsilon$, and $n_t \le 0$ whatever the inflaton;
+  leaf's own metric, massless with general relativity's residue, so at leading order in slow roll $r = 16\varepsilon$
+  and $n_t = -2\varepsilon$ with the inflaton's $\varepsilon$, and $n_t \le 0$ whatever the inflaton;
 - the base's own fields are parity-even, and its positive Euclidean measure forbids an elementary axion coupling to
-  photons, so the isotropic birefringence angle is $\beta = 0$.
+  photons, and its exact CPT forbids the Carroll–Field–Jackiw term, so the isotropic birefringence angle is $\beta = 0$.
 
 The observed vacuum density is $1/(\Lambda\ell)^2$ of the tension, with $\ell$ the de Sitter radius. That is an
 identity, and what sets $\ell$ is open. The base does not replace the Standard Model or quantum field theory. Fields
@@ -589,10 +589,12 @@ We set each restriction against current data:
   it, Starobinsky's $r = 12/N^2 \approx 0.003$ included, and the base excludes a tensor spectrum rising with
   frequency.
 - **Birefringence.** A joint ACT–Planck analysis reports $\beta = 0.277° \pm 0.057°$. If that is confirmed it requires
-  a pseudoscalar coupled to photons through a chiral fermion sector's anomaly, the only coupling the base allows.
+  a pseudoscalar coupled to photons through a chiral fermion sector's anomaly, the only coupling the base allows up to
+  dimension five.
 
 Nothing in current data is significant against the base. Its sharpest tests are a confirmed open universe, a primordial
-tensor spectrum rising with frequency or off $n_t = -r/8$, and any non-Bunch–Davies primordial state.
+tensor spectrum rising with frequency or off $n_t = -r/8$ by more than slow-roll and curvature corrections allow, and a
+non-Bunch–Davies primordial state at leading order in slow roll.
 
 ## W6: Censorship from a causal ceiling: no singularity forms, and the maximal density is never visible
 

@@ -1477,7 +1477,7 @@ now proved at every amplitude; the second corrects it.
    answers are as hoped: $J \le 2\pi^2$ with equality only at the round metric, its only critical point (Theorem 5.20).
 3. **Connectivity of the whole realizable set.** Is every smooth realizable metric on $S^3$ joined to a round one through
    smooth realizable metrics on $S^3$, and can the realizations be chosen to vary continuously? Theorem 7.1 answers
-   this on the convex branch and Proposition 7.4 for its revolution class. Other closed manifolds carry realizable
+   this on the convex branch and Proposition 7.4 for its revolution class. Through $\mathcal U_+$ rather than through realizable metrics, the conformal class of the round metric is settled by the heat flow: writing $\mathbb M_u = e^{2u}\mathbb M(e^{2u}\gamma) = \gamma + \nabla^2u - (\Delta u)\gamma - du\otimes du$, under $\partial_su = \Delta u + \kappa\lvert\nabla u\rvert^2$ with $\kappa \le 0$ the third derivatives cancel at a null vector of $\mathbb M_u$ and the reaction term is at least $\tfrac12$, so Hamilton's maximum principle keeps $[\gamma]\cap\mathcal U_+$, and $u(s) = e^{s\Delta}u_0$ contracts it, $SO(4)$-equivariantly, onto the round metrics: the convex branch of the conformal class is contractible (`test_3118` P2, P3, C1; `test_732`, sixty flows started at the boundary). Other closed manifolds carry realizable
    metrics too: a tube about a circle in $E^4$ is an $S^2\times S^1$ (`test_355` P4).
 4. **The generic birth of folds.** Proposition 6.6 gives $\delta^{5/2}$ when convexity is first lost at an isolated
    nondegenerate point. Are its hypotheses generic among one-parameter families of closed realizations, and what
@@ -1553,6 +1553,7 @@ superseded for this paper; the bundle's README lists them.
 | Proposition 7.4 | §7 | `test_351` P6 (40 digits); the poles of Example 6.2, `test_353` P5 |
 | Proposition 8.1 | §8 | `test_352` P1 |
 | §8, items 3–5; Remark 8.2 | §8 | `test_352` P2–P6 |
+| §9, problem 3: the conformal heat flow keeps $[\gamma]\cap\mathcal U_+$ and contracts it | §9 | `test_3118` P2, P3, C1; `test_732` P1–P3, C1 |
 
 **Disclosure.** Large-language-model systems (Anthropic's Claude) were used throughout, under the author's
 direction, for:
