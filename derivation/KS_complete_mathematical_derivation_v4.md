@@ -3786,7 +3786,7 @@ g_{ij} \;\simeq\; \sigma\Big(\delta_{ij} - \frac{T_{ij} - \tfrac12\delta_{ij}\,\
 
 *the trace-reversed combination, as a contact term (Remark 34k.4). The operator's
 symbol metric is $K^{-1} \simeq \frac1\sigma(\delta - T/\sigma)$, which differs from
-$g$ by the conformal factor $(\det K)^{1/2}$.* `test_256`. *Normalisation:* at $T = 0$ this gives $g = \sigma\delta$, a constant rescaling; $G$ in Corollary 34k.2 is read off the unit-normalised metric $g/\sigma$, i.e. with the kinetic operator divided by $\sigma$.
+$g$ by the conformal factor $(\det K)^{1/2}$.* `test_256`. *Normalisation:* at $T = 0$ this gives $g = \sigma\delta$, a constant rescaling; $G$ in Corollary 34k.2 is read off the unit-normalised metric $g/\sigma$, i.e. with the kinetic operator divided by $\sigma$. *Over a curved leaf* the same holds with $\delta$ replaced by the leaf's own metric $\gamma$, which the corrugation measure already integrates (Remark 34k.4): $K^{ij} = \sqrt\gamma\,(\sigma\gamma^{ij} + T^{ij})$, so at $T = 0$ the one metric is $\sigma\gamma$, curved vacua included (Theorem 34k.10), and every number is unchanged.
 
 **$T$ does not add a term to the operator — it defines the metric.**
 
