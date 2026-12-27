@@ -185,8 +185,8 @@ parameter, and nothing in it is time.
   (Theorem 34j.3). Matter enters the kernel, $K = \sigma\delta + T$, which defines the one metric, $\sqrt g\,g^{ij} =
   K^{ij}$ (Proposition 34k.1). There is no sum over topologies and no metric beyond the leaf's own, which the area's square root integrates (Remark 34k.4): every leaf is a closed $S^3$
   in $E^4$ with $W_3 = 2\pi^2$ (§16). For interacting fields the wall is the Hurwitz lattice, with no
-  anisotropic operator through dimension six (§109.4, row 163; its fermions are the overlap along a Hurwitz unit, and
-  their positivity after the gauge average is the row's open part).
+  anisotropic operator through dimension six (§109.4, row 163; its fermions are the overlap along a Hurwitz unit,
+  positive after the gauge average with the leaf in the sum).
 - **The induced action** (integrating out $f$):
   $$I_E[g, \Phi] = \sigma\,\mathrm{Vol}_{E^4} - \frac1{16\pi G}\int\sqrt g\,R\,d^4x - \frac1{8\pi G}\oint\sqrt h\,K\,d^3x
   + \int\sqrt g\,\mathcal L_{R^2}\,d^4x + I_E^{\rm matter},\qquad G = \frac{6\pi}{\Lambda^2},$$
@@ -590,7 +590,7 @@ $$Q(F) = \sum_{i,j}\bar c_ic_j\,C(-u_i,x_i;u_j,x_j) = \int_0^\infty \frac{\big\l
 
 What the framework contributes is steps 1–2: the selection rule delivers a **compact** leaf (a graph over $S^3$) carrying a curvature bound, hence a discrete spectrum and a trace-class heat kernel, hence the spectral representation of step 4 with no further assumption. On a closed manifold, completeness, bounded geometry and essential self-adjointness of $-\Delta + V$ on $C_c^\infty$ are all automatic.
 
-**Remark 4a.1a (interacting fields).** Interacting fields are constructed on the walled leaf: Yang–Mills and QED on the Hurwitz lattice at $1/\Lambda$ are finite and reflection positive, with a unique vacuum and a gap on every leaf (§74, §109; ledger rows 132, 162), and there is no continuum limit to take; the fermions' lattice action is the overlap along a Hurwitz unit, reflection positive free and in every symmetric background tried (row 163). In standard quantum field theory rigorous interacting models exist in two and three dimensions, $\phi^4_4$ is trivial (Aizenman and Duminil-Copin 2021), and Yang–Mills existence in the continuum is open (§72.1). The geometric hypotheses of the reconstruction are supplied by the postulate, and Proposition 4a.1 shows the free construction runs on the leaf with no further assumption.
+**Remark 4a.1a (interacting fields).** Interacting fields are constructed on the walled leaf: Yang–Mills and QED on the Hurwitz lattice at $1/\Lambda$ are finite and reflection positive, with a unique vacuum and a gap on every leaf (§74, §109; ledger rows 132, 162), and there is no continuum limit to take; the fermions' lattice action is the overlap along a Hurwitz unit, reflection positive free, in every symmetric background tried, and after the average over the gauge field with the leaf in the sum (§109.4, row 163). In standard quantum field theory rigorous interacting models exist in two and three dimensions, $\phi^4_4$ is trivial (Aizenman and Duminil-Copin 2021), and Yang–Mills existence in the continuum is open (§72.1). The geometric hypotheses of the reconstruction are supplied by the postulate, and Proposition 4a.1 shows the free construction runs on the leaf with no further assumption.
 
 ### §4a.2 Reflection positivity on an expanding leaf, for every mass
 
@@ -5660,7 +5660,7 @@ extends the rows named in its heading, at the status the ledger gives them.*
 | 161 | the neutrino oscillation phase is the advance's share of the four-speed budget: $-m\tau + Et = pL$, $\Delta\phi = -\Delta m^2L/2E$; in any gravitational field $-\tfrac12\Delta m^2\lambda$, with $\lambda$ the light ray's affine length: flat space, stars and the universe | derived | §2's budget; the $E^4$ kernel at fixed frequency, $\kappa^2 = \omega^2 + m^2$; §83's focusing |
 | 211 | heavy neutrinos have no CP violation of their own: the positive measure needs their couplings real up to CP parities, $Y = VRd$, so their decays' matter excess summed over flavours is zero; the light neutrinos' phases stay free | derived | the seesaw's weight depends on $Y^\dagger Y$ alone (Prop 40.5); real for $Y = VRd$, positive for $Y^\dagger Y$ real, complex otherwise |
 | 162 | QED on the walled leaf: a sharp cut gives the photon a mass of order $e\Lambda$, so §74.2's lattice is the wall for abelian fields too; tree amplitudes, the optical theorem, $g - 2$ and the Lamb shift unchanged to $O(m^2/\Lambda^2)$ | derived | the Ward identity at one loop; §74.2 |
-| 163 | the wall for interacting hosted fields is the Hurwitz lattice ($\mathbb H$'s integers, $D_4$, point group $W(F_4)$) at $1/\Lambda$, the corrugation kept continuous: the only four-dimensional lattice whose symmetry forbids every anisotropic operator through dimension 6 (Dade's nine groups), so loops induce no species-dependent speed of light and the first Lorentz violation is $O((E/\Lambda)^4)$; a lattice on the leaf alone shifts $c$ by $O(\alpha)$ (Collins, Perez, Sudarsky, Urrutia and Vucetich 2004), and the hypercubic lattice's dimension-6 terms exceed the cosmic-ray bounds; with the advance along a Hurwitz unit its scalars and gauge fields are reflection positive, and so is the overlap Dirac fermion on its 24 units for $0 < M_0 < 0.58852587$, free and in every reflection-symmetric background tried | derived; open: positivity after the gauge average (the overlap's kernel is not of finite range) | the invariant tensors of $W(F_4)$ (characters, Molien); the 24-cell a 5-design; Osterwalder–Seiler's site reflection; Celmaster's triangle action; Wilson's term lifts its 71 doublers; Neuberger's overlap |
+| 163 | the wall for interacting hosted fields is the Hurwitz lattice ($\mathbb H$'s integers, $D_4$, point group $W(F_4)$) at $1/\Lambda$, the corrugation kept continuous: the only four-dimensional lattice whose symmetry forbids every anisotropic operator through dimension 6 (Dade's nine groups), so loops induce no species-dependent speed of light and the first Lorentz violation is $O((E/\Lambda)^4)$; a lattice on the leaf alone shifts $c$ by $O(\alpha)$ (Collins, Perez, Sudarsky, Urrutia and Vucetich 2004), and the hypercubic lattice's dimension-6 terms exceed the cosmic-ray bounds; with the advance along a Hurwitz unit its scalars and gauge fields are reflection positive, and so is the overlap Dirac fermion on its 24 units for $0 < M_0 < 0.58852587$, free and in every reflection-symmetric background tried; with the leaf in the sum the positivity survives the average over the gauge field, for every particle at one bare $M_0$ from about $0.7$ to $1.94$ | derived | the invariant tensors of $W(F_4)$ (characters, Molien); the 24-cell a 5-design; Osterwalder–Seiler's site reflection; Celmaster's triangle action; Wilson's term lifts its 71 doublers; Neuberger's overlap |
 
 ## §40. Gauge fields on the leaf
 
@@ -6287,8 +6287,9 @@ $O(m^2/\Lambda^2)$: $\lvert\Delta a_e\rvert \sim 10^{-50}$, $\lvert\Delta a_\mu\
 one of its units and the corrugation kept continuous. Its symmetry forbids every anisotropic operator through
 dimension 6, so loops induce no species-dependent speed of light, and the first Lorentz violation is
 $O((E/\Lambda)^4)$. Its scalars and gauge fields are reflection positive, and so is its overlap Dirac fermion for
-$0 < M_0 < M_0^* = 0.58852587$, free across the leaf zone and in every reflection-symmetric background tried.*
-(`test_656`, `test_700`; ledger row 163)
+$0 < M_0 < M_0^* = 0.58852587$, free across the leaf zone and in every reflection-symmetric background tried. With the
+leaf in the sum the positivity survives the average over the gauge field, for every particle at one $M_0$.*
+(`test_656`, `test_700`, `test_735`–`test_739`; ledger row 163)
 - **What the wall must do for interacting fields.**
   - It must keep reflection positivity, or OS returns nothing (Remark 34j.7, W4).
   - It must keep gauge invariance, so it is a lattice: a sharp cut gives the photon a mass (§109.2).
@@ -6405,20 +6406,47 @@ $0 < M_0 < M_0^* = 0.58852587$, free across the leaf zone and in every reflectio
     on them, and equal $k^4$ terms along a $D_4$ axis, a root and a unit. Its form reflection is fixed up to scale: the
     layer blocks' commutant is one-dimensional (`test_701`). On the hypercubic lattice this is the staggered form,
     reflection positive under link reflection (Sharatchandra, Thun and Weisz 1981; `test_701` 2a).
-  - **What is left.** The overlap's kernel is not of finite range. It decays exponentially (Hernández, Jansen and
-    Lüscher 1999) but couples sites at every separation, as every Ginsparg–Wilson operator on the hypercubic lattice
-    must (Horváth 1998; Bietenholz 1999): exact chirality on a lattice costs finite range. So Osterwalder and Seiler's
-    split of the action into a half and its mirror does not apply, and positivity after the gauge average is the row's
-    open part. Two routes.
-    - *The two seas* (lead). The massless determinant of a Ginsparg–Wilson operator is $\lvert\langle\Omega_-|\Omega_+\rangle\rvert^2$,
-      the overlap of two many-body ground states, the filled Dirac seas of $\gamma_5D_W$ with masses of opposite sign
-      (Narayanan and Neuberger 1993; Narayanan 1998), and $\mathrm{sgn}(\gamma_5D_W) = P_+ - P_-$ is the difference of
-      the seas' projectors. Positivity after the gauge average then asks whether the seas are built leaf by leaf along
-      the advance, so that the reflected form is a norm rather than a split of the action. The 24-unit Wilson kernel
-      is not itself positive, while its sign is (`test_700`), so the step from leaf to leaf has to come from the
-      projector, not from the kernel's own transfer matrix.
-    - *Chirality from a wall.* Domain-wall constructions get one chirality from a codimension-one wall's orientation,
-      as the advance does here (Proposition 38.3, Theorem 4b.3).
+  - *Positivity after the gauge average.* The overlap's kernel is not of finite range. It decays exponentially (Hernández,
+    Jansen and Lüscher 1999) but couples sites at every separation, as every Ginsparg–Wilson operator on the hypercubic
+    lattice must (Horváth 1998; Bietenholz 1999). So Osterwalder and Seiler's split of the action does not apply to it as it
+    stands. It applies to its local form, and the leaf does the rest. Units $1/\Lambda = 1$, a step.
+    - **The hidden partner.** With the $n$-pole form of the sign function, $\det D$ is $\det(\text{local fields})$ over
+      $\prod_j\det(H_W^2 + s_j^2)$: local matter fields, and hidden fields of spin ½ that commute. That is the wrong
+      statistics for their spin, and they carry the wrong sign that the average over the gauge field leaves.
+    - **The cut** (`test_736`). Only the units along the advance jump a layer. Give each jump a field on the cut, with on-site
+      term $\gamma_5$, tied to its ends by $\gamma_5P_\mp/\sqrt3$. Integrated out it returns the jump and nothing else, since
+      $P_-P_+ = 0$. So with the cut's fields given the two sides are independent mirror images, in every gauge field, and with
+      no hidden quantum at the cut the hidden fields give one side times its mirror image.
+    - **The light states** (`test_737`, `test_738` E1). Let $G_n = \gamma_4D_n$ at $k_4 = iz$ and $x_{j\pm} = (H_W \mp is_j)^{-1}u$. Then
+      $-u^\dagger(G_n - G_n^\dagger)u/(z - \bar z) = \tfrac12\sum_{j,\pm}w_j\,x^\dagger M_\omega x$ and
+      $u^\dagger(\mathrm{Re}D_n - 1)u = \tfrac12\sum_{j,\pm}w_j\,x^\dagger\mathrm{Re}D_Wx$. The links are unitary, so
+      $M_\omega + \mu\,\mathrm{Re}D_W > 0$ for $0 \le \mathrm{Re}\,z \le \tfrac38$ and $0 < M_0 < 1.94$ in every field, with
+      $M + \tfrac14\mathrm{Re}D_W \ge \tfrac14(3 - M_0) + \tfrac14e^{-E} - 8\sinh\tfrac E2(\tfrac18 + \tfrac{\sqrt3}{12})$ on the
+      real axis. So what crosses a layer with energy up to $\tfrac38$ has positive weight, for any gauge group,
+      representation, field and $n$, and no level there is complex.
+    - **The cap** (Proposition 40.3; `test_735`). The leaf's kernel $\sigma\delta + T$ stays positive on the walled modes only
+      while a point of the leaf holds less than $\tfrac38\Lambda$. A free hidden quantum is over it for $M_0 > 0.30869$.
+    - **The kernel sees averages** (`test_739`). The lift enters the fields' energy through $N_y = 1 - \tfrac12\lvert\nabla f\rvert_y^2$,
+      so in a state of energy $E$ the kernel is $\sigma - \bar e_y$ with $\bar e_y = \langle h_y\rangle_\Psi - \langle h_y\rangle_\Omega$
+      and $\sum_y\bar e_y = E$. In a state of definite energy the averages that lower the energy vanish, so $\bar e_y$ is the
+      partner's static field's energy density plus that of the field's quanta, both $\ge 0$. All but the Coulomb tail, $0.0200/R$
+      beyond $R$ steps for the quark doublet, lies with the partner.
+    - **The partner's energy** (`test_738`). At first order in the gauge couplings of row 50, with nothing fitted, the quark
+      doublet's, the hardest case, is $0.54$ at bare $M_0 = 0.7$ and $1.25$ at $1.5$, that is $1.4$ and $3.3$ times the cap. Runs in
+      moving fields with every order in, on a $6^3$ leaf and without particle loops, give $0.57$ and $1.15$. The mass shift is
+      $0.644\,g^2C$, $0.32$ there, and $1.19$ would be needed to bring it to the cap.
+    - **So** no state with a hidden quantum is in the sum, and what is left is positive. The leaf is closed, so with the wall
+      it has finitely many sites and there is no further limit to take (Remark 4a.1a).
+    - **One $M_0$.** $M_0^*$ is where two hidden energies meet and go complex, so it bounds the overlap only without the leaf.
+      The lower edge of the bare $M_0$ rises with the forces a particle feels: $0.45$ (electron singlet), $0.46$ (lepton
+      doublet), $0.51$ (down), $0.56$ (up), $0.61$ (quark doublet), worked out, and the same within $0.02$ in the fields themselves. One value
+      from about $0.7$ to $1.94$ serves every particle.
+    - **The chiral anomaly stays.** On the lattice $\mathrm{Tr}\,\gamma_5 = 0$: the light end's count of right minus left is the
+      twist and the heavy end's is minus that, and the cap takes out the heavy end alike for left and right.
+    - **Where it sits.** Remarkable. Reflection positivity is proved for the overlap without gauge fields (Kikukawa and Usui
+      2010) and for Wilson's fermions with them (Osterwalder and Seiler 1978; Lüscher 1977). For the overlap it goes wrong
+      in the gauge average, and here the leaf itself, the same kernel that gives $G$ and the end of evaporation, takes out exactly
+      the states that spoil it. What makes it work is that they are heavy: over the most one point of the leaf can hold.
   - The lattice construction of chiral gauge theories is shared with standard physics on every lattice. Any
     construction that keeps $W(F_4)$ inherits the isotropy above.
 - **The corrugation stays continuous.** It is free, so it has no loops to shift its speed: Remark 34j.7's wall on the
@@ -6426,8 +6454,7 @@ $0 < M_0 < M_0^* = 0.58852587$, free across the leaf zone and in every reflectio
   $\sigma G^2 = \tfrac94(1 + 7\eta^4/11520 + \ldots)$ (`test_3031`), and continuous it keeps $\sigma = 9/4$ exact.
 - **CPT.** $-I_4 \in W(F_4)$, so the Hurwitz lattice keeps the half turn, and CPT stays exact (§107), with equal masses for
   particles and antiparticles whatever the fermions' positivity; as an operator on states CPT also uses the
-  reflection-positive action, the Hurwitz-unit overlap's (after the gauge average, the
-  row's open part).
+  reflection-positive action, the Hurwitz-unit overlap's with the leaf in the sum.
 
 ---
 
@@ -6859,7 +6886,7 @@ $\{(k+3)/a,\ -k/a\}$: Proposition 4b.6's bias. The four-dimensional mass is Prop
   rotation, and here it is a two-line identity. In the continuum see Witten (2025) and Goodhew, Thavanesan and Wall (2026).
   (`test_710` B1, B2)
 - **Equal masses need only the half turn.** A particle and its antiparticle have equal masses because the measure is
-  invariant under $-I_4$. That does not use reflection positivity, so what experiments test does not wait for row 163; only
+  invariant under $-I_4$. That does not use reflection positivity, so what experiments test does not rest on row 163; only
   $K$ as an operator on states does. (`test_710` C1, C2, E1, E2)
 - **Spin and statistics from the quarter turn.** §46's quarter turn $r$ obeys $\Theta r^2\Theta = r^{-2} = (-1)^{2s}r^2$, so
   $(KF, KF) = \epsilon(-1)^{2s}(F, F)$ with $\epsilon$ the exchange sign, and positivity gives $\epsilon = (-1)^{2s}$: at finite spacing, for
@@ -6874,7 +6901,7 @@ $\{(k+3)/a,\ -k/a\}$: Proposition 4b.6's bias. The four-dimensional mass is Prop
   (§109.4), so $-I_4$ preserves the walled measure even where
   boosts do not (Remark 4.3a). **CPT is exact**, a prediction with no exception at or above the wall. Any
   $W(F_4)$-symmetric action keeps $-I_4$, the interacting fermions' included. Their reflection positivity, which $K$ needs as
-  an operator on states, holds free and in symmetric backgrounds, with the gauge average row 163's open part.
+  an operator on states, holds free, in symmetric backgrounds and after the gauge average with the leaf in the sum (row 163).
 - **Which half turn.** On the closed leaf CPT is the half turn about a point of the leaf, which reverses the advance: the
   rotation $\mathrm{diag}(+1, -1, -1, -1, -1)$ of $S^4(\ell)$, inside $SO(5) \subset SO^+(4,1)$. $-I_4$ about the **centre** keeps
   every leaf and the advance, and is the leaf's antipodal map, not CPT. So the arrow of time is the history's and CPT is the

@@ -112,7 +112,7 @@ Gravity in KS is one Euclidean action, one wall and the reconstruction, with no 
 
 | file | what it holds |
 |---|---|
-| `STATUS_LEDGER.md` | the status of every result (212 rows: 178 derived, forced or forbidden; 22 unsolved and 5 leads), with its routes, its checks and every place it is stated; every other document is written from it |
+| `STATUS_LEDGER.md` | the status of every result (212 rows: 179 derived, forced or forbidden; 21 unsolved and 5 leads), with its routes, its checks and every place it is stated; every other document is written from it |
 | `OPEN_PROBLEMS.md` | the problems the programme has not solved and its leads, each a ledger row, and the work the archive carries |
 | `RETRACTIONS_sep26.md` | the ideas that failed, why they fail, and what stands in their place; the deposits that carry one |
 | `derivation/KS_complete_mathematical_derivation_v4.md` | the master derivation: every result with its proof |
@@ -221,8 +221,8 @@ vacuum and a gap [132]. For interacting hosted fields — Yang–Mills and QED a
 anisotropic operator through dimension 6, so the first Lorentz violation is $O((E/\Lambda)^4)$, scalars and gauge
 fields are reflection positive by site reflection, and precision QED (tree amplitudes, optical theorem, $g - 2$, Lamb
 shift) stays unchanged to $O(m^2/\Lambda^2)$ [162, 163]; its fermions are the overlap with the advance along a Hurwitz
-unit, reflection positive free and in every symmetric background tried, and positivity after the gauge average is the
-unsolved part of [163]. The closed leaf's neutrality forces $N_cy_Q + y_L = 0$ [144]. The Standard Model's fibre
+unit, reflection positive free and in every symmetric background tried, and after the gauge average with the leaf in the
+sum, for every particle at one bare $M_0$ [163]. The closed leaf's neutrality forces $N_cy_Q + y_L = 0$ [144]. The Standard Model's fibre
 algebra is derived on the leaf, and its identification is a lead [42].
 
 **Quantum mechanics.** Schrödinger's equation comes from the leaf's history, the Born rule is the bundle's crossing
@@ -286,7 +286,7 @@ and a species-dependent speed of light or any Lorentz violation before $O((E/\La
 test are listed in `OPEN_PROBLEMS.md`.
 
 **Unsolved.** The zeros' heights as free-fermion nodes [54]; what sets the cutoff length $\ell$ [24]; the
-number of generations [20]; the Hurwitz lattice's overlap fermions after the gauge average [163]; and the Yang–Mills gap
+number of generations [20]; and the Yang–Mills gap
 at $\Lambda_{\rm QCD}$ on a large leaf [60]. The full list, with the leads, is `OPEN_PROBLEMS.md`.
 
 **Prior art.** The algebraic reduction, that Gauss's equation determines the second fundamental form and

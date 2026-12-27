@@ -1733,3 +1733,10 @@ lines that changed what they said:
   field and at $d = 3$ only (§86.4, `test_711`); light and gravity have its pieces. Cell 26.12 gains the count of modes.
 - **§61, cells.** 9.2 had "collapsing dust on the closed leaf raises every rung but $W_3$"; Proposition 29.4 is the ladder of stars at rest.
   16.3 had "no monopoles" for no net magnetic charge. 13.10, 30.1 and 30.10 had "slice" for the leaf. 23.3 gains finite spacing.
+
+## Row 163 closed, 27 December 2026
+
+- **§109.4.** The bullet "What is left" (positivity after the gauge average, with two routes, the two seas and chirality from a wall)
+  is replaced by the result: with the leaf in the sum the positivity survives the average over the gauge field (`test_735` to `test_739`).
+  The top of the window, $0.58852587$, is now stated for the overlap without the leaf; with it the window runs to $1.94$ and one bare $M_0$
+  serves every particle. Consequent lines in §2's list, Remark 4a.1a, §107, the CPT section and the row's table entry.

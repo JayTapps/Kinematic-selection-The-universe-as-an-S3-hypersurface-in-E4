@@ -314,8 +314,9 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   with Celmaster's triangle action, and precision QED (tree amplitudes, optical theorem, $g - 2$, Lamb shift) stays
   unchanged to $O(m^2/\Lambda^2)$ (`test_656`, `test_3030`, `test_3031`) [162, 163]. Its fermions are the overlap
   Dirac fermion with the advance along a Hurwitz unit, reflection positive for $0 < M_0 < 0.58852587$, free and in every
-  reflection-symmetric SU(2) background tried, though its Wilson kernel is not (`test_657`, `test_700`); positivity
-  after the gauge average is the unsolved part of [163].
+  reflection-symmetric SU(2) background tried, though its Wilson kernel is not (`test_657`, `test_700`). With
+  the leaf in the sum the positivity survives the average over the gauge field, for every particle at one bare $M_0$: the
+  hidden partner that spoils it is over three times the most that one point of the leaf can hold (`test_735`–`test_739`) [163].
 - **Neutrality and the Standard Model** [144, 42, 43]. The closed leaf's neutrality and the admitted sectors force
   $N_cy_Q + y_L = 0$, the same equation as $\mathrm{tr}(B - L) = 0$ [144] (`test_634`). The Standard Model's fibre
   algebra [42] is derived on the leaf: $U(2)$ from the Hopf structure, $U(3)$ two ways, the 16-plet with its anomalies
@@ -456,7 +457,7 @@ $O((E/\Lambda)^4)$ [163], and a Bunch–Davies primordial state [183] — are li
 ## 12. Unsolved
 
 The zeros' heights as free-fermion nodes [54]; what sets the cutoff length $\ell$ [24]; the number of
-generations [20]; the Hurwitz lattice's overlap fermions after the gauge average [163]; and the Yang–Mills gap at
+generations [20]; and the Yang–Mills gap at
 $\Lambda_{\rm QCD}$ on a large leaf [60]. `OPEN_PROBLEMS.md` lists all of them with the leads.
 
 ## 13. The papers
