@@ -745,7 +745,7 @@ numerically on non-round hypersurfaces from their fundamental forms and intrinsi
 
 ## P11: A logarithm for every rigid motion: what two positions of a closed universe share in light and in gravity, and a near–far duality that only three dimensions allow
 
-Folder: `papers/physics/P11/`. Paper: `papers/physics/P11/paper/P11.md`. Concept DOI: 10.5281/zenodo.25716953 (https://doi.org/10.5281/zenodo.25716953).
+Folder: `papers/physics/P11/`. Paper: `papers/physics/P11/paper/P11.md`. Concept DOI: 10.5281/zenodo.25716953 (https://doi.org/10.5281/zenodo.25716953). Also on .
 
 Take a closed universe as one round three-sphere, the leaf, advancing through flat Euclidean four-space. The free scalar field of that four-space takes values on the leaf at each position, and an earlier paper computed the information two
 positions share. Its short-distance expansion stops after three terms, and near and far separations are paired exactly.
@@ -759,7 +759,7 @@ $1/2\pi a$. The scale-free slope has its single minimum there, with a value give
 
 ## P12: Three hints, one number: DESI DR2 and the CMB against a closed universe with a fixed cosmological constant
 
-Folder: `papers/physics/P12/`. Paper: `papers/physics/P12/paper/P12.md`. Concept DOI: 10.5281/zenodo.25716955 (https://doi.org/10.5281/zenodo.25716955).
+Folder: `papers/physics/P12/`. Paper: `papers/physics/P12/paper/P12.md`. Concept DOI: 10.5281/zenodo.25716955 (https://doi.org/10.5281/zenodo.25716955). Also on .
 
 In kinematic selection the universe is one round three-sphere, the leaf, advancing through flat Euclidean four-space. Its cosmology has little freedom: space is closed, a positive cosmological term is required and has $w = -1$ exactly, and dark energy can evolve only through an ordinary field, whose $w$ never falls below $-1$. The DESI DR2 distances with the cosmic microwave background (CMB) lean the wrong way on every count: slightly open space, a $w$ that was below $-1$, and a neutrino mass below the floor set by oscillations.
 
@@ -771,7 +771,7 @@ The leaf's radius today is above $2.7\times10^{62}$ Planck lengths, or $1.7\time
 
 ## P14: One light cone in four places: an expanding leaf, crossing shells, Buchdahl's bound and the translations of null infinity
 
-Folder: `papers/physics/P14/`. Paper: `papers/physics/P14/paper/P14.md`. Concept DOI: 10.5281/zenodo.25716965 (https://doi.org/10.5281/zenodo.25716965).
+Folder: `papers/physics/P14/`. Paper: `papers/physics/P14/paper/P14.md`. Concept DOI: 10.5281/zenodo.25716965 (https://doi.org/10.5281/zenodo.25716965). Also on .
 
 In kinematic selection the universe is one round three-sphere, the leaf, advancing through flat Euclidean four-space. No measurement made on one position of the leaf can say where the next one sits. This freedom of placement is five numbers: a growth $A$ and a shift $b$ of the centre, combined in the advance $N = A - b\cdot x$ of each point.
 
@@ -783,7 +783,7 @@ On a smooth leaf, four separate principles pick the same history: the centre at 
 
 ## P1: Charge on a closed leaf: Maxwell and gravitoelectromagnetism as one split, no net monopole or NUT charge, and why a neutral universe has three colours
 
-Folder: `papers/physics/P1/`. Paper: `papers/physics/P1/paper/P1.md`. Concept DOI: 10.5281/zenodo.25716887 (https://doi.org/10.5281/zenodo.25716887).
+Folder: `papers/physics/P1/`. Paper: `papers/physics/P1/paper/P1.md`. Concept DOI: 10.5281/zenodo.25716887 (https://doi.org/10.5281/zenodo.25716887). Also on .
 
 Take space to be one closed three-sphere, the leaf, advancing through flat Euclidean four-space, with time obtained by
 Osterwalder–Schrader reconstruction. We work out what this fixes about charge. Every two-form splits into a part with an
@@ -801,7 +801,7 @@ leaf.
 
 ## P2: One lattice for the wall: Hurwitz quaternions, reflection-positive gauge fields and fermions on a closed leaf, and the couplings measured at the cutoff
 
-Folder: `papers/physics/P2/`. Paper: `papers/physics/P2/paper/P2.md`. Concept DOI: 10.5281/zenodo.25716893 (https://doi.org/10.5281/zenodo.25716893).
+Folder: `papers/physics/P2/`. Paper: `papers/physics/P2/paper/P2.md`. Concept DOI: 10.5281/zenodo.25716893 (https://doi.org/10.5281/zenodo.25716893). Also on .
 
 A physical cutoff has to do three things at once for interacting fields: keep gauge invariance, keep the positivity that
 lets a Euclidean theory be reconstructed in time, and keep one speed of light for every species through loops. A sharp
@@ -822,7 +822,7 @@ values. The size of the Yang–Mills gap on a large leaf is left open.
 
 ## P4: Strong CP without an axion: $\bar\theta = 0$ from a positive Euclidean measure, no elementary pseudoscalar, and the smallest instanton
 
-Folder: `papers/physics/P4/`. Paper: `papers/physics/P4/paper/P4.md`. Concept DOI: 10.5281/zenodo.25716897 (https://doi.org/10.5281/zenodo.25716897).
+Folder: `papers/physics/P4/`. Paper: `papers/physics/P4/paper/P4.md`. Concept DOI: 10.5281/zenodo.25716897 (https://doi.org/10.5281/zenodo.25716897). Also on .
 
 The strong force could violate CP through an angle $\bar\theta$, and the neutron's electric dipole moment says that it does
 not, to one part in $10^{10}$. Quantum field theory allows any value. We work where space is flat Euclidean four-space, matter
@@ -840,7 +840,7 @@ gravitational kernel, and the cap on energy density stops instantons at about ha
 
 ## P5: Neutrinos on a closed leaf: one length for every oscillation phase, no CP violation from heavy partners, and the mass sum in a closed universe
 
-Folder: `papers/physics/P5/`. Paper: `papers/physics/P5/paper/P5.md`. Concept DOI: 10.5281/zenodo.25716902 (https://doi.org/10.5281/zenodo.25716902).
+Folder: `papers/physics/P5/`. Paper: `papers/physics/P5/paper/P5.md`. Concept DOI: 10.5281/zenodo.25716902 (https://doi.org/10.5281/zenodo.25716902). Also on .
 
 We ask what a geometric base fixes about neutrinos when their masses and mixings are measured inputs. Space is a closed
 three-sphere advancing through flat Euclidean four-space, and time is obtained by Osterwalder–Schrader reconstruction.
@@ -862,7 +862,7 @@ closed universe tightens the bound on the mass sum. DESI DR2 with Planck's dista
 
 ## P8: The entropy of a leaf is the charge of its advance: an area law from the first moment of the mass, the sign of clumping, and a first law for stars at rest
 
-Folder: `papers/physics/P8/`. Paper: `papers/physics/P8/paper/P8.md`. Concept DOI: 10.5281/zenodo.25716926 (https://doi.org/10.5281/zenodo.25716926).
+Folder: `papers/physics/P8/`. Paper: `papers/physics/P8/paper/P8.md`. Concept DOI: 10.5281/zenodo.25716926 (https://doi.org/10.5281/zenodo.25716926). Also on .
 
 Take space to be one closed three-dimensional hypersurface, the leaf, advancing along its normal through flat Euclidean
 four-space. Its curvature integrals carry an entropy $S$, given by the area law, an energy $E$ and a temperature $T$. We ask what matter does
@@ -882,7 +882,7 @@ of collapse comes when matter is brought to rest and its binding energy leaves.
 
 ## P9: CPT and spin–statistics from the turns of a square: two theorems at finite lattice spacing, and exact CPT at an ultraviolet wall
 
-Folder: `papers/physics/P9/`. Paper: `papers/physics/P9/paper/P9.md`. Concept DOI: 10.5281/zenodo.25716947 (https://doi.org/10.5281/zenodo.25716947).
+Folder: `papers/physics/P9/`. Paper: `papers/physics/P9/paper/P9.md`. Concept DOI: 10.5281/zenodo.25716947 (https://doi.org/10.5281/zenodo.25716947). Also on .
 
 CPT symmetry and the link between spin and statistics are proved in relativistic field theory from Lorentz boosts, continued to complex values. A
 physical short-distance cutoff breaks the boosts. What happens to the two theorems there?

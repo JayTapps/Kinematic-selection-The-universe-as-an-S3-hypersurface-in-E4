@@ -509,7 +509,7 @@ realizable set near every convex leaf and $J$'s local maximum there, floors on $
 Codazzi equation on the whole sphere, the birth of folds, the operator at every round odd sphere, the Steiner chain,
 the Fisher ladder, Kubota's formulas, the quermassintegral floors off convexity, and the four-dimensional space forms.
 
-**The physics papers.** Twenty papers cut from the derivation by audience, deposited at Zenodo, each with its own
+**The physics papers.** Twenty-nine papers cut from the derivation by audience, deposited at Zenodo, each with its own
 tests and run log (`papers/physics/<ID>/`; DOIs in `README_sep26.md`). The plan is
 `working docs/current/KS_physics_paper_plan_01nov26.md`.
 
@@ -546,7 +546,7 @@ suite, and `KS_supersession_manifest_sep26.md` names the live file for every rol
 
 ## Deposits
 
-All at Zenodo. A concept DOI resolves to the current version. On 23 December the 33 deposited papers are at: 1.0 W8, S7; 1.1 S6, N1; 1.2 M3, M8, M9, R1, R2, Q1, G2, M7; 1.3 M1, S4, W1, W2, M5; 1.4 M2, M6, M10, G1, S5, W4; 1.5 M4, R3, S1, S2, W3, W5, W6, W7; MA 6.2 and MB 5.2. Each paper leads with its own DOI,
+All at Zenodo. A concept DOI resolves to the current version. On 23 December the 33 deposited papers are at: 1.0 W8, S7; 1.1 S6, N1; 1.2 M3, M8, M9, R1, R2, Q1, G2, M7; 1.3 M1, S4, W1, W2, M5; 1.4 M2, M6, M10, G1, S5, W4; 1.5 M4, R3, S1, S2, W3, W5, W6, W7; MA 6.2 and MB 5.2. On 28 December nine physics papers from the December drafts were deposited at 1.0, on Zenodo and in the repository only for now: P1, P2, P4, P5, P8, P9, P11, P12 and P14. Each paper leads with its own DOI,
 cites its companions by key and DOI, and carries in its own bundle every test it cites, with its run log. The sixteen
 physics papers of November 2026 (R1–W7) are the first series; W4 adds reflection positivity for every mass
 (Proposition 3.5, `test_652`). W8 completes the series: collapse as the conditional wavefunction on one leaf, with tests
@@ -595,6 +595,15 @@ places are listed in `links/links.json` and on its page at research.jtapps.co.uk
 | **G2** — The price of a shared bit is the energy of a hypersurface: Euclidean tensor prices and the Steiner ladder in four dimensions | [10.5281/zenodo.25300589](https://doi.org/10.5281/zenodo.25300589) |
 | **S6** — One sphere in thirteen fields: Branson's operators, three involutions, and the coincidences of three dimensions in four | [10.5281/zenodo.25304500](https://doi.org/10.5281/zenodo.25304500) |
 | **S7** — As many ways to tilt as to turn: what only three dimensions in four can do | [10.5281/zenodo.25583135](https://doi.org/10.5281/zenodo.25583135) |
+| **P1** — Charge on a closed leaf: Maxwell and gravitoelectromagnetism as one split, no net monopole or NUT charge, and why a neutral universe has three colours | [10.5281/zenodo.25716887](https://doi.org/10.5281/zenodo.25716887) |
+| **P2** — One lattice for the wall: Hurwitz quaternions, reflection-positive gauge fields and fermions on a closed leaf, and the couplings measured at the cutoff | [10.5281/zenodo.25716893](https://doi.org/10.5281/zenodo.25716893) |
+| **P4** — Strong CP without an axion: θ̄ = 0 from a positive Euclidean measure, no elementary pseudoscalar, and the smallest instanton | [10.5281/zenodo.25716897](https://doi.org/10.5281/zenodo.25716897) |
+| **P5** — Neutrinos on a closed leaf: one length for every oscillation phase, no CP violation from heavy partners, and the mass sum in a closed universe | [10.5281/zenodo.25716902](https://doi.org/10.5281/zenodo.25716902) |
+| **P8** — The entropy of a leaf is the charge of its advance: an area law from the first moment of the mass, the sign of clumping, and a first law for stars at rest | [10.5281/zenodo.25716926](https://doi.org/10.5281/zenodo.25716926) |
+| **P9** — CPT and spin–statistics from the turns of a square: two theorems at finite lattice spacing, and exact CPT at an ultraviolet wall | [10.5281/zenodo.25716947](https://doi.org/10.5281/zenodo.25716947) |
+| **P11** — A logarithm for every rigid motion: what two positions of a closed universe share in light and in gravity, and a near–far duality that only three dimensions allow | [10.5281/zenodo.25716953](https://doi.org/10.5281/zenodo.25716953) |
+| **P12** — Three hints, one number: DESI DR2 and the CMB against a closed universe with a fixed cosmological constant | [10.5281/zenodo.25716955](https://doi.org/10.5281/zenodo.25716955) |
+| **P14** — One light cone in four places: an expanding leaf, crossing shells, Buchdahl's bound and the translations of null infinity | [10.5281/zenodo.25716965](https://doi.org/10.5281/zenodo.25716965) |
 | Paper I — the postulate and its forced consequences | [10.5281/zenodo.20946486](https://doi.org/10.5281/zenodo.20946486) |
 | Paper II — what can be a leaf (with the mathematical appendix) | [10.5281/zenodo.20946777](https://doi.org/10.5281/zenodo.20946777) |
 | Paper III — horizons and boundaries | [10.5281/zenodo.20947189](https://doi.org/10.5281/zenodo.20947189) |
