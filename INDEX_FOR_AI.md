@@ -540,9 +540,11 @@ Lorentz group are outputs rather than inputs, and that the leaf's advance along 
 
 Positivity holds for scalars of every mass — carried by Liouville's wall in the turn of the plane of the advance at
 every point, and by de Sitter's weight on the expanding leaf, where Bunch–Davies is the measure's only vacuum and every
-$\alpha$-vacuum is excluded — for Dirac fields, and for Yang–Mills on the walled leaf via the Hurwitz lattice, which
-admits no anisotropic operator through dimension 6 (first Lorentz violation $O((E/\Lambda)^4)$) and is reflection
-positive, finite and gapped at every radius. Complete monotonicity of each observable's correlator along the advance
+$\alpha$-vacuum is excluded — for Dirac fields, and on the walled leaf for Yang–Mills and fermions via the Hurwitz
+lattice, which admits no anisotropic operator through dimension 6 (first Lorentz violation $O((E/\Lambda)^4)$). Its gauge
+fields are reflection positive, finite and gapped at every radius; its overlap Dirac fermion, with the advance along a
+Hurwitz unit, is reflection positive free and, with the leaf in the sum, after the average over the gauge field, for
+every particle at one bare mass. Complete monotonicity of each observable's correlator along the advance
 (Bernstein) gives the directional arrow, and $-I_4 \in SO(4)$ makes CPT exact at and above the wall. Pointwise, a
 worldline's $E^4$ tilt $\alpha$ continues under the quarter turn to the rapidity $\alpha = -i\eta$, giving $\gamma$,
 $u\cdot u = -1$, $v = c\tanh\eta < c$, Einstein's velocity addition and the universal light cone as the complex null cone

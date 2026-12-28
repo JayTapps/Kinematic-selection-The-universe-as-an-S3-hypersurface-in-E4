@@ -10399,6 +10399,7 @@ cited from a secondary source are in §36d and marked as such.*
   Rev. D* 34 (1986) 470, the localising noise and its heating.
 
 ---
+
 - *Gravity from a surface's fluctuations:* Akama, Prog. Theor. Phys. 60 (1978) 1900 and hep-th/0001113;
   Carone, Erlich and Vaman, 1610.08521. *The cosmological term:* Felten and Isaacman, Rev. Mod. Phys. 58 (1986) 689; Luu, Qiu and
   Tye, 2506.24011; Gialamas, 2611.40843; Pookkillath, Shiu and Tsujikawa, 2611.17725. *The CMB's matter density:* Lynch and Knox,
