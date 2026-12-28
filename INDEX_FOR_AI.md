@@ -710,7 +710,7 @@ the two proofs take from global arithmetic.
 
 ## F1: The turn, the edge and the two sides of a leaf: time's arrow, heat, horizons, gravity, a black hole's life and Born's rule in flat four-space
 
-Folder: `papers/physics/F1/`. Paper: `papers/physics/F1/paper/F1.md`. Concept DOI: 10.5281/zenodo.25722577 (https://doi.org/10.5281/zenodo.25722577).
+Folder: `papers/physics/F1/`. Paper: `papers/physics/F1/paper/F1.md`. Concept DOI: 10.5281/zenodo.25722577 (https://doi.org/10.5281/zenodo.25722577). Also on .
 
 Take space to be flat Euclidean four-space with no time in it, and matter on one closed hypersurface, the leaf, whose
 advance along its normal becomes time under Osterwalder–Schrader reconstruction. Three things the leaf does organise
@@ -732,7 +732,7 @@ can evade, with a $45°$ rule for when gravity's noise forbids entanglement.
 
 ## F6: No singularity anywhere: one wall, and the four places where general relativity breaks down
 
-Folder: `papers/physics/F6/`. Paper: `papers/physics/F6/paper/F6.md`. Concept DOI: 10.5281/zenodo.25722581 (https://doi.org/10.5281/zenodo.25722581).
+Folder: `papers/physics/F6/`. Paper: `papers/physics/F6/paper/F6.md`. Concept DOI: 10.5281/zenodo.25722581 (https://doi.org/10.5281/zenodo.25722581). Also on .
 
 General relativity breaks down in four places: at the Big Bang, at the centre of a collapsing star, at the naked centre of some dust clouds, and at the last moment of an evaporating black hole. In each a density, a curvature or a temperature becomes infinite.
 
@@ -744,7 +744,7 @@ So the universe has a smallest size, and it is born round because no other shape
 
 ## F7: The nine fourths: one number in four fields, and why it belongs to three dimensions
 
-Folder: `papers/physics/F7/`. Paper: `papers/physics/F7/paper/F7.md`. Concept DOI: 10.5281/zenodo.25722583 (https://doi.org/10.5281/zenodo.25722583).
+Folder: `papers/physics/F7/`. Paper: `papers/physics/F7/paper/F7.md`. Concept DOI: 10.5281/zenodo.25722583 (https://doi.org/10.5281/zenodo.25722583). Also on .
 
 The number $\frac94$ turns up in four places that have nothing to do with each other. It is the least stiffness that a three-dimensional leaf in flat four-space can have if its ripples are to make gravity, in Planck units. It is the scale of the information metric on the ways to place that leaf. It is where counting the leaf's modes and adding up their energies agree about Newton's constant. And it is the exponent of matrix multiplication, proved this autumn.
 
@@ -819,7 +819,7 @@ The leaf's radius today is above $2.7\times10^{62}$ Planck lengths, or $1.7\time
 
 ## P13: What would show it wrong: fifteen tests of one leaf in flat four-space, and a new one from the first black holes
 
-Folder: `papers/physics/P13/`. Paper: `papers/physics/P13/paper/P13.md`. Concept DOI: 10.5281/zenodo.25722579 (https://doi.org/10.5281/zenodo.25722579).
+Folder: `papers/physics/P13/`. Paper: `papers/physics/P13/paper/P13.md`. Concept DOI: 10.5281/zenodo.25722579 (https://doi.org/10.5281/zenodo.25722579). Also on .
 
 Kinematic selection has one postulate: matter lies on its own proper-time level sets in a flat Euclidean four-space with no time in it. Its gravity has no free parameter. This paper collects what would show it wrong.
 

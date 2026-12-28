@@ -509,7 +509,7 @@ realizable set near every convex leaf and $J$'s local maximum there, floors on $
 Codazzi equation on the whole sphere, the birth of folds, the operator at every round odd sphere, the Steiner chain,
 the Fisher ladder, Kubota's formulas, the quermassintegral floors off convexity, and the four-dimensional space forms.
 
-**The physics papers.** Twenty-nine papers cut from the derivation by audience, deposited at Zenodo, each with its own
+**The physics papers.** Thirty-three papers cut from the derivation by audience, deposited at Zenodo, each with its own
 tests and run log (`papers/physics/<ID>/`; DOIs in `README_sep26.md`). The plan is
 `working docs/current/KS_physics_paper_plan_01nov26.md`.
 
@@ -546,7 +546,7 @@ suite, and `KS_supersession_manifest_sep26.md` names the live file for every rol
 
 ## Deposits
 
-All at Zenodo. A concept DOI resolves to the current version. On 23 December the 33 deposited papers are at: 1.0 W8, S7; 1.1 S6, N1; 1.2 M3, M8, M9, R1, R2, Q1, G2, M7; 1.3 M1, S4, W1, W2, M5; 1.4 M2, M6, M10, G1, S5, W4; 1.5 M4, R3, S1, S2, W3, W5, W6, W7; MA 6.2 and MB 5.2. On 28 December nine physics papers from the December drafts were deposited at 1.0, on Zenodo and in the repository only for now: P1, P2, P4, P5, P8, P9, P11, P12 and P14. Each paper leads with its own DOI,
+All at Zenodo. A concept DOI resolves to the current version. On 23 December the 33 deposited papers are at: 1.0 W8, S7; 1.1 S6, N1; 1.2 M3, M8, M9, R1, R2, Q1, G2, M7; 1.3 M1, S4, W1, W2, M5; 1.4 M2, M6, M10, G1, S5, W4; 1.5 M4, R3, S1, S2, W3, W5, W6, W7; MA 6.2 and MB 5.2. On 28 December nine physics papers from the December drafts were deposited at 1.0, on Zenodo and in the repository only for now: P1, P2, P4, P5, P8, P9, P11, P12 and P14. Four more followed the same day, at 1.0 and in the same places: F1, which joins the new results of six December drafts (time's arrow, heat, horizons, gravity, a black hole's life and Born's rule), and P13, F6 and F7, which cite it. Each paper leads with its own DOI,
 cites its companions by key and DOI, and carries in its own bundle every test it cites, with its run log. The sixteen
 physics papers of November 2026 (R1–W7) are the first series; W4 adds reflection positivity for every mass
 (Proposition 3.5, `test_652`). W8 completes the series: collapse as the conditional wavefunction on one leaf, with tests
@@ -604,6 +604,10 @@ places are listed in `links/links.json` and on its page at research.jtapps.co.uk
 | **P11** — A logarithm for every rigid motion: what two positions of a closed universe share in light and in gravity, and a near–far duality that only three dimensions allow | [10.5281/zenodo.25716953](https://doi.org/10.5281/zenodo.25716953) |
 | **P12** — Three hints, one number: DESI DR2 and the CMB against a closed universe with a fixed cosmological constant | [10.5281/zenodo.25716955](https://doi.org/10.5281/zenodo.25716955) |
 | **P14** — One light cone in four places: an expanding leaf, crossing shells, Buchdahl's bound and the translations of null infinity | [10.5281/zenodo.25716965](https://doi.org/10.5281/zenodo.25716965) |
+| **F1** — The turn, the edge and the two sides of a leaf: time's arrow, heat, horizons, gravity, a black hole's life and Born's rule in flat four-space | [10.5281/zenodo.25722577](https://doi.org/10.5281/zenodo.25722577) |
+| **P13** — What would show it wrong: fifteen tests of one leaf in flat four-space, and a new one from the first black holes | [10.5281/zenodo.25722579](https://doi.org/10.5281/zenodo.25722579) |
+| **F6** — No singularity anywhere: one wall, and the four places where general relativity breaks down | [10.5281/zenodo.25722581](https://doi.org/10.5281/zenodo.25722581) |
+| **F7** — The nine fourths: one number in four fields, and why it belongs to three dimensions | [10.5281/zenodo.25722583](https://doi.org/10.5281/zenodo.25722583) |
 | Paper I — the postulate and its forced consequences | [10.5281/zenodo.20946486](https://doi.org/10.5281/zenodo.20946486) |
 | Paper II — what can be a leaf (with the mathematical appendix) | [10.5281/zenodo.20946777](https://doi.org/10.5281/zenodo.20946777) |
 | Paper III — horizons and boundaries | [10.5281/zenodo.20947189](https://doi.org/10.5281/zenodo.20947189) |
