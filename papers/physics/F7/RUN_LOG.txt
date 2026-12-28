@@ -1,0 +1,197 @@
+# F7 run log — final run, 2026-12-28
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| f7_checks | 17 | 17 | 0 | 0 | 2 s |
+| f7_figure | 1 | 1 | 0 | 0 | 1 s |
+| test_3046_m5_ladder_bathtub_and_uniqueness | 7 | 7 | 0 | 0 | 1 s |
+| test_312_conformal_fisher_and_sigma | 15 | 15 | 0 | 0 | 1 s |
+| test_611_one_wall | 17 | 17 | 0 | 0 | 5 s |
+| test_651_tripod_rate_is_the_fisher_ladder | 8 | 8 | 0 | 0 | 1 s |
+| test_653_the_tension_does_not_gravitate | 12 | 12 | 0 | 0 | 2 s |
+| test_659_the_count_gives_G | 13 | 13 | 0 | 0 | 1 s |
+| test_683_shared_bit_price_is_the_ladder_energy | 8 | 8 | 0 | 0 | 18 s |
+| test_684_the_price_is_heard | 8 | 8 | 0 | 0 | 1 s |
+| test_688_d_star_tensor_ladder | 9 | 9 | 0 | 0 | 6 s |
+
+Total: 115 checks, 0 failures.
+
+```
+################ f7_checks.py   (exit 0, 2 s)
+[PASS] P1 the least stiffness  --  sigma G^2 = (9/2) M_1/M_0^2; least of 400 random weights 2.287
+[PASS] C1 [control] other weights  --  Gaussian 9/pi = 2.86; a step of height 2 gives 9/8, below the bound
+[PASS] P2 the two ceilings agree at d = 3 only  --  shape over measure: 3/16, 1, 125/48, 21/4, 147/16 at d = 2 to 6
+[PASS] C2 [control] two and four dimensions  --  125/48 at d = 4, 3/16 at d = 2
+[PASS] P3 the two ceilings as one equation  --  G Lambda^2 = 6 pi, sigma G^2 = 9/4, without the curvature term of the zero-point sum
+[PASS] P4 a stiffness that never fails is at least 9/4  --  sigma G^2 >= 9/8 M_1 with M_1 <= 1/2; least of 400 weights 2.391
+[PASS] P5 the shape's bound is reached in every dimension  --  R = d(d-1) s^2 Lambda^2 at the centre; the growth bound holds at 20000 complex points
+[PASS] P6 the metric of placements  --  4/3, 9/4, 16/5, 25/6, 36/7 for d = 2 to 6
+[PASS] P7 the spectrum of placements starts at d^2/4, and at (d+1)/4 in its own metric  --  200 functions on H^4: least quotient 2.260 against 9/4
+[PASS] C3 [control] flat space has no such floor  --  quotient 0.028
+[PASS] P8 what a prior over placements must know  --  information 8.41, 5.29, 4.45, 4.21, 4.08 falling to 4 = d + 1
+[PASS] P9 the same number after the turn  --  m = 3H/2 for d = 3
+[PASS] P10 count and energy  --  ratio over d-1: 1.571, 1.000, 0.785, 0.667, 0.589
+[PASS] P11 energy per shared bit  --  at d = 18 it is 1.000155 and not one; 1/4, 1, 3*pi/4, 4*pi/3, 5*pi**2/8 at d = 2 to 6
+[PASS] P12 the star, and one unit of current  --  300 stars with three arms, error 7e-15
+[PASS] P13 an even cut  --  9/4 for a triangle with a corner shared half and half
+[PASS] P14 the price of a shared bit is three quarters of a hoop
+
+17 checks, 17 pass, 0 fail
+
+################ f7_figure.py   (exit 0, 1 s)
+[PASS] F1: the crossing and the five ones
+
+################ test_3046_m5_ladder_bathtub_and_uniqueness.py   (exit 0, 1 s)
+[PASS] P1 General-d Dirichlet-Neumann pullback int (d_i u_0) B_d (d_j u_0) d mu = 2 delta_{ij} (d=2..12) & prefactor 2d^2/(d+1) = d^2/2 iff d=3   (int du B_d du=2, g_F/g_H=d**2/(d + 1), prefactor=2*d**2/(d + 1), sol=[3])
+[PASS] P2 Tripod AM-HM sum-of-squares identity (d=2..5) & three unique algebraic characterisations of d = 3   (rungs=[4/3, 9/4, 16/5, 25/6], sols=([3], [3], [3]))
+[PASS] P3 General-d bathtub minimality (d=2..7) & exact rationality of I_d[1_{[0,1]}] ONLY at d = 3 across 2 <= d <= 25   (rat_4pi=[3] (d=3: 9/4), rat_S=[3] (d=3: 9/4))
+[PASS] P4 All-d cylinder Weyl-ratio uniqueness: rho_spec(d) = sqrt(pi) Gamma((d+1)/2)/Gamma(d/2) < sqrt(pi d/2) < d - 1 for all d >= 4 (unique match at d = 3)   (vals(1..4)=[1, pi/2, 2, 3*pi/4], 9-2pi=2.71681)
+[PASS] C1 [control] Asymmetric arms (1,1,2) give 20/9 < 9/4 (deficit 1/36); sign-flipped D_+ gives 9/5 < 20/11 (reverses extremum)   (asym=20/9, deficit=1/36, D_+ eq=9/5 < asym=20/11)
+[PASS] C2 [control] Non-step cutoffs (1-u), (1-u)^2, e^{-u} strictly exceed I_3 = 9/4 (values 3, 27/8, 9/2)   ((1-u)=3, (1-u)^2=27/8, exp=9/2)
+[PASS] C3 [control] Cylinder Weyl ratio fails d - 1 at d = 2 (pi/2 != 1) and d = 4 (3pi/4 != 3)   (d=2: pi/2 - 1 = 0.570796, d=4: 3pi/4 - 3 = -0.643806)
+
+SUMMARY: 7/7 checks passed.
+ALL PASS
+
+################ test_312_conformal_fisher_and_sigma.py   (exit 0, 1 s)
+P1  Route 2 on the S^d stack
+  [PASS] mode sums give c0 and c2 for d = 2..5 and two wall shapes  -- worst 8.3e-05
+  [PASS] saturating the ceiling gives sigma = c0 Lambda^(d+1): every wall, every d  -- worst 2.1e-05
+  [PASS] at d = 3 with the step: c0 = 1/16 pi^2 and c2 = 1/24 pi^2 (Route 2)
+P2  sigma in Planck units depends on the wall; the step is its minimum
+  [PASS] sigma G^2 = 9/4 for the step and 9/2 for the Gaussian (Theorem 34j.3, L17)  -- 9/4, 9/2
+  [PASS] (1-u)^alpha gives (9/2)(alpha+1)/(alpha+2): 9/4 only at alpha = 0
+  [PASS] 300 random admissible walls: sigma G^2 >= 9/4, and a sharpening wall tends to 9/4  -- min 2.25049, sharp 2.2500018
+P3  the dimension scan
+  [PASS] sigma in Planck units is rational only at d = 3, under both conventions, and is 9/4 there  -- {'4pi': [3], 'S_(d-1)': [3]}
+  [PASS] d^2/(d+1) = (d/2)^2 only at d = 3, i.e. in E^4
+P4  the native one-leaf measure is conformally invariant
+  [PASS] the one-leaf covariance is 1/(4 pi^2 sigma |x - y|^2), the 4D Green function on the leaf
+  [PASS] a leaf-preserving Moebius map keeps the leaf and has |phi x - phi y|^2 = Omega(x) Omega(y) |x - y|^2, so f -> Omega f(phi x) leaves the measure invariant (weight one)
+P5  information along the conformal family
+  [PASS] the KL divergence along a conformal map of the leaf is the same at sigma = 1 and sigma = 9/4: an orbit does not see sigma
+  [PASS] as the regulator is removed (r -> 1) the divergence tends to (1/2) sum (Omega^-2 - 1 + 2 ln Omega), the coincident-point term alone: separated points carry no information along the conformal maps  -- r=0.9999: 1.012957649 against 1.012957659
+P6  the tilt's two informations
+  [PASS] the field's tilt information is sigma S_d a^(d+1), sigma times the four-volume per unit advance, d = 2..6
+  [PASS] the tilt's radial density has score 3 x_4, the conformal dilation's score (up to the map's direction): Fisher 9 <x_4^2> = 9/4 for both
+  [PASS] so sigma l_p^4 = 9/4 says: per Planck four-cell, the field's tilt information equals the leaf measure's, which holds only in E^4 with the step (P2, P3)
+
+test_312: ALL PASS
+
+################ test_611_one_wall.py   (exit 0, 5 s)
+P1  [exact] the flat ceiling
+  [PASS] <|grad f|^2> = Lambda^4/(16 pi^2 sigma)  -- Lambda**4/(16*pi**2*sigma)
+P2  [exact] conformal coupling on the stack is automatic
+  [PASS] Delta_4 (g(ln r)/r) = r^-3 (g_uu - n^2 g)
+P3  [numeric] vacuum energy along the advance: (K^4/4)M1 + (K^2/4)M0 + 31/240
+  [PASS] residual < 1e-4 at K = 200 and shrinking at K = 400, three walls  -- exp(-x): 1.2e-6, 2.99e-7; exp(-x^4): -2.29e-20, -8.95e-23; (1-x)^6: 7.17e-6, 1.79e-6
+P4  [numeric] a wall on the unshifted spectrum gives no Einstein-Hilbert term
+  [PASS] (1/2) sum n^3 phi(n^2/K^2) = (K^4/4) M1 + 1/240 + o(1)  -- exp(-x): 4.96e-8, 1.24e-8; exp(-x^4): -4.12e-21, -1.61e-23; (1-x)^6: 2.97e-7, 7.44e-8
+P5  [numeric] the ceiling on the stack: sum n(n^2-1) phi = (K^4/2) M1 - 19/120 + o(1)
+  [PASS] ceiling sum = (K^4/2) M1 - 19/120 + o(1)  -- exp(-x): -1.57e-6, -3.92e-7; exp(-x^4): -7.11e-20, -2.78e-22; (1-x)^6: -9.41e-6, -2.35e-6
+P6  [exact] G, sigma and sigma G^2 for any wall
+  [PASS] G = 6pi/(Lambda^2 M0); sigma G^2 = (9/2) M1/M0^2; W_0 coefficient = sigma
+  [PASS] step: 6pi/Lambda^2, 9/4, Lambda = sqrt(6pi), sigma = 9/4; exp(-x): 9/2; (1-x)^alpha: (9/2)(alpha+1)/(alpha+2)
+P7  [numeric] bathtub: M1/M0^2 >= 1/2, equality only for the step
+  [PASS] min M1/M0^2 over 4000 random walls >= 1/2; step = 1/2  -- min 0.530306, step 0.500000
+P8  [exact] the Casimir term 31/240 = 1/240 + 1/8
+  [PASS] 31/240 = zeta(-3)/2 + 1/8; (1/576pi^2) int R^2 dV = 1/(8a)
+P9  [numeric] gauge bosons: no Einstein-Hilbert term under the one wall
+  [PASS] one wall: (K^4/2) M1 - 19/120 + o(1); frequency wall: -(K^2/2) M0  -- exp(-x): one wall -1.57e-6; frequency wall K^2 coeff + M0/2 = 5.73e-7; exp(-x^4): one wall -7.11e-20; frequency wall K^2 coeff + M0/2 = 5.73e-7; (1-x)^6: one wall -9.41e-6; frequency wall K^2 coeff + M0/2 = 5.73e-7
+P10 [exact] the hard wall needs the smooth limit: the literal staircase has no definite K^2 coefficient
+  [PASS] staircase averages: uniform K^2/8, per e-fold K^2/6 (differ); smooth limit K^2/4 (definite)  -- uniform K**4/8 + K**2/8 + 1/60; per e-fold K**4/8 + K**2/6 + 11/240
+P11 [numeric] the physical leaf: bumps split the levels, and the sharp cut has the smooth part's coefficients
+  [PASS] round: weighted means -1/8 (p = 0) and -1/12 (p = -1); the staircase grows as K  -- K=1000: max/K 0.235, means -0.1248, -0.0833; K=10000: max/K 0.234, means -0.1248, -0.0833; K=100000: max/K 0.234, means -0.1248, -0.0833
+  [PASS] generic bumps: max|R|/K^2 <= 3 zeta(3)/(8 pi^3 eps^2 K) (x1.1), falls as 1/K, weight-independent  -- eps=0.05,K=1000: eps^2 K max 0.0083, means 2.3e-04/2.3e-04; eps=0.05,K=10000: eps^2 K max 0.0119, means -1.1e-05/-1.1e-05; eps=0.05,K=100000: eps^2 K max 0.0105, means -1.3e-06/-1.3e-06; eps=0.1,K=10000: eps^2 K max 0.0120, means -5.2e-06/-5.2e-06; eps=0.025,K=10000: eps^2 K max 0.0058, means 4.1e-06/4.1e-06; eps=0.0125,K=10000: eps^2 K max 0.0118, means 2.6e-05/2.6e-05; bound 0.0160
+  [PASS] symmetric bumps: eps max|R|/K^2 stays between 0.01 and zeta(2)/(4 pi^2) (x1.1): no decay  -- eps=0.05,K=1000: 0.0286; eps=0.05,K=10000: 0.0267; eps=0.05,K=100000: 0.0304; eps=0.1,K=10000: 0.0290; eps=0.025,K=10000: 0.0302; eps=0.0125,K=10000: 0.0154; bound 0.0458
+  [PASS] longdouble residual = 40-digit mpmath residual at K = 1e5  -- -4.203912e-05 vs -4.203913e-05
+P12 [exact] the staircase averaged with weight X^p: K^2 coefficient (3 - p)/24, and p = q under the expansion
+  [PASS] weight X^p: K^4/8 + ((3 - p)/24) K^2 + (p-1)(p-2)(p+12)/1440, P10's at p = 0, -1  -- K^2: -(p - 3)/24; K^0: (p - 2)*(p - 1)*(p + 12)/1440
+  [PASS] weight dt/da = 1/(aH) has exponent q; G = 6/(3 - q) x 6 pi/Lambda^2; today 1.70, Gdot/G, G_BBN/G_0  -- q0 = -0.5275, G_eff/G today 1.701, Gdot/G = -1.897e-11/yr, G_BBN/G_0 = 1.764
+run time 4.5 s
+test_611: ALL PASS
+
+################ test_651_tripod_rate_is_the_fisher_ladder.py   (exit 0, 1 s)
+PASS P1 total wire length = (d-1) * sum(a), d = 2..6
+PASS P2 equal-arm ratio = d^2/(d+1) for all d
+PASS P2 rungs 4/3, 9/4, 16/5 at d = 2, 3, 4 (shells, leaf, instanton)
+PASS P3 D_*(1,1,1) = 8/3 and 6/(8/3) = 9/4
+PASS P4 Euclidean rate sum(a) = 3 gives ratio 2
+PASS P5 ratio <= d^2/(d+1) for every arm vector (AM-HM bound identity 0; max excess 0.00e+00)
+PASS P6 d^2/(d+1) = (d/2)^2 only at d = 3 (solutions [3])
+PASS P6 rung(d-1)*rung(d) = d only at d = 3 (solutions [3]); 3/(4/3) = 9/4
+ALL PASS
+
+################ test_653_the_tension_does_not_gravitate.py   (exit 0, 2 s)
+[PASS] P1 kernel: K = (sigma+c)I gives g = (sigma+c)I, flat; control c0 + c1 x1 curves it   (R = 0; control R = 3*c1**2/(2*(c0 + c1*x1 + sigma)**3))
+[PASS] P2 first-order form gives (sigma + c) delta
+[PASS] P3 null equation: lambda g_ab gives T_kk = 0; fluid gives (rho+p)(u.k)^2; control dust > 0   (T_kk(vacuum) = 0; dust control = 0.582406)
+[PASS] P4(a) free N: H^2 + 1/a^2 = (8 pi G/3)(sigma + rho), sigma gravitates   (constraint = 3*pi*a(t)**3/(4*G) x claim)
+[PASS] P4(b) volume fixed (N a^3 = 1): sigma absent from the a-equation; H^2 + 1/a^2 = (8 pi G/3)(rho + rho_L), rho_L = sigma + C/2pi^2 free   (d(EL)/dsigma = 0: True)
+[PASS] P4(c) lapse fixed (mimetic), N = 1 before varying: sigma stays in the a-equation and C enters as C/a^3
+[PASS] P5 rho_L = 3/(8 pi G l^2) = sigma/(Lambda l)^2
+[PASS] P6 throat: rho = 3/8 pi G l^2, Lambda_eff = 3/l^2, F = rho W0
+[PASS] P7 E^4 sweep sigma*int W0 da is a boundary term in the history; the proper-time sweep is not   (EL(E4) = 0; EL(proper time) = 6*pi**2*sigma*a(t)**2)
+[PASS] P8 det(sigma I + T): first order sigma^3 trT; radiation 0, dust -sigma^3 rho
+[PASS] P9 lapse fixed, tension as the E^4 sweep: sigma absent; H^2 + 1/a^2 = (8 pi G/3)(rho + rho_w) + C/a^3
+[PASS] P10 history in E^4's label: varying N_a gives H^2 + 1/a^2 = (8 pi G/3) rho, sigma absent; control (tension on proper volume) puts sigma back   (constraint = 3*pi*A_**3/(4*G) x claim)
+
+12/12 checks passed
+
+################ test_659_the_count_gives_G.py   (exit 0, 1 s)
+PASS  P1 count per unit advance = X^4/(16a), one term
+PASS  P1 Route 2's zero-point sum = X^4/(8a), one term
+PASS  P2 count = Lambda^4 a^3/16 + Lambda^2 a/8 + 1/(16a)
+PASS  P2 Route 2's local part = 2 x count, term by term
+PASS  P3 counting the modes under the wall gives G = 6 pi/Lambda^2
+PASS  P4 the Einstein-Hilbert action per unit advance is half the energy rung: E = 2F
+PASS  P5 the count is the step-cutoff heat-kernel expansion on the cylinder
+PASS  P5 twice its R^2 term is (1/576 pi^2) int R^2 = 1/(8a)
+      mean of (discrete count - X^4/16) over one unit of X at X = 300: -99.28  (X^2/8 = 11250)
+PASS  P6 discreteness adds no X^2 term
+      zero-point sum/count at d = 1..4: [1, pi/2, 2, 3*pi/4]
+PASS  P7 the ratio is pi/((d+1) B(d/2, 3/2)) = 1, pi/2, 2, 3 pi/4
+      direct sums, d = 3, X = 400: 2.0104
+      direct sums, d = 2, X = 400: 1.5769
+PASS  P7 direct sums at X = 400 give 2 (d = 3) and pi/2 (d = 2)
+PASS  P8 the d-dimensional ladder has E/F = d - 1
+PASS  P8 the two ratios agree at d = 3 only (d = 2..12)
+
+ALL PASS
+
+################ test_683_shared_bit_price_is_the_ladder_energy.py   (exit 0, 18 s)
+[PASS] P1  sqrt(2pi) E max<g,s> is a segment's length, half a triangle's perimeter, and V_1 = (3/4pi) int h in R^4   (segment 0.9999; triangle 1.4583 vs 1.4587; ellipsoid Gaussian width 5.57462 vs V_1 5.57343)
+[PASS] P2  on the ellipsoid leaf, from its fundamental forms alone: E = W_2/(4 pi) equals V_1, the price of a shared bit   (E = 5.57343468, V_1 = 5.57343468, W_3/2pi^2 = 1.000000000)
+[PASS] P3  shape is free: with l = 2 and l = 3 content at finite amplitude E = 3pi/2 = (3pi/2) hbar; W_1 moves   (E = 4.712388980 (3pi/2 = 4.712388980), hbar = 1.0000000000, W_1 = 59.11276 vs round 59.21763)
+[PASS] P4  along the advance dE/da = 3pi/2 = V_1(B^4) and dE = T dS; T E = 3/4; W_3 = 2pi^2 (both leaves)   (dE/da 4.7123890, T dS/da 4.7123890, TE 0.7500000000; dE/da 4.7123890, T dS/da 4.7123890, TE 0.7500000000)
+[PASS] P5  time-symmetric leaf: price = (1/8pi) int R dV = 2GM, the Schwarzschild radius of its mass
+[PASS] P6  the exponent: Fisher in scale d^2/(d+1) (4/3, 9/4, 16/5); tripod ratio 9/4; D_* = L - R_eff = L - Var(centre | tips)   (Fisher {2: 4/3, 3: 9/4, 4: 16/5}; ratio 9/4; R_eff = a1*a2*a3/(a1*a2 + a1*a3 + a2*a3))
+[PASS] C1  [control] the ordinary mean width is not the price: E/w = 3pi/4   (E/w = 2.35619449)
+[PASS] C2  [control] a Euclidean placement of the three sites gives ratio 2, not 9/4
+OVERALL: PASS
+
+################ test_684_the_price_is_heard.py   (exit 0, 1 s)
+[PASS] P1 unit S^3: Res_{s=1/2} zeta = 1/4 = price/(6 pi); heat trace t^(-1/2) coefficient = price/(6 sqrt(pi))   (exact 1/4, numeric 0.2499999993; coefficient 0.443136 vs 0.443113)
+[PASS] P2 ellipsoids (1,1,1,c): intrinsic (1/8 pi) int R dV = V_1 (support function) = W_2/(4 pi) (principal curvatures)   (c=1.6: 5.5058203386, 5.5058203386, 5.5058203386; c=0.6: 4.2965778339, 4.2965778339, 4.2965778339)
+[PASS] P3 double bubble: price = V_1(hull) = 3 pi/2 + 1; G E = 2 pi - sqrt(3)/4 (additivity, exact) = lim of the rounded bubble's intrinsic (1/8 pi) int R dV   (V1(hull) = 1 + 3*pi/2, V1(lens) = sqrt(3)/4 + pi, GE = -sqrt(3)/4 + 2*pi = 5.850173; rounded: eps=0.01: 5.847169, eps=0.001: 5.849868, eps=0.0001: 5.850142)
+[PASS] P4 star network: tip-to-tip resistance a_i + a_j; wires = Kirchhoff index of the tips; D_* = series - parallel; equal arms d^2/(d+1)   (d=3: Kf=7.305810=(d-1)sum a, D*=3.251444, equal-arm ratio 2.250000; d=4: Kf=12.026156=(d-1)sum a, D*=3.796971, equal-arm ratio 3.200000; d=5: Kf=13.094045=(d-1)sum a, D*=3.152135, equal-arm ratio 4.166667)
+[PASS] P5 stack (§80.4): middle-leaf variance = 2n x the two-leg Green function with mass n (finite differences); n -> 0 gives d1 d2/(d1+d2)   (n=1: var 0.4965244, 2nG 0.4965244; n=3: var 0.7464845, 2nG 0.7464844; n=7: var 0.9259506, 2nG 0.9259504; n->0: 0.276923077 vs 0.276923077)
+[PASS] P6 every convex leaf: E = 3/(4GT), C = -3/(4GT^2) < 0; S <= 2 price^2/(3G), equality only round   (E(T) = 3/(4*G*T), C = -3/(4*G*T**2); Schwarzschild T x 2GM = 1/(4*pi); c=1.6: S=19.58737 < 2 price^2/3=20.20937; c=0.6: S=12.09027 < 2 price^2/3=12.30705)
+[PASS] C1 [control] double bubble: G E - price = pi/2 - 1 - sqrt(3)/4 != 0   (difference +0.137784)
+[PASS] C2 [control] Euclidean tip distances are not the tips' resistances   (sum sqrt(a_i^2+a_j^2) = 4.3373 vs (d-1) sum a = 6.0000)
+ALL PASS
+
+################ test_688_d_star_tensor_ladder.py   (exit 0, 6 s)
+[PASS] P1 Q_d* (active sets) = numerical simplex maximum  (max deviation 2.81e-07)
+[PASS] P2 interior: Q_d* = L - (d-2)^2 R_eff (random vectors; symbolic at equal arms)
+[PASS] P3 d = 3: Q_3* = L - R_eff on every arm vector (OpenAI's tripod rate)
+[PASS] P4 d = 2: Q_2* = L; d >= 4: Q_d* < L - R_eff
+[PASS] P5 drop-out at (1, 1, 1, 1/10): Q_4* = 8/3, the three-arm value  (2 R_eff = 0.1538, Q_4* = 2.666667)
+[PASS] P6 equal arms: wires/Q_d* = d^2/4, wires/(L - R_eff) = d^2/(d+1), d = 2..12
+[PASS] P7 d^2/4 = d^2/(d+1) only at d = 3, value 9/4
+[PASS] C1 control: the resistor formula misses d^2/4 at d = 4  (12/(L-R) = 3.2000)
+[PASS] C2 control: L - (d-2) R_eff fails at d = 5
+9/9 checks passed
+```

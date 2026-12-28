@@ -1,0 +1,321 @@
+# P13 run log — final run, 2026-12-28
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| p13_checks | 10 | 10 | 0 | 0 | 1 s |
+| test_3021_ext8_unruh_rindler | 10 | 10 | 0 | 0 | 1 s |
+| test_3022_ext9_cpt_so4 | 9 | 9 | 0 | 0 | 1 s |
+| test_3023_ext10_multinode_bell_decoherence | 23 | 23 | 0 | 0 | 1 s |
+| test_3029_ext16_qnm_greybody_echoes_row75 | 28 | 28 | 0 | 0 | 3 s |
+| test_3030_ext17_smatrix_qed_wall | 20 | 20 | 0 | 0 | 1 s |
+| test_307_penrose_first_leaves_jost_charged_throat_firewall | 45 | 45 | 0 | 0 | 4 s |
+| test_654_the_page_turnover | 11 | 11 | 0 | 0 | 58 s |
+| test_655_the_conditional_wavefunction | 9 | 9 | 0 | 0 | 22 s |
+| test_656_the_hurwitz_lattice | 8 | 8 | 0 | 0 | 5 s |
+| test_681_row73_fnl_from_the_lift | 7 | 7 | 0 | 0 | 2 s |
+| test_704_the_corrugation_scalar_quantum | 9 | 9 | 0 | 0 | 1 s |
+| test_707_the_metric_tensor_modes | 12 | 12 | 0 | 0 | 60 s |
+
+Total: 201 checks, 0 failures.
+
+```
+################ p13_checks.py   (exit 0, 1 s)
+[PASS] P1: 57 items; derived from each part {'closed leaf': 17, 'advance': 14, 'turn': 10, 'field and wall': 15, 'positive measure': 8}; tests {'closed leaf': 4, 'advance': 3, 'turn': 2, 'field and wall': 1, 'positive measure': 4}, and one on the closed leaf and its advance together
+[PASS] P2: scalar, neutrino, graviton against MacGibbon's, photon as the unit: 0.992, 0.991, 0.977
+[PASS] P3: corrugation 0.0174, two helicities 0.00090, both 0.0183; 20.4 times general relativity's
+[PASS] P4: KS 0.0527 to 0.1133; general relativity 0.0026 to 0.0056; the scalar alone 0.0501 to 0.1078
+[PASS] P5: T_RH = 4 MeV at M = 5.35e+08 g; Delta N_eff = 0.107 at T_RH = 31.4 MeV (g* = 12.8), M = 1.32e+08 g
+[PASS] P6: 0.335, 0.792, 0.890, 0.983; a hole ending today began at 5.53e+14 g for 5.34e+14 g in GR, 3.5% more
+[PASS] P7: (E/Lambda)^4 = 1.27e-35; echo delay 0.111 s
+[PASS] C1: two scalars: 0.103 to 0.221
+[PASS] C2: share would be 0.0300
+[PASS] C3: 2.65
+
+ALL PASS
+
+################ test_3021_ext8_unruh_rindler.py   (exit 0, 1 s)
+[PASS] P1 Flat-E^4 Rindler circle chord identity and KMS Mittag-Leffler image sum (a=1.7)   (max_chord_err=2.22e-16, max_ml_rel_err=2.13e-12)
+[PASS] P2 Rindler lapse N(r)=a*r and §2 budget catenary x(w)=cosh(a w)/a: arc length, u_w^2+u_x^2=1, hyperbola, kappa   (lapse=3.30e-13, arc=4.31e-12, u^2-1=1.14e-11, hyp=1.26e-10, kap=1.65e-11)
+[PASS] P3 Closed-leaf S^3(ell) Deser-Levin from conformal geodesic curvature & Schwarzschild near-horizon limit   (max_dl_err=3.42e-11, Schwarzschild T_U/(T_H/N)=0.9999999800)
+[PASS] P4 §4a.2 detector spectra (G_conf, 2 G_P, G_min), G_P mode sum, and asymmetric-contour detailed balance   (gp_mode=4.61e-12, conf=1.58e-14, 2GP=3.45e-09, min=8.60e-11, asym_contour=5.80e-15, db_err=5.85e-15)
+[PASS] C1 [control] Wrong temperature beta=1.5 beta_U breaks Mittag-Leffler sum; T_U alone breaks Deser-Levin spectrum   (ml_wrong_beta_rel_err=0.385, min_rel_err(T_U only)=0.089)
+[PASS] P5 Bisognano-Wichmann Kontorovich-Lebedev thermal propagator identity (incl. dtheta=pi)   (max_rel_err=2.89e-15)
+[PASS] C2 [control] Replacing cosh(Om(pi - dtheta)) with cosh(Om dtheta) breaks Bisognano-Wichmann identity   (rel_err_wrong=3.198e-01)
+[PASS] P6 Casini-Huerta-Myers SO(4,1) Mobius map B^3(R)->{x'>0}: covariance, center circle, modular pullback   (cov_err=0.00e+00, circ_err=8.88e-16, pullback_err=3.89e-15)
+[PASS] C3 [control] Exterior point |x| > R maps into left Rindler wedge (x' < 0)   (x'=-0.332491 < 0)
+[PASS] P7 KS hard step wall: W_Lam(t,r) closed form, Phi(nu=1.2, Z) profile, and finite P_total^wall at Lam/a=20   (W_err=2.90e-12, Phi(25,10,4,1,0.3)=(1.00000000,1.0000000,0.99785,0.52397,0.02766), P_tot=7.6147e-04, a*tau_eff=7.4976)
+
+ALL PASS
+
+################ test_3022_ext9_cpt_so4.py   (exit 0, 1 s)
+[PASS] P1 Connected Spin(4) paths U_pm(phi), U_+(pi)=+g5, U_+(pi)U_-(pi)=-I_4, -I_4 in SO(4), O(4) dets   (max_so4_err=2.22e-16, end_err=1.22e-16, inv_g_err=1.22e-16)
+[PASS] C1 [control] U_+(pi/2) fails gamma_mu -> -gamma_mu and 3D inversion -I_3 has det = -1 (outside SO(3))   (max||U(pi/2) g_mu U(pi/2)^-1 + g_mu||=1.000, det(-I_3)=-1)
+[PASS] P2 Chiral Weyl propagator S_L(x): P and C map into orthogonal R-L block (100% broken); CP and CPT exact   (P_orth=0.00e+00, C_orth=0.00e+00, CP_err=0.00e+00, CPT_err=0.00e+00)
+[PASS] P3 3-gen CKM Yukawa (12x12 D_CKM): Jarlskog J_CP=-J (CP broken), CPT D_CKM invariant, m_q==m_qbar traces   (Im(J)=-1526.2919, Im(J_CP)=+1526.2919, cpt_diff=0.00e+00, tr_diff=0.00e+00)
+[PASS] P4 QCD topological charge Q (P/T/CP-odd, C/CPT-even) and 4x4 collar Dirac operator CPT invariance   (Q0=15.0400, QP=-15.0400, Qth=-15.0400, Q_C=15.0400, Q_CPT=15.0400, collar_cpt_err=0.00e+00)
+[PASS] C2 [control] Advance reversal alone (k_4->-k_4, K->-K) breaks collar Dirac operator invariance   (||D(adv_flip) - D||=4.5343 > 1.0)
+[PASS] P5 Closed-leaf S^3/S^4 conformal CPT: det(dA)=+1, det(dP_0)=-1, SO(5) lift, chord invariance, det(J)>0   (det(dA)=+1.000000, det(dP_0)=-1.000000, so5_err=1.11e-16, chord_err=3.55e-15, det(J)=9.988721 (err=3.85e-10))
+[PASS] P6 Leaf-frame hard step wall (|k|<=3.0): boost rotation broken (>0.05), CPT exact on radial & 3D lattice propagators   (boost_defect=0.2441, scalar_cpt=0.00e+00, dirac_cpt=0.00e+00, 3d_lattice_cpt=1.53e-18)
+[PASS] C3 [control] Shifted momentum cutoff |k - k_0| <= Lam breaks CPT invariance of 3D lattice Dirac propagator   (shifted_cpt_rel_defect=0.3502 > 0.05)
+
+ALL PASS
+
+################ test_3023_ext10_multinode_bell_decoherence.py   (exit 0, 1 s)
+=== 1. Multi-Node Configuration Space (Sigma^3)^N: Fisher Superadditivity & Bohm Q_N ===
+[PASS] P1a: 2-node Gaussian norm, Fisher I_1[P_2], and Bohm-Fisher int P_2 Q_2 = (1/8)(I_1+I_2)   (norm_err=1.90e-14, I1_rel=7.74e-14, PQ_rel=7.07e-14)
+[PASS] P1b: entangled Gaussian (eta in {0.4, 0.75}) satisfies I_1[P_2] > I[rho_A] and |dQ_1/dx_2| > 1e-3   (min |dQ_1/dx_2|=3.9697e-02)
+[PASS] C1 [control]: product Gaussian (eta=0) has zero Fisher excess and zero cross-derivative dQ_1/dx_2   (|I_1 - I_marg|=4.52e-14, dQ_1/dx_2=0.00e+00)
+
+=== 2. 2-Node Bell Singlet (CHSH), OS No-Signalling, & Gravitational Bell Test ===
+[PASS] P2a: 4x4 singlet correlator E(u,v) = -u.v and CHSH S = 2*sqrt(2)   (S_CHSH=2.828427124746, max_dot_err=1.11e-16)
+[PASS] C2a [control]: separable product state |01> stays within classical CHSH bound S <= 2   (S_prod=1.414213562373 <= 2)
+[PASS] P2b: Tr_B((I x U_B) rho_singlet (I x U_B^dag)) == (1/2) I_2 for three local U_B   (max_err=1.67e-16)
+[PASS] P3: branch-by-branch lift gives identical rho_AT, <F>, <F^2> for Z vs X basis on Bob   (||rho_AT(Z)-rho_AT(X)||=0.00e+00, |Delta <F^2>|=0.00e+00)
+[PASS] C2b [control]: gravitating-bundle Schrodinger-Newton gives nonzero <F^2>_Z - <F^2>_X = (F_L-F_R)^2/4   (Delta <F^2>=2.702706)
+
+=== 3. Multi-Node Apparatus/Environment Decoherence & Conditional Wavefunction ===
+[PASS] P4a: single-node Gaussian overlap matches exp(-d^2/(8 sigma^2)) and |Gamma(N=60)| < 1e-12   (err=1.22e-15, |Gamma(60)|=9.36e-14)
+[PASS] P4b: Born-sampled N_env=60 configurations give empirical P(1) ~ 0.30 and max opposite-branch ratio < 1e-10   (emp_P1=0.3090, max_ratio=8.75e-16)
+[PASS] C3 [control]: zero displacement (d=0) gives unit overlap and no decoherence (|Gamma(60)| == 1)   (ov(d=0)=1.000000000000000, |Gamma(60)|=0.999999999999993)
+
+=== 4. Closed-Leaf Operator (B^2 - 4), Prop. 42.1 Green Function, and Four-Way Identity ===
+[PASS] P5a: direct finite-difference (-Delta_{S^3}-3) and Dirichlet quadrature annihilate l=1 Obata mode cos(chi)   (max_pt_err=4.56e-12, Q[U_1]/||U_1||^2=1.17e-15)
+[PASS] P5b: direct finite-difference (-Delta_{S^3}-3) and Dirichlet quadrature on U_l (l=2..5) give (l-1)(l+3)   (max_fd_err=8.07e-11, max_quad_err=3.20e-14)
+[PASS] P6a: Prop. 42.1 Green function flat limit G_closed(1e-4) / (1/(4 pi 1e-4)) -> 1   (ratio=0.99997346)
+[PASS] P6b: Funk-Hecke quadrature eigenvalues of G_closed equal 0 (l=0,1) and 1/((l-1)(l+3)) (l=2..5)   (max_err=1.67e-16, lam_0=-1.28e-16, lam_1=-8.47e-17)
+[PASS] P7a: Green-reconstructed dzeta (+ c1=0.05 Obata shift) solves (-Delta_{S^3}-3) dzeta = 4 pi G a^2 delta_rho   (max_pde_err=9.19e-13)
+[PASS] P7b: deformed convex leaf (R_i > 0) matches E_G^closed == F-F_round == (1/2)(E-2TS) == (G/(3 pi a))C_2   (min_R=2.4053, E_G/pi/eps^2=199754875/32288256, rel(F,Smarr,C2,spec)=(7.53e-11,7.53e-11,9.08e-11,5.40e-15))
+[PASS] C4a [control]: perturbing mu=3 to mu=2.5 breaks l=1 kernel and breaks E_G^closed == F - F_round   (Q_pert[U_1]/||U_1||^2=0.500000, rel_diff(F_exc, E_G)=0.0628)
+[PASS] C4b [control]: uniform l=0 shift h=a(1+0.01) gives W_2 != 6 pi^2 a and breaks F-F_round == (1/2)(E-2TS)   (F_mono=0.137445, half_smarr=-1.78e-15, W2_ratio=1.0100)
+
+=== 5. BMV Gravitational Entanglement From Constrained Static Lift ===
+[PASS] P8a: BMV inverse-distance combination 1/d_RL + 1/d_LR - 1/d_LL - 1/d_RR == 1/3   (inv_diff=0.333333333333333)
+[PASS] P8b: BMV constrained-lift state at Delta_phi=pi/2 gives C == |sin(Delta_phi/2)| and expected S_vN   (C=0.7071067812, S_vN=0.4164955307)
+[PASS] P8c: BMV constrained-lift state at Delta_phi=pi gives C == |sin(Delta_phi/2)| and expected S_vN   (C=1.0000000000, S_vN=0.6931471806)
+[PASS] C5 [control]: mean-field Schrodinger-Newton phases give separable state (det(rho_A) < 1e-15, C=0)   (det(rho_A)=0.00e+00)
+
+ALL PASS
+
+################ test_3029_ext16_qnm_greybody_echoes_row75.py   (exit 0, 3 s)
+=== 1. Chandrasekhar Darboux / SUSY Isospectrality (Axial RW <-> Polar Zerilli) ===
+[PASS] P1 Exact rational Darboux/SUSY superpotential V_RW and V_Z for l = 2..5   (M=7/5, r=23/4, max Fraction diff = 0)
+[PASS] P2 Direct RK4 scattering isospectrality (l=2, M*om=0.25,0.40,0.60)   (max flux_err=3.69e-08, max|Gamma_RW-Gamma_Z|=2.64e-06, max|R_Z/R_RW-phase|=1.94e-04)
+[PASS] C1 [control] Perturbed beta breaks Darboux identity and nonzero axial beta_CS breaks scattering isospectrality   (min|V_RW_bad-V_RW|=6.820e-03 (exact Fraction nonzero); |Gamma_RW(beta_CS=0.05)-Gamma_Z|=3.817e-03 > 1e-3)
+
+=== 2. Leaver Continued-Fraction QNM Spectrum & Photon-Sphere Eikonal Bridge ===
+[PASS] P3.1 Leaver QNM TT fundamental (l=2, s=2, n=0)   (M*om=0.373671684418-0.088962315689i, |diff|=7.67e-14, |res|=9.5e-16)
+[PASS] P3.2 Leaver QNM TT 1st overtone (l=2, s=2, n=1)   (M*om=0.346710996879-0.273914875291i, |diff|=2.86e-13, |res|=8.0e-16)
+[PASS] P3.3 Leaver QNM TT 2nd overtone (l=2, s=2, n=2)   (M*om=0.301053454606-0.478276983232i, |diff|=1.03e-11, |res|=5.6e-15)
+[PASS] P3.4 Leaver QNM TT octupole (l=3, s=2, n=0)   (M*om=0.599443288437-0.092703047945i, |diff|=4.93e-13, |res|=5.0e-16)
+[PASS] P3.5 Leaver QNM TT hexadecapole (l=4, s=2, n=0)   (M*om=0.809178377532-0.094163960989i, |diff|=4.94e-09, |res|=7.8e-15)
+[PASS] P3.6 Leaver QNM TT eikonal l=10 (l=10, s=2, n=0)   (M*om=1.996787794118-0.095863872130i, |diff|=4.48e-13, |res|=2.0e-14)
+[PASS] P3.7 Leaver QNM Scalar corrugon (l=2, s=0, n=0)   (M*om=0.483643872211-0.096758775978i, |diff|=4.07e-13, |res|=3.1e-16)
+[PASS] P3.8 Leaver QNM Maxwell photon (l=2, s=1, n=0)   (M*om=0.457595511630-0.095004425819i, |diff|=4.94e-13, |res|=4.6e-16)
+[PASS] C2 [control] Off-pole frequencies violate Leaver continued-fraction equation   (|CF(qnm+0.01)|=2.381e-01, |CF(Re(qnm))|=2.009e+00 (both > 1e-2 vs <1e-12 on-pole))
+[PASS] P4 Photon-sphere eikonal match at l=10   (Omega_c=0.192450, rel_err(Re)=0.0120, rel_err(Im)=0.0038)
+
+=== 3. Greybody Spectra, Page (1976/1983) Hawking Flux, & Real W7 Prop. 3.2 Page Turnover ===
+[PASS] P5 High-frequency geometric-optics capture cross-section (s=0, M*om=1.2, l=0..11)   (sigma_abs/(27 pi M^2)=0.9728, max(fe*G_l)=3.56e-08)
+[PASS] P6.1 Page (1976/1983) scalar s=0 Hawking flux and entropy ratio   (M^2 P_0=7.43859e-05, R_0=1.84925, M_Page/M_0=0.8056)
+[PASS] P6.2 Page (1976/1983) photon s=1 Hawking flux and entropy ratio   (M^2 P_1=3.36312e-05, R_1=1.50035, M_Page/M_0=0.7746)
+[PASS] P6.3 Page (1976/1983) spin-2 TT s=2 Hawking flux and entropy ratio   (M^2 P_2=3.83722e-06, R_2=1.34810, M_Page/M_0=0.7577)
+[PASS] C3 [control] Unit greybody (Gamma=1) violates Page scalar power benchmark   (M^2 P_0(Gamma=1)=6.14055e-03 (82.5x Page ref), R_0(Gamma=1)=1.8459)
+[PASS] P7 Real W7 Prop. 3.2 Page turnover (KS corrugon + photon, no spin-2 graviton pole)   (R_KS=1.7406, M_Page=0.7969 M_0 (ideal 0.7071 M_0; GR photon+TT 0.7730 M_0))
+
+=== 4. Causal-Ceiling Echo Verdict: Wall-Delay Formula & 1+1D Time-Domain Ringdown ===
+[PASS] P8 Flamm wall-collar offset, direct metric echo delay, and 30 M_sun benchmark   (exact_Fr=True, metric_vs_closed rel_err=1.11e-08, dt_30Msun=0.1106 s, k_infall/Lam=3.14e-41)
+[PASS] P9 1+1D PDE smooth-horizon prompt ringdown and causal prompt identity (t<=80M)   (M*om_TD=0.37107-0.08851i vs Leaver 0.37367-0.08896i, prompt_diff=5.19e-15)
+[PASS] C4 [control] Reflective inner wall (r_*=-35M, psi=0) generates late-time echoes   (wall_echo_amp=2.497e-01, ks_late_amp=7.862e-04, ratio=317.6x > 100)
+[PASS] P10 PDE echo peak delay and MZDC transfer-function K(omega) comb spacing   (dt_PDE=77.8 vs 2L=73.2 (rel 0.062); K(R_wall=0)=0.0e+00; dom_K=0.0820 vs pi/L=0.0858 (rel 0.044))
+[PASS] P11 Gundlach-Price-Pullin late-time tail (l=0, s=0, t in [170, 215])   (slope=-3.094 vs -(2l+3)=-3.0)
+
+=== 5. Closed-Leaf Kottler Shift, Nariai Poschl-Teller Seam (P=0), & Hard-Wall Termination ===
+[PASS] P12 Exact Kottler photon sphere at r=3M and V_Kottler(3M)/V_Schw(3M) == 1 - 27 M^2/a^2   (M=1, a=100, d/dr(f_K/r^2)|_3M=0, ratio=9973/10000)
+[PASS] P13 Nariai seam P=0 Poschl-Teller limit (M=0.9999 M_Nar, l=2, s=2)   (max|f_K(r_h,c)|=0.00e+00, max|Gamma_num-Gamma_PT|=8.33e-05)
+[PASS] C5 [control] Off-seam Kottler (M=0.5 M_Nar) deviates from Nariai Poschl-Teller greybody   (max|Gamma_num - Gamma_PT|=0.4525 > 1e-2 (vs 8.33e-05 at 0.9999 M_Nar))
+[PASS] P14 Hard-wall QNM tower termination at S=1 nat (W3 Prop. 2.2)   (M*Lam=1.22474, Re(om_20)/Lam=0.30510, |Im(om_20)|/Lam=0.07264, l=2 cutoff at S=1 nat)
+
+ALL PASS
+
+################ test_3030_ext17_smatrix_qed_wall.py   (exit 0, 1 s)
+=== A. Interacting S-Matrix (4x4 Dirac Algebra, Compton/KN, e+e-->mu+mu-, Ward, Crossing, Optical) ===
+[PASS] P1 4x4 Minkowski Dirac Clifford algebra, Dirac equations, and spinor completeness   (cliff_err=0.00e+00, dirac_err=1.12e-16, comp_err=4.44e-16)
+[PASS] P2 Tree-level e-e+ -> mu-mu+ explicit 16-spinor sum vs analytic massive formula   (max|s+t+u-2(me^2+mmu^2)|=5.55e-15, max rel_err=4.75e-16)
+[PASS] P3 Compton scattering s+u Ward identity, Klein-Nishina, and Thomson limit   (max_ward=1.24e-14, max_KN_err=4.46e-16, Thomson_ratio=0.99998000)
+[PASS] C1 [control] Dropping u-channel in Compton scattering breaks on-shell Ward identity   (min|k_mu M_s^(mu nu)|=1.161e-01 > 1e-2 (vs 1.24e-14 for s+u))
+[PASS] P4 1-loop Optical Theorem (Im Pi_mu cut) and explicit 4x4 Dirac Crossing Symmetry (e-e+ -> gamma gamma)   (opt_err=1.63e-16, ann_ward=8.88e-16, crossing_err=2.72e-16)
+
+=== B. Hard-Step-Wall Gauge Audit: Naive Wall vs. §74.2 Kogut-Susskind Lattice & Collins-Karsch Anisotropy ===
+[PASS] C2 [control] Naive sharp spatial wall |k| <= Lam breaks spatial gauge invariance (m_gamma > 0)   (Pi_44(0)=-2.33e-14, Pi_11(0)=-84.4175 vs exact -84.4174 (rel 1.67e-07), m_gamma=2.95e+18 GeV)
+[PASS] P5 §74.2 Kogut-Susskind lattice Ward identity and vanishing photon mass   (max|sum qhat Pi|=2.49e-16, Pi_44(0)=-2.35e-17, Pi_11(0): 2.34e-03 (N=8) -> 1.34e-06 (N=24))
+[PASS] C3 [control] Dropping seagull tadpole in _pi_lat breaks §74.2 lattice Ward identity   (max|sum qhat Pi_notad|=0.3935 > 0.1 (vs 2.49e-16 with tadpole))
+[PASS] P6 Exact Fraction Collins-Karsch cylinder-vs-ball theorem and R_xi gauge invariance   (dc_e/c=+a/(6pi), dc_g/c=+a/(10pi), (c_e-c_g)/c=+a/(15pi)=+1.549e-04, max_Rxi_err=3.25e-07)
+[PASS] P7 Karsch (1982) photon anisotropy on §74.2 lattice (r=1 vs r=0 opposite signs)   ((Pi_E-Pi_B)/e^2=-0.00671 (r=1, dc_g/c=+3.08e-04) vs +0.00745/doubler (r=0))
+
+=== C. Precision QED Loops: Electron & Muon g-2 (Schwinger + 2-Loop + KS Hard-Wall Bounds) ===
+[PASS] P8 Exact Fraction F_2(0) wall slopes (-1/3 SO(4), -1/4 KS cylinder) and boosted O(D a^2/Lam^4) scaling   (slope_so4=-0.333332, slope_cyl=-0.249999, boost_rel_err=0.0012)
+[PASS] P9 Precision 4-loop QED a_e and KS hard-wall shifts for electron and muon g-2   (C2=-0.3284789665, a_e=0.001159652176 (exp 0.001159652181), |da_e^wall|=2.70e-50, |da_mu^wall|=1.15e-45, G m^2/pi=(5.58e-46, 2.38e-41))
+[PASS] C4 [control] Low cutoff (50 GeV) violates Fermilab muon g-2 bound and SO(4) ball slope deviates from cylinder   (|da_mu(Lam=50 GeV)|=1.30e-09 > 2.2e-10; |slope_so4 - c_cyl|=0.0833 > 0.08 (a_e_err=1.3e-13))
+
+=== D. Running of alpha_EM(mu) From q^2=0 to M_Z and KS Wall Lambda & Landau-Pole Elimination ===
+[PASS] P10 1-loop renormalized QED Pi_ren(Q^2) Uehling limit, H 2S Lamb shift, and high-Q^2 log   (Uehling rel_err=1.07e-05, dE_2S=-27.13 MHz, UV rel_err=5.65e-07)
+[PASS] P11 1-loop QED beta-function slope 1/(12 pi^2) on KS continuum cylinder and §74.2 Wilson lattice   (exact=0.008443, cyl=0.008443, lat(r=1)=0.008446)
+[PASS] C5 [control] Naive r=0 lattice fermions violate single-flavour QED beta slope by 8x (doublers)   (b0_lat(r=0)/b0_exact=7.9782 (expected ~8.0 from 2^3 spatial doublers))
+[PASS] P12 Running alpha_EM(0) -> M_Z -> KS wall Lambda (2-loop SM) and Landau-pole hierarchy   (a_OS^-1(M_Z)=128.949, a_EM^-1(Lam)=103.686, a_3^-1=54.59, sin2W=0.4816, log10(mu_L)=41.3 vs log10(Lam)=19.72 (QED 10^277.2))
+
+=== E. KS Born-Infeld Cap (sigma_0 = 9/4): Light-by-Light Scattering vs. Euler-Heisenberg & Closed-Leaf IR Gap ===
+[PASS] P13 Born-Infeld 4x4 det & quartic ratio 4:1, Schwinger QED EH ratio 7:1, and Gaillard-Zumino self-duality   (det_err=1.11e-16, BI_ratio=4, EH_ratio=7 (Schwinger num err=1.20e-05), GZ_BI=3.20e-13)
+[PASS] C6 [control] 1-loop QED Euler-Heisenberg (ratio 7:1) violates Gaillard-Zumino EM self-duality   (GZ_residual(EH)=3.6223e-02 > 1e-3 (vs 3.20e-13 for Born-Infeld))
+[PASS] P14 KS Born-Infeld tension cap (sigma_0 = 9/4 M_Pl^4) and closed-leaf IR photon gap (Delta_gamma = 2/a_0)   (sqrt(b_BI)=1.778e+19 GeV, b_BI/E_Schw=3.67e+44, A_BI/A_EH=3.60e-86, Delta_gamma=1.44e-34 eV)
+
+ALL PASS
+
+################ test_307_penrose_first_leaves_jost_charged_throat_firewall.py   (exit 0, 4 s)
+P1  the Penrose route is a boundary term
+  [PASS] graph 1: Gauss-equation R equals the flat divergence of V  -- R = -0.232672723083728, div V = -0.232672723083728
+  [PASS] graph 2: Gauss-equation R equals the flat divergence of V  -- R = 0.154348477717461, div V = 0.154348477717461
+  [PASS] Flamm: flux of V through r = 2.001 M is 16 pi M  -- flux/(16 pi M) = 1.0
+  [PASS] Flamm: flux of V through r = 3 M is 16 pi M  -- flux/(16 pi M) = 1.0
+  [PASS] Flamm: flux of V through r = 10 M is 16 pi M  -- flux/(16 pi M) = 1.0
+  [PASS] Flamm: flux of V through r = 1000 M is 16 pi M  -- flux/(16 pi M) = 1.0
+  [PASS] throat: V.nu = 1/M is the round S^2's mean curvature 2/r
+  [PASS] Penrose with equality on the Flamm throat: (1/16 pi) oint H dA = M = sqrt(A/16 pi)
+  [PASS] Minkowski on the round sphere: oint H dA = sqrt(16 pi A)  -- ratio 1.000000000000
+  [PASS] Minkowski on the ellipsoid (1, 1.5, 2): oint H dA > sqrt(16 pi A)  -- ratio 1.029427
+  [PASS] Minkowski on the ellipsoid (1, 1, 3): oint H dA > sqrt(16 pi A)  -- ratio 1.155407
+  [PASS] Minkowski on the ellipsoid (2, 2, 0.5): oint H dA > sqrt(16 pi A)  -- ratio 1.070339
+P2  the first leaves have no shape
+  [PASS] below Lambda a = sqrt 8 exactly 5 modes are born (l = 0: 1, l = 1: 4)
+  [PASS] a translation of E^4 by e moves the unit S^3 normally by e.x: the four l = 1 harmonics (Lap = -3)
+  [PASS] the six rotations of E^4 give zero normal displacement; the dilation gives l = 0
+  [PASS] so the 5 born modes are 1 + 4 = E^4's dilation and translations: 0 physical shape modes
+  [PASS] born count at Lambda a = 30 against (Lambda a)^3/3  -- ratio 1.05056
+  [PASS] born count at Lambda a = 300 against (Lambda a)^3/3  -- ratio 1.00501
+  [PASS] [OS] closed FRW, -dt^2 + a(t)^2 gamma_{S^3}: every Weyl component vanishes identically  -- 0 nonzero components
+P3  Jost's complex boost is a real rotation in the plane of the advance
+  [PASS] the boost of rapidity i pi is -1 on (t, x), as is the rotation by pi
+  [PASS] Euclidean gammas: {g_mu, g_nu} = 2 delta
+  [PASS] Spin(4): the rotation by 2 pi in the plane of the advance is -1 on spinors
+  [PASS] pi in the (4,1) plane and pi in the (2,3) plane: +-gamma_5 on spinors (Jost's PCT)
+  [PASS] and x -> -x on vectors: R_41(pi) R_23(pi) = -1 in SO(4)
+  [PASS] Theorem 4b.3's forward eigenvalues {0, 0, 2w, 2w} at six random (p, m)
+P4  the curvature shift is the heat kernel's R/6
+  [PASS] t = 0.05: sum n^2 e^(-(n^2-1)t) = Vol/(4 pi t)^(3/2) e^t  -- rel. diff 0.0 (e^(-pi^2/t) = 1.88e-86)
+  [PASS] t = 0.1: sum n^2 e^(-(n^2-1)t) = Vol/(4 pi t)^(3/2) e^t  -- rel. diff 9.86e-32 (e^(-pi^2/t) = 1.37e-43)
+  [PASS] t = 0.3: sum n^2 e^(-(n^2-1)t) = Vol/(4 pi t)^(3/2) e^t  -- rel. diff 6.68e-13 (e^(-pi^2/t) = 5.16e-15)
+  [PASS] so a_1 = 1 = R/6 on the unit S^3 (R = 6), and -Lap + R/6 keeps the Weyl term alone
+  [PASS] Euler-Maclaurin: sum n e^(-eps n) - 1/eps^2 -> -1/12 = zeta(-1) = -B_2/2
+  [PASS] Proposition 41.5's M_end/T_end = pi/(2 G Lambda^2) = 1/12 with G Lambda^2 = 6 pi
+P5  the charged throat goes flat at extremality
+  [PASS] Q/M = 0.0: vertex curvature = surface gravity (r+ - r-)/(2 r+^2)  -- vertex 0.25, kappa 0.25
+  [PASS] Q/M = 0.5: vertex curvature = surface gravity (r+ - r-)/(2 r+^2)  -- vertex 0.248711306, kappa 0.248711306
+  [PASS] Q/M = 0.9: vertex curvature = surface gravity (r+ - r-)/(2 r+^2)  -- vertex 0.2114143793, kappa 0.2114143793
+  [PASS] Q/M = 0.99: vertex curvature = surface gravity (r+ - r-)/(2 r+^2)  -- vertex 0.1083437774, kappa 0.1083437774
+  [PASS] Q = 0 gives 1/4M (Proposition 30.1)
+  [PASS] extremal throat: depth grows as M ln(1/(r - M)), without bound  -- slope 1.0000109
+  [PASS] the electron's q/(m sqrt G) = sqrt(alpha) m_P/m_e is 2.04e21 > 1  -- 2.041e+21
+P6  a firewall cannot sit on its horizon
+  [PASS] layer/hole = 16 pi sigma_0 M/Lambda = 6 Lambda M
+  [PASS] = 3/2 at M_end = 1/(4 Lambda)
+  [PASS] the horizon of hole + layer lies outside the layer for M > (2/sqrt3) M_end
+  [PASS] which covers every hole with quanta left (M > 2 sqrt3 M_end, Prop 41.5)
+  [PASS] solar mass: vertex curvature 1/4M = 6e-40 Lambda; layer/hole = 2.4e39  -- 6.3e-40, 2.38e+39
+P7  the closed leaf's curvature range
+  [PASS] Remark 5.6's smallest leaf at |Omega_k| = 0.0045 is 1.27e62 l_p  -- 1.266e+62
+  [PASS] closed leaf: Omega_k = -(c/(a H0))^2 is negative for every a
+
+test_307: ALL PASS
+
+################ test_654_the_page_turnover.py   (exit 0, 58 s)
+=== test_654: the Page turnover ===
+[PASS] P1 M_Page = sqrt(beta/(1+beta)) M_0; beta = 1 gives M_0/sqrt2; t_Page/tau = 1 - (beta/(1+beta))^(3/2)  --  M_Page = M_0*sqrt(beta)/sqrt(beta + 1), t_Page/tau = -beta**(3/2)/(beta + 1)**(3/2) + 1
+[PASS] P2 s(Gamma n) > Gamma n x mode by mode (bosons and fermions, 0 < Gamma <= 1): Sdot > P/T, beta > 1 strictly  --  identities to 5.6e-17; s'' = -1/n(1+n), -1/n(1-n); min relative excess B 1.667e-02, F 1.667e-02
+[PASS] P3 blackbody beta = 4/3 (bosons and fermions); M_Page = sqrt(4/7) M_0  --  beta_B = 4/3, beta_F = 4/3, M_Page = 0.7559 M_0
+[PASS] C1 [control] amplification Gamma = 50 violates s(Gamma n) > Gamma n x  --  s - Gamma n x = -24.711
+[PASS] P4 greybody factors: flux conservation, Gamma_0 -> 16 M^2 w^2, capture 27 pi M^2, reading radius  --  max|Gamma+|R|^2-1| = 1.1e-09; Gamma_0/16w^2 = 1.00158 at Mw = 0.00025, slope 6.317 (2 pi = 6.283); sigma/27piM^2 = 0.9729; reading-radius drift 1.7e-06
+... computing the four channels' spectra
+    M^2 P: scalar 7.4387e-05, photon 3.3639e-05, graviton 3.8367e-06, neutrino (one two-component) 4.0918e-05
+    beta : scalar 1.8543, photon 1.5003, graviton 1.3482, neutrino 1.6390
+[PASS] P5 Page's fluxes and entropy ratios reproduced (photon, graviton, neutrino)  --  photon 3.364e-05/1.5003, graviton 3.837e-06/1.3482, neutrino 4.092e-05/1.6390; massless scalar 7.439e-05/1.8543
+[PASS] P6 the leaf (photons + one corrugation field) against GR (photons + gravitons)  --  leaf: beta 1.7441, M_Page 0.7972 M_0, t_Page/tau 0.4933; GR: beta 1.4847, M_Page 0.7730 M_0, t_Page/tau 0.5381, area lost 0.4025
+[PASS] P7 with massless neutrinos; the leaf's power and evaporation time  --  one massless flavour: leaf beta 1.6988 (0.7934 M_0), GR 1.5905 (0.7836 M_0); three massless flavours: leaf beta 1.6711 (0.7910 M_0), GR 1.6186 (0.7862 M_0); M^2 P leaf 1.0803e-04 vs GR 3.7475e-05, tau_leaf/tau_GR = 0.3469
+[PASS] C2 [control] the idealised saddle (beta = 1) gives M_0/sqrt2 and fails P2's strict bound  --  M_Page(beta = 1) = 0.707107 M_0
+[PASS] C3 [control] unit greybody for s = 0 overshoots the scalar power by > 10x  --  ratio 137.2
+[PASS] C4 [control] adding a TT channel beside the corrugation moves beta by > 0.01  --  beta with both 1.7305 vs 1.7441
+
+11 checks, 11 pass, 0 fail
+
+################ test_655_the_conditional_wavefunction.py   (exit 0, 22 s)
+=== test_655: the conditional wavefunction ===
+[PASS] P1 the lift sourced by the actual configuration carries no signal; the node is the particle  --  node reading |d<F>|, |d<F^2>| <= 2.2e-16
+[PASS] C1 [control] a gravitating collapsing bundle signals: d<F^2> = (F_L - F_R)^2/4  --  d<F^2> = 1.102500, (F_L - F_R)^2/4 = 1.102500
+[PASS] P2 deterministic nodes from |psi_0|^2 end in the + packet with Born's 0.3; nodes never cross  --  fraction 0.3008 (Born 0.3, sigma 0.0072); order kept: True
+[PASS] C2 [control] nodes not drawn from |psi_0|^2 miss Born's 0.3 by > 5 sigma  --  fraction 0.3787
+[PASS] P3 effective collapse: at lambda t = 8w the conditional wavefunction is one branch, with Born's frequencies  --  max empty/occupied outside overlap 6.0e-16; overlap fraction 0.0e+00; + branch 0.3020
+[PASS] C3 [control] lambda = 0: both branches keep their weights at every pointer position  --  ratio 1.527525..1.527525 = c_-/c_+
+[PASS] P4 no fundamental rate: t_c scales as 1/lambda and holds no G, mass or E_G; Diosi-Penrose's hbar/E_G would move by 1/100  --  t_c = w*sqrt(log(r/epsilon))/lambda; t_c(1):t_c(2):t_c(4) = 1:0.500:0.250; symbols ['epsilon', 'lambda', 'r', 'w']
+[PASS] P5 no spontaneous noise: a localisation map heats at L/(2 r^2) in <p^2>; the leaf's unitary evolution conserves <H>, and a real stationary state's nodes are at rest  --  d<p^2>/dt = L/(2*r**2); unitary |d<H>| = 9.6e-14 over 200 steps; v_ground = 0
+[PASS] C4 [control] one localisation hit raises <p^2> (by about 1/(2 r^2) at r = 1)  --  <p^2>: 2.4825 -> 2.9659
+
+9 checks, 9 pass, 0 fail
+
+################ test_656_the_hurwitz_lattice.py   (exit 0, 5 s)
+=== test_656: the Hurwitz lattice ===
+[PASS] P1 W(B4) (384) and W(F4) (1152) contain the advance reflection, the quarter turn into the leaf and -I; W(F4) permutes the 24 Hurwitz units, a group under multiplication  --  |B4| = 384, |F4| = 1152, units permuted: True, closed: True
+[PASS] P2 invariant tensors: W(F4) has O(4)'s through rank 4 and only a symmetric extra at rank 6; W(B4) has a symmetric extra at rank 4 and non-symmetric extras at rank 6  --  F4: N2..N6 = 1,0,3,0,16, Sym4 1, Sym6 2; B4: N2,N4,N6 = 1,4,31, Sym4 2, Sym6 3; O(4) pairings rank 15/15
+[PASS] C1 [control] the Kogut-Susskind lattice (leaf discrete, advance exact) has two rank-2 invariants: the advance's and the leaf's kinetic coefficients renormalise separately  --  |G| = 96, N_2 = 2
+[PASS] P3 the Hurwitz units are a spherical 5-design and not a 6-design; the hypercubic shell is not a 4-design  --  Hurwitz deviations k=2,4,6: 1.7e-16, 1.5e-16, 1.48e-02; hypercubic k=4: 1.15e-01
+[PASS] P4 the hypercubic p^4 term is anisotropic; the Hurwitz p^4 term is c(p^2)^2 and its p^6 term anisotropic; hypercubic eta at the wall exceeds the cosmic-ray bounds  --  hypercubic a^2 term = -sum p^4/12; Hurwitz a^2 term = -1/24*(p^2)^2; |eta| in [5.89e-03, 8.84e-03] vs 1e-6 (1e-3 in a band); (E/Lambda)^4 at 1e20 eV = 1.3e-35
+[PASS] P5 the Hurwitz lattice is D4 rotated; every triangle lies in two adjacent layers; the triangle action is isotropic; the free scalar is reflection positive  --  units -> D4 roots: True; triangles through a site 96, max layer spread 1; bivector moment = 48 I: True; sites 648, min eig -2.81e-16
+[PASS] C3 [control] a wrong-sign coupling straight across the reflection layer breaks positivity  --  min eig -5.07e-03
+[PASS] C2 [control] sum p_mu^2 F_mu nu^2 is W(B4)-invariant, not rotation-invariant, not s-invariant: a hypercubic dimension-6 anisotropy that W(F4) forbids  --  W(B4) change 7.1e-15; rotation 0.732; s 15.138
+
+8 checks, 8 pass, 0 fail
+
+################ test_681_row73_fnl_from_the_lift.py   (exit 0, 2 s)
+[PASS] P1  the lift r = a e^zeta and the de Sitter slice t = tau + zeta/H: the same graph, the advance's square turned
+[PASS] P2  the in-in integrals with Bunch-Davies modes give Maldacena's bracket; the tau -> 0 divergences cancel   (1/tau0, log, gamma coefficients: 0, 0, 0; B/Maldacena = 1)
+[PASS] P3  squeezed (5/12)(1 - n_s); equilateral +(25/36) eps; folded +(1/12) eps   (squeezed 5*epsilon/2 - 5*eta_V/6, equilateral 115*epsilon/36 - 5*eta_V/6, folded 31*epsilon/12 - 5*eta_V/6)
+[PASS] P4  f_NL^local = 0.0146 at n_s = 0.9649; Starobinsky at N = 55: 0.0158, 0.0159, 0.0158; inside Planck 2018 IX   (0.0146; 0.01577, 0.01594, 0.01579)
+[PASS] P5  KS's own corrections (tension's Born-Infeld form, the wall's R/Lambda^2) enter at (H/Lambda)^2 < 4e-10   ((H/Lambda)^2 < 4.0e-10, ratio to f_NL^equil 2.5e-08)
+[PASS] C1  [control] without vertex 3 the squeezed limit holds but the equilateral moves; without vertex 2 the squeezed breaks   (equilateral shift -10*epsilon/27, squeezed shift without vertex 2 -5*epsilon/8)
+[PASS] C2  [control] a non-Bunch-Davies admixture grows as 1/(k1 + k2 - k3) toward the folded shape; Bunch-Davies has none   (|I| = 10, 100, 1000)
+OVERALL: PASS
+
+################ test_704_the_corrugation_scalar_quantum.py   (exit 0, 1 s)
+PASS  P1 the swept area and df(x)df are even under f -> -f
+PASS  P2 T.K = (t^2 + u^2 - s^2)/2 = -tu on shell, so M = -tu/2sigma = -s^2 sin^2/8sigma   [worst 4.0e-16]
+PASS  P3 sigma_tot = s^3/(3840 pi sigma^2)   [s**3/(3840*pi*sigma**2)]
+PASS  P4 gamma = 12 T^12/(pi^5 sigma^2): Gondolo-Gelmini and the direct phase-space integral   [Mellin 1474560.0, GG/target 1.00000000, direct 12/pi**5]
+PASS  P5 Gamma/H = (N/135) T^7 to 2%; T_dec in [0.85, 1.06] for N in [100, 400]   [1/coef = 134.9, T_dec(100) = 1.044, T_dec(400) = 0.856]
+PASS  P6 the cap stops the bath at T_max = 0.503 < T_dec, with Gamma/H <= 0.025   [T_max = 0.5031, Gamma/H(T_max, N=400) = 0.0242]
+PASS  P7 fraction = (Gamma/H)(T_max)/7; Delta N_eff < 1e-4; thermal 0.0268, half of two helicities   [fraction 3.46e-03, Delta N_eff < 9.3e-05, thermal 0.0268]
+PASS  P8 pair emission / quadrupole ~ (hbar Omega/M_Pl c^2)^6: < 1e-280 (B1913+16), < 1e-239 (1e3 rad/s)   [3.2e-282, 2.5e-242]
+PASS  C1 control: without the cap a bath at 1.1 M_Pl would bring the quantum into equilibrium (Gamma/H > 1, N = 100)   [1.45]
+OVERALL: PASS
+
+################ test_707_the_metric_tensor_modes.py   (exit 0, 60 s)
+=== test_707: the metric's tensor modes ===
+[PASS] P1 the conformal piece (1+h)^2 gamma has no TT part: the single-leaf metric's TT part is (dh x dh)^TT  --  P_TT(phi delta) = 0 componentwise
+[PASS] P2 two corrugons: s >= 0, zero only collinear; TT norm^2 = s^2/24 exactly in K's rest frame  --  24*ratio in [1.000000000000, 1.000000000000] over 2000 random pairs
+[PASS] P3 the composite cannot be GW170817's wave: TT weight inside |dv| <= 3e-15 is (6e-15)^3; on the stack TT level L starts at L+4 > sqrt(L(L+2)) + 3  --  fraction 2.16e-43
+[PASS] P4 PSR B1913+16: corrugation pairs alone give (hbar Omega/M_Pl c^2)^6 of the quadrupole power; observed 0.9983 +- 0.0016 excludes that by > 500 sigma  --  pair/quadrupole = 3.20e-282; 624 sigma
+[PASS] P5 corrugation-pair exchange between static masses goes as r^-7, not Newton's r^-1  --  Int ds (d_s^2 G)^2 = 3/(64*pi**3*r**7); exponent -7
+[PASS] P6 -(1/16 pi G) sqrt(g) R at second order in a TT wave = +(1/64 pi G) Sum (d h)^2: the weight e^{-I_E} gives <hh> = 32 pi G P_TT/k^2  --  period-averaged quadratic action k**2/(64*pi*G) vs k**2/(64*pi*G)
+[PASS] P7 sqrt(det(1 + eps h)) = 1 - (eps^2/4) Sum h^2 is the only k^0 TT term; a gravitating tension would give m^2 = -16 pi G sigma; Proposition 34k.7 removes it: massless  --  averaged volume O(eps^2) = -1/4; EH at k=0: 0; m^2 = -36*pi = -113.1, |m| = 10.63 m_P
+[PASS] P8 residue 32 pi G gives P_t = 16 G H^2/pi = 2H^2/(pi^2 Mbar^2); r = 16 eps; n_t = -2 eps  --  P_t = 16*G*H**2/pi, r = 16*epsilon
+... computing the channels' spectra with test_654's greybody code
+    photons + corrugation (canon)            beta 1.7441  M_Page 0.7972 M_0  t_Page/tau 0.4933  M^2 P 1.0803e-04  tau/tau_GR 0.3469
+    photons + corrugation + graviton         beta 1.7305  M_Page 0.7961 M_0  t_Page/tau 0.4955  M^2 P 1.1186e-04  tau/tau_GR 0.3350
+      ... + one massless neutrino flavour    beta 1.6918  M_Page 0.7928 M_0  t_Page/tau 0.5017  M^2 P 1.9370e-04  tau/tau_GR 0.1935
+      ... + three massless flavours          beta 1.6676  M_Page 0.7907 M_0  t_Page/tau 0.5057  M^2 P 3.5737e-04  tau/tau_GR 0.1049
+    GR: photons + gravitons                  beta 1.4847  M_Page 0.7730 M_0  t_Page/tau 0.5381  M^2 P 3.7475e-05  tau/tau_GR 1.0000
+[PASS] P9 Proposition 41.3 with a helicity-2 channel: beta, M_Page, t_Page and the lifetime  --  beta 1.7305, M_Page 0.7961 M_0, t_Page 0.4955 tau, lifetime 0.3350 of GR's
+[PASS] C1 [control] the composite-only reading fails both GW170817 and PSR B1913+16  --  2.2e-43, 3.2e-282
+[PASS] C2 [control] a gravitating tension makes the TT mode a Planck-mass tachyon  --  m^2 = -113.1 m_P^2
+[PASS] C3 [control] the pair-exchange exponent differs from Newton's  --  7 vs 1
+
+12 checks, 12 pass, 0 fail
+```

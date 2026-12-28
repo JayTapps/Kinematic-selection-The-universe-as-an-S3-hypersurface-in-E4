@@ -708,6 +708,54 @@ what one zero off the line would do, using the Davenport–Heilbronn function as
 a few primes go numerically: 41 prime powers give the first 250 zeros. We also separate what the spheres hold from what
 the two proofs take from global arithmetic.
 
+## F1: The turn, the edge and the two sides of a leaf: time's arrow, heat, horizons, gravity, a black hole's life and Born's rule in flat four-space
+
+Folder: `papers/physics/F1/`. Paper: `papers/physics/F1/paper/F1.md`. Concept DOI: 10.5281/zenodo.25722577 (https://doi.org/10.5281/zenodo.25722577).
+
+Take space to be flat Euclidean four-space with no time in it, and matter on one closed hypersurface, the leaf, whose
+advance along its normal becomes time under Osterwalder–Schrader reconstruction. Three things the leaf does organise
+this paper: it advances, it turns in the plane of its advance, and it has an edge for each observer and two sides.
+
+The four curvature integrals of a leaf of any shape are moved by one $2\times2$ matrix of determinant one. It is a shear
+only in flat space, and only there is the advance one-way, topological and the same at every size. An observer is warm
+exactly when the path closes, and a horizon's temperature follows from its shape with no symmetry assumed: an empty
+horizon is round, no convex horizon is warmer than $1/\sqrt{4\pi A}$, and a horizon and the whole leaf obey one
+temperature law. The energy an observer sees is written on the edges of the leaf's shadow. This gives Thorne's hoop
+conjecture for a leaf at rest, for any matter, with Tod's constants, and a leaf at rest for every observer is round.
+One sum of zero-point energies gives both terms of the metric's action, the quarter turn gives its sign, and the
+area's hold on the metric is cancelled by the fluctuations exactly when the leaf has three dimensions, which makes the
+graviton massless. A black hole's life is one number, the throat's curvature over the wall. With both of gravity's
+quanta counted, the radiation turns at $0.796$ of the first mass, the light alone never turns, and the logarithm in the
+entropy has the coefficient $\frac{71}{30}$. The two sides give Born's rule as a theorem, no other pairing, two
+statistics on a closed leaf, and a bound between gravity's collapse energy and its entangling rate that no experiment
+can evade, with a $45°$ rule for when gravity's noise forbids entanglement.
+
+## F6: No singularity anywhere: one wall, and the four places where general relativity breaks down
+
+Folder: `papers/physics/F6/`. Paper: `papers/physics/F6/paper/F6.md`. Concept DOI: 10.5281/zenodo.25722581 (https://doi.org/10.5281/zenodo.25722581).
+
+General relativity breaks down in four places: at the Big Bang, at the centre of a collapsing star, at the naked centre of some dust clouds, and at the last moment of an evaporating black hole. In each a density, a curvature or a temperature becomes infinite.
+
+In kinematic selection matter lies on one three-dimensional leaf in flat Euclidean four-space, and the leaf has no wavenumber above a wall $\Lambda$. The wall is what gives Newton's constant, $G\Lambda^2 = 6\pi$. We follow the leaf through all four places and find that the same wall stops each one.
+
+It caps the density at $\sigma = \Lambda^4/16\pi^2$. We show that the cap follows from the leaf's shape alone, with the same constant. Then nothing small can close. Whatever its shape, matter cannot make a horizon with a mass below $1/2G\Lambda$, about 2.5 micrograms, and no closed universe is smaller than a round one of radius $1/\Lambda$.
+
+So the universe has a smallest size, and it is born round because no other shape fits. A falling star crosses its horizon with a first law and a growing entropy. The naked cloud passes its own centre and comes out again, and the density cap is reached only behind a horizon. A hole ends in a final burst at a temperature of $\Lambda/2\pi$, which is also the temperature of the smallest universe.
+
+## F7: The nine fourths: one number in four fields, and why it belongs to three dimensions
+
+Folder: `papers/physics/F7/`. Paper: `papers/physics/F7/paper/F7.md`. Concept DOI: 10.5281/zenodo.25722583 (https://doi.org/10.5281/zenodo.25722583).
+
+The number $\frac94$ turns up in four places that have nothing to do with each other. It is the least stiffness that a three-dimensional leaf in flat four-space can have if its ripples are to make gravity, in Planck units. It is the scale of the information metric on the ways to place that leaf. It is where counting the leaf's modes and adding up their energies agree about Newton's constant. And it is the exponent of matrix multiplication, proved this autumn.
+
+In each place the calculation can be done in any dimension, and in each it is only at three that the pieces fit. We put the four together and ask why.
+
+We find two reasons. First, the leaf has two ceilings on its density. One is where its measure fails and the other is how sharply its shape can bend. Their ratio in $d$ dimensions is $(2d - 3)(d + 1)^2/48$, which is one at $d = 3$ and nowhere else. Setting the two equal gives Newton's constant and $\frac94$ in one line.
+
+Second, the ladders $d^2/(d + 1)$ and $d^2/4$, which cross at $\frac94$, belong to one space. The first is the scale of the space of placements and the second is its lowest note. Measured in its own metric, the lowest note is $(d + 1)/4$, which is one only at $d = 3$.
+
+Three more quantities behave in the same way: one from the count, one from the energy of a shared bit, and one from the current through a star of wires. Each of the five is one in three dimensions and in no other.
+
 ## G2: The price of a shared bit is the energy of a hypersurface: Euclidean tensor prices and the Steiner ladder in four dimensions
 
 Folder: `papers/physics/G2/`. Paper: `papers/physics/G2/paper/G2.md`. Concept DOI: 10.5281/zenodo.25300589 (https://doi.org/10.5281/zenodo.25300589). Also on aiXiv 2612.06085 (https://aixiv.online/abs/2612.06085); Hexagon hexagon:2612.03025 (https://hexagonmath.org/abs/2612.03025); alphaXiv (https://www.alphaxiv.org/abs/2612.shared-bit-price-hypersurface-energy).
@@ -768,6 +816,18 @@ We show that the three hints are one number. The two data sets disagree about th
 The supernovae are separate. With the offset removed, a rolling field with $w \ge -1$ supplies 72 to 90 per cent of what they gain from evolving dark energy.
 
 The leaf's radius today is above $2.7\times10^{62}$ Planck lengths, or $1.7\times10^{62}$ with the offset removed, and the neutrino bound moves from 0.098 to 0.196 eV. Gravitational waves from inflation have $r = 16\varepsilon$, as large as the inflaton makes them. Whatever the inflaton, their spectrum cannot rise with frequency, because that would need the same $w < -1$ that is excluded today.
+
+## P13: What would show it wrong: fifteen tests of one leaf in flat four-space, and a new one from the first black holes
+
+Folder: `papers/physics/P13/`. Paper: `papers/physics/P13/paper/P13.md`. Concept DOI: 10.5281/zenodo.25722579 (https://doi.org/10.5281/zenodo.25722579).
+
+Kinematic selection has one postulate: matter lies on its own proper-time level sets in a flat Euclidean four-space with no time in it. Its gravity has no free parameter. This paper collects what would show it wrong.
+
+We list fifteen observations that it excludes, with the present limit on each and the experiment that comes next. They range from an open universe, or one that will fall back on itself, to a neutron electric dipole moment. We then ask what each would take down. The programme derives 57 things that standard physics assumes, and all of them rest on five parts of one stage: the closed leaf, its advance, a quarter turn, one field under one wall, and a positive measure. So no failure is local. A neutron moment from the strong force, for example, would also undo the origin of the Born rule.
+
+One test is new. Here the metric is made by one scalar field, and a black hole radiates that field beside the two graviton polarisations. For a hole hot enough to emit every known particle, gravity's part comes to 1.8 per cent of theirs, twenty times what general relativity has. If black holes dominated the universe before the light elements formed, they left dark radiation $\Delta N_{\rm eff} = 0.053$ to $0.113$, with no new particle and nothing to adjust. General relativity gives at most $0.006$. The present limit is $0.107$, so the heaviest such holes are already disfavoured.
+
+We also correct a number that is easily misread: a hole of this kind evaporates in 0.34 of the usual time only if it is colder than every neutrino mass. For one ending today the factor is 0.89.
 
 ## P14: One light cone in four places: an expanding leaf, crossing shells, Buchdahl's bound and the translations of null infinity
 
