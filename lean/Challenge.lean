@@ -19,12 +19,6 @@ import Challenge.MATheorem86
 import Challenge.MATheorem91
 import Challenge.MACor92
 import Challenge.MAProp93
-import KS.MA.TheoremA5Sig
-import KS.MA.Symbol
-import KS.MA.SymbolProlong
-import KS.MA.Shells
-import KS.MA.PolyForms
-import KS.MA.Chiral
 import Challenge.MBProp515
 import Challenge.MBProp518
 import Challenge.MBCor520a

@@ -1,0 +1,161 @@
+# P12 run log — final run, 2026-12-28
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| p12_checks | 19 | 19 | 0 | 0 | 64 s |
+| p12_figure | 0 | 0 | 0 | 0 | 37 s |
+| p12_supernovae | 0 | 0 | 0 | 0 | 1 s |
+| test_303_master_brief_checked | 24 | 24 | 0 | 0 | 2 s |
+| test_322_ks_cosmology_refit | 6 | 6 | 0 | 0 | 20 s |
+| test_613_closed_leaf_cosmology | 9 | 9 | 0 | 0 | 2 s |
+| test_653_the_tension_does_not_gravitate | 12 | 12 | 0 | 0 | 2 s |
+| test_669_action_to_einstein | 8 | 8 | 0 | 0 | 36 s |
+| test_681_row73_fnl_from_the_lift | 7 | 7 | 0 | 0 | 3 s |
+
+Total: 85 checks, 0 failures.
+
+```
+################ p12_checks.py   (exit 0, 64 s)
+[PASS] P1: distances against CAMB 4.2e-07; evolving w gains 8.08 (published 8.0), 2.37 sigma, at (-0.44, -1.65); Omega_k = 0.00255, gain 4.48; mnu = -0.130 eV, gain 4.89
+[PASS] P2: best chi^2 with the mass free, s = 0..4: [10.339 10.339 10.317 10.312 10.313]; at fixed mass [15.23 12.17 10.57 10.44 11.77]; cosines with the shift {'Ok': -0.9136, 'mnu': 1.0, 'w0': 0.6321, 'wa': 0.7506}
+[PASS] P3: BAO alone: Omega_m = 0.2972, chi^2 = 10.28. BAO and theta_*: Omega_m = 0.2954, h r_d = 101.65 Mpc, h = 0.6901; omega_m = 0.14068 against omega_bc = 0.14208, so mnu = -0.130 eV (fit -0.130); per unit s, +0.067 eV by (4), fit +0.071
+[PASS] P4: curvature vanishes at s = 2.70, the mass is 0.06 eV at s = 2.59; at s = 2.6 evolving w gains 2.47 (1.06 sigma)
+[PASS] P5: best shift 2.59 (omega_bc = 0.1389 for 0.1421), gain 4.92 = 2.22 sigma; chi^2 left 10.31, BAO alone 10.28
+[PASS] P6: (mnu, Omega_k) for s = 0..4: (-0.130, 0.00255), (-0.063, 0.00160), (0.019, 0.00066), (0.088, -0.00028), (0.154, -0.00120); largest distance from the line 1.0e-04
+[PASS] P7: gain with w >= -1: 0.0000; exponential potential, chi^2 cost at lambda = 0.3, 0.7, 1.1: [np.float64(0.04), np.float64(0.89), np.float64(5.71)]
+[PASS] P8: |Omega_k| < 0.00095 (a_0 > 2.71e+62 Planck lengths); offset removed 0.00228 (1.74e+62); at -0.0045 Delta chi^2 = 30.1
+[PASS] P9: 95% bounds [0.0978 0.0802 0.0678 0.1962] eV
+[PASS] P10: shift needed without z = 0.295: 2.78 (gain 5.3), 0.51: 2.93 (gain 5.9), 0.706: 2.12 (gain 3.1), 0.934: 2.49 (gain 4.2), 1.32: 2.55 (gain 4.7), 1.48: 2.64 (gain 5.1), 2.33: 2.61 (gain 5.0)
+[PASS] P11: CMB alone h = 0.6723; +0.0080 is s = 1.44, evolving w 1.54 sigma, Omega_k = 0.00119
+[PASS] P12: per mode n/(8*pi**2*l**4); summed to n = Lambda l: Lambda**2/(16*pi**2*l**2) = 3/(8 pi G l^2)
+[PASS] P13: P_T/P_zeta at k = 1e-4, 2e-3, 1e-2, 5e-2 per Mpc: 5.0e-07, 2.0e-08, 1.6e-09, 1.7e-11; radiation-era constant 0.8222; Omega_GW h^2 at 1 nHz, 1 mHz, 1 Hz: 1.9e-23, 7.1e-24, 4.4e-24; linear tensors at r = 0.003: 4.3e-18
+[PASS] P14: 60 e-folds before the end r = 0.00301 (16 eps = 0.00308), n_t = -0.000390 (-2 eps = -0.000386); 50 e-folds before the end r = 0.00425 (16 eps = 0.00438), n_t = -0.000555 (-2 eps = -0.000549)
+[PASS] P15: grows for ever at 1.01, 0.99, 0.99 with radiation, and without the term: [True, False, True, False]; Omega_m = 0.294, 3 sqrt3 GM/l = 5831, Omega_L > 2.1e-08
+[PASS] C1: s = -2: gains [13.6 15.4 16.2] against [4.5 4.9 8.1]
+[PASS] C2: omega_b lowered by 2.6 of its own errors: Omega_k = 0.0029, mnu = -0.156
+[PASS] C3: free (w0, wa) gains 8.08 and crosses -1 at z = 0.51
+[PASS] C4: a negative term turns the leaf back, with radiation too
+
+ALL PASS
+
+################ p12_figure.py   (exit 0, 37 s)
+wrote P12_fig1.png
+
+################ p12_supernovae.py   (exit 0, 1 s)
+SKIPPED: give the path of the public supernova data (see the docstring); the paper's run is SUPERNOVA_LOG.txt
+
+################ test_303_master_brief_checked.py   (exit 0, 2 s)
+P1  Theorem 15.1(a'): the exceptional set is real
+  [PASS] K = diag(-2, 1, 0) satisfies all three Codazzi equations at lambda = (1, 4, 9)
+  [PASS] and is not umbilic, while a generic diagonal K fails there
+  [PASS] R = 0, M = (12, 24, -36), det M = -10368 = -8 s^4 t^4 (s+t)^4 at (1, 2)  -- [12, 24, -36]
+  [PASS] the brief's minors mu_i (sum lambda) are all non-zero there, so its rank claim fails  -- [168, 84, -56]
+P2  Remark 34j.9's 31/240 by Euler-Maclaurin
+  [PASS] boundary term -B_4/4! F'''(0) = 1/120 (so 1/(240a) after the 1/(2a))
+  [PASS] on [1, oo): n^3 w(n^2-1) dn = (u^2 + 1) u w(u^2) du exactly
+  [PASS] which gives only N^4 and N^2 terms (the W_0 and W_2 rungs)  -- N**4/2 + N**2/2
+  [PASS] [0, 1] gives 1/4, and 1/(8a) = (1/576 pi^2) int R^2 dV on S^3(a)
+  [PASS] Gaussian wall: the action per unit advance leaves 31/240 after the two rungs  -- 0.12917145, 0.12916786
+P3  the gauge bosons leave G alone
+  [PASS] transverse 1-form multiplicity at frequency m is 2(m^2 - 1) = 2 lambda_m
+  [PASS] one wall on the leaf's level: no N^2 term, finite part -19/120  -- -0.1583396, -0.1583349
+  [PASS] a frequency wall gives -N^2/2 and a rough-Laplacian wall +N^2/2  -- -0.4999908/0.5000092, -0.4999977/0.5000023
+P4  a minimally coupled scalar's well on the de Sitter stack
+  [PASS] the Jost solutions e^(-+n sigma)(n +- tanh sigma) solve the depth-2 Poschl-Teller operator
+  [PASS] G_min(sigma, sigma) - G_conf = sech^2(sigma)/(2n(n^2 - 1)); at the reflection leaf 1/(2n(n^2-1))
+  [PASS] (sigma/2) Delta<|grad f|^2> = (1/8 pi^2 l^4) sum n -> Lambda^2/(16 pi^2 l^2), with sigma cancelling  -- 1.0024875, 1.0006242
+  [PASS] = 3/(8 pi G l^2) with G = 6 pi/Lambda^2; the Einstein-Hilbert rung density is Lambda^2/(8 pi^2 l^2); ratio 1/2
+P5  Prop 42.1's Green function by partial fractions
+  [PASS] sine coefficients are n/(n^2 - 4) for n >= 3 and 0 for n = 1, 2
+  [PASS] divided by 2 pi^2 sin chi it is canon's G(chi)
+P6  Prop 4a.2d's identities
+  [PASS] Identity 3 and Identity 2 hold
+  [PASS] h = sech f turns Identity 3 into Identity 2: cosh^3 . 2 sech^2 . sech = 2
+P7  the collar's slots
+  [PASS] Euclidean Clifford algebra; gamma_5 diagonal
+  [PASS] gamma_4 gamma_a is chirality-diagonal (Dslash_Y and K/2 slots); gamma_4 is off-diagonal (the mass slot)
+  [PASS] on S^3(a), B = Dslash + 3/(2a) has spectrum {(k+3)/a, -k/a}: lopsided, a 3D mass
+P8  a real shape operator carries no CP phase
+  [PASS] real symmetric: det[A, B] = 0 (Jarlskog zero); generic Hermitian: non-zero  -- max real 1.1e-13, min Hermitian 3.62e+00
+
+test_303: ALL PASS
+
+################ test_322_ks_cosmology_refit.py   (exit 0, 20 s)
+P1  the pipeline
+  [PASS] r_d ~ 147 Mpc, z_* ~ 1090; flat LCDM fit to DESI+CMB in range  -- r_d = 147.06, z_* = 1091.9; Omega_m = 0.3031, H0 = 68.66, chi2 = 13.63
+P2  DESI's preference for w0waCDM
+  [PASS] dchi2(flat LCDM -> w0wa) > 4, with w0 > -1 and wa < 0  -- dchi2 = 7.12; w0 = -0.464, wa = -1.607
+P3-P6  the KS window
+  [PASS] the KS window's best fit is its flat edge, chi2 = flat LCDM's (both prior sets)  -- flat: Ok = -9.9e-13, chi2_KS - chi2_LCDM = -2.8e-10; open: Ok = -9.8e-13, chi2_KS - chi2_LCDM = -5.4e-11
+  [PASS] Omega_k = -0.0045 (Remark 5.6's smallest leaf) excluded at dchi2 >= 9 (both sets)  -- flat: dchi2 = 24.88; open: dchi2 = 14.08
+  [PASS] dchi2 = 4 floor at |Omega_k| in (0.001, 0.0025): smallest radius > 1.7e62 l_p, (Lambda a)^2/2 > 2.8e125  -- flat: |Ok| < 0.00121, a > 2.40e+62 l_p, (La)^2/2 > 5.41e+125; open: |Ok| < 0.00226, a > 1.74e+62 l_p, (La)^2/2 > 2.87e+125
+  [PASS] H0 in the KS window equals flat LCDM's to 0.05 km/s/Mpc  -- flat: 68.66; open: 68.95
+
+test_322: ALL PASS
+
+################ test_613_closed_leaf_cosmology.py   (exit 0, 2 s)
+P1  [exact] the tension's stress (w = -1; sweep counts E^4 distance and does not gravitate, see test_653)
+  [PASS] T = -sigma g: p = -rho, w = -1; proper-time sweep -S_E(tau = it) = i S_L
+P2  [exact] the lift is the closed-slice curvature perturbation
+  [PASS] R = 6/a^2 - (4/a^2)(Delta + 3) eps zeta + O(eps^2)  -- R0 = 6/a**2
+P3  [exact] the tensor composite lies above the one-graviton level
+  [PASS] (L+4)^2 - L(L+2) = 6L + 16 > 0; L = 2..10^4
+P4  [exact] the ladder ratio sigma W0/(W2/4piG) = (Lambda a)^2/2
+  [PASS] = (Lambda a)^2/2 = 3 pi a^2
+P5  [exact + numeric] rho_Lambda/sigma = 1/(Lambda l)^2; today's numbers
+  [PASS] identity; sigma/rho_Lambda ~ 1.9e123; Lambda l ~ 4.4e61 (re-posed from 2.5e61)  -- sigma/rho_L = 1.907e+123, Lambda l = 4.367e+61
+P6  [numeric] the leaf's size from the curvature data
+  [PASS] flat at 2.1 sigma; |Omega_k| < 0.00088; a > 2.8e62 l_p; ratio > 7e125 (earlier: 1.74e62, 2.8e125)  -- z = 2.09, |Ok| = 0.00088, a = 2.812e+62, ratio = 7.45e+125; earlier a = 1.742e+62, ratio = 2.86e+125
+P7  [exact] Starobinsky's r against the bound and a 0.001 target
+  [PASS] r = 12/N^2 = 0.0048, 0.0040, 0.0033: below 0.034, above 3 x 0.001  -- [0.0048, 0.003966942148760331, 0.0033333333333333335]
+P8  [exact] the selection rule: two corrugations reach TT level L only from l1 + l2 >= L + 2
+  [PASS] min l1 + l2 = L + 2 for L = 2..60, so n1 + n2 >= L + 4 > sqrt(L(L + 2))  -- L = 2, 3, 10, 60: 4, 5, 12, 62
+P9  [exact] no elementary axion: eps F F is odd under the reflection, and the coupling is a phase
+  [PASS] eps F F odd under x4 -> -x4; the reflected two-point kernel is positive; the coupling is the phase i  -- eps F F = 8*(F01*F23 - F02*F13 + F03*F12)
+run time 1.4 s
+test_613: ALL PASS
+
+################ test_653_the_tension_does_not_gravitate.py   (exit 0, 2 s)
+[PASS] P1 kernel: K = (sigma+c)I gives g = (sigma+c)I, flat; control c0 + c1 x1 curves it   (R = 0; control R = 3*c1**2/(2*(c0 + c1*x1 + sigma)**3))
+[PASS] P2 first-order form gives (sigma + c) delta
+[PASS] P3 null equation: lambda g_ab gives T_kk = 0; fluid gives (rho+p)(u.k)^2; control dust > 0   (T_kk(vacuum) = 0; dust control = 0.582406)
+[PASS] P4(a) free N: H^2 + 1/a^2 = (8 pi G/3)(sigma + rho), sigma gravitates   (constraint = 3*pi*a(t)**3/(4*G) x claim)
+[PASS] P4(b) volume fixed (N a^3 = 1): sigma absent from the a-equation; H^2 + 1/a^2 = (8 pi G/3)(rho + rho_L), rho_L = sigma + C/2pi^2 free   (d(EL)/dsigma = 0: True)
+[PASS] P4(c) lapse fixed (mimetic), N = 1 before varying: sigma stays in the a-equation and C enters as C/a^3
+[PASS] P5 rho_L = 3/(8 pi G l^2) = sigma/(Lambda l)^2
+[PASS] P6 throat: rho = 3/8 pi G l^2, Lambda_eff = 3/l^2, F = rho W0
+[PASS] P7 E^4 sweep sigma*int W0 da is a boundary term in the history; the proper-time sweep is not   (EL(E4) = 0; EL(proper time) = 6*pi**2*sigma*a(t)**2)
+[PASS] P8 det(sigma I + T): first order sigma^3 trT; radiation 0, dust -sigma^3 rho
+[PASS] P9 lapse fixed, tension as the E^4 sweep: sigma absent; H^2 + 1/a^2 = (8 pi G/3)(rho + rho_w) + C/a^3
+[PASS] P10 history in E^4's label: varying N_a gives H^2 + 1/a^2 = (8 pi G/3) rho, sigma absent; control (tension on proper volume) puts sigma back   (constraint = 3*pi*A_**3/(4*G) x claim)
+
+12/12 checks passed
+
+################ test_669_action_to_einstein.py   (exit 0, 36 s)
+      at {tau: 1/3, r: 1/2}: EL_A = 1.06873423803
+      at {tau: -2/5, r: 7/4}: EL_A = 0.963543247054
+PASS  P1 Hilbert: the Euler-Lagrange expressions of sqrt(g) R are -sqrt(g) G^ab (A, B, C, D, two points)
+      lapse equation: H^2 = 8*pi*G*rho(a(lambda))/3 - 1/a(lambda)**2;  proper-volume reading: H^2 = (8*pi*G*(sigma + rho(a(lambda)))*a(lambda)**2 - 3)/(3*a(lambda)**2)
+PASS  P2 the sweep is a total derivative; the lapse gives H^2 + 1/a^2 = (8 pi G/3) rho with sigma absent
+PASS  P3 the reflection leaf's well: Lambda_obs = 3/l^2, S^4(l) solves G + Lambda_obs g = 0, rho_L = sigma/(Lambda l)^2
+PASS  P4 sigma = 9/4, 1/16 pi G = Lambda^2/96 pi^2; the Einstein-Hilbert rung 3 pi a/2G = d(W_1/8 pi G)/da
+PASS  P5 tau = it takes L_E to -L_L (I_E = -i S_L); the Euclidean constraint continues to Friedmann's
+PASS  P6(a) Gauss-Bonnet's Euler-Lagrange expressions vanish identically (FRW minisuperspace)
+PASS  P6(b) R^2 and Ric^2 vary to zero on S^4 and on Euclidean Schwarzschild: GR's vacua are exact
+      nuclear density: R = 4.293e-9 m^-2, Lambda^2 = 7.216e+70 m^-2, R/Lambda^2 = 5.949e-80
+PASS  P6(c) inside matter the correction is O(R/Lambda^2): about 1e-79 at nuclear density
+
+ALL PASS
+
+################ test_681_row73_fnl_from_the_lift.py   (exit 0, 3 s)
+[PASS] P1  the lift r = a e^zeta and the de Sitter slice t = tau + zeta/H: the same graph, the advance's square turned
+[PASS] P2  the in-in integrals with Bunch-Davies modes give Maldacena's bracket; the tau -> 0 divergences cancel   (1/tau0, log, gamma coefficients: 0, 0, 0; B/Maldacena = 1)
+[PASS] P3  squeezed (5/12)(1 - n_s); equilateral +(25/36) eps; folded +(1/12) eps   (squeezed 5*epsilon/2 - 5*eta_V/6, equilateral 115*epsilon/36 - 5*eta_V/6, folded 31*epsilon/12 - 5*eta_V/6)
+[PASS] P4  f_NL^local = 0.0146 at n_s = 0.9649; Starobinsky at N = 55: 0.0158, 0.0159, 0.0158; inside Planck 2018 IX   (0.0146; 0.01577, 0.01594, 0.01579)
+[PASS] P5  KS's own corrections (tension's Born-Infeld form, the wall's R/Lambda^2) enter at (H/Lambda)^2 < 4e-10   ((H/Lambda)^2 < 4.0e-10, ratio to f_NL^equil 2.5e-08)
+[PASS] C1  [control] without vertex 3 the squeezed limit holds but the equilateral moves; without vertex 2 the squeezed breaks   (equilateral shift -10*epsilon/27, squeezed shift without vertex 2 -5*epsilon/8)
+[PASS] C2  [control] a non-Bunch-Davies admixture grows as 1/(k1 + k2 - k3) toward the folded shape; Bunch-Davies has none   (|I| = 10, 100, 1000)
+OVERALL: PASS
+```

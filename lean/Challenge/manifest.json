@@ -13,7 +13,7 @@
   "challenges": [
     {
       "id": "T0-MA-2.3",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MAAdjugate",
       "solution_module": "KS.MA.Adjugate",
       "theorem_names": [
@@ -24,7 +24,7 @@
     },
     {
       "id": "T1-MA-2.4",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MAAdjugateDiff",
       "solution_module": "KS.MA.AdjugateDiff",
       "theorem_names": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "T1-MA-ThmA1",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MATheoremA1",
       "solution_module": "KS.MA.TheoremA",
       "theorem_names": [
@@ -48,7 +48,7 @@
     },
     {
       "id": "T1-MA-ThmA2",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MATheoremA2",
       "solution_module": "KS.MA.TheoremA",
       "theorem_names": [
@@ -58,7 +58,7 @@
     },
     {
       "id": "T1-MA-ThmA3",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MATheoremA3",
       "solution_module": "KS.MA.TheoremA",
       "theorem_names": [
@@ -69,7 +69,7 @@
     },
     {
       "id": "T1-MA-ThmA5",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MATheoremA5",
       "solution_module": "KS.MA.TheoremA",
       "theorem_names": [
@@ -81,7 +81,7 @@
     },
     {
       "id": "T1-MA-ThmA5Sig",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MATheoremA5Sig",
       "solution_module": "KS.MA.TheoremA5Sig",
       "theorem_names": [
@@ -92,7 +92,7 @@
     },
     {
       "id": "T3-MA-Lem41",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MALemma41",
       "solution_module": "KS.MA.Symbol",
       "theorem_names": [
@@ -116,7 +116,7 @@
     },
     {
       "id": "T3-MA-ThmB",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MATheoremB",
       "solution_module": "KS.MA.Symbol",
       "theorem_names": [
@@ -136,7 +136,7 @@
     },
     {
       "id": "T3-MA-Cor42",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MACor42",
       "solution_module": "KS.MA.Symbol",
       "theorem_names": [
@@ -157,7 +157,7 @@
     },
     {
       "id": "T3-MA-Lem73",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MALemma73",
       "solution_module": "KS.MA.Shells",
       "theorem_names": [
@@ -172,7 +172,7 @@
     },
     {
       "id": "T3-MA-Prop76",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MAProp76",
       "solution_module": "KS.MA.Shells",
       "theorem_names": [
@@ -193,7 +193,7 @@
     },
     {
       "id": "T1-MA-Prop8.1",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MAProp81",
       "solution_module": "KS.MA.PolyForms",
       "theorem_names": [
@@ -215,7 +215,7 @@
     },
     {
       "id": "T3-MA-Prop82",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MAProp82",
       "solution_module": "KS.MA.PolyForms",
       "theorem_names": [
@@ -234,14 +234,13 @@
     },
     {
       "id": "T3-MA-Thm86",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MATheorem86",
       "solution_module": "KS.MA.PolyForms",
       "theorem_names": [
         "KS.Challenge.ma_theorem86_rivertz_span_W"
       ],
       "definition_names": [
-        "KS.Defs.CurvJet3",
         "KS.Defs.jetW",
         "KS.Defs.relabelJet",
         "KS.Defs.rivertzR1",
@@ -252,7 +251,7 @@
     },
     {
       "id": "T3-MA-Thm91",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MATheorem91",
       "solution_module": "KS.MA.Chiral",
       "theorem_names": [
@@ -275,7 +274,7 @@
     },
     {
       "id": "T3-MA-Cor92",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MACor92",
       "solution_module": "KS.MA.Chiral",
       "theorem_names": [
@@ -292,7 +291,7 @@
     },
     {
       "id": "T3-MA-Prop93",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MAProp93",
       "solution_module": "KS.MA.Chiral",
       "theorem_names": [
@@ -308,7 +307,7 @@
     },
     {
       "id": "T3-MA-ThmC23",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MATheoremC23",
       "solution_module": "KS.MA.SymbolProlong",
       "theorem_names": [
@@ -326,7 +325,7 @@
     },
     {
       "id": "T3-MA-Prop71",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MAProp71",
       "solution_module": "KS.MA.Shells",
       "theorem_names": [
@@ -344,7 +343,7 @@
     },
     {
       "id": "T3-MA-Thm78",
-      "status": "draft",
+      "status": "active",
       "challenge_module": "Challenge.MATheorem78",
       "solution_module": "KS.MA.Shells",
       "theorem_names": [

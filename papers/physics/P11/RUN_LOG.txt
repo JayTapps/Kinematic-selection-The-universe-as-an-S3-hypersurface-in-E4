@@ -1,0 +1,134 @@
+# P11 run log — final run, 2026-12-28
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| p11_checks | 14 | 14 | 0 | 0 | 5 s |
+| test_3017_items_6_to_13 | 9 | 9 | 0 | 0 | 1 s |
+| test_3019_ext6_cubic_AF_and_mellin | 7 | 7 | 0 | 0 | 1 s |
+| test_3073_twistors_soap_bubbles | 27 | 27 | 0 | 0 | 7 s |
+| test_3090_modular_mutual_info_odd_spheres | 8 | 8 | 0 | 0 | 1 s |
+| test_627_zeta_tt_count | 5 | 5 | 0 | 0 | 1 s |
+| test_660_the_gap_harmonics | 11 | 11 | 0 | 0 | 2 s |
+
+Total: 81 checks, 0 failures.
+
+```
+################ p11_checks.py   (exit 0, 5 s)
+[PASS] P1: after the poles, the logarithm, the constant and the linear term, the remainder is below 4.67 u^2 for h = 0..3 (zero for h = 0, 1)
+[PASS] P2: counts [0, 1, 10, 35, 84] for h = 0..4
+[PASS] P3: L_X g = -2(b.x) g on the leaf; rank of the ten fields 10
+[PASS] P4: RP^3: 1 = b_0 - b_1; flat T^3: coefficient of ln u is 1.00000000, so the count is -2 = 1 - 3
+[PASS] P5: powers in the slope, odd d: {3: 1, 5: 2, 7: 3, 9: 4, 11: 5, 13: 6}; d = 1 has count -1, a logarithm; even d = 2..8: every Z_d(-2k), k = 0..8, non-zero
+[PASS] P6: exponent at u = 0.8, 1.6, 2.6: d = 3: 4.0, 4.0, 4.0; d = 1: 1.513, -3.341, -0.6996; d = 2: 9.674, 7.526, 6.826; d = 4: 26.54, 20.82, 19.18; d = 5: 5.066, 3.148, -0.6992; d = 7: 5.848, 2.371, 0.0353; light: 1.951, 0.3393, 0.02131
+[PASS] P7: I_1, I_2 and the slope of I_1 in closed form, to 5.4e-37
+[PASS] P8: convex in ln u; minimum E(pi) = Gamma(1/4)^8/5120 pi^4 = 0.05986584937; I'(pi) = -0.001899012051; errors 1.4e-42
+[PASS] P9: sum rule to 4.5e-44; Mellin by quadrature to 5.8e-16; poles at -2, -1, 0, 1, 2: [True, False, False, False, True]
+[PASS] C1: coefficient of ln u: minimal 0.49272 (count -1), conformal 6.01e-5
+[PASS] C2: the shape modes count -5: the dilation and the four translations are missing
+[PASS] C3: sigma_2 misses by 7.6e-6; without s^2 - 1 the Mellin identity fails by a factor 8 at s = 3
+[PASS] P10: distance is mass: largest difference 5.0e-38
+[PASS] P11: a chain of five positions shares the sum over its links, for all three fields: 1.6e-33
+
+14/14 checks pass
+
+################ test_3017_items_6_to_13.py   (exit 0, 1 s)
+[PASS] P1 Item 6: hyperboloid chord identity and differential inversive distance   (max chord err=8.88e-15, max diff err=6.77e-13)
+[PASS] P2 Items 7 & 8: static star curvature split, -|nabla z|^2/2=-m/r, and det M=0 seam at rho=bar_rho/3   (max err=1.19e-12, M^th_th(0.7R)=+4.120e-03, M^th_th(x_*)=+0.00e+00, M^th_th(0.95R)=-8.300e-04, M^th_th(1.5R)=-5.926e-04)
+[PASS] P3 Item 9: hard step wall moments M_0=1, M_1=1/2 give sigma G^2=9/4 and 2GM/R=(Lam R)^2=1 at R=1/Lam   (M_0=1, M_1=1/2, sigma*G^2=9/4, 2M_1/M_0=1)
+[PASS] P4 Items 10 & 12: S^3 scalar -Delta (n=1..4), TT curl=-n (n=3..5), cubic T(T^2-1), trace duality (n=1..24)   (scalar -Delta=n^2-1, TT curl=-n, Tr_{TT,n}(delta^2 J) == -(1/8) Tr_{scal,n}((B^2-1)(B^2-4)) for n=1..24)
+[PASS] P5 Item 11: exact S^3 polynomial integration of W_2^2-3W_1W_3 and O(eps^2) W_1^2-3W_0W_2 ratio a^2   (D1(f0)=0, D1(f1)=0, avg(f_perp (B^2-4) f_perp)=179/3456; a=3/2: c2(D2)/c2(D1)=9/4, a=5/3: c2(D2)/c2(D1)=25/9)
+[PASS] P6 Item 13: E(u)=E(pi^2/u), stationary identity, lemniscatic I'(pi), I''(pi), and pi/1440 sum rule   (inv_err=1.96e-16, stat=3.47e-18, dI'=5.20e-18, dI''=2.60e-18, dSum=8.67e-19)
+[PASS] C1 [control] Smooth/exponential wall weights break Ceiling-Flamm 2 M_1 / M_0 == 1   ((1-u): 2/3, (1-u)^2: 1/2, e^-u: 2)
+[PASS] C2 [control] Replacing (B^2-4) with -Delta fails to kill n=2 mode f_1 and breaks W_2^2-3W_1W_3   (avg(f1 (-Delta) f1)=29/294 != 0, deficit=179/18432 != rhs_bad=59623/1806336)
+[PASS] C3 [control] Off-self-dual u=2 breaks stationary identity and sigma_2 breaks pi/1440 sum rule   (stat(u=2)=4.825e-02, |sum(sigma_2) - pi/1440|=7.571e-06)
+
+ALL PASS
+
+################ test_3019_ext6_cubic_AF_and_mellin.py   (exit 0, 1 s)
+[PASS] P1 Reilly / MA Lemma 4.6(2) pairing on non-zonal finite dent: avg(det L_zeta) == (1/3) avg(zeta sigma_2(L_zeta))   (avg(zeta)=0, avg(det L_zeta)=16057/3456000, (1/3) avg(zeta s2)=16057/3456000)
+[PASS] P2 Exact all-orders W_1^2 - 3 W_0 W_2 identity at finite amplitude (a=3/2)   (def2=92431489/163840000, rhs=92431489/163840000)
+[PASS] P3 Ferus-potential skewness pairing on z=x0^2-1/4: tr(L_phi)=(1/2)sigma_2(L_z) and avg(det L_z)=-(2/3)avg(phi(B^2-4)z)   ((B^2-4)z=5z on S^3: True, avg(det L_z)=5/64, rhs=5/64, avg(det L_-z)=-5/64)
+[PASS] P4 Modular inversion E(u)=E(pi^2/u) and completed-zeta Mellin identity pi^{-s} M[E](s)=(1/8)(s^2-1)Lambda(2+s)Lambda(2-s)   (inv_err=1.54e-16, dir_vs_lam=5.14e-16, quad_vs_lam=7.19e-16)
+[PASS] C1 [control] Omitting quartic term def1^2/9 or flipping cubic sign breaks finite-amplitude def2 identity   (res(no_quartic)=2093809/163840000, res(bad_cubic)=-433539/1024000)
+[PASS] C2 [control] Perturbed Ferus potential (+x0^2/4) breaks tr(L_phi)=(1/2)sigma_2(L_z) and skewness pairing   (L2_err^2=17/32, avg(det L_z)=5/64 != rhs_bad=-5/192)
+[PASS] C3 [control] Omitting (s^2-1) or shifting Lambda(2-s)->Lambda(s) breaks Mellin identity (>10% error)   (min_rel_err(no s^2-1)=0.810, min_rel_err(Lambda(s))=0.394)
+
+ALL PASS
+
+################ test_3073_twistors_soap_bubbles.py   (exit 0, 7 s)
+==============================================================================
+VERIFICATION SUITE: TWISTORS, CORRUGATED CR MATRICES, SOAP BUBBLES,
+HURWITZ D4 FOAM, ALL-HELICITY E4/E2 INFORMATION, EIBI-NMG, FLAMM & KERR
+==============================================================================
+[PASS] P1a (Soap film intrinsic Skyrme strain & Jacobi operator): Ric = -K^2 = -D, R = -|K|^2 = -sig1(D), sig2(D) = |G|^2
+[PASS] P1b (Soap film DeWitt spacelike & never TT-admissible): G_DW(K,K) = +|K|^2 > 0 (spacelike), T_1(K) = -K (indefinite on U_-)
+[PASS] P2a (Double bubble Noether/Young-Laplace lock): W0_total = 4*V_db = pi*(9*sqrt(3) + 16*pi)/6
+[PASS] P2b (Double bubble W2 ridge == [M7] IBP & W3 == 2pi^2): W2_outer = pi*(-sqrt(3) + 8*pi), W3_outer = 2*pi^2
+[PASS] P2c (Double bubble J crosses [M1] 4pi^2 gap while QB, QA > 1): J/(2pi^2) = 5/3 + sqrt(3)/pi ~ 2.217996 > 2, QB=1.1891, QA=1.3598
+[PASS] P3a (Exact twistor quarter-turn (X + (delta + it)N)pi = (X + delta N + t V(z))pi): V(z) = J_+(z)N purely tangent, unit, stereographic S^2 at N = e_4
+[PASS] P3b (Twistor Levi matrix Gudermannian angle & eigenvalues): det = -1/4, eigs = +/- (1/2)e^{+/-eta}, mixing angle tan(phi)=e^eta <=> gd(eta) = 2*phi - pi/2
+[PASS] P3c (3D Penrose twistor operator & cross-chirality height equations on Row 37): P_a psi = +/- (1/2)(K^tf e_a).psi; cross-chirality gives nabla u = -K W, nabla W = u K
+[PASS] P3d (Twistor-fiber averages, variance, DeWitt cone, & [M6] Kubota flux): div V=0, curl V=s T1 V, mean=2/3 sig1, Var=2/15|K^tf|^2, R=3/2 avg|curl|^2-3/4 avg|LVg|^2, Kubota=2/3 sig2
+[PASS] P4a (Finite-slope corrugated twistor Levi matrix & Born-Infeld factor): L_HV = -i/2, det(L_unit) = -1/4 identically; L_HH = -kap*sin^2(theta)/(4(1+s^2)^{3/2})
+[PASS] P4b (Corrugated CR density matrix & BOTH helicities h_R z^2 + h_L conj(z)^2 on flat CP^1): tr=1, det=w(1-w)sin^2, -V^T S^tf V = -2/(1+|z|^2)^2 [h_R z^2 + h_L zb^2], Var = (4/15)(h_+^2+h_x^2)
+[PASS] P4c (Corrugated Penrose field effective kinetic action): <g_N^{ij} d_i phi d_j phi> = (delta^{ij} - S_eff^{ij}) d_i phi d_j phi + tr(S_eff)(d_N phi)^2
+[PASS] P5 (Eddington-Born-Infeld J_{-1/beta} == BHT 3D New Massive Gravity == Heron): beta^1: R/4, beta^2: -(1/4)(|Ric|^2 - 3/8 R^2) = -(1/8)Heron(M), beta^3: -prod(m_i+m_j-m_k)/16
+[PASS] P6a (General-d Bohmian quantum potential & Fisher ladder E[Q] = (d/4)rung(d)sinh^2 r): Q_Bohm = (d/4)((d+2)u^2 - 4cosh(r)u - (d-2)); u_b^2 sin^2 chi = sin^2 theta
+[PASS] P6b (S^3 polynomial mean E[x]=b(3-b^2)/2 & sharp Heisenberg-CR saturating 9/4 = rung(3)): sharp(b=0.01)=2.25015 -> 9/4=rung(3); b->1^- gives 81/16=rung(3)^2
+[PASS] P7a (Hurwitz D4 = 12 FCC + 6 fwd + 6 bwd; 120-deg Plateau foam in 4D & 3D): 24-cell (96 ridges) & 3D FCC rhombic dodecahedron both have exact 120-deg dihedral angles
+[PASS] P7b (24 Hurwitz units Hopf-project onto 6 octahedron vertices with mult 4): Exact match between 6 forward 45-deg crossing bonds and Hopf image of 24 Hurwitz units
+[PASS] P7c (One-line analytic proof of Row 163 Hurwitz Wilson-fermion obstruction): spec(A) = -sqrt(2)C +/- sqrt(4 r^2 C^2 + 2|S|^2) => indefinite for every r whenever |S| > 0
+[PASS] P8a (Exact E4/E2 modular formulas for s = 0, 1, 2 inter-leaf information): max modular err = 2.5944e-38
+[PASS] P8b (Spin-2 I^(2) matches -5 ln u & -(1/2)ln det(2 P1|_TT) from [M4]; Row 40 kills ln u): M4 lock err=1.6667e-14, Row 40 zero-log err=3.4444e-13
+[PASS] P9a (Flamm throat twistor Levi trace == kappa_Hawking = 2pi T_H in radial plane): tau(2M, theta) = (1 + 3 cos^2 theta)/(16M); radial=1/(4M)=kappa_H, 4:1 anisotropy
+[PASS] P9b (Exact Kerr shear beta_max=a/r_+, golden ratio at extremal, & equatorial E^3 slope <= 1): beta_max = a/r_+ <= 1; extremal lam_+ = phi^2; (dR_eq/ds)^2 = (1 - M a^2/r^3)^2 <= 1
+[PASS] P9c (Row 80: Smooth E^4 (k=1,2) embedding of extremal Kerr horizon pole->equator): pole jet (a3=-1/24, c2=1/4) matches K_hor=-1/2; ODE reaches equator psi=2.65257 rad
+[PASS] C1 (Control: wrong DeWitt sign breaks Flamm curl/shear balance): sum |K|^2 + (tr K)^2 != 0 on Flamm (R = 0 needs minus sign)
+[PASS] C2 (Control: physical I^(2) without 6 Killing modes breaks pure modularity): discrepancy = 0.43624 (= 3|ln(1-e^-2)|)
+[PASS] C3 (Control: hypercubic Z^4 is 90-deg non-Plateau & its r=1 link IS a projector): Z^4 adjacent dot=0 (90 deg, not 120 deg); g4(1-g4) has clean projector eigs {0, 0, -2, -2}
+[PASS] C4 (Control: axisymmetric E^3 extremal Kerr horizon violates (dR/ds)^2 <= 1): max (dR_circ/ds)^2 in E^3 = 27/16 = 1.6875 > 1 (fails E^3, passes E^4)
+==============================================================================
+SUMMARY: 27/27 PASS, 0 FAIL
+==============================================================================
+
+################ test_3090_modular_mutual_info_odd_spheres.py   (exit 0, 1 s)
+[PASS] P1 Self-dual E(u)=E(pi^2/u), E'(pi)=0, lemniscatic I'(pi), I''(pi) via Gamma(1/4)^8, & pi/1440 sum rule -- inv_err=1.15e-48, stat_err=0.0, sr_err=1.04e-53
+[PASS] P2 Completed-zeta Mellin pi^(-s) M[E](s) = (1/8)(s^2-1) Lambda(2+s) Lambda(2-s) & weight-3/2 S^3 heat-trace stopping -- max_mel_err=3.34e-52, S^3 heat-trace err(t=0.2)=1.07e-50
+[PASS] P3 Massive S^3 free energy F(nu), KPS F(i/2) = ln(2)/8 - 3 zeta(3)/(16 pi^2), & exact harmonic-sum bridge -- F_err=0.0, F(i/2)_err=1.67e-52, bridge_err=1.84e-38
+[PASS] P4 Markov screening rho_{AC|B} = 0 & middle conditional variance = 2 sinh(n d1) sinh(n d2) / sinh(n(d1+d2)) -- rho_cond=0, two-leg exact match=True
+[PASS] P5 Odd-sphere Eisenstein tower Casimir energies S^3..S^9: 1/240, -31/60480, 289/3628800, -317/22809600 -- computed={1: 1/240, 2: -31/60480, 3: 289/3628800, 4: -317/22809600}
+[PASS] C1 [control] Fermi negative control: replacing Bose coth by Fermi tanh fails scalar F(0.5) by > 10% -- F_Bose(0.5)=-0.0553506, F_wrong(0.5)=-0.0219445, rel_diff=0.6035
+[PASS] C2 [control] Off self-dual point (u = 2.0 != pi) breaks stationarity E'(2.0) != 0 -- E'(2.0) = -0.0965064 != 0
+[PASS] C3 [control] Breaking r_13 = r_12 r_23 produces nonzero conditional correlation rho_{AC|B} != 0 -- rho_{AC|B}(broken) = -0.078259
+
+SUMMARY: 8/8 checks passed.
+
+################ test_627_zeta_tt_count.py   (exit 0, 1 s)
+[PASS] P1 TT: sum_{n>=3} 2(n^2 - 4) regularised = +10   (10.0)
+[PASS] P2 im K exact part: sum_{n>=3} n^2 regularised = -5   (-5.0)
+[PASS] P3 im K coexact part: sum_{m>=3} 2(m^2 - 1) regularised = -5; im K = -10; Sym^2_0 = TT + im K = 0   (-5.0)
+[PASS] P4 scalar shape modes n >= 3: -5 = -dim ker(Obata's trace-free Hessian); all scalars and all 1-forms count 0   (scalars 0.0, 1-forms 0.0)
+[PASS] P5 the TT count is +10 for lambda = n^2 - 1, n(n^2 - 1), n^2 (n^2 - 1)^2/2 (continuation in s); control: an odd power, lambda = n(n + 1), shifts it   (10.0, 10.0, 10.0; control 13.6666666667)
+
+ALL PASS
+
+################ test_660_the_gap_harmonics.py   (exit 0, 2 s)
+      u = 0.7: I - u/240 = 0.37920843681130121;  harmonics = 0.37920843681130121
+      u = 1.0: I - u/240 = 0.120066161077268574;  harmonics = 0.120066161077268574
+      u = 2.0: I - u/240 = 0.00160900367904252001;  harmonics = 0.00160900367904252001
+PASS  P1 shared information = sum over the gap's harmonics of one-leaf free energies (u = 0.7, 1, 2)
+PASS  P1 the k = 0 harmonic is the stage operator: -(1/2)F(0) = -zeta(3)/8 pi^2
+PASS  P2 §86.4's sigma_3 remainder = -sum_k R1(pi k/u)
+PASS  P3 the Stefan-Boltzmann term is the volume rung summed over harmonics: (pi^4/6) zeta(-3) = pi^4/720
+PASS  P4 R1 is a sum over windings; harmonic k at winding w is k^3 g(kw,u) e^{-2 pi^2 kw/u}; regrouped, sigma_3(m)
+PASS  P5 the correlation multiplies along the advance: r13 = r12 r23
+PASS  P5 the outer leaves are independent given the middle one: I(A;C|B) = 0
+PASS  P6 forward x backward factor gives the conditional variance
+PASS  P6 and the conditional mean
+PASS  P7 the variance is 2 sinh(n d1) sinh(n d2)/sinh(n(d1 + d2))
+PASS  P7 it vanishes at either end
+
+ALL PASS
+```

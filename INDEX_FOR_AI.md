@@ -743,6 +743,163 @@ star says why: Zhou's objective is the star's length less the power dissipated b
 fixes at $d - 2$, so it is the length less the effective resistance only when that total is one. The identities are checked
 numerically on non-round hypersurfaces from their fundamental forms and intrinsic metrics alone.
 
+## P11: A logarithm for every rigid motion: what two positions of a closed universe share in light and in gravity, and a near–far duality that only three dimensions allow
+
+Folder: `papers/physics/P11/`. Paper: `papers/physics/P11/paper/P11.md`. Concept DOI: 10.5281/zenodo.25716953 (https://doi.org/10.5281/zenodo.25716953).
+
+Take a closed universe as one round three-sphere, the leaf, advancing through flat Euclidean four-space. The free scalar field of that four-space takes values on the leaf at each position, and an earlier paper computed the information two
+positions share. Its short-distance expansion stops after three terms, and near and far separations are paired exactly.
+
+We ask the same of light and of gravitational waves. One number decides the answer: the number of modes on the leaf, counted with zeta regularisation. We prove that it is the coefficient of a logarithm in what two positions share, and also decides whether the entropy of a single position depends on a choice of units.
+The count is 0 for the scalar, 1 for light and 10 for gravitational waves. It is the number of symmetry transformations that do nothing to the field. For light that is the constant gauge
+transformation. For gravity it is the ten rigid motions of flat four-space, which appear on the leaf as its ten conformal motions.
+
+The near–far pairing holds for the scalar only, and only on a three-sphere: we prove that among the spheres in flat space of every dimension it needs $d = 3$. Its fixed point is the separation at which the temperature set by the gap equals the leaf's own temperature
+$1/2\pi a$. The scale-free slope has its single minimum there, with a value given by $\Gamma(\tfrac14)$, and its Mellin transform is a symmetric product of two completed Riemann zeta functions.
+
+## P12: Three hints, one number: DESI DR2 and the CMB against a closed universe with a fixed cosmological constant
+
+Folder: `papers/physics/P12/`. Paper: `papers/physics/P12/paper/P12.md`. Concept DOI: 10.5281/zenodo.25716955 (https://doi.org/10.5281/zenodo.25716955).
+
+In kinematic selection the universe is one round three-sphere, the leaf, advancing through flat Euclidean four-space. Its cosmology has little freedom: space is closed, a positive cosmological term is required and has $w = -1$ exactly, and dark energy can evolve only through an ordinary field, whose $w$ never falls below $-1$. The DESI DR2 distances with the cosmic microwave background (CMB) lean the wrong way on every count: slightly open space, a $w$ that was below $-1$, and a neutrino mass below the floor set by oscillations.
+
+We show that the three hints are one number. The two data sets disagree about the density of matter, by 2.2 standard deviations. We prove that the neutrino hint is exactly this disagreement. Lower the CMB's density of baryons and cold dark matter by 2.6 of its errors, 2.2 per cent, and the curvature hint vanishes, the neutrino mass returns to 0.06 eV, and the evolving-$w$ preference falls to noise. What is left fits as well as the DESI distances alone. So this cosmology predicts that the three hints go together, along a line we give.
+
+The supernovae are separate. With the offset removed, a rolling field with $w \ge -1$ supplies 72 to 90 per cent of what they gain from evolving dark energy.
+
+The leaf's radius today is above $2.7\times10^{62}$ Planck lengths, or $1.7\times10^{62}$ with the offset removed, and the neutrino bound moves from 0.098 to 0.196 eV. Gravitational waves from inflation have $r = 16\varepsilon$, as large as the inflaton makes them. Whatever the inflaton, their spectrum cannot rise with frequency, because that would need the same $w < -1$ that is excluded today.
+
+## P14: One light cone in four places: an expanding leaf, crossing shells, Buchdahl's bound and the translations of null infinity
+
+Folder: `papers/physics/P14/`. Paper: `papers/physics/P14/paper/P14.md`. Concept DOI: 10.5281/zenodo.25716965 (https://doi.org/10.5281/zenodo.25716965).
+
+In kinematic selection the universe is one round three-sphere, the leaf, advancing through flat Euclidean four-space. No measurement made on one position of the leaf can say where the next one sits. This freedom of placement is five numbers: a growth $A$ and a shift $b$ of the centre, combined in the advance $N = A - b\cdot x$ of each point.
+
+These five numbers form a Minkowski space, although nothing in four-space is Lorentzian. We show that its light cone does the work in four places usually treated apart. A growing leaf never crosses its own past exactly when $(A, b)$ is timelike. Szekeres shells do not cross on the same condition. A uniform star exists exactly when its pair is timelike, and Buchdahl's bound is the light cone itself. At null infinity the pair is a translation, and its length is the spacetime interval. In every case the squared length is a curvature: that of the sphere rescaled by its own advance.
+
+In a star the two parts have a meaning. Growth is the inertial density $\rho + p$ and shift is the gravitating density $\rho + 3p$. The star's speed in this space is $\beta = (1 + 3w)/3(1 + w)$ at its centre, where $w = p/\rho$: $\tfrac13$ for dust, $\tfrac12$ for radiation, $\tfrac23$ for the stiffest causal matter, $1$ at Buchdahl's bound. A universe filled with the same matter expands as $t^{1-\beta}$ while its curvature is negligible.
+
+On a smooth leaf, four separate principles pick the same history: the centre at rest. Mass tilts the leaf and forces matter to slip along it. With lumps, then, the leaf is the matter's rest frame as nearly as the lumps allow, and not exactly.
+
+## P1: Charge on a closed leaf: Maxwell and gravitoelectromagnetism as one split, no net monopole or NUT charge, and why a neutral universe has three colours
+
+Folder: `papers/physics/P1/`. Paper: `papers/physics/P1/paper/P1.md`. Concept DOI: 10.5281/zenodo.25716887 (https://doi.org/10.5281/zenodo.25716887).
+
+Take space to be one closed three-sphere, the leaf, advancing through flat Euclidean four-space, with time obtained by
+Osterwalder–Schrader reconstruction. We work out what this fixes about charge. Every two-form splits into a part with an
+index along the advance and a part inside the leaf. For electromagnetism the two parts are the electric and magnetic
+fields, and the reconstruction turns only the first. For the leaf's own motion they are the gravitoelectric field and
+frame dragging. Because the leaf is closed, Gauss's law leaves it no net electric charge, and its topology leaves it no
+net magnetic monopole charge and no gravitomagnetic (NUT) charge, by one argument. A weak instanton between two
+positions of the leaf creates $N_c$ quarks and one lepton per generation, with charge $N_cy_Q + y_L$. Both positions
+are neutral, so $N_cy_Q + y_L = 0$: with the measured hypercharges there are three colours, and the proton's charge
+cancels the electron's exactly. The same number is the trace of $B - L$ over three leaf directions and the advance. We
+also give the exact vorticity identity behind frame dragging, checked against Gravity Probe B and LARES-2; the ladder
+by which a closed leaf forbids charge in electromagnetism and a mass dipole in gravity; a ceiling on the energy density
+of any field; and how a uniform Hopf slip can sit on a leaf. A confirmed net charge of the universe would refute the closed
+leaf.
+
+## P2: One lattice for the wall: Hurwitz quaternions, reflection-positive gauge fields and fermions on a closed leaf, and the couplings measured at the cutoff
+
+Folder: `papers/physics/P2/`. Paper: `papers/physics/P2/paper/P2.md`. Concept DOI: 10.5281/zenodo.25716893 (https://doi.org/10.5281/zenodo.25716893).
+
+A physical cutoff has to do three things at once for interacting fields: keep gauge invariance, keep the positivity that
+lets a Euclidean theory be reconstructed in time, and keep one speed of light for every species through loops. A sharp
+momentum cut gives the photon a mass, and a lattice on space alone shifts the speed of light species by species. Among
+four-dimensional lattices we prove that exactly one, the lattice of Hurwitz quaternions, has no invariant tensor through
+rank four beyond those of full rotation symmetry. Its one extra tensor at rank six is totally symmetric, with or without
+parity, so no operator that singles out a direction exists through dimension six, at any loop order, with nothing tuned.
+The first Lorentz violation is of order $(E/\Lambda)^4$, about $10^{-35}$ at the highest cosmic-ray energies. We work on
+a closed three-sphere advancing through flat Euclidean four-space, with the cutoff at
+$\Lambda = \sqrt{6\pi}\,M_{\rm Pl}$. The lattice closes up on the sphere with the advance along a quaternion unit, and
+$SU(N)$ gauge theory on it is reflection positive, with a unique vacuum and a gap at every radius. The overlap Dirac
+fermion on the same lattice is reflection positive for $0 < M_0 < 0.58852587$: the threshold is exact, and positivity is
+checked across the momentum zone and in $SU(2)$ backgrounds. With the leaf in the sum the fermion's positivity survives
+the average over the gauge field, for every gauge group and representation and for every particle at one bare mass: the
+states that would spoil it carry more energy than one point of the leaf can hold. Precision electrodynamics is unchanged at
+any measurable level. The gauge couplings and the Higgs quartic at the cutoff are measured inputs, and we give their
+values. The size of the Yang–Mills gap on a large leaf is left open.
+
+## P4: Strong CP without an axion: $\bar\theta = 0$ from a positive Euclidean measure, no elementary pseudoscalar, and the smallest instanton
+
+Folder: `papers/physics/P4/`. Paper: `papers/physics/P4/paper/P4.md`. Concept DOI: 10.5281/zenodo.25716897 (https://doi.org/10.5281/zenodo.25716897).
+
+The strong force could violate CP through an angle $\bar\theta$, and the neutron's electric dipole moment says that it does
+not, to one part in $10^{10}$. Quantum field theory allows any value. We work where space is flat Euclidean four-space, matter
+sits on a closed three-sphere advancing through it, and time is obtained by Osterwalder–Schrader reconstruction. Field
+configurations of the four-space are then the physical objects and their weights are probabilities. Reflection positivity,
+which reconstruction needs, holds at every $\bar\theta$. Positivity of the weights does not: with the weak force switched off
+it holds only at $\bar\theta = 0$. We prove this at a finite cutoff, for overlap quarks on the Hurwitz lattice, in every
+gauge field and for every positive Higgs profile. The Kobayashi–Maskawa phase survives, since it enters only through the
+weak force. The same condition removes every elementary pseudoscalar that couples to $F\tilde F$ or to a quark's mass: the
+Peccei–Quinn field of the KSVZ and DFSZ axions, and the CP-odd Higgs particle of a second doublet. Composite ones such as
+the neutral pion are untouched, and the cosmic microwave background's isotropic polarisation rotation is zero. Weak
+interactions feed back $\bar\theta \approx 10^{-16}$, so the neutron's moment should be near $10^{-32}$ to
+$10^{-31}\,e$ cm. For induced gravity, a self-dual instanton carries no classical stress, its trace anomaly stiffens the
+gravitational kernel, and the cap on energy density stops instantons at about half to four fifths of a Planck length.
+
+## P5: Neutrinos on a closed leaf: one length for every oscillation phase, no CP violation from heavy partners, and the mass sum in a closed universe
+
+Folder: `papers/physics/P5/`. Paper: `papers/physics/P5/paper/P5.md`. Concept DOI: 10.5281/zenodo.25716902 (https://doi.org/10.5281/zenodo.25716902).
+
+We ask what a geometric base fixes about neutrinos when their masses and mixings are measured inputs. Space is a closed
+three-sphere advancing through flat Euclidean four-space, and time is obtained by Osterwalder–Schrader reconstruction.
+
+First, the oscillation phase. The four-space kernel of a massive field between two static lines is $e^{-\kappa L}/4\pi L$, with
+$\kappa$ the hypotenuse of frequency and mass, and it turns into $e^{ipL}/4\pi L$. No trajectories enter, so the old factor of two
+cannot arise. In any gravitational field the phase difference is $-\tfrac12\Delta m^2$ times one length, the affine length of the
+light ray: $L/E$ in flat space, an integral of the light-focusing factor in a star, and a finite length to the edge of the
+observable universe.
+
+Second, CP. The base's premise, that field configurations carry real positive weights once the weak force is switched off,
+already sets the strong angle to zero. Applied to a seesaw, it makes the heavy partners' couplings real up to CP parities.
+Heavy neutrinos then have no CP violation of their own, and if they made the matter in the universe, the phases came from
+the light neutrinos' mixing.
+
+Third, the masses. Closed curvature and neutrino mass shorten the distance to the microwave background together, so a
+closed universe tightens the bound on the mass sum. DESI DR2 with Planck's distance priors gives 0.195 eV when flat and
+0.167 eV averaged over closed ones. A large leaf looks flat, and there the base shares flat $\Lambda$CDM's limits.
+
+## P8: The entropy of a leaf is the charge of its advance: an area law from the first moment of the mass, the sign of clumping, and a first law for stars at rest
+
+Folder: `papers/physics/P8/`. Paper: `papers/physics/P8/paper/P8.md`. Concept DOI: 10.5281/zenodo.25716926 (https://doi.org/10.5281/zenodo.25716926).
+
+Take space to be one closed three-dimensional hypersurface, the leaf, advancing along its normal through flat Euclidean
+four-space. Its curvature integrals carry an entropy $S$, given by the area law, an energy $E$ and a temperature $T$. We ask what matter does
+to them.
+
+On a leaf at rest, of any shape, $S = 2\pi\int h\rho\,dV$, where $\rho$ is the energy density and $h$ the distance from the origin to the tangent
+hyperplane. The integral is the charge that generates the advance, so the law is Wald's, with a change of scale in place of a horizon's boost.
+Moving the leaf by $\varphi$ along its normal costs $\delta S = 4\pi\int\varphi\rho\,dV$, and empty space costs nothing.
+
+Clumping matter changes the entropy by its gravitational self-energy over the temperature, $E_G/T$, times a number that depends only on what is held
+fixed: $-1$ at fixed energy, $+1$ at fixed volume, $+2$ at fixed enclosed four-volume. That settles an old puzzle about the sign. In every case $\Delta E = T\Delta S + E_G$.
+The number $E_G/T$ stays the same as the leaf advances, so a leaf never forgets a dent.
+
+For uniform stars of one mass at rest, compared at different radii, $dE = T\,dS$ exactly, with $T$ the temperature of the star's own cap of the leaf,
+and $E$ rises by twice the binding energy. Dust in free fall is different. Its leaf's energy barely changes and its entropy falls slightly. The entropy
+of collapse comes when matter is brought to rest and its binding energy leaves.
+
+## P9: CPT and spin–statistics from the turns of a square: two theorems at finite lattice spacing, and exact CPT at an ultraviolet wall
+
+Folder: `papers/physics/P9/`. Paper: `papers/physics/P9/paper/P9.md`. Concept DOI: 10.5281/zenodo.25716947 (https://doi.org/10.5281/zenodo.25716947).
+
+CPT symmetry and the link between spin and statistics are proved in relativistic field theory from Lorentz boosts, continued to complex values. A
+physical short-distance cutoff breaks the boosts. What happens to the two theorems there?
+
+In flat Euclidean four-space, with time obtained by reflection-positive reconstruction, neither needs a boost. Each needs one turn in a plane that contains the
+direction to be continued to time. If the measure is invariant under a half turn, the half turn followed by the reflection is an antiunitary symmetry of the
+reconstructed theory. It commutes with the transfer matrix, keeps momentum and reverses charge. That is CPT. If the measure is invariant under a quarter turn, a field
+that changes sign under the full turn must be a fermion, and one that does not must be a boson. The proofs take a few lines and hold at finite lattice spacing,
+with interactions, for every spin.
+
+We apply them to a programme in which space is a closed three-sphere advancing through flat four-space, with a physical cutoff. On its lattice, the Hurwitz quaternions, both
+turns are exact. So CPT holds at the cutoff itself although boosts do not, every CPT-odd term is absent at every dimension, and particle and antiparticle
+masses are equal by the lattice's symmetry alone, and interacting fermions are reflection positive there with the leaf in the sum, so CPT acts on their states as well. A known way for chiral gauge theories to lose CPT needs a loop in space that cannot be shrunk, and a
+three-sphere has none.
+
+A particle and an antiparticle that differ in mass, at any precision, would refute the programme.
+
 ## S6: One sphere in thirteen fields: Branson's operators, three involutions, and the coincidences of three dimensions in four
 
 Folder: `papers/physics/S6/`. Paper: `papers/physics/S6/paper/S6.md`. Concept DOI: 10.5281/zenodo.25304500 (https://doi.org/10.5281/zenodo.25304500). Also on aiXiv 2612.06100 (https://aixiv.online/abs/2612.06100); Hexagon hexagon:2612.03137 (https://hexagonmath.org/abs/2612.03137); alphaXiv (https://www.alphaxiv.org/abs/2612.one-sphere-thirteen-fields-branson-operators).

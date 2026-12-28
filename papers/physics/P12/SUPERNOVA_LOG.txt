@@ -1,0 +1,8 @@
+Union3       N=  22 s=0: LCDM chi2 43.7; w0wa (-0.685, -1.00) gain 13.84 (3.29 sigma); w>=-1 gain 2.21, w0 = -0.938; scalar lambda = 0.74 gain 3.60, w0 = -0.916; Omega_k = 0.00268 gain 4.98; closed edge -0.00092
+Union3       N=  22 s=2.6: LCDM chi2 39.6; w0wa (-0.754, -0.63) gain 10.03 (2.71 sigma); w>=-1 gain 5.98, w0 = -0.899; scalar lambda = 0.94 gain 7.22, w0 = -0.862; Omega_k = 0.00025 gain 0.04; closed edge -0.00214
+Pantheon+    N=1590 s=0: LCDM chi2 1421.0; w0wa (-0.853, -0.52) gain 7.60 (2.28 sigma); w>=-1 gain 1.79, w0 = -0.958; scalar lambda = 0.62 gain 2.57, w0 = -0.941; Omega_k = 0.00270 gain 5.04; closed edge -0.00091
+Pantheon+    N=1590 s=2.6: LCDM chi2 1417.1; w0wa (-0.889, -0.26) gain 5.75 (1.91 sigma); w>=-1 gain 4.76, w0 = -0.931; scalar lambda = 0.77 gain 5.16, w0 = -0.908; Omega_k = 0.00028 gain 0.06; closed edge -0.00211
+DES-SN5YR    N=1829 s=0: LCDM chi2 1664.7; w0wa (-0.766, -0.78) gain 18.02 (3.84 sigma); w>=-1 gain 7.03, w0 = -0.920; scalar lambda = 0.83 gain 8.95, w0 = -0.893; Omega_k = 0.00285 gain 5.62; closed edge -0.00087
+DES-SN5YR    N=1829 s=2.6: LCDM chi2 1661.7; w0wa (-0.810, -0.48) gain 15.80 (3.56 sigma); w>=-1 gain 12.29, w0 = -0.894; scalar lambda = 0.91 gain 13.59, w0 = -0.869; Omega_k = 0.00044 gain 0.14; closed edge -0.00198
+DES-Dovekie  N=1820 s=0: LCDM chi2 1650.3; w0wa (-0.820, -0.64) gain 10.83 (2.84 sigma); w>=-1 gain 2.87, w0 = -0.950; scalar lambda = 0.74 gain 3.71, w0 = -0.916; Omega_k = 0.00274 gain 5.22; closed edge -0.00090
+DES-Dovekie  N=1820 s=2.6: LCDM chi2 1646.7; w0wa (-0.864, -0.35) gain 8.35 (2.42 sigma); w>=-1 gain 6.47, w0 = -0.925; scalar lambda = 0.77 gain 7.15, w0 = -0.907; Omega_k = 0.00034 gain 0.08; closed edge -0.00206

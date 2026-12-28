@@ -1,0 +1,118 @@
+# P1 run log — final run, 2026-12-28
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| p1_checks | 8 | 8 | 0 | 0 | 1 s |
+| test_277_monopole_exclusion_vs_ym_winding | 5 | 5 | 0 | 0 | 2 s |
+| test_300_photon_has_no_clock | 9 | 9 | 0 | 0 | 1 s |
+| test_3077_maxwell_gem_neutrality_charge_sum | 11 | 11 | 0 | 0 | 1 s |
+| test_320_rotating_sector | 6 | 6 | 0 | 0 | 4 s |
+| test_630_maxwell_on_the_advancing_leaf | 4 | 4 | 0 | 0 | 1 s |
+| test_658_the_quarter_turn_of_the_budget | 10 | 10 | 0 | 0 | 1 s |
+
+Total: 53 checks, 0 failures.
+
+```
+################ p1_checks.py   (exit 0, 1 s)
+PASS P1 one fermion per doublet: Delta B = Delta L = 1, states uud e and udd nu, charge 0; N_c = 3  ['udd nu', 'uud e']
+PASS C1 three generations: 9 quarks and 3 leptons, not 18 and 6
+PASS P2 spiralling threads: round leaves, A = W alpha/(1 + W^2), helicity at most pi^2 (at W = 1)  largest error 5e-15
+PASS C2 over a round quotient the leaf is squashed by 1 + W^2, so not round  largest error 4e-15
+PASS P3 F_{a s} = -d zeta - d_s A; static acceleration -grad zeta; the normal has no vorticity
+PASS P4 B_r B_theta is proportional to d_theta P_2  ratio -2*J**2/(3*r**6)
+PASS P5 Gravity Probe B, ideal orbit: 6621.0; 1.05 sigma from the data; 0.2% from 6606.1  6621.0 mas/yr
+PASS P6 11/120 - 1/4 = -19/120, and no 1/t term on the slope wall
+
+p1_checks: 8/8 pass
+
+################ test_277_monopole_exclusion_vs_ym_winding.py   (exit 0, 2 s)
+[PASS] P1 [E4] div(curl A) = 0 identically
+[PASS] P2 [E4] north patch: (1 - cos)^2/sin^2 = tan^2(theta/2), singular at theta = pi
+[PASS] P2 [E4] south patch: (1 + cos)^2/sin^2 = cot^2(theta/2), zero at theta = pi
+[PASS] P2 [E4] the patches differ by 2g d phi, which is closed: the string is gauge
+[PASS] P3 [E4] int Tr((U^-1 dU)^3) = +-24 pi^2, so CS(U^-1 dU) = +-1   (density 12*sin(chi)**2*sin(theta), CS = -1)
+
+test_277: ALL PASS
+
+################ test_300_photon_has_no_clock.py   (exit 0, 1 s)
+P1  the budget is the mass shell
+  [PASS] u_w^2 + u_perp^2 = 1 for omega = sqrt(k^2 + mu^2)
+  [PASS] massless: u_w = 0 and u_perp = 1
+P2  which Hodge star is blind to scale
+  [PASS] Hodge star scales as Omega^(n-2k); unchanged only for 2-forms in n = 4  -- n=4,k=2: 1.0000 (Omega^0 = 1.0000); n=4,k=1: 2.8900 (Omega^2 = 2.8900); n=3,k=2: 0.5882 (Omega^-1 = 0.5882); n=5,k=2: 1.7000 (Omega^1 = 1.7000); n=3,k=1: 1.7000 (Omega^1 = 1.7000)
+P3  curl eigenforms on the leaf, and Maxwell on the cylinder
+  [PASS] *d sigma_3 = kappa sigma_3 with |kappa| = 2 = n + 1 (left- and right-invariant forms)  -- kappa_left = -2, kappa_right = 2
+  [PASS] the two have opposite signs
+      left: Maxwell on the cylinder requires omega in [-2, 2]
+      right: Maxwell on the cylinder requires omega in [-2, 2]
+  [PASS] A = exp(-omega sigma) sigma_3 solves Maxwell on the cylinder iff omega^2 = kappa^2 = 4
+P4  Maxwell is blind to the advance; a mass is not
+  [PASS] Maxwell density: flat E4 / cylinder = 1  -- 1
+  [PASS] Proca density: flat E4 / cylinder = e^(2 sigma), so a mass knows the leaf  -- exp(2*sigma)
+P5  the two helicities are the two SU(2)s
+      left-invariant decaying mode: *F = +F
+      right-invariant decaying mode: *F = -F
+  [PASS] one mode is self-dual and the other anti-self-dual
+
+test_300: ALL PASS
+
+################ test_3077_maxwell_gem_neutrality_charge_sum.py   (exit 0, 1 s)
+================================================================================
+TEST 3077: MAXWELL, GEM, HOPF SLIP, BORN-INFELD, NEUTRALITY & CHARGE SUM (P1+P3)
+================================================================================
+[PASS] P1 [E4/OS, exact] D=4 unique for 2-form conformal scaling, n=3 unique for binom(n,2)=n; u^2=m^2-1 gives 2 u^3 du, zero N^2 rung, finite Casimir -19/120   (D=[4], n=[3]; integrand=2*u**3; reg_series = -19/120 + 1/(2*t**2))
+[PASS] P2 [E4/OS, exact] Spin-1 vs Spin-2 closed-leaf ladder: s=1 starts at m=2 (3+3 Killing), s=2 dent (l-1)(l+3) admits l=0 (-3), kills l=1 (0), radiates l>=2   (s=1: m=1->0, m=2->3+3; s=2: l=0->-3, l=1->0, l=2->5)
+[PASS] P3 [E4, exact] Homogeneous Hopf slip A=Om*alpha: helicity 4 pi^2 Om^2; Berger det(M)=(1+Om^2)^2(1-3 Om^2) (>0 iff Om^2<1/3); Codazzi forces Om=0   (hel=4*pi**2*Om**2, det(M)=-(Om**2 + 1)**2*(3*Om**2 - 1), Codazzi(0)=0, Codazzi(1/2)=-2*sqrt(5) != 0)
+[PASS] P4 [E4/OS, exact] Born-Infeld det(I + F/b) = 1 + (E_E^2+B^2)/b^2 + (E_E.B)^2/b^4 -> 1 + (B^2-E^2)/b^2 - (E.B)^2/b^4; kernel cap B^2/2 < sigma_0   (exact 4x4 Born-Infeld determinant & kernel positivity factors verified)
+[PASS] P5 [E4, exact] S^3(a) zero-mean jellium Green function G_0(chi)=[(pi-chi)cot(chi)-1/2]/(4 pi^2 a): -Delta G_0 = -1/(2 pi^2 a^3), flux +1, zero mean   (-Delta G_0 = -1/(2*pi**2*a_rad**3), flux(0+) = 1, int G_0 dV = 0)
+[PASS] P6 [E4, exact] Weak instanton Delta Q = N_gen (N_c y_Q + y_L); neutrality fixes N_c = 3 & Q(uud)+Q(e)=0; tr(B-L) on 3+1 leaf+advance = 0   (Delta Q = Ngen*(Nc*yQ + yL), N_c = 3, Q(uud)+Q(e) = 0, tr(B-L) = 0)
+[PASS] P7 [E4, exact] 16-plet fibre algebra: 16 states, all 4 anomalies (grav, U1^3, SU2^2 U1, SU3^2 U1) == 0, faithful Z_6 quotient on all fermions & Higgs   (dim=16, anomalies=(0,0,0,0), Z_6 exact)
+[PASS] C1 [control] Frequency wall (-1/2 N^2) and rough-Laplacian wall (+1/2 N^2) fail to cancel the Einstein-Hilbert rung   (freq 1/t = -1/2, rough 1/t = 1/2 (both nonzero))
+[PASS] C2 [control] D=3,5 fail 2-form conformal scaling; n=2,4 fail binom(n,2)=n   (D=3->-1, D=5->1; C(2,2)=1, C(4,2)=6)
+[PASS] C3 [control] Homogeneous Hopf slip past Om^2 = 1/3 (at Om^2 = 1/2) gives M_3 < 0 and det(M) < 0 (leaves realizable set U)   (at Om^2=1/2: M_3 = -1/2 < 0, det(M) = -9/8 < 0)
+[PASS] C4 [control] N_c=2,4 give nonzero Delta Y = -+1/6 per generation (violating S^3 Gauss neutrality); anomalous y_L=-1/3 breaks Delta Q=0 and sum Y^3=0   (Delta Y(Nc=2)=-1/6, Delta Y(Nc=4)=1/6, Delta Y(yL=-1/3)=1/6, sum Y^3=38/27)
+================================================================================
+test_3077: ALL PASS (11/11 checks)
+================================================================================
+
+################ test_320_rotating_sector.py   (exit 0, 4 s)
+P1  the momentum constraint's far field is Kerr's frame dragging
+  [PASS] g_0i = -2 (J x x)/r^3 harmonic and transverse; int rho v_i x_j = -(1/2) eps_ijk J_k; Kerr's O(a) g_tphi; drag -> 2J/r^3
+P2  frame dragging is minus the vorticity of matter at rest: half the curl of the slip
+  [PASS] static congruence: vorticity (1/2) curl g_0i = -(3(J.n)n - J)/r^3 = -Omega_LT
+P3  inside matter: Hartle's dragging equation, with j = 1/F (L36's focusing)
+  [PASS] G^t_phi = 8 pi T^t_phi at first order is Hartle's equation (ratio free of w); j = 1/(N sqrt g_rr) = 1/F  -- field/hartle = r**2*exp(-lambda(r)/2 - nu(r)/2)*sin(theta)**2/2
+P4  the uniform star: moment of inertia and dragging
+  [PASS] I/(M R^2) -> 2/5 as 2M/R -> 0; at 2M/R = 0.3 the centre is dragged at a fraction of Omega  -- I/MR^2 = 0.4000 (2M/R = 2e-4), 0.4629 (0.3); centre w/Omega = 0.308
+P5  Gravity Probe B
+  [PASS] geodetic and frame-dragging rates reproduce GR's 6606.1 and 39.2 mas/yr to 0.5%; those within 1 sigma of GP-B  -- geodetic 6621.0, frame dragging 39.17 mas/yr
+P6  LAGEOS + LARES 2
+  [PASS] summed Lense-Thirring nodes, against the reported 61.3 mas/yr, to 0.5%  -- 30.66 + 30.66 = 61.32 mas/yr
+
+test_320: ALL PASS
+
+################ test_630_maxwell_on_the_advancing_leaf.py   (exit 0, 1 s)
+[PASS] P1 Euclidean Maxwell in the split: d_sigma B = curl E, d_sigma E = curl B, divergences zero; d_sigma F+- = +-curl F+-; *^2 = 1 and *F = +-F iff B = +-E
+[PASS] P2 sigma = i t, E_E = i E: Lorentzian vacuum Maxwell; (E_E^2 + B^2) -> B^2 - E^2; e^{-k sigma} -> e^{-i k t}
+[PASS] P3 coexact 1-forms on S^3: curl^2 = nabla*nabla + 2, eigenvalues +-m (m >= 2), multiplicity m^2 - 1 per sign (m <= 7)   (weighted counts 2: 3/3, 3: 8/8, 4: 15/15, 5: 24/24, 6: 35/35, 7: 48/48)
+[PASS] P4 u_flat ^ du_flat = e^{2(sigma+zeta)} (d sigma + A) ^ dA exactly; its d sigma part is +e^{2(sigma+zeta)} F_mag
+
+ALL PASS
+
+################ test_658_the_quarter_turn_of_the_budget.py   (exit 0, 1 s)
+=== test_658: the quarter turn of the budget ===
+[PASS] P1 the tilt continues to the rapidity: cos a = gamma, sin a = -i gamma beta, tan a = -i beta, |v| < 1  --  a = -i eta
+[PASS] P2 the unit circle continues to the unit hyperboloid, u.u = -1; the metric diag(1,1) becomes diag(-1,1)  --  u.u = -1, pulled back metric = [-1, 0, 0, 1]
+[PASS] P3 rotations in the (w, x) plane continue to boosts, angles to rapidities, tangent addition to Einstein's  --  R(-i eta) on (t, x) = boost(eta); tan addition -> (b1 + b2)/(1 + b1 b2)
+[PASS] P4 the complex null cone of w^2 + x^2 becomes the light cone x = +-t  --  w = [-I*x, I*x]; with w = i t: x = [-t, t]
+[PASS] P5 the Euclidean pole continues to the mass shell; divided by E^2 it is the budget circle, u_w = m/E  --  poles [-I*sqrt(k**2 + m**2), sqrt(-k**2 - m**2)]; (m/E)^2 + (k/E)^2 = 1; u_w = m/(gamma m) = 1/gamma
+[PASS] P6 the advance kernel is (pi/E) e^{-E w}; continued it is a positive frequency e^{-i E t}  --  kernel = pi*exp(-E*w)/E
+[PASS] P7 the turned graph leaf is spacelike iff |grad f| < 1 (the ceiling); on the stack |d chi| = |d eta|  --  det = -f_x**2 - f_y**2 - f_z**2 + 1; radial null: d chi = [-deta, deta]
+[PASS] P8 the ratio circle's angle theta = gd(eta) and the E^4 tilt a = -i eta: cos theta cos a = 1; the ratio circle is u.u = -1 over gamma^2  --  cos theta = sech eta, sin theta = tanh eta, tan theta = sinh eta
+[PASS] C1 [control] without the turn tan a is unbounded and tangent addition has no limit speed  --  tan(0.6 + 0.6) = 2.572 > 1
+[PASS] C2 [control] read without the turn, 1/sqrt(1 + v^2) differs from sqrt(1 - v^2) at O(v^4); with the turn it is gamma exactly  --  difference = v**4/2
+
+10 checks, 10 pass, 0 fail
+```

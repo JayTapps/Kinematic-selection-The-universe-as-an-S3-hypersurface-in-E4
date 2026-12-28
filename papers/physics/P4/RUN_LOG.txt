@@ -1,0 +1,86 @@
+# P4 run log — final run, 2026-12-28
+
+Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
+
+| script | checks | pass | fail | exit | run time |
+|---|---|---|---|---|---|
+| p4_checks | 12 | 12 | 0 | 0 | 95 s |
+| test_277_monopole_exclusion_vs_ym_winding | 5 | 5 | 0 | 0 | 2 s |
+| test_285_instanton_anomaly_sign | 7 | 7 | 0 | 0 | 1 s |
+| test_3075_strong_cp_and_instanton_floor | 12 | 12 | 0 | 0 | 18 s |
+| test_700_the_overlap_on_the_hurwitz_lattice | 11 | 11 | 0 | 0 | 21 s |
+
+Total: 47 checks, 0 failures.
+
+```
+################ p4_checks.py   (exit 0, 95 s)
+PASS P1 CS of the identity map is one unit  CS = -1
+PASS C1 the first draft's formula gives half a unit  1/2
+PASS P2 weight = positive x exp(i arg det M x index), at finite cutoff  200 cases, indices [-2, -1, 0, 1, 2], largest error 3e-15
+PASS P3 with the weak sector quiet a mixing matrix drops out of the weight  largest change 7e-15
+PASS P4 one doublet: every constant Higgs value leaves the phase of det(M_u M_d) alone  ratio +1, error 5e-15
+PASS C2 two doublets: a relative phase alpha adds 3 alpha; a singlet's phase alpha adds alpha
+PASS P5 an elementary scalar: joint weight complex, gauge weight positive once it is integrated out  exact 0.3161, sampled 0.3152+0.0012i
+PASS P7 Hurwitz lattice: winding counted by the quarks' zero modes, weight positive at a real mass  winding:count +1:+1, -1:-1, +0:+0, +1:+1
+PASS C4 side 3 is too coarse for the same winding at M0 = 0.45
+PASS P8 any real Higgs profile: positive  largest error 2e-17
+PASS C3 a second doublet's pseudoscalar: phase from a varying value, none from a constant one or at equal masses  phase 1.8e-05, controls 1e-15 and 2e-17
+PASS P6 numbers  theta-bar < 1.22e-10; 1e-16 gives 1.5e-32 e cm; action 343; floor 2.48 to 3.54
+
+p4_checks: 12/12 pass
+
+################ test_277_monopole_exclusion_vs_ym_winding.py   (exit 0, 2 s)
+[PASS] P1 [E4] div(curl A) = 0 identically
+[PASS] P2 [E4] north patch: (1 - cos)^2/sin^2 = tan^2(theta/2), singular at theta = pi
+[PASS] P2 [E4] south patch: (1 + cos)^2/sin^2 = cot^2(theta/2), zero at theta = pi
+[PASS] P2 [E4] the patches differ by 2g d phi, which is closed: the string is gauge
+[PASS] P3 [E4] int Tr((U^-1 dU)^3) = +-24 pi^2, so CS(U^-1 dU) = +-1   (density 12*sin(chi)**2*sin(theta), CS = -1)
+
+test_277: ALL PASS
+
+################ test_285_instanton_anomaly_sign.py   (exit 0, 1 s)
+[PASS] P1 [E4] constant Lagrangian V0: T = -V0 delta, so T_tautau = -rho (test_259's convention)
+[PASS] P2 [E4] classical I/(4 g^2) is traceless
+[PASS] P2 [E4] c I + d I ln(I/mu^4) has trace 4 d I
+[PASS] P3 [E4] self-dual: F_ma F_na = (I/4) delta_mn, so T = (L' I - L) delta, isotropic
+[PASS] P4 [E4] asymptotic freedom: d = b/(128 pi^2) > 0 and the isotropic stress is d I   (d = b/(128*pi**2))
+[PASS] P4 [OS] T_tautau = d I > 0: rho_anom = -d I < 0, advance stiffness sigma + d I: stiffened
+[PASS] P5 the Minkowski-form trace (beta/2g^3) F^2 = -(b/32 pi^2) F^2, the negative of the Euclidean 4 d I
+
+test_285: ALL PASS
+
+################ test_3075_strong_cp_and_instanton_floor.py   (exit 0, 18 s)
+================================================================================
+TEST 3075: STRONG CP, NO FUNDAMENTAL AXION, WEAK CP, AND INSTANTON FLOOR (P4)
+================================================================================
+[PASS] P1 [E4, exact] Maurer-Cartan CS = +-1 with F=0 on S^3, and eps F F odd under x_4 -> -x_4   (CS = -1, eps F F = 8*(F01*F23 - F02*F13 + F03*F12))
+[PASS] P2 [E4/OS, exact] OS boundary phase cancels identically; Vafa-Witten det(iH+m) = m^{|Q|} det(A^dag A + m^2) > 0 fixes theta_bar = 0   (<Theta F,F>_th - <Theta F,F>_0 = 0; det(iH+m) at Q=1, m=1/2 = 2641/32 > 0)
+[PASS] P3 [E4, exact] Reflected free scalar kernel strictly positive => Theta a = +a o theta; elementary a eps F F is pure phase   (<Theta F, F>_even = 2656542121/359133840 / (4 pi^2) > 0; Wick factor = I)
+[PASS] P4 [E4/OS, exact + 50-digit] det(V_CKM) == 1 identically => arg det(M_u M_d) = 0; det[H_u, H_d] == +2 i J F_u F_d   (det(V)=1 exact; symbolic Jarlskog diff=0; mpmath arg_err=2.59e-56, rel_J_err=3.71e-51)
+[PASS] P5 [E4, exact] All 16 components of T_{mu nu}^{cl} vanish for generic (anti-)self-dual fields & BPST; I(r) = 192 rho^4/(r^2+rho^2)^4, S = 8 pi^2   (I_BPST = 192*rho_v**4/(r_v**2 + rho_v**2)**4, S_E(g=1) = 8*pi**2)
+[PASS] P6 [E4/OS, exact] One-loop Euclidean anomaly gives T = +d I delta (d = b/(128 pi^2) > 0), trace opposite to Minkowski, stiffening K = (sigma + d I) delta   (T_anom = +I_s*b_s/(128*pi**2) delta; trace_E = I_s*b_s/(32*pi**2) = -trace_M)
+[PASS] P7 [E4/OS, exact] G_T/G = 1 - (rho+p)^2/(8 sigma^2) + O(3) (exact 1 for vacuum); rho_min = (16 pi^2 c)^(1/4)/Lambda (0.571-0.816 l_p, a-independent)   (ball = (1/(3 pi))^(1/4) l_p = 0.570732 l_p; cube = sqrt(2/3) l_p = 0.816497 l_p)
+[PASS] C1 [control] Dashen's theta_bar = pi gives negative weight -1 at Q = +-1; theta_bar = pi/3 is non-real   (e^(i pi) = -1 < 0; Im(e^(i pi/3)) = sqrt(3)/2 != 0)
+[PASS] C2 [control] Assigning odd reflection parity Theta a = -a o theta yields <Theta F, F> < 0   (<Theta F, F>_odd = -2656542121/359133840 / (4 pi^2) < 0)
+[PASS] C3 [control] Non-self-dual field E = 2 B gives nonzero 4D classical stress T_{33} = (3/2) b0^2 != 0   (T_33 = 3*b0**2/2)
+[PASS] C4 [control] Wrong Minkowski sign (-d I) flips K eigenvalue negative at small rho; Euclidean sign (+d I) stays > sigma   (wrong sign eig = -24.4988 < 0; Euclidean sign eig = 28.9988 > 9/4)
+[PASS] C5 [control] Degenerate masses (m_d = m_s) or delta_CKM = 0 kills det[H_u, H_d] == 0 identically   (det[H_u, H_d](D2=D1) = 0; det[H_u, H_d](delta=0) = 0)
+================================================================================
+test_3075: ALL PASS (12/12 checks)
+================================================================================
+
+################ test_700_the_overlap_on_the_hurwitz_lattice.py   (exit 0, 21 s)
+[PASS] P1: A hermitian; (A + sqrt2 C)^2 = (4r^2C^2 + 2|S|^2) I, so spec A = -sqrt2 C +/- sqrt(4r^2C^2 + 2|S|^2)
+[PASS] P2: crossing triangles: 1240 self-mirrored (-1/2, 0, 1/2), 0 others; scalar Hankel min/max = -6.7e-15
+[PASS] P3: (9/4)H_W^2 = f(x) identically: True; M0* = 0.588525872, double root at x = 1.205737 > 1
+[PASS] P4: m=0.2: max|tr g4 G|=2.6e-16, eigs [-1.614e-03, +1.614e-03]; m=0.0: max|tr g4 G|=2.9e-16, eigs [-1.246e-03, +1.246e-03]
+[PASS] P5: 612 momenta x 2 Hankels x 6 (M0, m): worst min/max = -9.93e-14 at (0.3, 0.2, (np.float64(-3.142), np.float64(-3.142), np.float64(-3.142)), 5); hermiticity 2.4e-15
+[PASS] C1: p = 0, M0 = 0.59, 0.60: min/max = -1.67e-05, -2.54e-04
+[PASS] P6: (pi,pi,pi), M0 = 0.58: min = 1.6789e-14 (max 0.016142); p = 0, M0 = 0.59: min = -5.0373e-5
+[PASS] P7: L = (2,2,2,6), free: min = +6.0609e-06, max = 0.879930, hermiticity 6.4e-16
+[PASS] P8: (a) hypercubic Wilson r=1, g=0.6: min = -1.8e-16; (b) Hurwitz-unit overlap: min = +2.32e-06, +5.75e-07, +6.05e-07, +8.20e-04
+[PASS] C2: untransposed form, hypercubic Wilson r=1 at g=0.05: min = -1.028e-02 (the calibrated action fails it)
+[PASS] C3: 24-unit Wilson free: min = -2.355e-02; overlap M0 = 0.9, g = 0.3: min = -1.074e-04
+SUMMARY: 11/11 PASS
+OVERALL: PASS
+```

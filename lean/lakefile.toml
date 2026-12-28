@@ -1,8 +1,11 @@
 name = "KS"
 
-# Enable Lake's artifact cache (matches Physlib) so CI and Colab fetch prebuilt oleans.
-enableArtifactCache = true
-restoreAllArtifacts = true
+# Keep Lake's local artifact cache disabled: Mathlib's `lake exe cache get` populates `.lake/packages/mathlib/.lake/build/`
+# directly and CI caches `lean/.lake`. Inside `lake comparator`'s `bwrap` sandbox (`HOME=/tmp/home` on a RAM-backed
+# `tmpfs`), `enableArtifactCache = true` copies every imported Mathlib `.olean` into `/tmp/home/.cache/lake`, exhausting
+# the tmpfs (`ENOSPC`) on `import Mathlib` challenges (MA's 10,093-module closure).
+enableArtifactCache = false
+restoreAllArtifacts = false
 
 defaultTargets = ["KS", "Mutants", "Audit"]
 
