@@ -780,7 +780,7 @@ star-shaped edges *(§105.2, row 154)*, with Wald $TS = M/2$ and Komar charges *
 
 **Schrödinger's equation comes from the leaf's history.** The Born rule is the bundle's crossing density, a square because the
 leaf has two sides, each with the amplitude $\psi$ *(Theorem 43.4, `test_718`)*, the particle
-is the node (forced by no signalling, §108.3), and one leaf has one outcome *(Theorem 43.1, row 124)*. **Measurement is
+is the node (the measure sources the lift by configuration; a collapsing density would signal, §108.3, and a mean one does not follow the outcome, §43.3), and one leaf has one outcome *(Theorem 43.1, row 124)*. **Measurement is
 the conditional wavefunction** given the leaf's configuration: there is no fundamental collapse rate, no localising
 noise, no smearing length, and no spontaneous collapse radiation at any sensitivity *(§43.3, row 26, `test_655`)*.
 Several nodes on one leaf give Fisher superadditivity, Tsirelson's bound, closed-leaf Diósi–Penrose energy, and

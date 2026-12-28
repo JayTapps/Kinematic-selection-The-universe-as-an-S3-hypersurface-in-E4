@@ -327,7 +327,7 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
 ## 8. Quantum mechanics and information
 
 - **Schrödinger and the conditional wavefunction** [124, 26]. Schrödinger's equation comes from the leaf's history, the
-  Born rule is the bundle's crossing density, the particle is the node (forced by no signalling), and one leaf has one
+  Born rule is the bundle's crossing density, the particle is the node (a collapsing density would signal, and a mean one does not follow the outcome), and one leaf has one
   outcome [124]. The weight is a square because the leaf has two sides, each with the amplitude $\psi$ (Theorem 43.4,
   `test_718`). Measurement is the conditional wavefunction given the leaf's configuration (Dürr–Goldstein–Zanghì):
   there is no fundamental collapse rate, no localising noise, no smearing length, and no spontaneous collapse radiation

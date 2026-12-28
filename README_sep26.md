@@ -226,7 +226,7 @@ sum, for every particle at one bare $M_0$ [163]. The closed leaf's neutrality fo
 algebra is derived on the leaf, and its identification is a lead [42].
 
 **Quantum mechanics.** Schrödinger's equation comes from the leaf's history, the Born rule is the bundle's crossing
-density, a square because the leaf has two sides, the particle is the node (forced by no signalling), and one leaf has one
+density, a square because the leaf has two sides, the particle is the node (a collapsing density would signal, and a mean one does not follow the outcome), and one leaf has one
 outcome [124]. Measurement is the
 conditional wavefunction given the leaf's configuration: there is no fundamental collapse rate, no localising noise, no
 smearing length, and no spontaneous collapse radiation at any sensitivity [26]. With several nodes on one leaf, Fisher

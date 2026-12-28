@@ -1,4 +1,4 @@
-# W4 run log — final run, 2026-12-27
+# W4 run log — final run, 2026-12-28
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
@@ -7,19 +7,20 @@ Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 | test_3021_ext8_unruh_rindler | 10 | 10 | 0 | 0 | 1 s |
 | test_612_time_from_reconstruction | 12 | 12 | 0 | 0 | 1 s |
 | test_622_advance_forced | 12 | 12 | 0 | 0 | 1 s |
-| test_631_gemini_extensions_two | 7 | 7 | 0 | 0 | 3 s |
-| test_652_massive_positivity_the_turn | 17 | 17 | 0 | 0 | 54 s |
+| test_631_gemini_extensions_two | 7 | 7 | 0 | 0 | 2 s |
+| test_652_massive_positivity_the_turn | 17 | 17 | 0 | 0 | 48 s |
 | test_656_the_hurwitz_lattice | 8 | 8 | 0 | 0 | 5 s |
 | test_658_the_quarter_turn_of_the_budget | 10 | 10 | 0 | 0 | 1 s |
 | test_670_bunch_davies_is_the_measures_vacuum | 7 | 7 | 0 | 0 | 41 s |
 | test_700_the_overlap_on_the_hurwitz_lattice | 11 | 11 | 0 | 0 | 20 s |
 | test_735_the_cap_out_of_the_leafs_own_integral | 10 | 10 | 0 | 0 | 2 s |
-| test_736_the_cut_written_out | 9 | 9 | 0 | 0 | 55 s |
-| test_737_light_states_in_every_gauge_field | 13 | 13 | 0 | 0 | 418 s |
-| test_738_the_hidden_partners_energy | 10 | 10 | 0 | 0 | 39 s |
+| test_736_the_cut_written_out | 9 | 9 | 0 | 0 | 54 s |
+| test_737_light_states_in_every_gauge_field | 13 | 13 | 0 | 0 | 437 s |
+| test_738_the_hidden_partners_energy | 10 | 10 | 0 | 0 | 40 s |
 | test_739_the_kernel_sees_averages | 5 | 5 | 0 | 0 | 2 s |
+| test_741_the_wall_in_the_commutator | 4 | 4 | 0 | 0 | 1 s |
 
-Total: 141 checks, 0 failures.
+Total: 145 checks, 0 failures.
 
 ```
 ################ test_3021_ext8_unruh_rindler.py   (exit 0, 1 s)
@@ -61,7 +62,7 @@ P11 [exact] parallel copies: outward forever, inward to a focal point
   [PASS] k/(1 + dk) solves dk/dd = -k^2, positive for d > 0, divergent at d = -1/k; (1, 1/2, 1/3) focus first at -1
 P12 [exact] the nucleated leaf grows after continuation
   [PASS] x^2 + tau^2 = R^2 at tau = i t is r^2 - t^2 = R^2; dr/dt = 0 at nucleation, > 0 after, -> 1
-run time 0.6 s
+run time 0.4 s
 test_612: ALL PASS
 
 ################ test_622_advance_forced.py   (exit 0, 1 s)
@@ -80,7 +81,7 @@ test_612: ALL PASS
 
 ALL PASS
 
-################ test_631_gemini_extensions_two.py   (exit 0, 3 s)
+################ test_631_gemini_extensions_two.py   (exit 0, 2 s)
 [PASS] P1 I = eN: I^2 = -1, eI = N, NI = -e, ~I = -I; w = e dX = dl + dn I, w ~w = dl^2 + dn^2
 [PASS] P2 omega = theta T torsion-free; Gauss and Codazzi for b = theta T; A+ = 2 theta T flat, A- = 0; CS(A+) = 1   (CS(A+) = 1)
 [PASS] P3 Ric = s1 K - K^2, R = 2 s2, G = -adj K, tr(adj K K) = 3 det K; det(I + tK) = 1 + t s1 + t^2 s2 + t^3 s3; the unit sphere's collar is (pi^2/2)((1+d)^4 - 1)
@@ -91,7 +92,7 @@ ALL PASS
 
 ALL PASS
 
-################ test_652_massive_positivity_the_turn.py   (exit 0, 54 s)
+################ test_652_massive_positivity_the_turn.py   (exit 0, 48 s)
 PASS P1 K_{iOm}(mu e^u) is an eigenfunction of -d_u^2 + mu^2 e^{2u} with eigenvalue Om^2   (max rel err 3.14e-29)
 PASS P2 the full turn: (1/pi^2) int cosh(Om(pi-dth)) K K dOm = K0(mu d)/2pi (incl. dth = pi)   (max rel err 1.34e-15)
 PASS C1 [control] cosh(Om dth) in place of cosh(Om(pi - dth)) breaks the identity   (rel err 0.859)
@@ -191,7 +192,7 @@ PASS L9 but past the cap that sum's own leaf steps are not positive, whatever th
 PASS L10 the hidden fields' lightest state is o27's partner, at the pole s = 0, and the other poles' are heavier  | 0.362, 0.631, 1.103; then 0.6320, 0.6356, 0.6483
 10/10
 
-################ test_736_the_cut_written_out.py   (exit 0, 55 s)
+################ test_736_the_cut_written_out.py   (exit 0, 54 s)
 == 1. the cut
 PASS C1 only the unit along the advance jumps the cut
 PASS C2 the stops change nothing: the same determinant, for SU(3) fields from weak to wild  | 1e-12
@@ -208,7 +209,7 @@ PASS C8 with no hidden quantum at the cut the hidden fields' kernel is one side 
 PASS C9 one matter particle in a mirror-symmetric field: the overlap's has no wrong sign, one of the local form's heavy fields has. So the heavy matter quanta have to go as well, and they are over the same line (Step 2)  | overlap least +1e-03, +2e-03, +7e-03; heavy field -0.13, -0.07, -0.06
 9/9
 
-################ test_737_light_states_in_every_gauge_field.py   (exit 0, 418 s)
+################ test_737_light_states_in_every_gauge_field.py   (exit 0, 437 s)
 == 1. the bound, for every link field
 PASS B1 the closed form is the bound at mu = 1/4, and at the cap E = 3/8 it is positive for every M0 below 2.06  | 0.365 at 0.6, 0.265 at 1, 0.040 at 1.9
 PASS B2 and for complex levels too, whatever their imaginary part, for every M0 below 1.95
@@ -237,7 +238,7 @@ PASS R1 they exist: rough fields made by hand. None of the wall's own fields in 
 PASS R2 a hidden quantum under the cap still shows at the cap, so looking at E = 3/8 alone is enough
 13/13
 
-################ test_738_the_hidden_partners_energy.py   (exit 0, 39 s)
+################ test_738_the_hidden_partners_energy.py   (exit 0, 40 s)
 == 1. the light states, for every n
 PASS E1 both identities, for n = 1, 2, 3 and 8, in 40 fields, half of them rare; and the floor under the weight  | 2e-14; least margin 0.111
 PASS E2 so what crosses a step with energy up to the cap is positive at every n, and any limit of positive forms is positive  | least/largest -7e-15
@@ -275,4 +276,11 @@ PASS V3 the kernel's lost stiffness is the average share, in a strongly nonlinea
 PASS V4 there, well past leading order, the averages away from the partner can dip a little below zero, by about two per cent in all, and the partner's own cell then holds more, not less  | on its cell 1.153 of 1.129, the others [-0.0207 -0.0028 -0.0005]
 PASS V5 so for the quark doublet in the middle of the window every state with a hidden partner is over the cap, wherever its shares lie within 2.2 steps  | 1.07 and 1.16 times the cap at the least; 3.1 and 3.3 with the energy at the partner
 5/5
+
+################ test_741_the_wall_in_the_commutator.py   (exit 0, 1 s)
+PASS P1 the closed form of the walled Wightman function equals the mode integral  | max difference 9.8e-18
+PASS P2 the commutator's closed form holds, and at r = 2, t = 1, L = pi/2 it is -i/(6 pi^2)  | value -0.016887 i, -1/(6 pi^2) = -0.016887
+PASS P3 smeared at spacelike separation, the wall changes the commutator by less than any power of 1/(L s)  | |C_wall - C_inv| from 1.7e-07 (s = 2.0) to 1.6e-12 (s = 4.0); slope of its log in (L s)^2: -0.88
+PASS C1 control: at timelike separation the walled commutator is unsuppressed, far above the spacelike wall effect  | |C| = 1.55e-05 at T = 40 against 8.0e-10 at spacelike separation (s = 3)
+4/4
 ```

@@ -24,7 +24,11 @@
 | `scripts/test_3045_m4_exact_determinants_and_duality.py` | exact symbolic + 50-digit closed forms for $\ln\det_\zeta$ of $P_1, P_3, \tfrac{1}{2}P_3^2, \tfrac{1}{16}P_1P_3$ on $TT(S^3)$, $(B^2-4)$ on scalar shape modes, and $DF^{(5)*}_\gamma DF^{(5)}_\gamma|_{TT}$ on $S^5$; universal odd-power cancellation & zero multiplicative anomaly + controls (5 checks) |
 | `scripts/test_3052_calabi_bgg_and_dtn_symbol.py` | curved Calabi–BGG exactness on strictly convex realizable $S^3$, Gauss-map pullback, Kontsevich–Vishik odd-class symbols $\Pi_0$–$\Pi_{-3}$ giving $\zeta_{\mathcal S(g_0)}(0) = 10$ across the convex cone (7 checks total; P1–P2, C1–C2 serve M4) |
 | `scripts/test_691_zeta_tt_exact_shift_rule.py` | the exact rule $\zeta_{TT,\lambda}(0) = 10 + (8c_1 - 2c_3)/p$: odd powers beyond $n^{-3}$ leave $10$, $4c_1 = c_3$ leaves $10$, a mixed multiplier gives $173/16$, Theorem 3.1(2)'s families recovered, and a failing control (6 checks) |
-| `RUN_LOG.txt` | verbatim output of all fourteen scripts under `python3 -I` (77 checks, all pass) |
+| `scripts/test_743_the_product_determinant_directly.py` | the determinants of $P_1$, $P_3$ and $P_1P_3$ on $TT(S^3)$ from their own zeta functions, with no factorisation, and the comparison with Dowker (2015) (3 checks) |
+| `scripts/test_3120_sn13_sn11_plebanski_lovelock.py` | the Lovelock expansion's $K_2^{(n)}$ along a conformal ray and the rank-one identity in every dimension (8 checks total; P5–P8 serve M4) |
+| `scripts/test_734_one_nat_ceiling_and_higher_spin_counts.py` | $\zeta_{TT_s}(0)$ on $S^3$ and $S^5$ as the count of rank-$(s-1)$ conformal Killing tensors (8 checks total; P4–P6, C1 serve M4) |
+| `scripts/test_744_the_count_is_the_gauge_kernel.py` | Theorem 5.2 on the whole convex cone: the Schur complement's ellipticity at rank 3, $C^*$ maps $\mathcal W$ into $\mathcal S(g_0)$ exactly, the adjugate identity, the trace identity $\zeta_{\mathcal S}(0) = \dim\ker G$ in a flat model (odd dimension; fails in even), and the round-sphere end (9 checks) |
+| `RUN_LOG.txt` | verbatim output of every script under `python3 -I` (105 checks, all pass) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check (`P1`, `P2`, …) that reproduce it.
@@ -38,7 +42,7 @@ cd scripts
 for t in test_*.py; do python3 -I "$t" || echo "FAILED: $t"; done
 ```
 
-Each script registers its claims (`P1`, `P2`, …) and negative controls (`C1`, …) in its docstring before computing, prints `[PASS]`/`[FAIL]` (or `PASS  `/`FAIL  ` in `test_662`) for each check, and exits non-zero if any fails. Total runtime is about 6.8 minutes (dominated by the exact rational stereographic dual-number calculations in `test_625` at 132 s, `test_629` at 146 s, and `test_336` at 74 s).
+Each script registers its claims (`P1`, `P2`, …) and negative controls (`C1`, …) in its docstring before computing, prints `[PASS]`/`[FAIL]` (or `PASS  `/`FAIL  ` in `test_662`) for each check, and exits non-zero if any fails. Total runtime is about 3.6 minutes (dominated by the exact rational stereographic dual-number calculations in `test_625` at 57 s, `test_629` at 54 s, and `test_336` at 32 s).
 
 ## Arithmetic
 

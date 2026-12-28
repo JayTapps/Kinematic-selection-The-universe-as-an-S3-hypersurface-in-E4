@@ -128,7 +128,7 @@ Third, we prove a general cancellation theorem on odd-dimensional spheres: for a
 
 Fourth, on York's splitting $\operatorname{Sym}^2 T^*S^3 = TT \oplus \operatorname{im}\mathcal K \oplus C^\infty\gamma$, linearised scalar curvature $\delta R$ and $DF_\gamma$ act on complementary gauge-invariant sectors; $\zeta_{TT}(0) + 2\zeta_{\mathrm{scal}, n\ge 3}(0) = 0$ and $\operatorname{Tr}_\zeta(\mathcal Q_{TT}) = 0$; and at *every* harmonic shell $n \ge 1$ the spin-2 and spin-0 traces satisfy the exact multiplicity–eigenvalue swap $\operatorname{Tr}_{TT, n}(\mathcal Q_{TT}) = -\tfrac{1}{8}\operatorname{Tr}_{\mathrm{scal}, n}((B^2 - 1)(B^2 - 4)) = -\tfrac{1}{8}n^2(n^2 - 1)(n^2 - 4)$, together with a four-way shell identity of common value $n(n^2 - 4)$ and closed-form partial sum $\tfrac{1}{4}(N - 2)(N - 1)(N + 2)(N + 3)$.
 
-Fifth, answering the linearisation question of [MA, Open Problem 5] at every round odd sphere $S^{2m+1}$ ($n = 2m + 1 \ge 3$), we prove $\delta\mathbb M^{(n)} = \tfrac{1}{n-2}\delta(-G)$, $DF^{(n)}_\gamma = DC_\gamma$ identically on $\operatorname{Sym}^2 T^*S^n$, exact $TT$ singular values $\lambda_N^2 = \frac{1}{2(n-2)^2}(N^2 - (\frac{n-3}{2})^2)(N^2 - (\frac{n-1}{2})^2)^2$, universal mode count $\zeta_{TT}^{(n)}(0) = \binom{n+2}{2} = \dim SO(n+1, 1)$ ($10, 21, 36, 55, 78$ for $n = 3, 5, 7, 9, 11$), the exact closed-form $S^5$ determinant $\ln\det_\zeta(DF^{(5)*}_\gamma DF^{(5)}_\gamma|_{TT}) = -\frac{27\zeta(5)}{8\pi^4} + \frac{81\zeta(3)}{8\pi^2} + 9\ln 2 - 15\ln 3 - 36\ln\pi$, and three structural obstructions showing why $n = 3$ is unique.
+Fifth, answering the linearisation question of [MA, Open Problem 5] at every round odd sphere $S^{2m+1}$ ($n = 2m + 1 \ge 3$), we prove $\delta\mathbb M^{(n)} = \tfrac{1}{n-2}\delta(-G)$, $DF^{(n)}_\gamma = DC_\gamma$ identically on $\operatorname{Sym}^2 T^*S^n$, exact $TT$ singular values $\lambda_N^2 = \frac{1}{2(n-2)^2}(N^2 - (\frac{n-3}{2})^2)(N^2 - (\frac{n-1}{2})^2)^2$, universal mode count $\zeta_{TT}^{(n)}(0) = \binom{n+2}{2} = \dim SO(n+1, 1)$ ($10, 21, 36, 55, 78$ for $n = 3, 5, 7, 9, 11$), the exact closed-form $S^5$ determinant $\ln\det_\zeta(DF^{(5)*}_\gamma DF^{(5)}_\gamma|_{TT}) = -\frac{27\zeta(5)}{8\pi^4} + \frac{81\zeta(3)}{8\pi^2} + 9\ln 2 - 15\ln 3 - 36\ln\pi$, and three structural obstructions showing why $n = 3$ is unique. Off the round sphere, at every strictly convex hypersurface $S^3 \subset E^4$, the curved Calabi–BGG complex is exact, and the regularised mode count of the gauge slice is $\zeta_{\mathcal S(g_0)}(0) = \dim\ker G = 10$, the number of rigid motions of $E^4$, obtained from Kontsevich and Vishik's canonical trace with no spectral data (Theorem 5.2).
 
 ## M5: The conformal Fisher ladder $d^2/(d+1)$: spherical Cauchy families, $d$-leg tripod extrema, spectral bathtub inequalities, and characterisations of dimension three
 
@@ -464,21 +464,25 @@ regulator; the wall is a hard bound on the admitted levels, under which maximum 
 least stiffness. Taken as the limit of smooth walls, the field's zero-point energy along the radial advance is, for
 large $\Lambda a$,
 $$\frac{\Lambda^4}{16\pi^2}\,W_0 + \frac{\Lambda^2}{24\pi^2}\,W_2 + \frac{31}{240\,a},$$
-with $W_0$ the sphere's volume and $W_2 = \tfrac12\int R$ its Einstein–Hilbert integral. A literal sharp cut gives the
-same coefficients on the physical leaf: its bumps lift the degeneracy of the sphere's levels and smooth out the
-staircase that an exactly round sphere would give, on which $G$ would follow the deceleration parameter. The Einstein–Hilbert term
+with $W_0$ the sphere's volume and $W_2 = \tfrac12\int R$ its Einstein–Hilbert integral. On an exactly round sphere a
+literal sharp cut gives a staircase, on which $G$ would follow the deceleration parameter. A bumped leaf spreads each
+level into the band of its great-circle averages, the leading order of the sphere's cluster asymptotics, and with the
+cut's exact phase the sharp cut then has the smooth limit's coefficients. The Einstein–Hilbert term
 exists only because the sphere's curvature shifts its slope spectrum to $n^2 - 1$. The $31/240a$ is the conformal
 Casimir energy $1/240a$ plus $\int R^2/576\pi^2$. Identifying this energy with the sphere's thermodynamic energy
 $W_2/4\pi G$ gives $G = 6\pi/\Lambda^2$. Counting the modes under the step wall (the step-cutoff spectral action) gives
-the exact same $G = 6\pi/\Lambda^2$: the count is half the zero-point sum term by term, agreeing with the thermodynamic
-ratio $E/F = d - 1$ uniquely on a three-dimensional leaf, and it is strictly mass-blind. Saturating the ceiling then
+the exact same $G = 6\pi/\Lambda^2$. Its wall acts on the cylinder's four-dimensional modes rather than on the leaf's
+slopes, and its local terms are half the zero-point sum's, $30/240a$ against the local part of $31/240a$ (the conformal
+Casimir $1/240a$ is not local). That ratio agrees with the thermodynamic ratio $E/F = d - 1$ uniquely on a
+three-dimensional leaf, and the count is strictly mass-blind. Saturating the ceiling then
 fixes the stiffness. For any wall profile $\sigma G^2 = \tfrac92M_1/M_0^2$, and by the bathtub principle this is at
 least $\tfrac94$, with equality only for the hard wall. In Planck units $\Lambda = \sqrt{6\pi}$ and $\sigma = \tfrac94$,
 the least stiffness any wall allows. At saturation the cosmological coefficient equals $\sigma$ for every wall: the
 tension is the corrugation's own zero-point energy. That identity also makes the graviton massless: the area's square
-root, written out, integrates the leaf's own metric, and its transverse-traceless part is a pole $32\pi G/k^2$ with
-general relativity's residue, a corrugation pair bound through the leaf's metric (the stretch quantum), massless on a
-three-dimensional leaf and on no other. Gauge bosons add nothing to $G$, because their multiplicity
+root, written out, integrates the leaf's own metric over its shape, its scale being the advance, which the stack fixes.
+Read at a solution, the area holds the metric with strength $\sigma(d - 3)/(d - 1)$ on a leaf of $d$ dimensions, so the
+transverse-traceless part is a pole $32\pi G/k^2$ with general relativity's residue, a corrugation pair bound through
+the leaf's metric (the stretch quantum), massless on a three-dimensional leaf and on no other. Gauge bosons add nothing to $G$, because their multiplicity
 $2(m^2 - 1)$ cancels the curvature shift in the wall. The gravity sector has no free parameters.
 
 ## W2: The Weyl curvature hypothesis from a wall: the first leaves of the universe have no shape to have
@@ -508,15 +512,19 @@ embedded leaf, and the surface gravity is the curvature of the leaf's profile at
 evaporates that curvature grows, and the base's ceiling sets the end. The throat's curvature reaches $\Lambda$ at
 $M_{\rm end} = 1/4G\Lambda \approx 0.058\,m_P$, where $T = \Lambda/2\pi$, the entropy is $S = 1/24$ nat, and
 $M_{\rm end}/T_{\rm end} = 1/12 = -\zeta(-1)$. $\Lambda$ cancels from both numbers. No throat lighter than $M_{\rm end}$
-exists on the leaf: by Birkhoff's theorem a vacuum leaf of smaller mass would be a throat sharper than the ceiling. So an
-emission that would leave less than $M_{\rm end}$ leaves no throat at all, and the whole remaining mass goes out with it
-as quanta. That ending channel exists at every mass, its rate has a positive minimum, and at
+exists on the leaf: by Birkhoff's theorem a vacuum exterior that reaches a throat is Flamm's, and at smaller mass its
+throat would be sharper than the ceiling. (A ball of matter wider than $2Gm$ has the same exterior and no throat; it is
+matter, not a hole.) So an emission that would leave less than $M_{\rm end}$ leaves no throat at all: the whole
+remaining mass is in quanta of the hosted fields, matter and radiation with no horizon, and by then the Page curve has
+brought the information back. That ending channel exists at every mass, its rate has a positive minimum, and at
 $M_{\rm end}$ it is the only channel. So, for an isolated hole with no charge and no spin emitting with energy conserved at positive rates, with probability one evaporation ends in a final burst, and nothing remains to be a remnant. The
 burst comes when the hole is light: at $M = T$, $2\sqrt3\,M_{\rm end}$, where $S = \tfrac12$ nat and the throat's curvature
 is $0.29\Lambda$, the ending channel is already 61% of the spectrum. Three swampland statements follow:
 - cobordism is built in, since every leaf bounds a ball in $E^4$, with its unique spin structure and any gauge bundle,
   and the top curvature integral is topological;
-- with no remnants, Banks and Dixon's argument excludes continuous global symmetries, and cobordism excludes finite ones;
+- with no remnants, Banks and Dixon's argument excludes continuous global symmetries and finite ones of large order.
+  A finite group of small order, whose charge the burst can carry, is outside it, and cobordism does not settle that
+  case: McNamara and Vafa's argument runs from a non-trivial cobordism class to a global symmetry, not back;
 - the Reissner–Nordström leaf's vertex curvature, its surface gravity, vanishes at extremality, where the throat
   becomes infinitely deep. A near-extremal hole can reach the ceiling's ending only by shedding charge. With no
   remnants, charged ones included (Arkani-Hamed et al.'s assumption; the base excludes an exactly extremal hole on the
@@ -529,22 +537,30 @@ Folder: `papers/physics/W4/`. Paper: `papers/physics/W4/paper/W4.md`. Concept DO
 
 We take space to be flat Euclidean four-space with no time in it, and matter to lie on its own proper-time level sets,
 which are hypersurfaces of it. There is one leaf, and the stack is its history. We show that this one statement supplies
-the hypotheses of the Osterwalder–Schrader reconstruction, so that the Lorentzian signature, the light cone and the
-Lorentz group are outputs rather than inputs, and that the leaf's advance along its normal is forced rather than assumed:
+the hypotheses of the Osterwalder–Schrader reconstruction below the ultraviolet wall, so that the Lorentzian signature,
+the light cone and the Lorentz group are outputs rather than inputs, and that the leaf's advance along its normal is
+forced rather than assumed:
 - the reflection axis is the leaf's normal, a physical direction rather than a choice;
-- reflection positivity follows from a single positive generator along it;
-- the rotation group is that of the Euclidean measure;
-- the advance is monotone, and it runs from small radii to large: parallel copies of a convex leaf exist outward at
-  every distance and focus inward at a finite one, so the leaf's history has one end, and the soap bubble, the leaf's
-  entropy and the Alexandrov–Fenchel equality all run the same way.
+- reflection positivity follows from a single positive generator along it, and with it the Hilbert space and a positive
+  Hamiltonian, exactly;
+- the rotation group is that of the Euclidean measure on every mode below the wall. The wall is a cut on the leaf's
+  modes and breaks it there: after the reconstruction the commutator at spacelike separation is an oscillation at the
+  wall's wavelength, and for fields smeared over scales $L$ above the wall's length it falls faster than any power of
+  $1/\Lambda L$;
+- the advance is monotone, and it runs from small radii to large: the positive semigroup along it is defined for every
+  forward advance, and inward the history ends at a finite one, where parallel copies of a convex leaf focus and below
+  the smallest leaf the wall allows, so it can run only outward; the soap bubble, the leaf's entropy and the
+  Alexandrov–Fenchel equality all run the same way.
 
 Positivity holds for scalars of every mass — carried by Liouville's wall in the turn of the plane of the advance at
-every point, and by de Sitter's weight on the expanding leaf, where Bunch–Davies is the measure's only vacuum and every
+every point, the reflection through the leaf's tangent hyperplane (inversion through a round leaf is positive only at
+zero mass), and by de Sitter's weight on the expanding leaf, where Bunch–Davies is the measure's only vacuum and every
 $\alpha$-vacuum is excluded — for Dirac fields, and on the walled leaf for Yang–Mills and fermions via the Hurwitz
 lattice, which admits no anisotropic operator through dimension 6 (first Lorentz violation $O((E/\Lambda)^4)$). Its gauge
 fields are reflection positive, finite and gapped at every radius; its overlap Dirac fermion, with the advance along a
 Hurwitz unit, is reflection positive free and, with the leaf in the sum, after the average over the gauge field, for
-every particle at one bare mass. Complete monotonicity of each observable's correlator along the advance
+every particle at one bare mass, since the states that would spoil it hold at least 1.4 times what one point of the leaf
+can. Complete monotonicity of each observable's correlator along the advance
 (Bernstein) gives the directional arrow, and $-I_4 \in SO(4)$ makes CPT exact at and above the wall. Pointwise, a
 worldline's $E^4$ tilt $\alpha$ continues under the quarter turn to the rapidity $\alpha = -i\eta$, giving $\gamma$,
 $u\cdot u = -1$, $v = c\tanh\eta < c$, Einstein's velocity addition and the universal light cone as the complex null cone
@@ -632,8 +648,9 @@ In a base where space is flat Euclidean four-space and matter occupies one advan
 gravity induced by one field's fluctuations and Lorentzian physics only through Osterwalder–Schrader reconstruction,
 the eternal Schwarzschild geometry has a simple form.
 - **One leaf.** Its spatial slice is a single smooth embedded leaf, Flamm's paraboloid
-  $\rho(Z) = 2M + Z^2/8M$ through both sheets. It is real-analytic, and its throat is the only closed minimal surface:
-  each side is foliated by mean-convex spheres.
+  $\rho(Z) = 2M + Z^2/8M$ through both sheets. It is real-analytic, and its throat is the bridge's only closed minimal surface:
+  each side is foliated by mean-convex spheres. (The closed leaf as a whole has infinitely many others, far from the
+  bridge, as every closed three-manifold does: Song 2023.)
 - **One entropy.** Because gravity is induced by one field, the area term $A/4G$ is that field's entanglement entropy
   across the throat. No field taken over from standard physics adds a contact term, because no other field induces $G$.
 - **Two saddles.** With the radiation carrying entropy $\beta$ per unit of area entropy lost ($\beta > 1$ strictly
@@ -648,8 +665,9 @@ the eternal Schwarzschild geometry has a simple form.
   is the modular conjugation.
 - **No pinch-off.** The base has no sum over metrics or topologies. Every leaf is a three-sphere, so its top curvature
   integral is $\int\sigma_3 = 2\pi^2\deg\nu = 2\pi^2$, convex or not, and a smooth family of embedded leaves cannot
-  disconnect: splitting would need a jump to $4\pi^2$. A family could still reach a singular pinch, but that needs
-  unbounded curvature at the waist, and the ceiling bounds the leaf's curvature, so every history stays smooth. So nothing is lost to a baby universe while $M > 0$, and the arguments that make a closed universe's
+  disconnect: splitting would need a jump to $4\pi^2$. A history is a stack: its leaves are the level sets of matter's
+  proper time, whose gradient never vanishes, so each leaf is embedded, no two of its parts can meet, and its topology is
+  the same along the history; a singular pinch at a waist would need curvature above the ceiling as well. So nothing is lost to a baby universe while $M > 0$, and the arguments that make a closed universe's
   Hilbert space one-dimensional do not apply.
 
 ## W8: Collapse without spontaneous radiation: the conditional wavefunction on one leaf, the Diósi–Penrose energy as two lifts, and the quantum Jeans scale on a closed universe
@@ -665,18 +683,20 @@ smearing.
 In a base where space is flat Euclidean four-space and matter occupies one advancing hypersurface (a leaf), with
 gravity induced by one field's fluctuations and Lorentzian physics only through Osterwalder–Schrader reconstruction,
 collapse takes a definite form. One leaf carries one configuration of nodes and cannot split, because the degree of its
-Gauss map is topological ($W_3 = 2\pi^2\deg\nu$). The measure integrates the leaf with each configuration of the hosted fields, so the lift is sourced configuration by configuration; we show that the alternative is excluded by no-signalling: if the wavefunction's density
+Gauss map is topological ($W_3 = 2\pi^2\deg\nu$). The measure integrates the leaf with each configuration of the hosted fields, so the lift is sourced configuration by configuration. We show that the two rules in which the wavefunction's density sources it instead are excluded: if
 $|\psi|^2$ gravitated and collapsed, a distant observer's field variance would depend on the remote measurement basis by
-$\tfrac14(F_L - F_R)^2$. The particle is therefore the node, moving deterministically along the phase-guided worldline
+$\tfrac14(F_L - F_R)^2$, which is signalling; and if the reduced state's mean density gravitated without collapse, the
+field would not depend on the outcome, which Page and Geilker's experiment excludes, and nothing would entangle. The particle is therefore the node, moving deterministically along the phase-guided worldline
 bundle with equivariant crossing density $|\psi|^2$, and sourcing the leaf's gravitational lift configuration by
 configuration. A measurement outcome is the conditional wavefunction $\psi_Y(x) = \Psi(x, Y)$ given the actual
 configuration $Y$ of the rest of the leaf. The branch-separation time $t_c = (w/\lambda)\sqrt{\ln(|c_-/c_+|/\epsilon)}$
 is set solely by the measuring interaction and contains no $G$, no mass and no $E_G$. There is no fundamental collapse
 rate, no localising noise, no spontaneous radiation and no smearing length needed: the framework predicts a null result
 in underground collapse-radiation searches at every sensitivity. The Diósi–Penrose energy $E_G$ is the Dirichlet cost of
-the difference of two lifts — on the closed leaf, half the Alexandrov–Fenchel Smarr deficit — and governs branch-dependent
-Newtonian entanglement phases rather than a decay rate, so the base predicts positive gravitationally induced
-entanglement.
+the difference $u$ of two lifts. On the closed leaf the cost is taken in the leaf's own operator, $\int(|\nabla u|^2 - 3u^2)$,
+which is half the Alexandrov–Fenchel Smarr deficit, and it governs branch-dependent Newtonian entanglement phases rather
+than a decay rate. The pair energy that gives the phases is the weak-field limit of the Einstein equations the induced
+action gives, so the base predicts positive gravitationally induced entanglement.
 
 On the closed leaf the dipole ($\ell = 1$) is a diffeomorphism (Obata), not a density mode. With the quantum pressure
 from the node-to-density Jacobian and local gravity, a self-gravitating quantum fluid has
