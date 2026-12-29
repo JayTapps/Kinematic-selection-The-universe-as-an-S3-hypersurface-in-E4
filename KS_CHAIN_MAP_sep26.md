@@ -462,10 +462,10 @@ graph TD
 |---|---|---|---|
 | **Schrödinger and the conditional wavefunction** | Madelung; de Broglie–Bohm; Dürr–Goldstein–Zanghì | the Born rule is the bundle's crossing density, a square because the leaf has two sides (Theorem 43.4), the particle is the node (a collapsing density would signal, and a mean one does not follow the outcome), and one leaf has one outcome (Theorem 43.1) [124]; **measurement is the conditional wavefunction** given the leaf's configuration, with no fundamental collapse rate, no noise, no smearing length and no spontaneous radiation at any sensitivity (§43.3, `test_655`) [26] | — |
 | **several nodes on one leaf** | chain rule; Gisin–Polchinski; §104; node reading | Fisher superadditivity on $(\Sigma^3)^N$; Tsirelson's bound; no signalling with configuration-by-configuration sourcing ($\Delta\langle F^2\rangle = \tfrac14(F_L - F_R)^2$ if a bundle collapsed); closed-leaf Diósi–Penrose energy $\tfrac12(E - 2TS)[\Delta\zeta] = (G/3\pi a)\,\mathcal C_2[\Delta\zeta]$ [159]; positive BMV entanglement [160] (`test_3023`, §108), full only when each mass is held in two places longer than $\hbar/E_G$ (Proposition 43.5, `test_718`); two statistics and no others (§108.6) [207] | — |
-| **Markov screening along the advance** | Gaussian marginal; $e^{-n\lvert\Delta u\rvert}$ | per-mode correlations multiply along the leaf's history, $I(A; C\mid B) = 0$ (§80.4, `test_660` P5–P7) [167] | — |
+| **Markov screening along the advance** | Gaussian marginal; $e^{-n\lvert\Delta u\rvert}$ | per-mode correlations multiply along the leaf's history, $I(A; C\mid B) = 0$ (§80.4, `test_660` P5–P7) [167]; among conformal powers of the reflected covariance the Markov one is at positivity's edge (Wallach; §114.9, `test_753`) | — |
 | **node-to-lift Jacobian** | the conformal curvature formula | Fisher term; Madelung's pressure for bosons, Fermi's for fermions (`test_271`, `test_293`, `test_296`) [123]; $W_2(\rho^2\gamma) = 3\int\rho + I_{\rm Fisher}$ (`test_623` P3) [29]; fermion curvature correction $-\tfrac5{48}\int R\rho$ (§42.3) [51] | — |
 | **Thomas–Fermi** | exact shell sums | exact to $25/12K^2$, no $1/K$ term (`test_623` P6) [32] | — |
-| **the wall is the step** | Shannon | maximum entropy under the hard bound; $1/12 = -\zeta(-1)$ and $1/24$ (`test_306`) [128] | — |
+| **the wall is the step** | Shannon | maximum entropy under the hard bound; $1/12 = -\zeta(-1)$ and $1/24$ (`test_306`) [128]; the $\tfrac1{12}$ from $\sum n$ directly, since $\sum n^3 = (\sum n)^2$, and only for the step; the same identity is $\sigma = \tfrac94$ (Proposition 114.1, `test_751`) [55] | — |
 | **Shannon and Dyson** | — | the Fisher bound; the Paneitz kernel as the four-dimensional Coulomb gas (`test_305`) [142] | — |
 
 ---
@@ -490,7 +490,8 @@ reflection, one wall, $\sigma$, the cutoff leaf, $\ell = 1$, the Flamm leaf, Gau
 single corrugation field, lift, slip, node Jacobian, closed leaf, de Sitter's reflection leaf, $\zeta(-3)$, mass as
 reach, and the 4D 2-form — reappears across these chains without adjustment, and all seventeen December sections
 (§§94–110) fit inside the 37 rows of §61's octality matrix, which reads them in thirteen fields, 481 cells (twistors,
-optimal transport, contact geometry, quantum channels and elasticity joining the first eight) [131]. Paper S6 explains
+optimal transport, contact geometry, quantum channels and elasticity joining the first eight) [131]. All but one, 36.5, have a
+reading; the last eighteen are §114's (`test_745`–`test_753`). Paper S6 explains
 why it holds together, with the catalogue of every cell and the atlas as its supplement.
 
 | A | B | the identification | where |

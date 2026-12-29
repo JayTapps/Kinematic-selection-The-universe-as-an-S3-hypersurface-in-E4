@@ -341,7 +341,8 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   two places for longer than $\hbar/E_G$, for any two masses (Proposition 43.5, `test_718`). Identical nodes have two statistics and
   no others, because the leaf is simply connected [207].
 - **The wall, Markov screening and free energy** [128, 142, 145, 146, 166, 167]. The wall is the step [128]: maximum
-  entropy under the hard bound, with endpoint ratios $1/12 = -\zeta(-1)$ and $1/24$. Shannon and Dyson on the stack
+  entropy under the hard bound, with endpoint ratios $1/12 = -\zeta(-1)$ and $1/24$. The $\tfrac1{12}$ comes from $\sum n$ directly,
+  because $\sum n^3 = (\sum n)^2$ on the leaf's ladder, which holds for the step alone and is also $\sigma = \tfrac94$ [55] (`test_751`). Shannon and Dyson on the stack
   [142]: the Fisher bound, the Gaussian measure as maximum entropy, the Paneitz kernel as the four-dimensional Coulomb
   gas. The leaf's history is a Markov chain along the advance, $I(A; C\mid B) = 0$ (`test_660` P5–P7) [167]. The lift's
   fourth-order kernel has spectral dimension 2 at short scales [145] (`test_635`), and the leaf's free energy has closed
@@ -419,9 +420,14 @@ from $\xi$ alone to $7\times10^{-19}$ [199]; the Stieltjes ladder has as many ne
   $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ holds on every star-shaped leaf, and without it fails [118, 197]; and among the
   four-dimensional space forms only flat $E^4$ makes $J$ stationary on its leaves [198].
   (derivation §111; bundles in `papers/maths/M1/` to `papers/maths/M10/`)
-- **The octality matrix** [131] sets thirty-seven objects in thirteen fields. In the first eight every cell of rows 1–30
-  is read, and only four cells of rows 31–37 have no reading in KS; in the five added fields (twistors, optimal
-  transport, contact geometry, quantum information, elasticity) 114 of 185 cells name the check that computes them.
+- **The octality matrix** [131] sets thirty-seven objects in thirteen fields. Every cell but one of the 481
+  has a reading: absolute curvature in Liouville, strings and the log-gas shares a spectrum with that field and no map. In the five
+  added fields (twistors, optimal transport, contact geometry, quantum information, elasticity) 130 of 185 cells name the check
+  that computes them. The last eighteen (derivation §114, `test_745`–`test_753`): an instanton's action density moves no further, in
+  Wasserstein distance, than its $L^2$ length over its action, for every self-dual family, because it has no stress, and that identity turned
+  is light's four-speed budget; the vacuum's ripples take $J$ to $2\pi^2[1 - (N-2)\cdots(N+3)/(\Lambda a)^2]$; every cheapest way to carry the leaf to
+  its antipode is left-handed throughout or right-handed throughout; a first leaf can turn and nothing in it can mix; a horizon is neutral
+  wetting; and in $E^4$ a tension is the one stress that every complex structure sees alike.
 
 ## 11. What would kill it
 

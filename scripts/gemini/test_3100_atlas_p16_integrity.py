@@ -5,7 +5,7 @@ test_3100_atlas_p16_integrity.py — Integrity, parser, and sync checks for the
 
 Verifies every fix from working docs/current/intake_revision_briefs_21dec26/
 S6_P16_atlas_revision_brief.txt and G-35 (21 December 2026):
-  - S6_bundle/supplement/ is byte for byte the working copy, or S6 version 1.1 as deposited (26 December: the working
+  - S6_bundle/supplement/ is byte for byte the working copy, or S6 version 1.2 as deposited (the working
     copy moves with canon, and the deposited supplement follows with S6's next version)
   - zero row references > 37 and zero split 3-digit ledger row references
   - zero theorem-number cell references (e.g. 32.3/32.4 from 11.2; 7.8/7.9 from 34.1)
@@ -30,14 +30,14 @@ P16_DIR = REPO / "working docs" / "current" / "p16_matrix_atlas_13col_16dec26"
 GRAPH_DIR = P16_DIR / "graph_13col"
 S6_SUPP = REPO / "papers" / "physics papers" / "S6_bundle" / "supplement"
 DERIVATION = REPO / "derivation" / "KS_complete_mathematical_derivation_v4.md"
-S6_DEPOSITED = {  # sha256 of S6 version 1.1's supplement (22 December 2026)
-    "P16.md": "6b7a749d9fc533fbba4345bbd06bb0f455b8a7586a0dc75ce05734efa6cf6493",
-    "atlas_13col.html": "c2431f73312ee56bf77aad816ce7dfc9aaf79ab3a780d95cabf718f954dcc62a",
+S6_DEPOSITED = {  # sha256 of S6 version 1.2's supplement (as deposited)
+    "P16.md": "d22600c77ea6dfc79985b485229275e796ae2a764f85c804e2eff239c9237d03",
+    "atlas_13col.html": "74a6f4f5eec6160ecc875e20f15fe06993e3423cf6252c8b911b9d992fcb5980",
 }
 
 CLAIMS = [
-    ("P1", "S6_bundle/supplement holds the working P16.md and atlas_13col.html, or S6 version 1.1's as deposited, byte for byte"),
-    ("P2", "Embedded atlas DATA matches graph_13col.json with 481 cells (462 filled, 19 blanks: 4 in 1-8, 15 in 9-13)"),
+    ("P1", "S6_bundle/supplement holds the working P16.md and atlas_13col.html, or S6 version 1.2's as deposited, byte for byte"),
+    ("P2", "Embedded atlas DATA matches graph_13col.json with 481 cells (480 filled, one blank, 36.5; 29 December)"),
     ("P3", "Zero row refs > 37 and zero bogus split 3-digit ledger row refs in DATA and P16.md"),
     ("P4", "Zero theorem-number cell refs (11.2->32.3/32.4, 34.1->7.8/7.9) in DATA and P16.md compositions"),
     ("P5", "Zero false-positive hubs (steiner on W2, n_6pi on 16pi, n_m5 on -5, n_bern on Bernoulli pressure, Q on 14.2/19.12, n_sb on 10.6)"),
@@ -163,7 +163,7 @@ def main():
         "P1",
         (same or deposited) and len(p16_bytes_w) > 100000,
         f"P16 {len(p16_bytes_w)} B, atlas {len(atlas_bytes_w)} B; the supplement is "
-        + ("the working copy" if same else "S6 version 1.1 as deposited" if deposited else "neither"),
+        + ("the working copy" if same else "S6 version 1.2 as deposited" if deposited else "neither"),
     )
 
     # P2: Embedded atlas DATA == graph_13col.json & counts
@@ -187,7 +187,7 @@ def main():
     )
     check(
         "P2",
-        core_match and len(graph_data["cells"]) == 481 and filled == 462 and blanks_1_8 == 4 and blanks_9_13 == 15,
+        core_match and len(graph_data["cells"]) == 481 and filled == 480 and blanks_1_8 == 1 and blanks_9_13 == 0 and cells_map["36.5"]["evidence"] == "blank",
         f"core_match={core_match}, cells={len(graph_data['cells'])}, filled={filled}, "
         f"blanks=({blanks_1_8}+{blanks_9_13})",
     )

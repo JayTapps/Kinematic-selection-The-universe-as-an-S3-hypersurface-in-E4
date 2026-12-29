@@ -770,7 +770,7 @@ the Page curve turns at $\sqrt{\beta/(1+\beta)}\,M_0$ — **$0.796\,M_0$** on th
 corrugon and the stretch quantum ($t_{\rm Page} = 0.4955\,\tau$, evaporation time $0.335$ of GR's for a hole colder than every
 neutrino mass; *Proposition 41.3, `test_654`, `test_707`*). The corrugon brings the information back, from $0.651\,M_0$, and light
 alone never does *(`test_716`)*; 't Hooft's brick wall sits at $\Lambda/2\pi = T_{\rm end}$ *(Proposition 41.5)*; evaporation ends at
-$M = 1/4\Lambda$ with $M/T = -\zeta(-1)$, leaving no remnant, **in a final burst with probability one**, since no throat
+$M = 1/4\Lambda$ with $M/T = -\zeta(-1)$, from the ladder's $\sum n$ directly (Proposition 114.1), leaving no remnant, **in a final burst with probability one**, since no throat
 is lighter than $M_{\rm end}$ and the top band of the spectrum ends the hole *(Proposition 41.5, row 122, `test_702`;
 paper W3)*; horizon shear freezes at $S = 1$ nat *(§105.4)*; and
 there are no gravitational-wave echoes *(§105.5)*. Closed-leaf Penrose holds for any number of holes with convex or mean-convex
@@ -821,12 +821,19 @@ $a_0/\ell \ge 17.3$. *§85.*
 
 **Six core objects** — the rotation in the plane of the advance, one orientation, one reflection, one wall, the
 Steiner ladder, $\ell = 1$ — carry every sector from one postulate without adjustment *(§55, coherence register)*.
-**Thirty-seven objects in thirteen fields** form the octality matrix: in the first eight fields every cell of rows 1–30
-is read, all seventeen December sections (§§94–110) fit inside the existing thirty-seven objects with no new row, and
-exactly four cells of rows 31–37 (`31.6, 31.7, 36.3, 36.5`) have no reading in KS. Fields 9–13 read the same objects in
-twistor space, optimal transport, contact geometry and Euler flow, quantum information and elasticity: 114 cells name
-the check that computes them, 35 cite canon, a proposition or the literature, 21 are leads and 15 are blank
-(`test_3071`–`test_3073`, `test_685`). *§55, §61, §§65–67, §§78–79, §§86–87.*
+**Thirty-seven objects in thirteen fields** form the octality matrix: 480 of its 481 cells have a reading,
+and all seventeen December sections (§§94–110) fit inside the existing thirty-seven objects with no new row. Fields 9–13 read the same
+objects in twistor space, optimal transport, contact geometry and Euler flow, quantum information and elasticity: 130 of their 185 cells name
+the check that computes them, 35 cite canon, a proposition or the literature, and 20 are leads
+(`test_3071`–`test_3073`, `test_685`, `test_745`–`test_753`). The one blank, 36.5, asks for a map from absolute curvature to Liouville or the log-gas, and
+there is only a shared spectrum. *§55, §61, §§65–67, §§78–79, §§86–87, §114.*
+
+**What the last eighteen cells say** *(§114)*. The ignitions and their continuum differ by one unit cell, whose cumulants are Bernoulli's numbers. An
+instanton's action moves no further than its $L^2$ length, because a self-dual field has no stress, and that identity, turned, is light's
+four-speed budget. The certificate $J$ and the obstruction $F$ are observables of the stretch quantum: its vacuum takes $J$ to
+$2\pi^2[1 - (N-2)\cdots(N+3)/(\Lambda a)^2]$, and failing to be a smooth shape costs energy. Every cheapest way to carry the leaf to its antipode has one hand
+throughout. An ignition's $n^2$ harmonics are $n$ left-handed streamline states times $n$ right-handed ones, on the leaf alone among odd spheres. A
+horizon is neutral wetting. The measure sits at the edge of what positivity allows, and in $E^4$ a tension is the one stress every complex structure sees alike.
 
 # VIII. Dimension-generality
 

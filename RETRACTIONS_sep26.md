@@ -249,7 +249,10 @@ metric $P_3^2/2$ (cell 31.7); $J$'s TT Hessian as a field's precision (36.3); a 
 $P_3$ multipliers (36.5).
 *Why they fail.* The native measure lives on the admitted scalar lifts, where $F \equiv 0$; the Hessian is negative and
 KS supplies no kinetic term; matching spectra is not a map between representations.
-*What stands.* The four cells 31.6, 31.7, 36.3 and 36.5 have no reading in KS (§87.6).
+*What stands.* 36.5 has no reading in KS (§87.6).
+*Repaired by another route for 31.7 and 36.3 (commit `COMMITHASH`).* Not as readings of the lift's measure: $F$ and $J$ are observables of the stretch
+quantum, the TT part of the leaf's own metric, which the area's square root integrates (Remark 34k.4), and that supplies the ensemble the
+first attempt lacked (§114.4, `test_747`). 31.6 is read the same way.
 
 **F26. The Hubble tension as a tilt of the advance, and the cosmic dipole as the same tilt** (KO era), from a
 differential rate at which mass falls along the fourth direction.

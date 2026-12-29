@@ -112,7 +112,7 @@ Gravity in KS is one Euclidean action, one wall and the reconstruction, with no 
 
 | file | what it holds |
 |---|---|
-| `STATUS_LEDGER.md` | the status of every result (212 rows: 179 derived, forced or forbidden; 21 unsolved and 5 leads), with its routes, its checks and every place it is stated; every other document is written from it |
+| `STATUS_LEDGER.md` | the status of every result (212 rows: 180 derived, forced or forbidden; 22 unsolved, 4 leads, and 6 others: the postulate, three hosted, one allowed, one artefact), with its routes, its checks and every place it is stated; every other document is written from it |
 | `OPEN_PROBLEMS.md` | the problems the programme has not solved and its leads, each a ledger row, and the work the archive carries |
 | `RETRACTIONS_sep26.md` | the ideas that failed, why they fail, and what stands in their place; the deposits that carry one |
 | `derivation/KS_complete_mathematical_derivation_v4.md` | the master derivation: every result with its proof |
@@ -273,7 +273,10 @@ solution of $(df\otimes df)^{TT} = 0$ is triaxial everywhere [192]; on every rou
 is the linearised Cotton operator $DC_\gamma$, with $\zeta_{TT}(0) = \dim SO(n+1,1)$ [191]; with $R \ge 0$ the floor
 $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ holds on every star-shaped leaf, and without it fails [118, 197]; and among the
 four-dimensional space forms only flat $E^4$ makes $J$ stationary on its leaves [198]. The tensor dressing rides as a $C^{1,\alpha}$
-corrugation [96]. The octality matrix sets thirty-seven objects in thirteen fields [131].
+corrugation [96]. The octality matrix sets thirty-seven objects in thirteen fields, and
+every cell but one of its 481 has a reading [131]: the last eighteen read instantons and light as transport, the stretch quantum
+in the leaf's shape, the leaf's cheapest way to its antipode, its streamlines, and nodes as twistor lines (derivation §114). The end of
+evaporation, $M/T = -\zeta(-1)$, comes from $\sum n$ directly, because $\sum n^3 = (\sum n)^2$, and the same identity is $\sigma = 9/4$ [55].
 
 **What would kill it.** Each of these is excluded by a theorem (derivation §37): a confirmed open universe
 ($\Omega_k > 0$ in Planck's sign convention) [6], an expansion that will end [209], order-one homogeneous shear [94], detected non-trivial topology [95],
@@ -420,7 +423,7 @@ kinematic-selection-archive/
 │   └── maths papers/                     MA and MB with their bundles, and mathematics papers 1–5
 ├── scripts/
 │   ├── main suite/                       tests 15–355, 622–672 and 678–729, legacy and scope tests, helpers, _SILENT_SCRIPTS.txt
-│   ├── gemini/                           tests 3001–3117 (with RUN_LOG.txt)
+│   ├── gemini/                           tests 3001–3129 (with RUN_LOG.txt)
 │   ├── referee_tests/                    tests 180–190
 │   ├── libraries/                        bijet, ratjets, ks_jlib, ks_speclib, ks_pathlib
 │   ├── graph/                            the octality matrix as a graph, with a README

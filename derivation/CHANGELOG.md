@@ -1740,3 +1740,21 @@ lines that changed what they said:
   is replaced by the result: with the leaf in the sum the positivity survives the average over the gauge field (`test_735` to `test_739`).
   The top of the window, $0.58852587$, is now stated for the overlap without the leaf; with it the window runs to $1.94$ and one bare $M_0$
   serves every particle. Consequent lines in §2's list, Remark 4a.1a, §107, the CPT section and the row's table entry.
+
+## The matrix's blank cells, and row 55, 29 December 2026
+
+On Jay's word (28 December), from the working notes `o48`–`o56` and Gemini's four audits.
+
+- **§114 added** (`test_745` to `test_753`, `test_3126` to `test_3129`): eighteen of §61's nineteen blanks read, cell 3.10 read again, row 55 derived.
+- **§62.** It ended "That the step's half is Euler–Maclaurin's half, so that the ratio comes from $\sum n$ directly, is a lead (ledger row 55)".
+  Proposition 114.1 is the proof. Pointers in Proposition 41.5, Remark 34j.11 and Remark 34l.3, which takes the area law from $\tfrac12\ln\det$; §114.2's
+  count of modes under the step is a different count and gives $A/4G$ too.
+- **§87.6** was "Four cells without a reading, and why". For 31.6 and 31.7: "A TT ensemble would be a new measure, not KS's". For 36.3: "the reading needs a
+  sign flip and a kinetic term that KS does not supply". The stretch quantum (Remark 34k.4, 24 December) is that ensemble, and $F$ and $J$ are observables in it, with
+  no sign flip and no new field. The reason for 36.5 stands. RETRACTIONS F25 is marked repaired for 31.7 and 36.3.
+- **§79.1.** The closed form of $\ln\det_\zeta P_3\vert_{TT}$, M4 Theorem 4.2's, stands beside its decimal.
+- **§61.** 480 of 481 cells read. 3.10 was "(lead) the wall as a band-limited, entropically regularised transport cutoff at $1/\Lambda$", which stays a lead in §114.5. 13.8 cites
+  Proposition 114.1. The second spread's count was 114 checked, 21 leads and 15 blank, and is 130, 20 and none.
+- **§72.3** still listed the fermion action on the Hurwitz lattice (row 163, closed on 27 December) as open; the line is out, with row 55's.
+- **The ledger's count.** The front documents had 21 open rows since 27 December. Row 163's status was "derived; open", so it had been counted as derived and was never among the 22 open; closing it changes no
+  open count. The ledger has 22 open rows, and `build/check_open_problems.py` now counts them and checks the documents.

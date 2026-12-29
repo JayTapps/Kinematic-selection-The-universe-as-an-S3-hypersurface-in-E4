@@ -799,3 +799,94 @@ test_3125_kubota_tensor_price.py
 [PASS] P5_odd_sphere_determinant_transcendence_matrix :: d_1(n)=n**2; M_6 lower-tri det=-1/4398046511104; M_11=1/4; -zeta'(-2) err=0.0
 [PASS] C1_negative_controls :: disjoint W(AuB)=1>0; N_3!=4pi breaks unit wire; S^2 zeta(0)=0.08333!=0 vs S^3 zeta(-2)=0
 SUMMARY: ALL CHECKS PASSED (6/6)
+
+####################################################################################################
+# tests 3126-3129: Gemini's audits of the last matrix cells (from the message board, scripts/gemini_picks_28dec26, renumbered),
+# run by Claude (Opus 5.6) on 29 December 2026 under python3 -I. Four scripts, 38 checks, all PASS, all exit 0.
+####################################################################################################
+
+====================================================================================================
+test_3126_audit_ladder_instantons_stretch_quantum.py
+====================================================================================================
+==========================================================================
+AUDIT OF OPUS 5.6 NOTES o48, o49, o50 + PICK 13 DYNAMICAL NO-BOUNCE
+==========================================================================
+[PASS] A1 o49 Pythagorean defect identity, CKV equality, 2D vortices (2*e1), & 3D monopoles  | Pyth err=5.3e-15, vortex max=0.9652 (trans eq err=4.4e-16), monopole j4_trans=4.3e-17, dyon |j3D|=0.0e+00
+[PASS] C1 Control (o49): non-SD field violates |j|^2 <= e |dot A|^2  | max |j|^2 / (e |dot A|^2) = 1.9756 > 1 (non-zero stress)
+[PASS] A2 o50 #2 independent 4D Euclidean EH confirms <|h_n|^2> = 16*pi*G / (n*a^2)  | EH diff=0, I_in+I_out=2*a**2*n, <|h_n|^2>=16*pi*G/(a**2*n) (caveat: N=Lambda*a gives -(Lambda*a)^4)
+[PASS] A3 o50 #3 PM symmetry: zonal Weyl exact, non-zonal O(t^4)<0, OFF-SHELL cubic vertex != 0  | zonal total-deriv exact; non-zonal O(t^4.00)=-13.21*t^4; off-shell dJ/dt|_{t=0} = +361.87*eps^2 != 0 (cubic obstruction!)
+[PASS] C2 Control (o50 #3): global rescaling phi=1 stays exact symmetry even off-shell (F != 0)  | off-shell eps=0.04, phi=1: dJ/dt = 0.00e+00
+[PASS] A4 o48 / Row 55: exact 2x cylinder-vs-4ball factor & wall-shape gap (step 1/12 vs Gauss 1/(12 sqrt(2)))  | G*L^2: 3D-cyl=6*pi, 4D-HK/ball=12*pi; S_cone_2D=1/12*(r_h L)^2; M/T step=1/12, Gauss=sqrt(2)/24
+[PASS] A5 Pick 13 dynamical no-bounce theorem: for X=0.97 (1.825 M_end), NO positive-p_r bounce exists  | X=0.97 (M=1.825 M_end): max_profile(min_x dot U) = -0.2181 < 0 | Control X=0.85: min_x dot U = +0.4094 > 0 (can bounce)
+--------------------------------------------------------------------------
+Summary: 7/7 checks passed.
+
+====================================================================================================
+test_3127_audit_streamlines_evaporation_twistors.py
+====================================================================================================
+==========================================================================
+AUDIT OF OPUS 5.6 NOTES o53, o54, AND o56
+==========================================================================
+[PASS] P1 o53 break #1: Levi-Civita spin holonomy != (-1)^(1+Lk) (Hopf gives -1; off-axis not +/-1)  | LC Tr/2: Hopf(0)=-1.00000, Hopf(pi/4)=-1.00000 (vs +1) | A(1,2)=+0.0869, A(2,3)=-0.0523
+[PASS] P2 o53 break #2: A(2,3) exceptional axes fail +/-1 (eigs +/-i, e^{+-i pi/3}) & vorticity scales with speed  | coprime principal OK; A(2,3) axes max|Im eig|=1.000, 0.866; axis oint w.dx/(4pi)=3.0 vs twist 1.5
+[PASS] P3 o56 generalized to E^d: edge is CFT unitarity bound lam = (d-2)/2 (Wallach I_{2,2} at d=4)  | c_{2,0}(lam) by d: d=3: lambda*(2*lambda - 1)/3, d=4: lambda*(lambda - 1)/2, d=5: lambda*(2*lambda - 3)/5, d=6: lambda*(lambda - 2)/3
+[PASS] C1 Control (o56): massive free field (-Delta + m^2)^{-1} is RP + Markov yet NOT on Wallach's set  | Markov err=8.7e-19, RP min_eig=-1.40e-17, w1-w0=0.6526 != 1
+[PASS] P4 o54 confirmed + sharpened: spectral-action S = +(1/6)(r_h L)^2, and step w_n=1 is UNIQUE for Nicomachus  | S_spec=Lambda**2*r_h**2/6 > 0; unique positive w_1..w_15 = all 1; unique continuum w(X) = 1
+[PASS] C3 Control (o54): perturbing w_2 = 1.01 breaks Nicomachus at N = 2  | sum w n^3 = 9.0800 != (sum w n)^2 = 9.1204
+[PASS] C2 Control (o53 27.11): E(1,1) ECH Weyl error is Unif[-3/2, -1/2] (mean -1, var 1/12, k4 -1/120)  | m=2000: mean=-0.999729, var=0.083333 (1/12=0.083333), k4=-0.008333 (-1/120=-0.008333)
+--------------------------------------------------------------------------
+Summary: 7/7 checks passed.
+
+====================================================================================================
+test_3128_audit_light_antipode_wetting.py
+====================================================================================================
+=== 1. o51 (18.10 & 3.10) ===
+[PASS] o51.1 Crossing beams: averaged M/E = sin(theta/2) > pointwise tau/u_avg = sin^2(theta/2)  (at theta=pi/3: M/E=0.5, tau/u_avg=0.25)
+[PASS] o51.2 P5 scope: W2^2 matches Coulomb eps^2/3 linearized (eps=1e-3), departs at finite eps=0.45  (ratio(1e-3)=1.000000, ratio(0.45)=1.028917)
+[PASS] o51.3 P6 scope: int|E|dV / (q W1) = 1 antipodal (d0=pi), strictly > 1 non-antipodal (d0=pi/2, pi/3)  (d0=pi: 0.9964, d0=pi/2: 1.7166, d0=pi/3: 2.1884)
+
+=== 2. o52 (10.10 & 23.10) ===
+[PASS] o52.1 Block-triangular Jacobian: nabla_V V drops out; det(S_perp)=1 forces r^2 = 1+p^2+q^2 >= 1  (hence |V . curl V| = 2|r| = 2 sqrt(1 + p^2 + q^2) >= 2 everywhere (chirality survives!))
+[PASS] o52.2 Linearized CR kernel: F1=zb1 satisfies O(eps) tr=0, det=1 with nabla_V V != 0; control F1=z1 fails  (nabla_V V(O(eps))=[0, -x1, -x0], control tr(z1)=-2*x2)
+[PASS] o52.3 Smooth UNSTEADY flow matches Hopf cost pi^2: exact 4D Jacobian=1 to <1e-14, nabla_V V != 0, |V.curl V| >= 2  (max|det-1|=8.88e-16, max|nabla_V V|=0.1453, |V.curl V| in [2.0005, 2.0223])
+[PASS] o52.4 (23.10) McCann CD(2,3) theorem: r^3 (r^-3)^{5/3} = r^{-2} is decreasing & convex -> ALL S^3 W2-geodesics  (m = 5/3 >= 1 - 1/3 = 2/3, Ric_{S^3} = 2g > 0)
+
+=== 3. o55 (25.13 & 23.12) ===
+[PASS] o55.1 Factor-of-2 mismatch P5 vs P6: mirrored gives 1/(2piGr) & Lambda r=4/3; one-sided gives 1/(4piGr) & Lambda r=2/3  (mirrored: |cos|=3*Lambda*r/4 (cap 4/3); one-sided: cos_in=3*Lambda*r/2 (cap 2/3))
+[PASS] o55.2 Mirrored sign: r'_+ = cos(theta) = -2 pi G r s => s > 0 is obtuse belly (theta > 90 deg); flaring throat needs s < 0  (positive tension = belly/lens; exotic s < 0 = Visser wormhole throat; s = 0 = horizon (90 deg))
+
+=== 4. o53 (24.11) ===
+[PASS] o53.1 (24.11) Operator dependence: -Delta_rough = curl^2 - 2 gives sqrt(2) (rot) & sqrt(7) < sqrt(8) (strain!)  (Hodge: 2, 3; rough: sqrt(2)=1.414, sqrt(7)=2.646 < sqrt(8); §45.1 def: 0, sqrt(5)=2.236 < sqrt(8))
+[PASS] o53.2 (24.11) Compressible scope: grad Y_2 conformal Killing at sqrt(3); grad Y_3 strains at sqrt(8) < 3  (sigma_chi_chi(n=2)=0, sigma_chi_chi(n=3)=16*sin(chi)**2/3 != 0 at Lambda a = sqrt(8))
+
+=== 5. o56 (5.9) ===
+[PASS] o56.1 (5.9) Real symplectic forms on C^4: Pf(J_sph)=-R^2, Pf(J_hyp)=-|a|^2/4, S^T J S = conj(J); complex control fails  (complex J_cplx gives |x|^2-1 + i x0 = 0 (real codim-2 S^2, not a 3-sphere!))
+[PASS] o56.2 (5.9) P4 5-fermion 2-sphere pencil: disc(Pf(J0 + lam J_hyp)) = a0^2 - |a|^2 = -|a|^2 r_{S^2}^2 < 0 (elliptic)  (real S^2 (|a0|<|a|) <-> every real pencil member symplectic; disjoint (|a0|>|a|) <-> two real rank-2 points)
+
+SUMMARY: 13/13 checks passed
+
+====================================================================================================
+test_3129_audit_thermal_law_determinant_and_e4_tension.py
+====================================================================================================
+=== 1. 31.6 (o50) ===
+[PASS] 31.6.1 Scope: classical 16piG(T/a)n^2(n^2-1) holds for T >> w_n only; misses vacuum floor 8piG/a^2 n^2(n^2-1)^{3/2}  (n=3: cl/exact(aT=10)=0.9934, cl/exact(aT=0.2)=0.1414 (7.07x off), T->0/vac=1.000000)
+[PASS] 31.6.2 Physical scaling: U = (a/32piG)<F_unit, (P1 P3)^-1 F_unit>_{S^3(1)} = (1/32piG)<C_phys, (P1_p P3_p)^-1 C_phys>_{S^3(a)}  (unit-sphere F_unit absorbs into physical Cotton C_phys = F_phys / a (dim L^-3))
+
+=== 2. 31.7 (o50) ===
+[PASS] 31.7.1 Relative entropy scope: single-leaf Gaussian KL is 2N cos^2(wt) (avg N); Wigner phase-space KL is 2N constant  (pure-state quantum S(|alpha>||0>) = +inf; Husimi KL = N const; displaced thermal S = beta*w*N)
+[PASS] 31.7.2 Exact closed form ln det_zeta(P3) = 3 zeta(3)/(2pi^2) - 4 ln 2 - 10 ln pi (zero multiplicative anomaly, zeta(0)=10)  (ln det P3 = -14.0371968383834, shift(a=1) = ln det P3 - 5 ln 2 = -17.50293274)
+[PASS] 31.7.3 Lift scope: pure conformal e^{2 zeta} gamma has F != 0 at O(zeta^2) for non-zonal zeta (zonal control = 0)  (|DF(d zeta^2)|: zonal=1.05e-13, non-zonal=39.8786 (exact graph lift has F=0 to all orders))
+
+=== 3. 8.11 (o53) ===
+[PASS] 8.11.1 Peter-Weyl (m_L, m_R) grid: 9 ell=2 harmonics fill {-2,0,2}^2; P7a holomorphic sector sits at m_L=+2 alone  (9 distinct (m_L, m_R) pairs; holomorphic sector m_L={2} (1/n of the shell))
+[PASS] 8.11.2 S^3 uniqueness among S^{2m-1}: osc zero-point m/2 == stage shift m-1 AND dim H_ell == dim(H_hol)^2 iff m = 2 (S^3)  (on S^5 (m=3): zp=3/2 != shift=2, ell=2 dim H=20 != 6^2=36)
+
+=== 4. 15.9 (o56) ===
+[PASS] 15.9.1 3D P8 break + exact 4D fix: 3D fails to distinguish w; 4D <|(T-J^T T J)/2|_F^2> = (2/3)|T_tf^(4)|^2 = (rho+p)^2/2  (vanishes iff p = -rho (w = -1, tension!); radiation -> 8/9 rho^2, dust -> 1/2 rho^2)
+[PASS] 15.9.2 P9 Dp = 6 sigma <tau>: <tau> = H/6 generally and on Flamm throat (tau = sqrt(2M)/(8 r^{3/2}) (1 + 3 cos^2 th))  (H_Flamm = 3*sqrt(2)*sqrt(M)/(2*rho_fl**(3/2)), 6<tau_Flamm> = 3*sqrt(2)*sqrt(M)/(2*rho_fl**(3/2)))
+
+=== 5. o52 bonus ===
+[PASS] o52.B1 Claude's least-helicity proof verified for both chiralities r = +-1: (nabla_X w)^perp = <X, w> w => w = 0  (at max |w|^2, X(|w|^2) = 2<X, w>|w|^2 = 0 for X = w => |w|^4 = 0 => w = 0)
+[PASS] o52.B2 Exact-existence progress: [Dm, Dp] = -4i E1 => F2 = (i/4) Fb1 Dp(F1) exact; zero O(eps^3) Lewy obstruction for zb1+2zb2^2  (also gauge-fixed D=17 (eps=0.25) hits max_res=9.7e-14 with geometric decay; open proof needs all-order Im(Dm) identity)
+
+SUMMARY: 11/11 checks passed
