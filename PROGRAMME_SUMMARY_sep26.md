@@ -326,9 +326,12 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
 - **Neutrality and the Standard Model** [144, 42, 43]. The closed leaf's neutrality and the admitted sectors force
   $N_cy_Q + y_L = 0$, the same equation as $\mathrm{tr}(B - L) = 0$ [144] (`test_634`). The Standard Model's fibre
   algebra [42] is derived on the leaf: $U(2)$ from the Hopf structure, $U(3)$ two ways, the 16-plet with its anomalies
-  cancelling, the $\mathbb Z_6$ quotient, one Higgs doublet. Its identification with the Standard Model is a lead;
+  cancelling, the $\mathbb Z_6$ quotient, one Higgs doublet, with $B - L$ as the winding, $3(B - L) = 3 - 2p$, odd on exactly
+  the spin-½ fields because the leaf has three directions. Its identification with the Standard Model is a lead;
   triality relates one generation, its mirror, and position plus a Higgs-like internal vector, not three generations
-  [43].
+  [43]. A particle's left–right overlap is a flux, zero on a closed leaf and the same for every particle, so three copies
+  alike give one heavy and two at zero for each charge; winding three round the Hopf circles, whose zero modes are exactly
+  $1, z, z^2$, is the route left to why there are three [20] (`test_802`–`test_805`).
 
 ## 8. Quantum mechanics and information
 

@@ -224,7 +224,10 @@ fields are reflection positive by site reflection, and precision QED (tree ampli
 shift) stays unchanged to $O(m^2/\Lambda^2)$ [162, 163]; its fermions are the overlap with the advance along a Hurwitz
 unit, reflection positive free and in every symmetric background tried, and with the leaf in the sum, for
 every quantum up to $\tfrac38\Lambda$ in every gauge field, its wrong-sign partner virtual, for every particle at one bare $M_0$ [163]. The closed leaf's neutrality forces $N_cy_Q + y_L = 0$ [144]. The Standard Model's fibre
-algebra is derived on the leaf, and its identification is a lead [42].
+algebra is derived on the leaf, with $B - L$ as the winding, odd on exactly the spin-½ fields because the leaf has three
+directions, and its identification is a lead [42]. Given three copies the leaf cannot tell apart, each charge has one heavy
+and two at zero, because a particle's left–right overlap is a flux; why there are three is row 20, with winding three round the Hopf
+circles the route left [20].
 
 **Quantum mechanics.** Schrödinger's equation comes from the leaf's history, the Born rule is the bundle's crossing
 density, a square because the leaf has two sides, the particle is the node (a collapsing density would signal, and a mean one does not follow the outcome), and one leaf has one

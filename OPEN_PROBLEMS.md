@@ -51,7 +51,12 @@ These are definite; the data decide them (derivation §72.2).
    spectrum are the reconstruction of §54.8. This item asks for the heights as the nodes of the leaf's free fermions, which
    gives Montgomery–Dyson's $\beta = 2$ through the Vandermonde: the matrix's cells 5.8, 7.8 and 23.8.
 2. **What sets $\ell$** (row 24).
-3. **Generations** (row 20; the triality route closed, RETRACTIONS F33).
+3. **Generations** (row 20): why there are three. Given three copies the leaf cannot tell apart, the pattern is derived: a
+   particle's left–right overlap is a flux, so each charge has one heavy and two at exactly zero, and the light masses
+   measure how nearly alike the copies are (§48). The route left is winding three round the Hopf circles, whose zero modes
+   are exactly $1, z, z^2$; it needs a sphere that is not the space round the particle, winding three for every field, and a
+   reason from the leaf's three directions. Closed: triality (F33), the Hurwitz lattice's three at the top (F41), one
+   bubble's notes as the leptons (F42).
 
 ### Cosmology and the early leaf
 
@@ -95,7 +100,8 @@ These are definite; the data decide them (derivation §72.2).
 ## Leads
 
 - the two scalar towers balancing the TT tower (row 40);
-- the Standard Model fibre algebra's identification (row 42);
+- the Standard Model fibre algebra's identification (row 42): $B - L$ is the winding, odd on exactly the spin-½ fields because
+  the leaf has three directions (§40.6); left is that the circle round a particle is $U(3)$'s centre circle;
 - the reflection amplitude that meets $\zeta$, the theta group's cusp scattering (row 52);
 - the primordial lift inside the ceiling down to the lumps' funnels (row 56);
 - the inflaton as the field that thaws today (row 81).

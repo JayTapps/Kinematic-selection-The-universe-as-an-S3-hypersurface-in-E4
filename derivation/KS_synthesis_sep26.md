@@ -787,6 +787,11 @@ mass is the unique chirality coupling. *§4b.*
 oscillation phase is the advance's share of the four-speed budget *(§109.1, row 161)*. The Standard Model's fibre
 algebra comes out of the leaf's quaternionic structure — $U(2)$ from the Hopf fibration, $U(3)$ two ways, the 16-plet
 with its anomalies cancelling, one Higgs doublet — and its identification with the Standard Model is a lead *(§40.6)*.
+**$B - L$ is the winding**: $3(B - L) = 3 - 2p$ for $p$ filled leaf directions, odd on exactly the spin-½ fields because the
+leaf has three directions, so matter parity holds on every field and a full beat of $U(3)$'s centre gives a full turn's
+sign *(§40.6, `test_802`, `test_803`)*. **A particle's two halves overlap by a flux**, zero on a closed leaf and the same for
+every particle on a patch, so three copies the leaf cannot tell apart give each charge one heavy and two at zero, as
+measured *(§48, row 20, `test_804`)*.
 The charges and their ratios are the leaf's; the gauge couplings' size at the wall is measured,
 $1/g_i^2(\Lambda) = (2.566, 3.974, 4.344)$, as the hosted masses are, and the Hurwitz lattice's one-loop matching moves
 the Higgs quartic at the wall by $6.8\times10^{-4}$ *(§97, rows 50 and 61, `test_682`)*.
@@ -925,7 +930,7 @@ The full list, each item a ledger row, is `OPEN_PROBLEMS.md`. The major ones:
 |---|---|
 | **the zeros as free-fermion nodes** | the Riemann hypothesis is proved (Alpöge, November 2026), and on the stack Weil's positivity is the form's signature (§69.5, row 53) with the zeros' heights as the reconstruction's spectrum (row 199); reading the heights as free-fermion nodes is row 54 |
 | **what sets the cutoff length $\ell$** | the tension does not gravitate (row 59), and the observed term reduces to $\ell$, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ (§70.1, row 24; shared with standard physics); what is left to set is a count, 142 e-folds of advance (Remark 5.9) |
-| **the number of generations** | five gates any route must pass (§48, row 20); triality closed (§98) |
+| **the number of generations** | five gates any route must pass (§48, row 20); three copies alike give one heavy and two at zero (the overlap is a flux); the route left is winding three round the Hopf circles, whose zero modes are exactly $1, z, z^2$; triality and the lattice's three at the top closed (§98, RETRACTIONS F41) |
 | **the size of the Yang–Mills gap on a large leaf** | the interacting measure is built, finite, reflection positive, with a unique vacuum and a gap, on every walled leaf at every coupling (§74); that the gap stays at $\Lambda_{\rm QCD}$ as the leaf grows is shared with standard physics (row 60) |
 | **the inflaton** | its potential from the geometry (row 46); the minimally coupled scalar's full action, $3/8\pi G\ell^2$ on every leaf (row 48), the OS step on a drifting throat (row 47) and $f_{\rm NL}$ (row 73) are derived |
 | **the realizable set** | $J \le 2\pi^2$ on all of $\mathcal U_+(S^3)$: proved for every metric with a tight filling and near every convex realizable metric; left, that the tightest filling exists and is $C^2$ (§111.9; rows 186, 187); a solution of $(df\otimes df)^{TT} = 0$ on $S^3$ with a proper triaxial region, none being triaxial everywhere (rows 36, 192) |

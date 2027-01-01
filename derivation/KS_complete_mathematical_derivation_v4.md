@@ -6163,6 +6163,24 @@ fermion to carry spin and isospin both, the fibre has to be an unsoldered intern
 spacetime $\mathrm{Spin}(4)$ (Coleman–Mandula; the algebraic-spinor and graviweak separation of Nesti and Percacci). That nature's internal
 bundle is this one is the lead of ledger row 42.
 
+*$B - L$ is the winding.* Cell 10.3 writes one generation as $\Lambda^\bullet(\mathbb C^3_{\rm leaf}\oplus\mathbb C_{\rm advance})$, with
+$B - L = 1 - 2p/3$ for $p$ filled leaf directions (`test_705` F3), so $3(B - L) = 3 - 2p$, odd for every $p$ because the leaf has
+three directions; with two it would be even, and the Higgs and the gauge fields change it by an even number. Of the charges
+on the sixteen, the Higgs and the gauge fields, $3(B - L)$ alone is odd exactly on the spin-½ fields, while electric charge,
+hypercharge and $T_3$ fail (`test_802` P2). That is matter parity, $(-1)^{3(B - L)} = (-1)^{2s}$ (Fayet), here from the leaf's
+dimension. Everything that exists on its own has a whole winding, odd exactly when its spin is half-integer, and the lowest
+wave of winding one has spin ½: electron, neutrino, proton, neutron; for a neutral atom the winding is the number of
+neutrons, so helium-3 is a fermion and helium-4 a boson (P2b). A quark's third of a winding does not close and three do,
+which is $U(3) = (SU(3)\times U(1))/\mathbb Z_3$ with $B - L = (\tfrac13, \tfrac13, \tfrac13, -1)$. The circle is the centre of
+$U(3) = O(6)\cap Sp(6)$, the beating in step of three oscillators, one along each leaf direction: $3(B - L) = -2(p - \tfrac32)$, the
+$\tfrac32$ being three zero-point halves, so a full beat multiplies a state by $e^{2\pi i\cdot3/2} = -1$, the same sign as a full
+turn in space on every particle there is (`test_803` P7). The Hopf fibration gives charge and spin together: a wave that winds
+the circle $m$ times is, on the base, angular momentum $j \ge \lvert m\rvert/2$ with $j - m/2$ whole (`test_802` P1), and the
+leaf's normal, of degree one (row 174), has Hopf number one on every closed leaf. Sums and products of ordinary waves use both hands equally and return
+after a full turn; one hand alone changes sign, as in the crossed field of a unit charge and a unit pole, which holds exactly
+½ at every separation (Thomson), and four spinless waves wound once have degree one (Skyrme) (P3–P5). That the circle round a
+particle and $U(3)$'s centre are one circle is row 42's identification.
+
 *See also §48, §66, §67.*
 
 ---
@@ -6383,6 +6401,43 @@ Five gates decide any route to flavour, and these three close at them:
 
 Any route has to pass these five.
 
+**What the leaf gives three copies.**
+- *The overlap of a particle's two halves is a flux.* The halves are $E^4$'s constant spinors of each handedness, parallel
+  for $A^+$ and $A^-$ (Remark 38.4), and the mass term is the swap $\gamma^nM$ (§66.5). Over a piece $U$ of a leaf the
+  overlap is $O(U) = \psi_+^\dagger\,\gamma\big(\int_U\nu\,dV\big)\,\psi_-$, the flux of a constant vector, fixed by $U$'s edge. On a
+  closed leaf it is zero, whatever the bumps, and on a patch it is exactly the flat patch's, whatever dent or corrugation
+  is there, overhangs included: the corrugation goes both ways and its average is zero at every height (`test_804` P1–P3).
+  So the leaf's shape gives every particle the same overlap, and the route to small masses by keeping the halves apart
+  (Arkani-Hamed and Schmaltz) is closed twice: the halves have constant length on any leaf, and places apart along the
+  advance are times apart after the turn (the fifth gate).
+- *Three copies alike give one heavy and two at zero.* If there are three copies that the leaf cannot tell apart, every
+  left half meets every right half equally. The mass matrix is then all ones, the democratic matrix (Harari, Haut and
+  Weyers 1978), here forced by the flux, and its masses are $3, 0, 0$ for each charge; running does not lift the two zeros
+  (`test_804` P4). At the wall the second over the third is $0.003$ for up quarks, $0.022$ for down quarks and $0.059$ for
+  leptons, with the heavy pair keeping to itself, $V_{tb} = 0.999$ (P5). So the light masses are set at the wall and measure
+  how nearly alike the three copies are, to 0.3, 2 and 6 per cent. The number three, and the ratios of the heavy masses
+  between charges, are not set by the flux.
+- *The route left: winding three.* A wave of winding $w$ round the Hopf circles has exactly $w$ zero modes on the base,
+  $z^0$ to $z^{w-1}$, where ordinary modes come in $1, 4, 9, 16$ and do not stop at three (`test_805` P1, P2). At winding three
+  they are $1, z, z^2$: three copies with one handedness and equal charge, one at each pole and one round the middle, and
+  spin ½ on them is each of the Hurwitz units' three spinors once (`test_799` P4). One lump at a pole meets them with weights
+  $1 : \delta^2 : \delta^4$; with one width per charge fitted to the second over the third, the first over the third comes out
+  right to 1.2 for up quarks and off by 5 for down quarks and 6 for leptons (`test_805` P3). The route needs three things: a
+  sphere that is not the space round the particle, since turning that would mix the three (the first gate); winding three
+  for every field, which $3(B - L) = \pm3$ gives on leptons and $\pm1$ for each colour on quarks (§40.6); and a reason that the
+  leaf's three directions give the winding. One family with a winding-three vortex giving three is Libanov and Troitsky's
+  (hep-ph/0011095; Frère, Libanov and Troitsky, hep-ph/0012306), in extra dimensions put in for it.
+- *Closed: the lattice's three at the top.* The naive Hurwitz fermion has 72 zeros in five orbits. Flipping the Wilson
+  term's sign with $4.667 < M_0 < 5.333$ leaves exactly the three at the top light, with one speed, one handedness and one
+  mass, swapped by $D_4$'s triality, and nothing added to the operator. Reflection positivity rules them out: the advance
+  splits them into one near $\mathbf p = 0$ and two near $(\pi, \pi, \pi)$, which need opposite signs on the half layers, so
+  at every $M_0$ in the window one of the three has negative norm; they also break isotropy at $O((E/\Lambda)^2)$
+  (`test_803` P1–P3; RETRACTIONS F41).
+- *Closed: one bubble's notes as the leptons.* At one winding the second level of a Hopf bubble is at most 3 times as far
+  above the lowest as the first, and the leptons need 283; as Hopf numbers with energy $Q^{3/4}$ the muon would be 1223. The
+  leptons' steps multiply, $\times207$ and then $\times17$, which is how leakage behaves and not how notes do, and the masses do
+  not go in whole-number steps (`test_802` P6, `test_804` P6; RETRACTIONS F42).
+
 **Triality, a route closed in §98** (once the internal group acts as well as the leaf's rotations, the three eights are matter, mirror matter and a vector). [M] $T_xE^4\oplus T^*_xE^4$ is real 8-dimensional, and $\mathrm{Spin}(8)$ is the one spin group with
 an outer automorphism of order three (Cartan's triality, the $S_3$ symmetry of the $D_4$ diagram), permuting the
 three 8-dimensional representations $8_v, 8_+, 8_-$. Write $\mathbb R^8 = \mathbb O = \mathbb H\oplus\mathbb H\ell$ by Cayley–Dickson doubling of
@@ -6592,7 +6647,11 @@ routes to it fail there:
   $1/g^2 = 2f_0/\pi^2 = 0.203$ (Chamseddine, Connes and Marcolli's normalisation), 21 times short of the measured
   $1/g_3^2(\Lambda)$, and one value for all three where the measured ones are split by a factor 1.69;
 - the 16-plet's traces give $\sin^2\theta_W = \mathrm{tr}\,T_{3L}^2/\mathrm{tr}\,Q^2 = 3/8$, against the measured
-  $0.4816$ at the wall.
+  $0.4816$ at the wall;
+- matter loops with the wall's own heavy copies in them, all 72 of the Hurwitz fermion's zeros, give $1/e^2 = 0.023$ at the
+  wall for one charged Dirac field, and three generations give $1/\alpha_3 = 0.87$ against the measured $54.6$ (`test_803`
+  P5). The bound $\alpha < 1/2\pi$ read from the uncut field of a point charge at $r = 1/\Lambda$ is not forced either: with
+  every mode under the wall the field peaks lower, and the energy stays under $\sigma$ up to $\alpha \approx 10.8$ (P6).
 
 So the charges are the leaf's and the couplings' size at the wall is measured, as every theory measures it
 (RETRACTIONS F35).

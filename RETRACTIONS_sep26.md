@@ -314,11 +314,13 @@ the leaf, which is a symmetry. A matter scalar has no such symmetry, so nothing 
 *What stands.* The quartic at the wall is measured, $-0.0099 \pm 0.0036$, zero for a top mass of $171.0$ GeV
 (`test_636`): the Standard Model is near-critical at the wall's scale, a hosted fact (§97).
 
-**F35. The wall sets the gauge couplings' size** (ledger row 50, card C-11; Gemini's `test_3060`, `test_682`).
-*Why it fails.* Three routes, each at the wall $\Lambda = \sqrt{6\pi}M_{\rm Pl}$. Compositeness ($1/g^2 = 0$ there) runs
+**F35. The wall sets the gauge couplings' size** (ledger row 50, card C-11; Gemini's `test_3060`, `test_682`; AI Studio's
+thread and `o72`, `test_803`).
+*Why it fails.* Four routes, each at the wall $\Lambda = \sqrt{6\pi}M_{\rm Pl}$. Compositeness ($1/g^2 = 0$ there) runs
 down to the wrong sign for $SU(2)$ and $SU(3)$. The wall's own count, $1/g^2 = 2f_0/\pi^2 = 0.203$, is 21 times short of
 the measured $1/g_3^2(\Lambda) = 4.344$ and gives one value for all three. The 16-plet's $\sin^2\theta_W = 3/8$ is not
-the measured $0.4816$ at the wall.
+the measured $0.4816$ at the wall. Matter loops, with all 72 of the Hurwitz fermion's zeros in them, give
+$1/\alpha_3 = 0.87$ at the wall against the measured 54.6 (`test_803` P5).
 *What stands.* The charges and their ratios are the leaf's (the 16-plet, row 42); the couplings' size at the wall is
 measured, $1/g_i^2(\Lambda) = (2.566, 3.974, 4.344)$, as the hosted masses are (§97).
 
@@ -383,6 +385,28 @@ hypersurface and $|\nabla\tau| = 1$, and the trajectory from $e_1$ ends at the m
 *The repair.* The model's history is the one leaf's advance, a smooth family of embeddings of the first leaf (§2, Theorem 3.1),
 hypothesis (H); its levels are compact and connected, $\tau$ is proper on every slab, and Ehresmann gives the collar. The
 example's level $\tau = 2$ is not compact, so it fails (H) (Corollary 31.1a, `test_797`).
+
+**F41. Three generations as the Hurwitz lattice's three at the top** (AI Studio's thread, checked in `o72`; ledger row 20).
+The naive Hurwitz fermion's 72 zeros fall in five orbits, and the three at the top share one speed, one handedness and one
+mass and are swapped by $D_4$'s triality; flipping the Wilson term's sign with $4.667 < M_0 < 5.333$ leaves exactly those
+three light.
+*Why it fails.* Reflection positivity. The advance splits the three into one near $\mathbf p = 0$ and two near
+$(\pi, \pi, \pi)$; the first needs one sign on the half layers and the other two the opposite, so no reflection serves all
+three at any $M_0$ in the window, and one of them always has negative norm. They also break isotropy at
+$O((E/\Lambda)^2)$ (`test_803` P1–P3).
+*What stands.* The five gates and the routes of §48: the overlap as a flux, one heavy and two at zero for three copies alike,
+and winding three as the route left.
+
+**F42. A Hopf bubble's notes as the electron, muon and tau, and a twist pair as a particle's two halves** (`o71`, `o73`;
+ledger row 20).
+*Why it fails.* At one winding the second level of a bubble is at most 3 times as far above the lowest as the first, and the
+leptons need 283; as Hopf numbers with energy $Q^{3/4}$ the muon would be 1223, and the leptons' steps multiply,
+$\times207$ and then $\times17$, as leakage does and notes do not (`test_802` P6). The masses fit a common step no better
+than random spectra do, 39 per cent of the time (`test_804` P6). A pole and an antipole of a real gauge field pull with
+$1/4\alpha = 8$ to $13$ in units where holding a massless wave between them costs at most about $\pi$, so the pair falls to the
+wall's size and is not a light particle.
+*What stands.* $B - L$ as the Hopf winding, odd on exactly the spin-½ fields (§40.6, row 42), and the left–right overlap as
+a flux (§48).
 
 ## Mathematics
 
