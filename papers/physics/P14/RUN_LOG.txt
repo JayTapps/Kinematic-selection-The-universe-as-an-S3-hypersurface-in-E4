@@ -1,21 +1,22 @@
-# P14 run log — final run, 2026-12-28
+# P14 run log — final run, 2026-12-29
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| p14_checks | 15 | 15 | 0 | 0 | 35 s |
-| test_177_placement_residual_exact | 4 | 4 | 0 | 0 | 29 s |
+| p14_checks | 15 | 15 | 0 | 0 | 67 s |
+| test_177_placement_residual_exact | 4 | 4 | 0 | 0 | 57 s |
 | test_3026_ext13_bms_memory_row75 | 14 | 14 | 0 | 0 | 1 s |
 | test_302_bianchi_ix_by_algebra_and_least_slip | 11 | 11 | 0 | 0 | 1 s |
-| test_3080_placement_adm_bms_ds5_markov | 9 | 9 | 0 | 0 | 6 s |
-| test_318_lapse_inside_matter | 8 | 8 | 0 | 0 | 22 s |
-| test_632_mobius_light_cones | 6 | 6 | 0 | 0 | 2 s |
+| test_3080_placement_adm_bms_ds5_markov | 9 | 9 | 0 | 0 | 11 s |
+| test_318_lapse_inside_matter | 8 | 8 | 0 | 0 | 42 s |
+| test_632_mobius_light_cones | 6 | 6 | 0 | 0 | 4 s |
+| test_756_advance_nesting_and_the_star_lapse | 5 | 5 | 0 | 0 | 1 s |
 
-Total: 67 checks, 0 failures.
+Total: 72 checks, 0 failures.
 
 ```
-################ p14_checks.py   (exit 0, 35 s)
+################ p14_checks.py   (exit 0, 67 s)
 [PASS] P1: S^2, S^3, S^4: trace-free Hessian 0, Ricci = (n-1)(A^2-B^2) g
 [PASS] P2: ratios for k = 0..5 on S^2 then S^3: [0, 0, 12, 60, 180, 420, 0, 0, '80/3', 120, 336, '2240/3']
 [PASS] P3: 200 random boosts, worst departure 1.0e-12
@@ -34,7 +35,7 @@ Total: 67 checks, 0 failures.
 
 ALL PASS
 
-################ test_177_placement_residual_exact.py   (exit 0, 29 s)
+################ test_177_placement_residual_exact.py   (exit 0, 57 s)
 ========================================================================
 P1 -- precision convergence (stencil removed entirely)
 ========================================================================
@@ -121,7 +122,7 @@ P5  least slip is Hamilton's principle
 
 test_302: ALL PASS
 
-################ test_3080_placement_adm_bms_ds5_markov.py   (exit 0, 6 s)
+################ test_3080_placement_adm_bms_ds5_markov.py   (exit 0, 11 s)
 [PASS] P1 [exact] Single-leaf blindness, ADM swept metric (N^chi, N), and kinetic minimum 2*pi^2*a^3*(adot^2+Vdot^2) -- K = 2*pi**2*(Derivative(V(tau), tau)**2 + Derivative(a(tau), tau)**2)*a(tau)**3
 [PASS] P2 [exact] Least slip = Hamilton's principle (vacuum Flamm + uniform-star inner/outer split) -- dtau/dt = eps*(-M/r - v**2/2) + 1; ln N = M*eps*(-3*R**2 + r**2)/(2*R**3)
 [PASS] P3 [exact] dS_5 subset R^{5,1}: <S,S>=1, <S1,S2>=cosh(Delta_tau), metric=(|dc|^2-dR^2)/R^2, concentric geodesic
@@ -134,7 +135,7 @@ test_302: ALL PASS
 
 test_3080: ALL 9 CHECKS PASSED
 
-################ test_318_lapse_inside_matter.py   (exit 0, 22 s)
+################ test_318_lapse_inside_matter.py   (exit 0, 42 s)
 P1  radial light: the rigid stack is 'unfocused', and the lapse identity is Jacobson's null equation
   [PASS] d2r/dlam2 and R_kk are both (ln N sqrt g_rr)'; R_kk = 8 pi (rho + p_r) E^2/N^2
 P2  Newton inside a body: the inner mass (tilt) plus the outer shells (focusing)
@@ -154,7 +155,7 @@ P8  a non-uniform star: the rule holds, the leaf is not round
 
 test_318: ALL PASS
 
-################ test_632_mobius_light_cones.py   (exit 0, 2 s)
+################ test_632_mobius_light_cones.py   (exit 0, 4 s)
 [PASS] P1 Q(V) = 1 and -Q(dV) = (dP^2 + dQ^2 + dS^2)/S^2: (P, Q, S) is a point of H^3
 [PASS] P2 N null; E = (1/2) B(V, N); E'/E = -W.n-hat with n-hat a unit vector
 [PASS] P3 Q(Y') = Phi'^2 - Phi^2 |W|^2; H > 0 in every direction iff Phi V is timelike (200 rational cases)
@@ -163,4 +164,13 @@ test_318: ALL PASS
 [PASS] P6 s^3/(|x - X|^2 + s^2)^3 is H^4-harmonic in (X, s); round 2-spheres have (dX^2 - ds^2)/s^2, hyperbolic under ds -> i ds
 
 ALL PASS
+
+################ test_756_advance_nesting_and_the_star_lapse.py   (exit 0, 1 s)
+PASS P1 timelike: N > 0 at every point and every pair nested   min N = 0.4000, least gap = 2.00e-02
+PASS P2 the note's history: all pairs strictly nested, curve null, one point standing still each instant   least gap = 5.21e-06, |R' - |c'|| = 1.1e-16, N there = 2.2e-16
+PASS P3 spacelike: part of the leaf moves inward and consecutive positions cross   min N = -0.494
+PASS P4 with b towards the centre, N > 0 on a cap containing the centre exactly when A > |b|
+PASS C1 control: N = x_4 is positive on a small cap round the north pole with A = 0 < |b| = 1
+
+5/5 checks pass
 ```

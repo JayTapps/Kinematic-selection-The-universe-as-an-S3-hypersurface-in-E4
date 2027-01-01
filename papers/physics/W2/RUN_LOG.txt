@@ -1,15 +1,16 @@
-# W2 run log — final run, 2026-11-30
+# W2 run log — final run, 2026-12-29
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_616_weyl_from_ceiling | 6 | 6 | 0 | 0 | 3 s |
+| test_616_weyl_from_ceiling | 6 | 6 | 0 | 0 | 6 s |
+| test_757_the_first_leaf_traced_back | 6 | 6 | 0 | 0 | 1 s |
 
-Total: 6 checks, 0 failures.
+Total: 12 checks, 0 failures.
 
 ```
-################ test_616_weyl_from_ceiling.py   (exit 0, 3 s)
+################ test_616_weyl_from_ceiling.py   (exit 0, 6 s)
 P1  [exact] the modes under the wall
   [PASS] 1 mode below sqrt 3, 5 from sqrt 3 to sqrt 8, none shape; shape count formula; 0,0,9,25,50,86  -- below sqrt 3: 1; from sqrt 3: 5; just below sqrt 8: 5; seq [0, 0, 9, 25, 50, 86]
 P2  [exact] the five modes are the dilation and the translations
@@ -22,6 +23,16 @@ P5  [numeric] the shape count grows as (Lambda a)^3/3
   [PASS] ratio at Lambda a = 300 is 1.005 +- 0.002  -- ratio = 1.00500
 P6  [exact + numeric] the dipole on the support function is an exact translation
   [PASS] support function of the translated sphere = a + b.n exactly; the radial graph has an l = 2 part at O(b^2/a)  -- sampled max vs a + b.n: 4.4e-16; radial O(eps^2) term b**2*(c**2 - 1)/(2*a); l = 2 projection pi*b**2/(16*a)
-run time 3.0 s
+run time 5.4 s
 test_616: ALL PASS
+
+################ test_757_the_first_leaf_traced_back.py   (exit 0, 1 s)
+PASS P1 the measured content never turned, and the time back to a -> 0 is finite   t back = 13.80 and 13.79 Gyr
+PASS P2 with today's radiation unchanged the cap is reached at Lambda a ~ 10^31, where shape modes fit   ['1.24e+31', '1.98e+31']
+PASS P3 at the cap Lambda^2 a^2 = 1 + adot^2, so sqrt 8 needs adot^2 < 7; the radiation history has adot ~ Lambda a   adot at the cap = 1.24e+31
+PASS P4 at rest and then growing needs rho + 3p < 0: radiation, dust and stiff matter fall back, vacuum grows
+PASS P5 the throat has Lambda a = sqrt(sigma/rho_v): round exactly when sigma/8 < rho_v < sigma   ['0.995', '1.000', '1.005', '2.827', '2.830']
+PASS C1 control: the Einstein-static content has adot^2 = 0 at finite a (no first instant); the measured content does not
+
+6/6 checks pass
 ```

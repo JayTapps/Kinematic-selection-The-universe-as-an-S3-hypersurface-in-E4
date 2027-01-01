@@ -9,7 +9,7 @@
 | path | what |
 |---|---|
 | `paper/W1.pdf`, `paper/W1.md` | the paper and its source |
-| `scripts/` | the verification scripts: tests 259, 262, 312, 611, 654, 659, 669, 707, 708, 717 and 740 |
+| `scripts/` | the verification scripts: tests 259, 262, 312, 611, 654, 659, 669, 707, 708, 717, 740 and 790 |
 | `libraries/ks_speclib.py` | the spectral library test 262 imports |
 | `RUN_LOG.txt` | the output of the final run of every script under `python3 -I` |
 | `README.md` | this file |

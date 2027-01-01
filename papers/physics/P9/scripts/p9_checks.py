@@ -45,6 +45,16 @@ expectation, positive on <Theta(F) F> for F built at x_4 > 0.
                outer hemisphere, and (KF, KG) = (G, F).
   F3 [exact]   the lattice of P2 on a closed leaf (the surface of a subdivided four-cube, vertices and cube centres) is carried to
                itself by the reversal of the three leaf directions about the centre of each of the eight cubical faces.
+  F4 [exact]   the closed-leaf lattice stacked along the advance (vertices on integer layers, cube centres on half-integer
+               ones; edges, incidence and the steps along the advance): diag(+1,-1,-1,-1) with the advance reflected in a
+               layer carries every site and bond to a site and bond; at the fixed face centre it is -1 on all four
+               directions of the history (a half turn, Proposition 1's rotation); the cube map alone keeps the advance.
+  H1 [control] Corollary 2 without the lift (Hexagon's example): Wilson's free fermion, r = 1, at zero leaf momentum, open
+               ends in the advance: P+ psi has correlator (1 + m)^(-t-1) for t >= 0 and exactly 0 for t < 0, so the same
+               component taken both ways round disagrees.
+  H2 [exact]   with the lift: S(-x) = g5 S(x) g5, so P+ running forward equals P- running backward at every separation,
+               (4a) with S = g5; with the hops reweighted equally both ways (-I4 kept) it still holds, and with unequal
+               forward and backward weights (-I4 broken) it fails. E2 covers an action that is not reflection positive.
   G1 [exact]   the number of invariant tensors of odd rank is zero (ranks 1 to 9); the invariant polynomials of W(F4)
                first go beyond powers of k^2 at degree 6.
   G2 [numeric] (E/Lambda)^4 at 10^20 eV, Lambda = 5.30e19 GeV.
@@ -52,6 +62,7 @@ expectation, positive on <Theta(F) F> for F built at x_4 > 0.
 First runs. C1 first used one set of couplings for both models; the mod 5 transfer matrix then had negative eigenvalues, so its
 couplings were changed to make it positive (Q against -Q agreed in both cases). E1 first drew random SU(3) links only, which gave
 index 0 every time, so it did not test the index; two U(1) fields with constant flux were added.
+F4, H1 and H2 were added on 30 December after Hexagon's notes on Corollary 2 and on the closed leaf's half turn.
 
 Runs under python3 -I with numpy, scipy, sympy and mpmath, in about two minutes.
 """
@@ -325,6 +336,49 @@ for n in (2, 3, 4):                                        # doubled coordinates
         fl = lambda v: tuple(c if i == ax else -c for i, c in enumerate(v))
         okc.append({fl(v) for v in vert} == vert and {fl(v) for v in cent} == cent and len(cent) == 8*n**3)
 check("F3", all(okc), "vertices and cube centres map to themselves for 2, 3 and 4 divisions of the edge, for all four axes (eight fixed centres)")
+
+for n in (2, 3):                                           # F4: the stacked lattice and its bonds
+    vert = {v for v in itertools.product(range(-n, n + 1, 2), repeat=4) if max(map(abs, v)) == n}
+    cent = {v for v in itertools.product(range(-n, n + 1), repeat=4) if sum(abs(c) == n for c in v) == 1 and all(abs(c) == n or (c - n) % 2 == 1 for c in v)}
+    onsurf = lambda w: max(abs(c) for c in w) == n
+    edges = {frozenset((a, b)) for a in vert for b in vert if sum(abs(x - y) for x, y in zip(a, b)) == 2 and onsurf(tuple((x + y)/2 for x, y in zip(a, b)))}
+    inc = {(v, c) for v in vert for c in cent if all(abs(x - y) == (0 if abs(y) == n else 1) for x, y in zip(v, c))}
+    T = 3; sites = {(v, t) for v in vert for t in range(-T, T + 1)} | {(c, t + .5) for c in cent for t in range(-T, T)}
+    bonds = {frozenset(((a, t), (b, t))) for e in edges for a, b in [tuple(e)] for t in range(-T, T + 1)}
+    bonds |= {frozenset(((v, t), (c, t + d))) for v, c in inc for t in range(-T, T + 1) for d in (.5, -.5) if (c, t + d) in sites}
+    bonds |= {frozenset(((v, t), (v, t + 1))) for v in vert for t in range(-T, T)} | {frozenset(((c, t + .5), (c, t + 1.5))) for c in cent for t in range(-T, T - 1)}
+    for ax in range(4):
+        fl = lambda v: tuple(c if i == ax else -c for i, c in enumerate(v)); g_ = lambda st: (fl(st[0]), -st[1])
+        okc.append({g_(q) for q in sites} == sites and {frozenset(g_(q) for q in b) for b in bonds} == bonds)
+    sizes = (len(edges), len(inc), len(bonds))
+fl0 = lambda v: tuple(c if i == 0 else -c for i, c in enumerate(v))
+face = [tuple(int(i == j) for i in range(4)) for j in (1, 2, 3)]   # the three directions along the face x1 = n, at its centre
+lin = np.diag([fl0(e)[j] for e, j in zip(face, (1, 2, 3))] + [-1.])     # with the advance reflected in a layer
+alone = np.diag([fl0(e)[j] for e, j in zip(face, (1, 2, 3))] + [1.])    # the cube map alone
+check("F4", all(okc[-8:]) and min(sizes) > 0 and np.allclose(lin, -np.eye(4)) and abs(np.linalg.det(lin) - 1) < 1e-15 and alone[3, 3] == 1 and fl0((n, 0, 0, 0)) == (n, 0, 0, 0),
+      f"sites and bonds (edges, incidence, steps along the advance; {sizes[0]}, {sizes[1]} and {sizes[2]} at 3 divisions) carried to themselves for 2 and 3 divisions, all four axes; at the fixed centre -1 on all four directions of the history, determinant 1: a half turn; the cube map alone keeps the advance")
+
+gm = [np.array(q.tolist(), complex) for q in gs]; G4, G5n = gm[3], gm[0] @ gm[1] @ gm[2] @ gm[3]; I4 = np.eye(4)
+Pp, Pm = (I4 + G4)/2, (I4 - G4)/2; Nt, m = 41, 0.3; t0 = Nt//2
+def wilson_t(fw, bw):                                      # free Wilson operator at zero leaf momentum, open ends, hops weighted fw, bw
+    D = np.zeros((4*Nt, 4*Nt), complex)
+    for t in range(Nt):
+        D[4*t:4*t+4, 4*t:4*t+4] += (m + 1)*I4
+        if t + 1 < Nt: D[4*t:4*t+4, 4*t+4:4*t+8] += -fw*(I4 - G4)/2
+        if t > 0: D[4*t:4*t+4, 4*t-4:4*t] += -bw*(I4 + G4)/2
+    return np.linalg.inv(D)
+S_ = wilson_t(1, 1); blk = lambda S, t: S[4*(t0 + t):4*(t0 + t) + 4, 4*t0:4*t0 + 4]
+cP = [np.trace(Pp @ blk(S_, t)).real/2 for t in range(-6, 7)]
+exact = all(abs(cP[6 + t] - (1 + m)**(-t - 1)) < 1e-12 for t in range(7)) and all(abs(cP[6 + t]) < 1e-15 for t in range(-6, 0))
+check("H1", exact and abs(cP[9] - cP[3]) > .1, f"P+ correlator (1+m)^(-t-1) for t >= 0 to 1e-12 and exactly 0 for t < 0; at t = +3 and -3: {cP[9]:.6f} and {cP[3]:.1e}")
+d1 = max(abs(blk(S_, -t) - G5n @ blk(S_, t) @ G5n).max() for t in range(7))
+d2 = max(abs(np.trace(Pm @ blk(S_, -t)) - np.trace(Pp @ blk(S_, t))) for t in range(7))
+S2 = wilson_t(1.3, 1.3)                                    # hops reweighted equally both ways: -I4 kept
+d3 = max(abs(blk(S2, -t) - G5n @ blk(S2, t) @ G5n).max() for t in range(7))
+S3 = wilson_t(1.3, 0.7)                                    # forward and backward unequal: -I4 itself broken, (4a) fails
+d4 = max(abs(blk(S3, -t) - G5n @ blk(S3, t) @ G5n).max() for t in range(7))
+check("H2", d1 < 1e-14 and d2 < 1e-14 and d3 < 1e-12 and d4 > 1e-3,
+      f"S(-x) = g5 S(x) g5 to {d1:.0e}; P- one way equals P+ the other to {d2:.0e}; with -I4 kept and the hops reweighted to {d3:.0e}; with -I4 broken it fails by {d4:.2f}")
 
 # ------------------------------------------------------------------ G: the wall's tensors
 tr = np.array([np.trace(q) for q in grp]); odd = [float((tr**n).sum())/1152 for n in (1, 3, 5, 7, 9)]

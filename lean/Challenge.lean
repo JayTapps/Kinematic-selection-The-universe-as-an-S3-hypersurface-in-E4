@@ -33,6 +33,14 @@ import Challenge.MBExample62
 import Challenge.MBTheorem520
 import Challenge.MBProp521
 import Challenge.MBTheorem64
+import Challenge.ZetaCeiling
+import Challenge.LastBit
+import Challenge.TensionAlgebra
+import Challenge.ConformalFisherLadder
+import Challenge.S3ScalarHarmonics
+import Challenge.S3TTHarmonics
+import Challenge.S3Volume
+import Challenge.ZetaTTZero
 import KS.MB.FoldBirth
 
 /-

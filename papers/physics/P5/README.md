@@ -9,7 +9,7 @@
 | path | what |
 |---|---|
 | `paper/P5.md`, `paper/P5.pdf` | the paper source and its PDF |
-| `scripts/` | the verification scripts: tests 322, 656, 657, 658, 700, 3027 and 3088, and `p5_checks.py` |
+| `scripts/` | the verification scripts: tests 322, 656, 657, 658, 700, 775, 3027 and 3088, and `p5_checks.py` |
 | `RUN_LOG.txt` | the output of the final run of every script under `python3 -I` |
 | `README.md` | this file |
 | `HANDOFF.md` | drafting handoff: what the review changed, ledger map, objections |

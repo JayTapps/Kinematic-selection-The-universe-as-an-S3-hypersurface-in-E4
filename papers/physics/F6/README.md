@@ -9,7 +9,7 @@
 | path | what |
 |---|---|
 | `paper/F6.md`, `paper/F6.pdf`, `paper/F6_figure1.png` | the paper source, its PDF and its figure |
-| `scripts/` | tests 615, 616, 689, 702, 703, 3028 and 3033, `f6_checks.py`, and `f6_figure.py`, which draws the figure |
+| `scripts/` | tests 615, 616, 689, 702, 703, 757, 794, 795 (Claude Opus 5.6), 796 (Gemini), 3028 and 3033, `f6_checks.py`, and `f6_figure.py`, which draws the figure |
 | `RUN_LOG.txt` | the output of the final run of every script under `python3 -I` (96 checks, 0 failures) |
 | `README.md` | this file |
 | `HANDOFF.md` | drafting handoff: what the review changed, ledger map |

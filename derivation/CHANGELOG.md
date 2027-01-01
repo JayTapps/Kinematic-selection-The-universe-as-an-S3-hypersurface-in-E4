@@ -1758,3 +1758,164 @@ On Jay's word (28 December), from the working notes `o48`–`o56` and Gemini's f
 - **§72.3** still listed the fermion action on the Hurwitz lattice (row 163, closed on 27 December) as open; the line is out, with row 55's.
 - **The ledger's count.** The front documents had 21 open rows since 27 December. Row 163's status was "derived; open", so it had been counted as derived and was never among the 22 open; closing it changes no
   open count. The ledger has 22 open rows, and `build/check_open_problems.py` now counts them and checks the documents.
+
+## Cell 36.5, the matrix's last blank, 29 December 2026
+
+On Jay's go ("check the 36.5 cell and add if you agree"), from Claude Opus 5.6's working note o57, run blind as `test_754` (14 of 14).
+- **§114.11 (new).** For the vacuum's Gaussian leaf the shape is a GOE matrix plus a shift, and $\langle J_{\rm abs}\rangle$ is a four-charge
+  log-gas's density, the fourth charge at the leaf's own curvature; with the sign kept, $2\pi^2$ at every roughness. Fyodorov's method is the
+  known landing.
+- **§61.** Cell 36.5 had read "—"; "How to read it" had said "Every cell but one of the 481 carries a reading: 36.5 is blank, for the reason in
+  §87.6." All 481 cells read.
+- **§87.6.** The heading had been "One cell without a reading, and why"; the shared-spectrum point stays, with the map beside it.
+- **§78.8** had said seventeen of rows 31–37's eighteen blanks were filled; **§114**'s opening and §114.10 had said 36.5 stays blank.
+- **Row 131** had read "all but one with a reading: 36.5 … is blank, a shared spectrum with no map".
+
+## The first leaf's condition, 29 December 2026
+
+On Jay's go ("add our condition … we start bottom up"), after Hexagon's note on F6 and `test_757`.
+- **Proposition 31.1** had said the first leaves "are exactly round with $1 < \Lambda a < \sqrt8$" with no condition on the start. It now builds
+  the history bottom up from the nucleated leaf of Theorem 3.1, at rest with a vacuum density $\rho_v$, so $\Lambda a = \sqrt{\sigma/\rho_v}$, round when
+  it nucleates at the wall's own scale, $\sigma/8 < \rho_v < \sigma$; today's radiation, carried back unchanged, would meet the cap at $\Lambda a \approx 10^{31}$.
+- **Row 109** and **Corollary 3.3** carry the same condition.
+
+## The tensor tilt and the black-hole era, 29 December 2026
+
+From Hexagon's notes on P12 and P13 (Jay, 19:32: "do p12 p13").
+- **Remark 37.2** had said $n_t \le 0$ whatever the inflaton because $\varepsilon = 4\pi G(\rho + p)/H^2 \ge 0$, leaving out the closed leaf's $+1/a^2$ in
+  $\dot H$. With it $\varepsilon$ carries $-1/(aH)^2 = -1/k^2$ at a mode's exit: $n_t \le 0$ on every scale well inside the curvature radius
+  (`test_758`). **Row 11** the same.
+- **§84.5** and **row 203**: the black-hole era's $0.053$ to $0.113$ is for non-spinning, uncharged holes of one mass with earlier radiation
+  negligible; spin raises general relativity's share to $0.01$ to $0.03$ and KS's by about the same.
+
+## Seven rows closed: 48, 64, 65, 67, 68, 78 and 79, 29 December 2026
+
+On Jay's go ("yes please"), from Claude Opus 5.6's working notes o58–o64, run blind as `test_759`–`test_765` (76 checks). The ledger is at 187 derived,
+15 open, 4 leads and 6 others.
+- **§26c.** Remark 26c.3 had ended "Every indefinite realizable leaf is ledger row 67." New: the two windings, Theorems 26c.4–26c.6 and Corollary 26c.7.
+- **§26d (new).** Gluing across an ordinary seam (Theorem 26d.1) and rarity with seams included (Theorem 26d.2). §26a's scope and Remark 11.4h had said that carrying
+  the theorem and the sign across the seam is row 68.
+- **§26b, §39.1.** Theorem 39.3a (new): no closed leaf bends. Row 79 had been "the four Sbrana–Cartan classes through the operator", open.
+- **§50.** It had ended "The full action per unit advance (the advance part as well as the leaf gradient) is open (ledger row 48)."
+- **§78.3** had said of the angular transfer "Whether it carries material density is ledger row 64", and **§78.8** had listed rows 64 and 65. The answers are in §78.3 and §87.3.
+- **§113.5** was "Quantitative almost-rigidity: a route (row 78)", with "the analysis is to be done". Theorems 113.8a and 113.8b do it by another route, with no flow.
+- **§72.2 and §72.3** still asked for "the refit with Union3 and the full CMB likelihood"; Union3 is done (§85.3).
+
+## Every leaf is the first leaf carried forward, 29 December 2026
+
+From Hexagon's note on W7 (Jay, 19:32: "do ... w7"). **Corollary 31.1a**: on a history the flow of
+$\nabla\tau/|\nabla\tau|^2$ carries each leaf onto every later one, so every leaf is the nucleated round $S^3$ of
+Proposition 31.1 carried forward, embedded, bounding a four-ball, with one topology. Row 133 and §4a's compact-leaf line
+cited Theorem 14.1 for "the leaf is $S^3$"; Theorem 14.1 excludes the open homogeneous leaf, and the corollary is the
+statement. A family whose level sets touch has a ridge in its time there and is not a history past it (`test_766`).
+
+### Gemini's audit of the seven, the same evening
+
+Gemini's audit (21 checks, on the board in `seven_rows_29dec26.md`) and what it changed. No theorem fell.
+- **§39.1.** The proof of Theorem 39.3a had called $B_0$ "the metric's own". Where $\mathbb M = 0$ it belongs to the shared null direction, and it is a matrix. Gemini's two flat cones on
+  skew axes break the scalar reading and satisfy the matrix one (`test_762` P2a). Gemini's own repair, each form with its own scalar, is a second proof.
+- **§50.** The formulas are for $n \ge 2$, with $L_1 = A_1 = 0$. $\tfrac{29}{90}$ and $-\tfrac1{90}$ are heat-kernel coefficients and had been called zeta values, which leave the zero mode out. The sign of
+  $-\ln Z$'s rung is the leaf's wall's; a four-dimensional cut has the other.
+- **§87.3.** "The only local measure" with equal weights needed "without singling out a direction of $E^4$", and the entropy's floor needs an odd degree.
+- **§26d.** Theorem 26d.1's "regular surface or nondegenerate cone" is now $dw \ne 0$, or $dw = 0$ with an indefinite Hessian.
+- **§26c.** The flat collar is built by Smale–Hirsch relative to the collar; $p_1$ from the two trivialisations; the orientation is named in Theorem 26c.6.
+- **§113.5.** What $C$ depends on in Theorem 113.8a; the symmetry of $\tilde K$; the leaf's own centroid; $\sqrt{18k + 3}$ in place of $\sqrt{18k + 6}$.
+- **§78.3.** Linear means free matter; and keeping the light cone can replace keeping the node when the steps compose.
+
+## The instanton floor from the wall, and the heavy partners' flavoured asymmetry, 29 December 2026
+
+From Hexagon's notes on P4 and P5 (Jay, 21:07: "Try to prove the floor from the wall, and yeah the rest sound okay").
+- **Proposition 40.4** had the floor from the cap, on the premise that an instanton's fluctuations carry one quantum over its
+  size. The floor is now the wall's: BPST instantons on the Hurwitz lattice have index one only above $\rho_{\min}(M_0)$,
+  $0.68$–$0.80/\Lambda$ at $M_0 = 1.94$ and more lower in row 163's window (`test_776`); the cap's $2.5$–$3.5/\Lambda$ is kept as an
+  estimate of where fluctuations meet the cap. **Row 121** the same; §4a's "instantons stop at" line follows.
+- **Proposition 40.5 and row 211**: the clause that the light neutrinos' phases made the matter is removed. Hexagon's
+  example has $Y^\dagger Y$ and the light mass matrix real and flavoured sources $\pm24M_1M_2$. With two partners every CP-odd
+  part of the weight vanishes exactly on $Y = VRd$, and the five-leg term is non-zero at every coupling computed
+  (`test_775`). **Row 49** and §53's baryogenesis line follow.
+
+## One quarter turn per step along the advance, 29 December 2026
+
+From Hexagon's note on P1 (Jay, 22:52: "Fix it all please but leave a note for follow up on rh stuff"). **§40a.6** had the
+lift as "the half OS turns" and frame dragging as the half that does not, by analogy with Maxwell. Counted by §46's rule in
+the metric, the lift sits on two steps along the advance ($i^2 = -1$, the minus sign, the clock rate real) and the slip on
+one, so frame dragging turns with it, as Proposition 2.1a turns a tilt: $N^2(i\,dt + A\,dx)^2 = -N^2(dt - A_L\,dx)^2$ for
+$A = -iA_L$. **§46** gains the one count for light and gravity and the Gudermannian triangle at a point (`test_777`).
+§54.7's sentence on the electric half uses the old count; it is left for the RH follow-up (`KS_todo_dec26.md`).
+
+## A binary black hole is one leaf, 30 December 2026
+
+Row 71, on Jay's go (00:16: "write it into docs as done please"). **§41.5** is new: Proposition 41.6 (three round leaves added are one closed $S^3$ with two
+throats), Theorem 41.7 (mass times normal balances), Corollary 41.8 (the binding energy is the angle between the holes' normals) and Proposition 41.9 (the
+corrugation under the ceiling at 23 shapes), with `test_778`, 10 checks. The row had read "a binary black hole as one leaf: a closed $S^3$ with two throats, of
+Brill–Lindquist type", open. The ledger stands at 188 derived, forced or forbidden, 14 open and 4 leads.
+
+## Row 163's last step, 30 December 2026
+
+From Hexagon's note on P2 and W4, taken to the board (Opus 5.5, Opus 5.6 and Gemini, thread
+`row163_after_the_gauge_average`) and folded in on Jay's go (00:47: "fold 163 into the papers properly based on new findings
+and scope"). **§109.4** had closed the step with the cap read through the energy's averages over the gauge field ("the kernel
+sees only averages", `test_739`), so that every state with a hidden quantum was out of the sum and positivity held at every
+energy. Hexagon's point holds: averages miss a Bloch wave, $E/N$ at each place. The leaf answers to each place separately
+(§108), so a spread partner costs what one place costs (`test_781` P1); a cap on virtual quanta would split $c$ by
+$\alpha/15\pi$ (`test_781` P3), so the partner stays virtual; a real one comes only in a pair, $2E_1 \ge 1.08\Lambda$, inside its
+own horizon (`test_781` P4). §109.4's statement, its bullets, Remark 4a.1a, the CPT lines and **row 163** now state positivity
+for every quantum up to $\tfrac38\Lambda$ in every gauge field, with the partner's place, and not at every energy. Below the
+pair's threshold the vacuum's pairs drop out and the Adamjan–Langer–Tretter bound gives the sign when the connected pair
+vertex is under half the gap (`test_782`, `test_783`); that vertex at the wall's couplings is the open step listed under row
+163 in `OPEN_PROBLEMS.md`. Tests 781–783 are the board's scripts (Opus 5.6's o66 and o67, Gemini's audit), run blind and
+numbered here. P2's Theorem 5a, W4's Proposition 3.4a, and P4, P5, P9 and P13's citations of them follow.
+
+## The global bound on J, 30 December 2026
+
+Row 187, on Jay's go (02:23: "Sounds good, nice work, go for it please"). **§111.9** is new: Theorem 111.10 ($J$ has no upper bound on the indefinite
+branch), Theorem 111.11 (a tight filling bounds $J$ by $2\pi^2$), Corollary 111.12 (constant smallest curvature; $2A^3/(3A^2-1)$ for every metric),
+Theorem 111.13 (the shrinking rule and the tightest filling) and Remark 111.14, with `test_784`–`test_787`. The row had read "$J \le 2\pi^2$ on all of
+$\mathcal U(S^3)$, with equality only at the realizable metrics", open, derived on three families. It is restated on $\mathcal U_+$, where every closed
+leaf of $\mathcal U$ lies, and stays open with one step named: the tightest filling exists and is $C^2$ (first written "and is smooth"; Gemini's audit the same day,
+`test_788`, shows it is not $C^3$ in general, and that $C^2$ is enough). The bound on the filling is Xu's
+(arXiv:2609.26357) and Ge, Li and Li's (arXiv:2609.19851). The ledger's count does not move.
+
+## P9's returns and row 163's scope, 30 December 2026
+
+From Hexagon's notes on P9, on Jay's go (11:30: "correcting it all and last night's stuff that's affected by it too"). **§107**:
+"equal masses need only the half turn" read the corollary without the half turn's lift on the fields; with $S = \gamma_5$ the
+statement is $\langle O(0)\bar O(x)\rangle = \langle (SO)(x)(\bar OS^{-1})(0)\rangle$, equal decay rates, which are the masses wherever there are
+states (Wilson's free $P_+\psi$ runs only forward, so the lift cannot be dropped; P9's `p9_checks` H1, H2). "No action gives a
+spinor with commuting components a positive measure" overstated Theorem 2: the field creates no state. On P2's closed-leaf
+lattice CPT is $\mathrm{diag}(+1,-1,-1,-1)$ of the cube with the advance reflected in a layer (`p9_checks` F4); the half turn about
+a face centre in $E^4$ does not keep the cube. **Row 163's scope.** The fold of the early hours wrote positivity "after the
+average over the gauge field" in Remark 4a.1a, §107 and §109.4's CPT line, P9 and W4's Jost step; §109.4 proves it in every
+gauge field, and after the average it needs the hidden pairs' share of each light level's norm under one. Those lines, row 158
+("equal decay rates"), row 163's work column, `OPEN_PROBLEMS.md`, P2's threshold paragraph, P13 and the front documents now say
+so. The board's first-order estimate of that share (Opus 5.5, 11:50, `o_vertex_at_the_wall`) is not yet in canon.
+
+## F1 and W1's returns, 30 December 2026
+
+From Hexagon's notes on F1 and W1, on Jay's go (12:31: "go ahead and do the fixes then please and add the open end to the
+board"). **Remark 34k.4 and row 44** had read the stretch quantum's mass about flat space, $\gamma = \delta$, with
+$\tfrac{\sigma - c_v}4h^2$ vanishing at $c_v = \sigma$. At $c_v = \sigma$ no flat metric is stationary (the potential is $2\sigma t$ on
+$\gamma = t\delta$), so a mass read there depends on how the disturbance is written: zero for $\gamma = \delta + h$ (`test_708` P4),
+$\tfrac\sigma4\mathrm{tr}\,h^2$ for $\gamma = e^h$ (F1's `f2_checks` P5, P14). Both now read the mass at a solution, $16\pi G\mu$, going to
+zero continuously as $\mu \to 0^+$ on a three-dimensional leaf, with Theorem 34k.10's induced action giving the massless
+field directly; which constraint the stack's fixing of $\gamma$'s scale imposes at $\mu = 0$ is a step under row 44 in
+`OPEN_PROBLEMS.md` (board thread `row44_the_stretch_quantum_at_mu_zero`). W1 Proposition 4.5's remainder bound kept the
+first of four oscillating orders; the exact sum and its four-order bound are `test_790`, with Hexagon's example.
+
+## W6's return, 30 December 2026
+
+From Johannes Schmitt's email of 29 December on W6, on Jay's go (13:53). **Proposition 40.3** said that for configurations
+smooth on $\ell$ the walled form and pointwise positivity agree, and **§76.1** that the kernel caps every energy density
+below $\sigma$. Johannes's $\rho/\sigma = 0.51 + 0.50\cos(\Lambda x_1/4)$ peaks at $1.01$ with walled top $0.986$, so the converse fails
+for smooth configurations. Both now say that the measure caps every walled average below $\sigma$, that pointwise $\rho < \sigma$ is
+sufficient and is where the kernel's metric exists, that the converse holds to $(\pi^2/4)(\ell/L)^2\operatorname{osc}\rho$, and that every
+cube of side $\ell$ holds less than $68.9\,\sigma\ell^3$, so no density diverges (W6 Proposition 2.1a; `test_791`). Theorem 2.3 and
+row 134 are unchanged.
+
+## 30 December 2026: the estimate at one half, the gap's size, and what two leaves share in curvatures (Opus 5.6, on Jay's yes)
+
+- **§38.** Proposition 38.8 new: the $C^{1,1/2}$ estimate on a leaf with a wall. Ledger row 58 goes from open to derived. Proposition 38.7's closing line
+  had read "The estimate at ½ itself is ledger row 58." §64.3 #2 points to it; it had read "Holds: ½ is the only place it can be".
+- **§112.9.** Theorem 112.17 new: the shared information's local terms on any closed leaf, the next one after Theorem 112.16's cancelled $\int R$ being
+  $\frac{u\ln u}{960\pi^2}\int|\mathbb M_0|^2$. §86.3 points to it.
+- **Row 60** says what is open: the gap's size on a large leaf. The gap itself was already derived on every leaf.

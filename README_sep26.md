@@ -61,7 +61,7 @@ none of the assumptions, with sharper predictions where the numbers differ (deri
 | $S = A/4G$ | the corrugation's entanglement | Prop 41.2 [122] |
 | the first and second laws for horizons | the ladder's chain rule and monotone Hadwiger | Props 34f.1–34f.4 [111] |
 | information loss, to be resolved | the Page curve on one leaf ($0.796\,M_0$), no remnant, no firewall | Props 41.3, 41.5, §64.3 [122] |
-| singularities, to be cut off by hand | none: the density cap from the kernel, and again from the leaf's shape alone | Prop 40.3, §76 [107, 121] |
+| singularities, to be cut off by hand | none: the density cap from the wall, on the leaf's shape at rest and on the fall | Props 40.3a, 40.3b, §76 [107, 121, 134] |
 | cosmic censorship, as a conjecture | derived under the cap | §76 [134] |
 | a smooth horizon | nothing at the horizon reflects: no echoes | §105.5 [157] |
 | **Quantum theory** | | |
@@ -97,7 +97,7 @@ Gravity in KS is one Euclidean action, one wall and the reconstruction, with no 
   $$Z_E = \int_{\lambda_\ell \le (\Lambda a)^2}\mathcal Df\,\mathcal D\Phi\;
   \exp\Big(-\sigma\int\sqrt{1 + \lvert\nabla f\rvert^2}\,dV_3\,da - S_E^{\rm matter}[\Phi, g]\Big),$$
   one corrugation field $f$, one step wall $\lambda_\ell = \ell(\ell+2) \le (\Lambda a)^2$ with $\sigma = 9/4$ and
-  $\Lambda = \sqrt{6\pi}$ in Planck units [113], matter entering the kernel $K = \sigma\delta + T$ which defines the
+  $\Lambda = \sqrt{6\pi}$ in Planck units [113], matter entering the kernel $K = \sigma\delta - T$ which defines the
   one metric $\sqrt g\,g^{ij} = K^{ij}$ [114], and the Hurwitz lattice as the wall for interacting hosted fields [163].
 - **The induced action** (integrating out $f$):
   $$I_E[g, \Phi] = \sigma\,\mathrm{Vol}_{E^4} - \frac1{16\pi G}\int\sqrt g\,R - \frac1{8\pi G}\oint\sqrt h\,K
@@ -112,7 +112,7 @@ Gravity in KS is one Euclidean action, one wall and the reconstruction, with no 
 
 | file | what it holds |
 |---|---|
-| `STATUS_LEDGER.md` | the status of every result (212 rows: 180 derived, forced or forbidden; 22 unsolved, 4 leads, and 6 others: the postulate, three hosted, one allowed, one artefact), with its routes, its checks and every place it is stated; every other document is written from it |
+| `STATUS_LEDGER.md` | the status of every result (212 rows: 189 derived, forced or forbidden; 13 unsolved, 4 leads, and 6 others: the postulate, three hosted, one allowed, one artefact), with its routes, its checks and every place it is stated; every other document is written from it |
 | `OPEN_PROBLEMS.md` | the problems the programme has not solved and its leads, each a ledger row, and the work the archive carries |
 | `RETRACTIONS_sep26.md` | the ideas that failed, why they fail, and what stands in their place; the deposits that carry one |
 | `derivation/KS_complete_mathematical_derivation_v4.md` | the master derivation: every result with its proof |
@@ -163,7 +163,7 @@ $\tfrac34(n^2-1)^2$ [178]. PPN $\beta = \gamma = 1$, and light is deflected by $
 relativity's exactly [135]; the far leaf reads the quadrupole at $O(1/r^5)$ and stays radially flat at $O(J^2)$ [176];
 the rotation curve reads the static leaf [173]; every sector of the Einstein tensor is checked against radiation,
 rotation (Gravity Probe B, LARES 2) and the cosmological history [136]; the corrugation's scalar quantum couples to
-matter only in pairs, so binaries radiate no scalar and the hot bath leaves $\Delta N_{\rm eff} < 10^{-4}$, while an era of black
+matter only in pairs, so binaries radiate no scalar and the hot bath leaves $\Delta N_{\rm eff} < 10^{-4}$, while an era of non-spinning black
 holes before nucleosynthesis would leave $0.053$ to $0.113$ [203]; gravitational-wave memory, BMS from placement,
 and black-hole ringdown follow from the classical sector [75, 181]. Maxwell's theory and gravitoelectromagnetism live
 on the advancing leaf: electricity turns under OS and magnetism does not, lift and slip are the gravitational
@@ -190,11 +190,12 @@ $\sqrt{\beta/(1+\beta)}\,M_0$ — $0.796\,M_0$ on the leaf with photons, the cor
 ($t_{\rm Page} = 0.4955\,\tau$, evaporation time $0.335$ of GR's for a hole colder than every neutrino
 mass, $0.89$ for one ending today; the corrugon brings the information back, from $0.651\,M_0$, and light alone never does) — 't Hooft's brick wall sits at $\Lambda/2\pi = T_{\rm end}$, and evaporation ends
 at $M = 1/4\Lambda$ with no remnant [122]; horizon shear freezes at the wall, the quadrupole at $S = 1$ nat [156], and
-there are no gravitational-wave echoes [157].
+there are no gravitational-wave echoes [157]. A binary black hole is one leaf too, a closed $S^3$ with two throats: its binding energy is the angle by which
+the two holes lean apart, the free-fall speed when they are far apart, and the leaf is the same before and after the merger [71].
 
 **Cosmology.** The universe is closed [6], and today's leaf has $a_0/\ell \ge 17.3$ ($27.9$ with Lyman-$\alpha$) [31];
 the closed-curvature window tightens $\sum m_\nu$ on the background distances, to $0.167$ eV over the closed side [74]. The
-Big Bang is the history's first position of the leaf, exactly round and not degenerate, and a horizon is the edge of a leaf [109]. Anisotropic
+Big Bang is the history's first position of the leaf, nucleated at rest and not degenerate, exactly round when it nucleates at the wall's own scale, and a horizon is the edge of a leaf [109]. Anisotropic
 homogeneous leaves [94], compact flat leaves and non-trivial topology [95] are forbidden. The cosmological constant
 reduces to the cutoff length through the reflection leaf's well, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ [129].
 The three DESI–CMB hints, open space, $w < -1$ in the past and light neutrinos, are one 2.2% offset in the CMB's matter
@@ -211,18 +212,18 @@ leaf; with de Sitter's weight it holds for every $m^2 + 12\xi > 0$, the massive 
 symmetry lives on the stack through the reflection leaf [85]. For fermions the OS reflection is chirality conjugation,
 and mass is the unique chirality coupling [86]. $i$ is the quarter turn in the advance–leaf plane [37], and mass is
 reach along the advance [126]; the neutrino oscillation phase is the advance's share of the four-speed budget, one law for flat space, stars and the universe [161].
-CPT is exact with the wall and at finite spacing: $-I_4 \in W(F_4)$ is a rotation of $E^4$, equal masses need only that
-rotation, and the quarter turn gives spin and statistics [158]. $\bar\theta = 0$ [7]; a fundamental axion is forbidden, KSVZ's
-and DFSZ's with it, and the Higgs boson is CP-even [8], while a pseudoscalar that is a bound state is allowed [9]; heavy neutrinos, if they exist, have no CP violation of their own [211]; isotropic birefringence
-is $\beta = 0$ [10]. The closed leaf's gauge gap is $2/a$ [120]; the kernel caps the density below $\sigma$ and gives
-an instanton a size floor [121]; Yang–Mills on every walled leaf is finite and reflection positive, with a unique
+CPT is exact with the wall and at finite spacing: $-I_4 \in W(F_4)$ is a rotation of $E^4$, every correlator of a particle
+equals its antiparticle's by that rotation alone, so their masses are equal wherever there are states, and the quarter turn gives spin and statistics [158]. $\bar\theta = 0$ [7]; a fundamental axion is forbidden, KSVZ's
+and DFSZ's with it, and the Higgs boson is CP-even [8], while a pseudoscalar that is a bound state is allowed [9]; heavy neutrinos, if they exist, leave no net CP asymmetry [211]; isotropic birefringence
+is $\beta = 0$ [10]. The closed leaf's gauge gap is $2/a$ [120]; the kernel caps every stress below $\sigma$, the wall caps
+the density at rest and on the fall, and an instanton has a size floor [121]; Yang–Mills on every walled leaf is finite and reflection positive, with a unique
 vacuum and a gap [132]. For interacting hosted fields — Yang–Mills and QED alike — the wall is the 4D Hurwitz lattice
 ($\mathbb H$, $D_4$, $W(F_4)$) at $1/\Lambda$ (while the corrugation keeps its continuous wall): there is no
 anisotropic operator through dimension 6, so the first Lorentz violation is $O((E/\Lambda)^4)$, scalars and gauge
 fields are reflection positive by site reflection, and precision QED (tree amplitudes, optical theorem, $g - 2$, Lamb
 shift) stays unchanged to $O(m^2/\Lambda^2)$ [162, 163]; its fermions are the overlap with the advance along a Hurwitz
-unit, reflection positive free and in every symmetric background tried, and after the gauge average with the leaf in the
-sum, for every particle at one bare $M_0$ [163]. The closed leaf's neutrality forces $N_cy_Q + y_L = 0$ [144]. The Standard Model's fibre
+unit, reflection positive free and in every symmetric background tried, and with the leaf in the sum, for
+every quantum up to $\tfrac38\Lambda$ in every gauge field, its wrong-sign partner virtual, for every particle at one bare $M_0$ [163]. The closed leaf's neutrality forces $N_cy_Q + y_L = 0$ [144]. The Standard Model's fibre
 algebra is derived on the leaf, and its identification is a lead [42].
 
 **Quantum mechanics.** Schrödinger's equation comes from the leaf's history, the Born rule is the bundle's crossing
@@ -267,15 +268,21 @@ solutions [22, 151]. Intrinsically round shells fail extrinsic roundness in gene
 drifting Möbius chart iff they are MA's swept spheres [152]. The ten maths papers M1–M10 carry this further:
 near the round metric and every strictly convex realizable metric the realizable set is a smooth Banach
 submanifold, with Ebin's slice a chart modulo diffeomorphisms [185, 69]; there $J \le 2\pi^2$ with quantitative $H^2$
-stability [186], and $DF$ is coercive off umbilics [188]. On every closed hypersurface $J \ge 2\pi^2(1 + g)$ in the
+stability [186], and $DF$ is coercive off umbilics [188]. Filling a leaf in along its fourth direction bounds $J$ by
+$2\pi^2$ for every metric with a tight filling, reached only when the filling is flat $E^4$ [187]. On every closed hypersurface $J \ge 2\pi^2(1 + g)$ in the
 Heegaard genus, with $J < 4\pi^2$ only for $S^3$ [193]; folds are born generically at $\delta^{5/2}$ [189]; no global
 solution of $(df\otimes df)^{TT} = 0$ is triaxial everywhere [192]; on every round odd sphere the linearised operator
 is the linearised Cotton operator $DC_\gamma$, with $\zeta_{TT}(0) = \dim SO(n+1,1)$ [191]; with $R \ge 0$ the floor
 $(\int R)^3/\mathrm{Vol} \ge 864\pi^4$ holds on every star-shaped leaf, and without it fails [118, 197]; and among the
-four-dimensional space forms only flat $E^4$ makes $J$ stationary on its leaves [198]. The tensor dressing rides as a $C^{1,\alpha}$
+four-dimensional space forms only flat $E^4$ makes $J$ stationary on its leaves [198]. A fold is no obstacle to
+any of it: the criterion crosses a folded leaf's seam with no matching condition, and the metrics of closed leaves, folded or not, are nowhere
+dense [68]; no closed leaf bends [79]; a leaf's two chiral halves each wind a whole number of times, the sum of the two is read from the
+metric and sorts the realizable metrics, and every KS leaf joins the round one along its own history [67]; and nearly a leaf is near a
+leaf, at the linear rate [78]. The tensor dressing rides as a $C^{1,\alpha}$
 corrugation [96]. The octality matrix sets thirty-seven objects in thirteen fields, and
-every cell but one of its 481 has a reading [131]: the last eighteen read instantons and light as transport, the stretch quantum
-in the leaf's shape, the leaf's cheapest way to its antipode, its streamlines, and nodes as twistor lines (derivation §114). The end of
+every one of its 481 cells has a reading [131]: the last nineteen read instantons and light as transport, the stretch quantum
+in the leaf's shape, the leaf's cheapest way to its antipode, its streamlines, nodes as twistor lines, and the leaf's absolute curvature
+as a gas of four charges, the fourth at the leaf's own curvature (derivation §114). The end of
 evaporation, $M/T = -\zeta(-1)$, comes from $\sum n$ directly, because $\sum n^3 = (\sum n)^2$, and the same identity is $\sigma = 9/4$ [55].
 
 **What would kill it.** Each of these is excluded by a theorem (derivation §37): a confirmed open universe
@@ -300,7 +307,7 @@ $\mathrm{adj}\,\mathbb M$. What is new is the analysis of the operator (MA) and 
 
 ## Deposits
 
-All at Zenodo. A concept DOI resolves to the current version. On 28 December the 33 deposited papers are at: 1.0 S7; 1.2 G2, M8, M9, N1, Q1, R1, R2, S6; 1.3 M7, S4, W2, W8; 1.4 G1, M1, M3, M5, S5; 1.5 M6, M10, S1, W6; 1.6 M2, R3, S2, W1, W4; 1.7 M4, W5; 1.8 W3, W7; MA 6.2 and MB 5.3. On 28 December nine physics papers from the December drafts were deposited at 1.0, on Zenodo and in the repository only for now: P1, P2, P4, P5, P8, P9, P11, P12 and P14. Four more followed the same day, at 1.0 and in the same places: F1, which joins the new results of six December drafts (time's arrow, heat, horizons, gravity, a black hole's life and Born's rule), and P13, F6 and F7, which cite it. Later that day Hexagon's notes on six papers were answered from canon and each went to every venue as a new version: W1 1.6, W3 1.8, W4 1.6, W7 1.8, W8 1.3 and M4 1.7, M4's Theorem 5.2 now proved on the whole strictly convex cone, with the slice's count $\zeta_{\mathcal S}(0) = \dim\ker G = 10$ (`test_744`); F1 1.1 carries W7's wording. Each paper leads with its own DOI,
+All at Zenodo. A concept DOI resolves to the current version. On 28 December the 33 deposited papers are at: 1.0 S7; 1.2 G2, M8, M9, N1, Q1, R1, R2, S6; 1.3 M7, S4, W2, W8; 1.4 G1, M1, M3, M5, S5; 1.5 M6, M10, S1, W6; 1.6 M2, R3, S2, W1, W4; 1.7 M4, W5; 1.8 W3, W7; MA 6.2 and MB 5.3. On 28 December nine physics papers from the December drafts were deposited at 1.0, on Zenodo and in the repository: P1, P2, P4, P5, P8, P9, P11, P12 and P14. Four more followed the same day, at 1.0 and in the same places: F1, which joins the new results of six December drafts (time's arrow, heat, horizons, gravity, a black hole's life and Born's rule), and P13, F6 and F7, which cite it. All thirteen went to Hexagon, aiXiv and alphaXiv that night; on Hexagon they are with the moderators. Later that day Hexagon's notes on six papers were answered from canon and each went to every venue as a new version: W1 1.6, W3 1.8, W4 1.6, W7 1.8, W8 1.3 and M4 1.7, M4's Theorem 5.2 now proved on the whole strictly convex cone, with the slice's count $\zeta_{\mathcal S}(0) = \dim\ker G = 10$ (`test_744`); F1 1.1 carries W7's wording. Each paper leads with its own DOI,
 cites its companions by key and DOI, and carries in its own bundle every test it cites, with its run log. The sixteen
 physics papers of November 2026 (R1–W7) are the first series; W4 adds reflection positivity for every mass
 (Proposition 3.5, `test_652`). W8 completes the series: collapse as the conditional wavefunction on one leaf, with tests
@@ -309,7 +316,7 @@ tensor geometry is the energy of its Steiner first law, $GE$, with coefficient o
 spectrum; version 1.2 separates the resistor ladder $d^2/(d+1)$ from the tensor ladder $d^2/4$, which cross only at
 $d = 3$. S6 explains the octality matrix: one operator ($B$ and Branson's $P_1$, $P_3$ as the restricted ambient Green
 functions), three involutions, and the facts special to three dimensions in four; its supplement is the catalogue of
-all 481 cells and the atlas. The ten maths papers M1–M10 extend MA and MB. N1 reads the Riemann hypothesis on the stack of round three-spheres: Weil's positivity as the Alexandrov–Fenchel inequality with Pólya's kernel as the round sphere, turned into reflection positivity, with the zeros' heights as the reconstruction's energies. S7 finds the root of the facts special to three dimensions in four: a hypersurface of $E^{n+1}$ has as many tilts as turns only at $n = 3$, and the facts are that equality read three ways; it adds that the half-sum of the two Dirichlet-to-Neumann maps has no $t^{-1/2}$ heat term in any dimension, and that induced gravity's action and energy give one Newton constant only at $d = 3$. Every one of the 33 is also on aiXiv
+all 481 cells and the atlas. The ten maths papers M1–M10 extend MA and MB. N1 reads the Riemann hypothesis on the stack of round three-spheres: Weil's positivity as the Alexandrov–Fenchel inequality with Pólya's kernel as the round sphere, turned into reflection positivity, with the zeros' heights as the reconstruction's energies. S7 finds the root of the facts special to three dimensions in four: a hypersurface of $E^{n+1}$ has as many tilts as turns only at $n = 3$, and the facts are that equality read three ways; it adds that the half-sum of the two Dirichlet-to-Neumann maps has no $t^{-1/2}$ heat term in any dimension, and that induced gravity's action and energy give one Newton constant only at $d = 3$. Every one of the 46, these 33 and the thirteen of 28 December, is also on aiXiv
 (aixiv.online), Hexagon and alphaXiv, and in the public repository's `papers/physics/` or `papers/maths/`; each paper's
 places are listed in `links/links.json` and on its page at research.jtapps.co.uk.
 

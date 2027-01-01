@@ -1,4 +1,4 @@
-# S7 run log — final run, 2026-12-23
+# S7 run log — final run, 2026-12-30
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
@@ -7,12 +7,13 @@ Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 | s7_checks | 6 | 6 | 0 | 0 | 1 s |
 | test_659_the_count_gives_G | 13 | 13 | 0 | 0 | 1 s |
 | test_686_three_in_four | 10 | 10 | 0 | 0 | 1 s |
-| test_687_further_explore_independent_checks | 6 | 6 | 0 | 0 | 3 s |
-| test_695_one_G_in_any_dimension | 10 | 10 | 0 | 0 | 11 s |
-| test_696_one_G_the_leftover_factor | 7 | 7 | 0 | 0 | 6 s |
-| test_697_three_in_four_one_root | 10 | 10 | 0 | 0 | 5 s |
+| test_687_further_explore_independent_checks | 6 | 6 | 0 | 0 | 4 s |
+| test_695_one_G_in_any_dimension | 10 | 10 | 0 | 0 | 17 s |
+| test_696_one_G_the_leftover_factor | 7 | 7 | 0 | 0 | 8 s |
+| test_697_three_in_four_one_root | 10 | 10 | 0 | 0 | 6 s |
+| test_793_history_potential_is_its_trace | 7 | 7 | 0 | 0 | 113 s |
 
-Total: 62 checks, 0 failures.
+Total: 69 checks, 0 failures.
 
 ```
 ################ s7_checks.py   (exit 0, 1 s)
@@ -58,7 +59,7 @@ ALL PASS
 [PASS] C2 [control] Delta ln r = 2/r^2 in four dimensions; the 2-form star scales at D = 3, 5   (Delta ln r = 2/r**2)
 ALL PASS
 
-################ test_687_further_explore_independent_checks.py   (exit 0, 3 s)
+################ test_687_further_explore_independent_checks.py   (exit 0, 4 s)
 [PASS] P1 Doran leaf: d(phi~) is an eigen-1-form of M; d/d(phi~) is not an eigenvector  (M^ph_r=0, M^ph_x=0, M^ph_ph-lam=0, M^r_ph=0.0018121201, M^x_ph=-0.0036895780)
 [PASS] P2 DtN half-sum: R/6 - <q0> = (n-3)[|K^tf|^2/(4(n+2)) - R/(12n)] on ten cylinders; zero at n = 3  (S^1xR^1:-1/32, S^1xR^2:0, S^2xR^1:0, S^1xR^3:1/32, S^2xR^2:0, S^3xR^1:-3/32, S^2xR^3:2/105, S^3xR^2:-4/35, S^4xR^1:-12/35, S^3xR^0:0)
 [PASS] P3 Sol embeds in AdS_4(-1): <X,X> = -1, induced metric Sol, unit timelike normal, K = +-diag(sqrt2 e^-z, -sqrt2 e^z, 0)  (K diag = [-sqrt(2)*exp(-z), sqrt(2)*exp(z), 0])
@@ -67,7 +68,7 @@ ALL PASS
 [PASS] C1 control: dropping |K^tf|^2 from the prediction fails on a cylinder
 ALL PASS
 
-################ test_695_one_G_in_any_dimension.py   (exit 0, 11 s)
+################ test_695_one_G_in_any_dimension.py   (exit 0, 17 s)
 PASS  P1 A : TS = turns : tilts, TS : F = d-2, A : F = planes across a direction; each 1 only at d = 3   [checked d = 3..12]
 PASS  P2 TS : F = d-2 for any area coefficient and any T = tau/a
 PASS  P3 TS = (Gibbons-Hawking-York term)/a in every d
@@ -80,7 +81,7 @@ PASS  C1 control: ln Z alone closes in no dimension   [[0.0, 2.0, 7.363107781851
 PASS  C2 control: d = 4 fails every one
 OVERALL: PASS
 
-################ test_696_one_G_the_leftover_factor.py   (exit 0, 6 s)
+################ test_696_one_G_the_leftover_factor.py   (exit 0, 8 s)
 PASS  P1 Z's curvature term is (d-2) shares of R/6 and one of rho^2, over d-1: g(d)   [at d = 3 the two parts are 1/2 and 1/2]
 PASS  P2 g = 1 iff rho^2 = R/6 (d = 3); (2d-3)/d = g/w; the four factors at d = 3 are 1/2, 2, 1, 1   [g - 1 = (d - 3)/(2*d*(d - 1))]
 PASS  P3 on every shape: g(d) R/6 - (d-3)|K_tf|^2/(4(d-1)(d+2)); Einstein-Hilbert alone only at d = 3
@@ -90,7 +91,7 @@ PASS  C1 control: at d = 4 the energy sees the tilt though R = 0
 PASS  C2 control: without the shift g(3) = 1/2
 OVERALL: PASS
 
-################ test_697_three_in_four_one_root.py   (exit 0, 5 s)
+################ test_697_three_in_four_one_root.py   (exit 0, 6 s)
 [PASS] P1 tilts = turns only at n = 3; Gauss's excess has the same zero; one plane across each direction   ([3], [3])
 [PASS] P2 so(4) = su(2) + su(2) from pairing each turn with a tilt; turned, the tilts are three boosts, [B,B] = -J
 [PASS] P3 |rho|^2 - R/6 = (d-1)(d-3)/12 on S^d: zero exactly at S^1 and S^3   ((d - 3)*(d - 1)/12)
@@ -102,4 +103,15 @@ OVERALL: PASS
 [PASS] C1 control: sqrt(-Delta) on S^3 keeps a residue at s = 1   (1/2)
 [PASS] C2 control: no pairing at n = 4, 5; the residue at s = n - 2 is nonzero at n = 5   (1/(140*pi**3))
 OVERALL: PASS
+
+################ test_793_history_potential_is_its_trace.py   (exit 0, 113 s)
+[PASS] P1 V(I + eps h) = m + (m/2-1) eps tr h + ((m-4)/8) eps^2 ((tr h)^2 - 2 tr h^2) + O(eps^3): m=2 symbolic: 0; m=3 symbolic: 0; m=4 symbolic: 0; m=5: 5/5 exact; m=6: 5/5 exact; m=7: 2/2 exact; m=8: 2/2 exact
+[PASS] P2 at m = 4, V(gamma) = tr(gamma) + O(|gamma - delta|^3); elsewhere the second order is not a function of tr h: m = 4: V - tr gamma through eps^2 = 0; eps^2 coefficient at h = E01 + E10 (tr h = 0): [(3, 1/2), (5, -1/2), (6, -1)]
+[PASS] P3 the eps^2 term is F1 (22)'s (1 - m/4) Q, Q = h.h - (tr h)^2/2: m = 2, ..., 8
+[PASS] P4 in gamma = exp(eps h), V - tr gamma is again O(eps^3) at m = 4; V's own eps^2 term is tr h^2 / 2: V(e^(eps h)) eps^2 coefficient minus tr h^2/2 = [0, 0, 0, 0]
+[PASS] P5 at m = 4 the agreement stops at second order: eps^3 coefficient of V - tr gamma at h = diag(1,0,0,0): -1/8
+[PASS] C1 [control] (tr h)^2 - 2 tr h^2 = -1 at h = diag(1, 0, ...): the quadratic term is there for m != 4: m = 2, ..., 8
+[PASS] C2 [control] the coefficient (m - 3)/8 fails at m = 5: difference = 961*epsilon**2/128
+
+SUMMARY: 7 PASS, 0 FAIL
 ```

@@ -174,8 +174,9 @@ which satisfy $Q_A(\Sigma) \ge Q_B(\Sigma)^{4/3}$ on every closed embedded hyper
 - **Regime IIa (star-shaped, strictly mean-convex, non-$2$-convex spheres): Formulation B fails; Formulation A remains open.** Smoothing the intersection of an explicit rational $SO(2)\times SO(2)$-symmetric hyperboloid $\rho_2^2 = h(\rho_1^2)$ (certified strictly mean-convex for all $\rho_1 \ge 1$ by exact Sturm real-root isolation) and a large ball $B^4(R)$ via $e^{-p F_1} + e^{-p F_2} = 1$ yields real-analytic, strictly star-shaped, strictly mean-convex ($\sigma_1 > 0$), non-$2$-convex closed embedded spheres $\Sigma_{R, p}$ with $Q_B(\Sigma_{R, p}) \to \frac{1680914269}{2058352785} \approx 0.816631 < 1$ while $Q_A(\Sigma_{R, p}) \to \frac{1998607065841}{1623574305225} \approx 1.230992 > 1$, cleanly separating Formulation B from Formulation A inside Regime IIa.
 - **Non-star-shaped strictly mean-convex spheres: both A and B fail.** Dropping star-shapedness in the same real-analytic family allows slopes arbitrarily close to the minimal Clifford cone $\{\rho_1 = \rho_2\}$ (Simons 1968), yielding strictly mean-convex embedded three-spheres with $Q_B \to \frac{25}{36} < 1$ and $Q_A \to \frac{625}{648} < 1$ — demonstrating that the $\Gamma_2$ hypothesis of Li and Li (2026) cannot be weakened to $\Gamma_1$ in $E^4$.
 - **Regime IIb (nonnegative scalar curvature $R_g = 2\sigma_2 \ge 0$): closed completely.** Strict $\sigma_2 > 0$ forces $\sigma_1 > 0$ automatically (placing $\Sigma$ in $\Gamma_2$), so both A and B hold with unique round-sphere equality for star-shaped (Guan and Li 2009) and spiral-star-shaped (J. Li 2026) domains, and $W_2^2 \ge 6\pi^2 W_1$ holds for *every* smooth embedded three-sphere with no star-shapedness assumption (Li and Li 2026). Weak $\sigma_2 \ge 0$ is closed by Huang and Wu (2013, Theorem 1: $\sigma_2 \ge 0$ forces $\sigma_1 \ge 0$) together with the $k = 2$ cone-preservation argument of Huisken and Sinestrari (1999): short-time mean curvature flow immediately enters strict $\Gamma_2$ while preserving star-shapedness, establishing $Q_B \ge 1$, $Q_A \ge 1$, and $W_2^2 \ge 6\pi^2 W_1$ in the limit $t \to 0^+$.
+- **The pair cone ($\kappa_i + \kappa_j > 0$, between $\Gamma_2$ and $\Gamma_1$): Formulation B holds with torus symmetry, and for every star-shaped sphere whose inverse mean curvature flow keeps the cone.** Regime IIa's counterexamples lie outside this cone. On every $SO(2)\times SO(2)$-symmetric sphere in it, $\sigma_2$ may be negative, yet a trap on the tangent angle, Lemma 3.1 and an increasing rearrangement give $Q_B(\Sigma) \ge Q_B(\Sigma^*) \ge 1$, with equality only for round spheres (Theorem 5.4). For a general star-shaped sphere, $W_2W_0^{-1/3}$ does not increase under inverse mean curvature flow while $\int(\sigma_1\sigma_2 - 9\sigma_3)/\sigma_1 \ge 0$, and $\sigma_1\sigma_2 - 9\sigma_3$ is Schur's polynomial in the pair sums, nonnegative on the cone (Lemma 5.5, Theorem 5.6).
 
-Every exact algebraic identity, Sturm certificate, rational asymptote, and numerical benchmark is reproduced by `test_3048` and `test_3049`; Appendix V indexes them.
+Every exact algebraic identity, Sturm certificate, rational asymptote, and numerical benchmark is reproduced by `test_3048`, `test_3049`, `test_3130` and `test_3131`; Appendix V indexes them.
 
 ## M8: Local geometry of the realizable set, variational stability of the Einstein volume, and the DeWitt cone on three-manifolds
 
@@ -458,10 +459,10 @@ Sakharov's induced gravity obtains Newton's constant from the vacuum fluctuation
 on the regulator, and the regulator is usually a free choice. We work in a setting where it is not. Flat Euclidean
 four-space contains one advancing round three-sphere (the leaf, whose history is the stack). One scalar field, the
 normal corrugation of the leaf, carries the measure. A causal ceiling bounds the field's mean square slope,
-$\langle|\nabla f|^2\rangle \le 1$, and one hard wall acts on each harmonic's slope on the sphere. The wall is fixed three ways: reflection positivity, which
-the Osterwalder–Schrader reconstruction needs, ties the cutoff to the sphere's modes and excludes every covariant
-regulator; the wall is a hard bound on the admitted levels, under which maximum entropy picks the step; and the step is the wall of
-least stiffness. Taken as the limit of smooth walls, the field's zero-point energy along the radial advance is, for
+$\langle|\nabla f|^2\rangle \le 1$, and one hard wall acts on each harmonic's slope on the sphere. The wall is fixed in two steps. Reflection positivity, which
+the Osterwalder–Schrader reconstruction needs, excludes every covariant regulator and ties the cutoff to the sphere's modes,
+where every profile is positive; it does not choose among them. The profile is chosen by the other two: the wall is a hard
+bound on the admitted levels, under which maximum entropy picks the step, and the step is the wall of least stiffness. Taken as the limit of smooth walls, the field's zero-point energy along the radial advance is, for
 large $\Lambda a$,
 $$\frac{\Lambda^4}{16\pi^2}\,W_0 + \frac{\Lambda^2}{24\pi^2}\,W_2 + \frac{31}{240\,a},$$
 with $W_0$ the sphere's volume and $W_2 = \tfrac12\int R$ its Einstein–Hilbert integral. On an exactly round sphere a
@@ -478,11 +479,11 @@ three-dimensional leaf, and the count is strictly mass-blind. Saturating the cei
 fixes the stiffness. For any wall profile $\sigma G^2 = \tfrac92M_1/M_0^2$, and by the bathtub principle this is at
 least $\tfrac94$, with equality only for the hard wall. In Planck units $\Lambda = \sqrt{6\pi}$ and $\sigma = \tfrac94$,
 the least stiffness any wall allows. At saturation the cosmological coefficient equals $\sigma$ for every wall: the
-tension is the corrugation's own zero-point energy. That identity also makes the graviton massless: the area's square
-root, written out, integrates the leaf's own metric over its shape, its scale being the advance, which the stack fixes.
-Read at a solution, the area holds the metric with strength $\sigma(d - 3)/(d - 1)$ on a leaf of $d$ dimensions, so the
-transverse-traceless part is a pole $32\pi G/k^2$ with general relativity's residue, a corrugation pair bound through
-the leaf's metric (the stretch quantum), massless on a three-dimensional leaf and on no other. Gauge bosons add nothing to $G$, because their multiplicity
+tension is the corrugation's own zero-point energy. That identity also takes the graviton's mass to zero: the area's
+square root, written out, integrates the leaf's own metric, and read at a solution the area holds that metric with strength
+$\sigma(d - 3)/(d - 1)$ on a leaf of $d$ dimensions. The mass, $16\pi G$ times that strength, goes to zero on a
+three-dimensional leaf and on no other, continuously, to a transverse-traceless pole $32\pi G/k^2$ with general relativity's
+residue, a corrugation pair bound through the leaf's metric (the stretch quantum). Gauge bosons add nothing to $G$, because their multiplicity
 $2(m^2 - 1)$ cancels the curvature shift in the wall. The gravity sector has no free parameters.
 
 ## W2: The Weyl curvature hypothesis from a wall: the first leaves of the universe have no shape to have
@@ -496,8 +497,8 @@ ultraviolet wall on each harmonic's slope, $\lambda_\ell = \ell(\ell + 2) \le (\
 normal displacement, one number per point, so its shape modes are the scalar harmonics. Below $\Lambda a = \sqrt8$ no
 mode with $\ell \ge 2$ fits under the wall, and below $\sqrt3$ only the monopole does. Neither is shape. Written on the
 support function, $h = a + b\cdot n$ is exactly a sphere of radius $a$ centred at $b$: $\ell = 0$ is the dilation of
-$E^4$, the advance itself, and $\ell = 1$ is a translation, at every amplitude. The leaf's earliest positions are
-exactly round because nothing else fits. The round history reconstructs to closed
+$E^4$, the advance itself, and $\ell = 1$ is a translation, at every amplitude. Built from the bottom up, the history starts
+with a leaf nucleated at rest at the wall's own scale, and its earliest positions are exactly round because nothing else fits. The round history reconstructs to closed
 Friedmann–Robertson–Walker, whose Weyl tensor vanishes for every scale factor. So the gravitational configuration space
 starts at dimension zero, while matter can be thermal: Penrose's split, with gravity at its minimum and matter near its
 maximum. The first shape mode, $\ell = 2$, is born at $\Lambda a = \sqrt8$, a radius of $0.65$ Planck lengths. After that
@@ -512,7 +513,8 @@ embedded leaf, and the surface gravity is the curvature of the leaf's profile at
 evaporates that curvature grows, and the base's ceiling sets the end. The throat's curvature reaches $\Lambda$ at
 $M_{\rm end} = 1/4G\Lambda \approx 0.058\,m_P$, where $T = \Lambda/2\pi$, the entropy is $S = 1/24$ nat, and
 $M_{\rm end}/T_{\rm end} = 1/12 = -\zeta(-1)$. $\Lambda$ cancels from both numbers. No throat lighter than $M_{\rm end}$
-exists on the leaf: by Birkhoff's theorem a vacuum exterior that reaches a throat is Flamm's, and at smaller mass its
+exists on the leaf: Birkhoff's theorem fixes a vacuum exterior as Schwarzschild's, the leaf at rest in it is Flamm's paraboloid, and the leaf of
+dust falling from rest is flat, with no throat. At smaller mass Flamm's
 throat would be sharper than the ceiling. (A ball of matter wider than $2Gm$ has the same exterior and no throat; it is
 matter, not a hole.) So an emission that would leave less than $M_{\rm end}$ leaves no throat at all: the whole
 remaining mass is in quanta of the hosted fields, matter and radiation with no horizon, and by then the Page curve has
@@ -526,10 +528,10 @@ is $0.29\Lambda$, the ending channel is already 61% of the spectrum. Three swamp
   A finite group of small order, whose charge the burst can carry, is outside it, and cobordism does not settle that
   case: McNamara and Vafa's argument runs from a non-trivial cobordism class to a global symmetry, not back;
 - the Reissner–Nordström leaf's vertex curvature, its surface gravity, vanishes at extremality, where the throat
-  becomes infinitely deep. A near-extremal hole can reach the ceiling's ending only by shedding charge. With no
-  remnants, charged ones included (Arkani-Hamed et al.'s assumption; the base excludes an exactly extremal hole on the
-  closed leaf), this requires a state with $q/m\sqrt G > 1$, the weak gravity conjecture. The electron has
-  $\sqrt\alpha\,m_P/m_e = 2.0\times10^{21}$.
+  becomes infinitely deep, so an exactly extremal hole cannot sit on the closed leaf. A near-extremal hole cools toward
+  $T = 0$ and reaches the ceiling's ending only by shedding charge. The ending above is proved for neutral holes; with
+  Arkani-Hamed et al.'s assumption that charged holes leave no remnants either, shedding the charge requires a state
+  with $q/m\sqrt G > 1$, the weak gravity conjecture. The electron has $\sqrt\alpha\,m_P/m_e = 2.0\times10^{21}$.
 
 ## W4: Time from reconstruction: a timeless flat four-space, one advancing hypersurface, and the Lorentzian world it reconstructs
 
@@ -547,10 +549,9 @@ forced rather than assumed:
   modes and breaks it there: after the reconstruction the commutator at spacelike separation is an oscillation at the
   wall's wavelength, and for fields smeared over scales $L$ above the wall's length it falls faster than any power of
   $1/\Lambda L$;
-- the advance is monotone, and it runs from small radii to large: the positive semigroup along it is defined for every
-  forward advance, and inward the history ends at a finite one, where parallel copies of a convex leaf focus and below
-  the smallest leaf the wall allows, so it can run only outward; the soap bubble, the leaf's entropy and the
-  Alexandrov–Fenchel equality all run the same way.
+- the advance is monotone, by the positive semigroup along it, and it runs from small radii to large, because the soap
+  bubble's radius, the leaf's entropy and the Alexandrov–Fenchel equality all grow along it; inward the history has one
+  end, at the first leaf.
 
 Positivity holds for scalars of every mass — carried by Liouville's wall in the turn of the plane of the advance at
 every point, the reflection through the leaf's tangent hyperplane (inversion through a round leaf is positive only at
@@ -558,9 +559,9 @@ zero mass), and by de Sitter's weight on the expanding leaf, where Bunch–Davie
 $\alpha$-vacuum is excluded — for Dirac fields, and on the walled leaf for Yang–Mills and fermions via the Hurwitz
 lattice, which admits no anisotropic operator through dimension 6 (first Lorentz violation $O((E/\Lambda)^4)$). Its gauge
 fields are reflection positive, finite and gapped at every radius; its overlap Dirac fermion, with the advance along a
-Hurwitz unit, is reflection positive free and, with the leaf in the sum, after the average over the gauge field, for
-every particle at one bare mass, since the states that would spoil it hold at least 1.4 times what one point of the leaf
-can. Complete monotonicity of each observable's correlator along the advance
+Hurwitz unit, is reflection positive free and, with the leaf in the sum, for every quantum up to $\tfrac38$ of the cutoff in
+every gauge field, at one bare mass for every particle; its hidden partner, which carries the wrong sign, stays virtual
+and is made real only in a pair inside its own horizon, and positivity at every energy is not claimed. Complete monotonicity of each observable's correlator along the advance
 (Bernstein) gives the directional arrow, and $-I_4 \in SO(4)$ makes CPT exact at and above the wall. Pointwise, a
 worldline's $E^4$ tilt $\alpha$ continues under the quarter turn to the rapidity $\alpha = -i\eta$, giving $\gamma$,
 $u\cdot u = -1$, $v = c\tanh\eta < c$, Einstein's velocity addition and the universal light cone as the complex null cone
@@ -569,8 +570,8 @@ $\theta = \mathrm{gd}(\eta)$. One rotation in the plane of the advance gives the
 (at the quarter turn), the Lorentzian minus sign ($i^2$) and de Sitter's static lapse
 $\cos\chi = \sqrt{1 - R^2/\ell^2}$. Mass is reach along the advance, $u_w = m/E$. The photon has no clock because
 Maxwell's measure is blind to scale in four dimensions, so its modes continue to $E = |\mathbf p|$. The number of
-boosts the reconstruction returns is a coset count: three for parallel hyperplanes, which gives Poincaré, and none for
-concentric spheres, which gives the six-dimensional symmetry of closed Friedmann–Robertson–Walker.
+boosts the reconstruction returns is a coset count: three for parallel hyperplanes, which gives Poincaré, exact in the continuum and broken at the
+wall at $O((E/\Lambda)^4)$, and none for concentric spheres, which gives the six-dimensional symmetry of closed Friedmann–Robertson–Walker.
 
 ## W5: A closed universe with a tension: what a flat four-space base excludes in cosmology, and where the data stand in November 2026
 
@@ -618,27 +619,28 @@ non-Bunch–Davies primordial state at leading order in slow roll.
 
 Folder: `papers/physics/W6/`. Paper: `papers/physics/W6/paper/W6.md`. Concept DOI: 10.5281/zenodo.24322839 (https://doi.org/10.5281/zenodo.24322839). Also on aiXiv 2611.01906 (https://aixiv.online/abs/2611.01906); Hexagon hexagon:2612.00164 (https://hexagonmath.org/abs/2612.00164); alphaXiv (https://www.alphaxiv.org/abs/2612.causal-ceiling-singularity-censorship).
 
-In a base where gravity is induced by one field with stiffness $\sigma$ and a wall on its slope, the field's measure is
-over the modes below the wall, with kernel $K = \sigma\delta + T$, and it exists while $K$ is positive on those modes.
-For configurations smooth on the cutoff length $\ell = 1/\Lambda$ this caps every energy density below $\sigma$, and
-every principal tension too. Causal matter has $p \le \rho$, so every principal stress lies between $-\sigma$ and
-$\sigma$ and the Ricci curvature is bounded. With $\sigma = 9/4$ and $\Lambda^2 = 6\pi$ in Planck units the ceiling
-density is the wall's curvature, $8\pi\sigma/3 = \Lambda^2$: a collapsing ball at that density is inside its own horizon
-once $R \ge \ell$.
-
-The walled modes resolve nothing finer than $\ell$, and that makes the cap a censor. For spherical dust with no trapped
-sphere of radius $\ell$ or more, the dust takes at most $17.3\%$ of the advance stiffness from any walled mode (exactly a
-sixth in the lowest sector), and the kernel can lose positivity only once a sphere of radius about $4.5\pi$ cutoff lengths
-is trapped. The cap is reached only behind a horizon, so the maximal density is never visible.
+In a base where gravity is induced by one field with stiffness $\sigma$ and a wall on its slope, matter enters the
+field's kernel as $K = \sigma\delta - T$: the sign the action gives. Matter of density $\rho$ stiffens the leaf along its
+advance, to $\sigma + \rho$, and slackens it along itself, to $\sigma - p$, as for any brane carrying matter. So the kernel
+caps every stress below $\sigma$, and dust never strains it: the measure exists through any collapse. The density is
+capped by the wall itself. A leaf of falling dust is flat, with its fall $V = \nabla\psi$, and its density is
+$2\sigma_2(\partial\partial\psi)/16\pi G$. With no wavenumber above $\Lambda$ in $\psi$, Bernstein's inequality gives
+$$\rho \le \sigma\,\sup\lvert V\rvert^2,$$
+sharp, for any shape of matter: the same proof that caps the density of a leaf at rest, run on the fall. In spherical
+symmetry $2m/R = \lvert V\rvert^2$, so a sphere is trapped exactly where the fall reaches light's speed, and the density passes
+$\sigma$ only behind a horizon. The wall gives more: the first horizon has radius at least $\tfrac\pi2$ cutoff lengths and
+mass at least $\pi M_{\rm end} = 0.18\,m_P$; the density never exceeds $1.17\,M\Lambda\sigma$, so nothing diverges; and outside a
+horizon of radius $r_h$ it is at most $\sigma(1 + O(\ell/r_h))$, with $\ell = 1/\Lambda$. With $\sigma = 9/4$ and $\Lambda^2 = 6\pi$ in
+Planck units the ceiling density is the wall's curvature, $8\pi\sigma/3 = \Lambda^2$.
 
 We run general relativity's textbook counterexample to censorship, the marginally bound dust cloud of Eardley, Smarr
 and Christodoulou, in the base. In general relativity the small cloud's central density diverges and its singularity
-is globally naked. Its whole mass is $0.0132\,m_P$: gathered at one point it would take under $1\%$ of the advance
-stiffness, and no sphere of radius $\ell$ or more is ever trapped. So the measure exists at every step of the advance,
-through general relativity's crash time, and its reconstruction carries on: run as walled dust, every shell passes the
-centre and the cloud re-expands. A heavier cloud, naked in general relativity too, reaches the cap only behind a horizon
-of radius at least $14\ell$, and that hole ends in a thermal burst [W3]. Penrose's conjecture permits singularities if they
-are clothed; the base has none, and in spherical symmetry its cap is clothed by the wall.
+is globally naked. Its whole mass is $0.0132\,m_P$, below $\pi M_{\rm end}$, so in the base it never makes a horizon and its
+density stays below $0.07\,\sigma$ at every step of the advance; general relativity's solution passes $\sigma$ only because its
+fall develops structure finer than $\ell$. Run as walled dust, every shell passes the centre and the cloud re-expands. A
+heavier cloud, naked in general relativity too, makes a horizon first and passes $\sigma$ only inside it, and that hole ends
+in a thermal burst [W3]. Penrose's conjecture permits singularities if they are clothed; the base has none, and in
+spherical symmetry the wall clothes its cap.
 
 ## W7: The Einstein–Rosen bridge as one smooth leaf: one entropy, two saddles, and no pinch-off in a flat four-space base
 
@@ -663,11 +665,13 @@ the eternal Schwarzschild geometry has a simple form.
 - **The thermofield double.** It is prepared by the reconstruction around the throat, at the inverse temperature
   $8\pi M$ set by the leaf's own vertex curvature. $Z \mapsto -Z$ exchanges the sheets, and with complex conjugation it
   is the modular conjugation.
-- **No pinch-off.** The base has no sum over metrics or topologies. Every leaf is a three-sphere, so its top curvature
-  integral is $\int\sigma_3 = 2\pi^2\deg\nu = 2\pi^2$, convex or not, and a smooth family of embedded leaves cannot
-  disconnect: splitting would need a jump to $4\pi^2$. A history is a stack: its leaves are the level sets of matter's
-  proper time, whose gradient never vanishes, so each leaf is embedded, no two of its parts can meet, and its topology is
-  the same along the history; a singular pinch at a waist would need curvature above the ceiling as well. So nothing is lost to a baby universe while $M > 0$, and the arguments that make a closed universe's
+- **No pinch-off.** The base has no sum over metrics or topologies, and a history is a stack: by the postulate its
+  leaves are the level sets of matter's proper time, each a smooth embedded hypersurface, and the proper time grows
+  along the advance at least as fast as distance. The flow along the advance then carries the first leaf, a nucleated
+  round three-sphere, onto every later one. So along every history each leaf is an embedded three-sphere, no two of
+  its parts meet, and its top curvature integral stays $\int\sigma_3 = 2\pi^2\deg\nu = 2\pi^2$, convex or not, where
+  splitting would need $4\pi^2$; a singular pinch at a waist would need curvature above the ceiling as well. Along
+  every history, nothing is lost to a baby universe while $M > 0$, and the arguments that make a closed universe's
   Hilbert space one-dimensional do not apply.
 
 ## W8: Collapse without spontaneous radiation: the conditional wavefunction on one leaf, the Diósi–Penrose energy as two lifts, and the quantum Jeans scale on a closed universe
@@ -683,20 +687,21 @@ smearing.
 In a base where space is flat Euclidean four-space and matter occupies one advancing hypersurface (a leaf), with
 gravity induced by one field's fluctuations and Lorentzian physics only through Osterwalder–Schrader reconstruction,
 collapse takes a definite form. One leaf carries one configuration of nodes and cannot split, because the degree of its
-Gauss map is topological ($W_3 = 2\pi^2\deg\nu$). The measure integrates the leaf with each configuration of the hosted fields, so the lift is sourced configuration by configuration. We show that the two rules in which the wavefunction's density sources it instead are excluded: if
+Gauss map is topological ($W_3 = 2\pi^2\deg\nu$). The measure integrates the leaf with each configuration of the hosted fields, so the lift is sourced configuration by configuration: integrating the lift out leaves the Newtonian pair potential acting on every joint configuration. The two rules in which the wavefunction's density sources the lift instead each fail on their own terms: if
 $|\psi|^2$ gravitated and collapsed, a distant observer's field variance would depend on the remote measurement basis by
 $\tfrac14(F_L - F_R)^2$, which is signalling; and if the reduced state's mean density gravitated without collapse, the
-field would not depend on the outcome, which Page and Geilker's experiment excludes, and nothing would entangle. The particle is therefore the node, moving deterministically along the phase-guided worldline
+field would not depend on the outcome, which Page and Geilker's experiment excludes, and nothing would entangle. The particle is the node, moving deterministically along the phase-guided worldline
 bundle with equivariant crossing density $|\psi|^2$, and sourcing the leaf's gravitational lift configuration by
 configuration. A measurement outcome is the conditional wavefunction $\psi_Y(x) = \Psi(x, Y)$ given the actual
-configuration $Y$ of the rest of the leaf. The branch-separation time $t_c = (w/\lambda)\sqrt{\ln(|c_-/c_+|/\epsilon)}$
-is set solely by the measuring interaction and contains no $G$, no mass and no $E_G$. There is no fundamental collapse
-rate, no localising noise, no spontaneous radiation and no smearing length needed: the framework predicts a null result
+configuration $Y$ of the rest of the leaf. For a Gaussian pointer, at the centre of the occupied packet, the branch-separation
+time $t_c = (w/\lambda)\sqrt{\ln(|c_-/c_+|/\epsilon)}$ is set solely by the measuring interaction and contains no $G$, no mass
+and no $E_G$. There is no fundamental collapse rate, no localising noise, no collapse-induced heating or radiation, and no
+smearing length needed: the framework predicts a null result
 in underground collapse-radiation searches at every sensitivity. The Diósi–Penrose energy $E_G$ is the Dirichlet cost of
 the difference $u$ of two lifts. On the closed leaf the cost is taken in the leaf's own operator, $\int(|\nabla u|^2 - 3u^2)$,
-which is half the Alexandrov–Fenchel Smarr deficit, and it governs branch-dependent Newtonian entanglement phases rather
-than a decay rate. The pair energy that gives the phases is the weak-field limit of the Einstein equations the induced
-action gives, so the base predicts positive gravitationally induced entanglement.
+which is half the Alexandrov–Fenchel Smarr deficit; it is a cost, never negative, and not a decay rate. The
+entangling phase of two superposed masses is set by the mixed energy of their two density differences, which the pair
+potential gives, so the base predicts positive gravitationally induced entanglement.
 
 On the closed leaf the dipole ($\ell = 1$) is a diffeomorphism (Obata), not a density mode. With the quantum pressure
 from the node-to-density Jacobian and local gravity, a self-gravitating quantum fluid has
@@ -730,7 +735,7 @@ the two proofs take from global arithmetic.
 
 ## F1: The turn, the edge and the two sides of a leaf: time's arrow, heat, horizons, gravity, a black hole's life and Born's rule in flat four-space
 
-Folder: `papers/physics/F1/`. Paper: `papers/physics/F1/paper/F1.md`. Concept DOI: 10.5281/zenodo.25722577 (https://doi.org/10.5281/zenodo.25722577). Also on .
+Folder: `papers/physics/F1/`. Paper: `papers/physics/F1/paper/F1.md`. Concept DOI: 10.5281/zenodo.25722577 (https://doi.org/10.5281/zenodo.25722577). Also on aiXiv 2612.11831 (https://aixiv.online/abs/2612.11831); Hexagon hexagon:2612.10678 (https://hexagonmath.org/abs/2612.10678); alphaXiv (https://www.alphaxiv.org/abs/2612.turn-edge-two-sides-of-a-leaf).
 
 Take space to be flat Euclidean four-space with no time in it, and matter on one closed hypersurface, the leaf, whose
 advance along its normal becomes time under Osterwalder–Schrader reconstruction. Three things the leaf does organise
@@ -739,38 +744,38 @@ this paper: it advances, it turns in the plane of its advance, and it has an edg
 The four curvature integrals of a leaf of any shape are moved by one $2\times2$ matrix of determinant one. It is a shear
 only in flat space, and only there is the advance one-way, topological and the same at every size. An observer is warm
 exactly when the path closes, and a horizon's temperature follows from its shape with no symmetry assumed: an empty
-horizon is round, no convex horizon is warmer than $1/\sqrt{4\pi A}$, and a horizon and the whole leaf obey one
+horizon is round, no convex black-hole horizon is warmer than $1/\sqrt{4\pi A}$, and a horizon and the whole leaf obey one
 temperature law. The energy an observer sees is written on the edges of the leaf's shadow. This gives Thorne's hoop
-conjecture for a leaf at rest, for any matter, with Tod's constants, and a leaf at rest for every observer is round.
+conjecture for a leaf at rest, for any matter, with Tod's constants, for a surface of constant height with a convex shadow inside which the leaf is one layer apart from holes, the hoops being its shadows' outlines; and a leaf at rest for every observer is round.
 One sum of zero-point energies gives both terms of the metric's action, the quarter turn gives its sign, and the
-area's hold on the metric is cancelled by the fluctuations exactly when the leaf has three dimensions, which makes the
-graviton massless. A black hole's life is one number, the throat's curvature over the wall. With both of gravity's
+area's hold on the metric is cancelled by the fluctuations exactly when the leaf has three dimensions: there the
+graviton's mass goes to zero, continuously and with nothing jumping on the way. A black hole's life is one number, the throat's curvature over the wall. With both of gravity's
 quanta counted, the radiation turns at $0.796$ of the first mass, the light alone never turns, and the logarithm in the
-entropy has the coefficient $\frac{71}{30}$. The two sides give Born's rule as a theorem, no other pairing, two
+entropy has the coefficient $\frac{71}{30}$. The two sides give Born's rule as a theorem for the reconstruction's states, no other pairing, two
 statistics on a closed leaf, and a bound between gravity's collapse energy and its entangling rate that no experiment
 can evade, with a $45°$ rule for when gravity's noise forbids entanglement.
 
-## F6: No singularity anywhere: one wall, and the four places where general relativity breaks down
+## F6: No singularity anywhere on the leaf: one wall, and the four places where general relativity breaks down
 
-Folder: `papers/physics/F6/`. Paper: `papers/physics/F6/paper/F6.md`. Concept DOI: 10.5281/zenodo.25722581 (https://doi.org/10.5281/zenodo.25722581). Also on .
+Folder: `papers/physics/F6/`. Paper: `papers/physics/F6/paper/F6.md`. Concept DOI: 10.5281/zenodo.25722581 (https://doi.org/10.5281/zenodo.25722581). Also on aiXiv 2612.11835 (https://aixiv.online/abs/2612.11835); Hexagon hexagon:2612.10684 (https://hexagonmath.org/abs/2612.10684); alphaXiv (https://www.alphaxiv.org/abs/2612.no-singularity-anywhere-one-wall).
 
 General relativity breaks down in four places: at the Big Bang, at the centre of a collapsing star, at the naked centre of some dust clouds, and at the last moment of an evaporating black hole. In each a density, a curvature or a temperature becomes infinite.
 
 In kinematic selection matter lies on one three-dimensional leaf in flat Euclidean four-space, and the leaf has no wavenumber above a wall $\Lambda$. The wall is what gives Newton's constant, $G\Lambda^2 = 6\pi$. We follow the leaf through all four places and find that the same wall stops each one.
 
-It caps the density at $\sigma = \Lambda^4/16\pi^2$. We show that the cap follows from the leaf's shape alone, with the same constant. Then nothing small can close. Whatever its shape, matter cannot make a horizon with a mass below $1/2G\Lambda$, about 2.5 micrograms, and no closed universe is smaller than a round one of radius $1/\Lambda$.
+It caps the density at $\sigma = \Lambda^4/16\pi^2$ through the leaf's shape. We show that on a leaf at rest, a graph with slope below one, the density is below $\sigma$, and on a falling leaf the same proof gives $\sigma$ times the fall's speed squared [W6]. Then nothing small can close. On a leaf at rest a convex horizon, in a single layer of the leaf, has a mass above $1/2G\Lambda$, about 2.5 micrograms, whatever its shape, and so does every trapped sphere of marginally bound spherical dust; the bound is strict, approached by the ball. No closed universe is smaller than a round one of radius $1/\Lambda$.
 
-So the universe has a smallest size, and it is born round because no other shape fits. A falling star crosses its horizon with a first law and a growing entropy. The naked cloud passes its own centre and comes out again, and the density cap is reached only behind a horizon. A hole ends in a final burst at a temperature of $\Lambda/2\pi$, which is also the temperature of the smallest universe.
+So the universe has a smallest size. Built from the bottom up, from a leaf nucleated at rest at the wall's own scale, it is born round because no other shape fits. A falling star crosses its horizon with a first law and a growing entropy, and general relativity's crushed centre is excluded. The naked cloud of [W6] is lighter than any horizon the wall allows, passes its own centre and comes out again, and for spherical dust the density passes the cap only behind a horizon. A hole ends in a final burst, never hotter than $\Lambda/2\pi$, which is also the temperature of the smallest universe.
 
 ## F7: The nine fourths: one number in four fields, and why it belongs to three dimensions
 
-Folder: `papers/physics/F7/`. Paper: `papers/physics/F7/paper/F7.md`. Concept DOI: 10.5281/zenodo.25722583 (https://doi.org/10.5281/zenodo.25722583). Also on .
+Folder: `papers/physics/F7/`. Paper: `papers/physics/F7/paper/F7.md`. Concept DOI: 10.5281/zenodo.25722583 (https://doi.org/10.5281/zenodo.25722583). Also on aiXiv 2612.11838 (https://aixiv.online/abs/2612.11838); Hexagon hexagon:2612.10685 (https://hexagonmath.org/abs/2612.10685); alphaXiv (https://www.alphaxiv.org/abs/2612.nine-fourths-one-number-four-fields).
 
 The number $\frac94$ turns up in four places that have nothing to do with each other. It is the least stiffness that a three-dimensional leaf in flat four-space can have if its ripples are to make gravity, in Planck units. It is the scale of the information metric on the ways to place that leaf. It is where counting the leaf's modes and adding up their energies agree about Newton's constant. And it is the exponent of matrix multiplication, proved this autumn.
 
 In each place the calculation can be done in any dimension, and in each it is only at three that the pieces fit. We put the four together and ask why.
 
-We find two reasons. First, the leaf has two ceilings on its density. One is where its measure fails and the other is how sharply its shape can bend. Their ratio in $d$ dimensions is $(2d - 3)(d + 1)^2/48$, which is one at $d = 3$ and nowhere else. Setting the two equal gives Newton's constant and $\frac94$ in one line.
+We find two reasons. First, the leaf has two ceilings on its density. One is where its measure fails, for matter as stiff as causality allows, and the other is how sharply its shape can bend. Their ratio in $d$ dimensions is $(2d - 3)(d + 1)^2/48$, which is one at $d = 3$ and nowhere else. Setting the two equal gives Newton's constant and $\frac94$ in one line.
 
 Second, the ladders $d^2/(d + 1)$ and $d^2/4$, which cross at $\frac94$, belong to one space. The first is the scale of the space of placements and the second is its lowest note. Measured in its own metric, the lowest note is $(d + 1)/4$, which is one only at $d = 3$.
 
@@ -813,7 +818,7 @@ numerically on non-round hypersurfaces from their fundamental forms and intrinsi
 
 ## P11: A logarithm for every rigid motion: what two positions of a closed universe share in light and in gravity, and a near–far duality that only three dimensions allow
 
-Folder: `papers/physics/P11/`. Paper: `papers/physics/P11/paper/P11.md`. Concept DOI: 10.5281/zenodo.25716953 (https://doi.org/10.5281/zenodo.25716953). Also on .
+Folder: `papers/physics/P11/`. Paper: `papers/physics/P11/paper/P11.md`. Concept DOI: 10.5281/zenodo.25716953 (https://doi.org/10.5281/zenodo.25716953). Also on aiXiv 2612.11826 (https://aixiv.online/abs/2612.11826); Hexagon hexagon:2612.10673 (https://hexagonmath.org/abs/2612.10673); alphaXiv (https://www.alphaxiv.org/abs/2612.logarithm-every-rigid-motion).
 
 Take a closed universe as one round three-sphere, the leaf, advancing through flat Euclidean four-space. The free scalar field of that four-space takes values on the leaf at each position, and an earlier paper computed the information two
 positions share. Its short-distance expansion stops after three terms, and near and far separations are paired exactly.
@@ -827,49 +832,50 @@ $1/2\pi a$. The scale-free slope has its single minimum there, with a value give
 
 ## P12: Three hints, one number: DESI DR2 and the CMB against a closed universe with a fixed cosmological constant
 
-Folder: `papers/physics/P12/`. Paper: `papers/physics/P12/paper/P12.md`. Concept DOI: 10.5281/zenodo.25716955 (https://doi.org/10.5281/zenodo.25716955). Also on .
+Folder: `papers/physics/P12/`. Paper: `papers/physics/P12/paper/P12.md`. Concept DOI: 10.5281/zenodo.25716955 (https://doi.org/10.5281/zenodo.25716955). Also on aiXiv 2612.11828 (https://aixiv.online/abs/2612.11828); Hexagon hexagon:2612.10674 (https://hexagonmath.org/abs/2612.10674); alphaXiv (https://www.alphaxiv.org/abs/2612.three-hints-one-number-desi-cmb).
 
 In kinematic selection the universe is one round three-sphere, the leaf, advancing through flat Euclidean four-space. Its cosmology has little freedom: space is closed, a positive cosmological term is required and has $w = -1$ exactly, and dark energy can evolve only through an ordinary field, whose $w$ never falls below $-1$. The DESI DR2 distances with the cosmic microwave background (CMB) lean the wrong way on every count: slightly open space, a $w$ that was below $-1$, and a neutrino mass below the floor set by oscillations.
 
-We show that the three hints are one number. The two data sets disagree about the density of matter, by 2.2 standard deviations. We prove that the neutrino hint is exactly this disagreement. Lower the CMB's density of baryons and cold dark matter by 2.6 of its errors, 2.2 per cent, and the curvature hint vanishes, the neutrino mass returns to 0.06 eV, and the evolving-$w$ preference falls to noise. What is left fits as well as the DESI distances alone. So this cosmology predicts that the three hints go together, along a line we give.
+We show that the three hints are one number. The two data sets disagree about the density of matter, by 2.2 standard deviations. To the approximation of Proposition 2 (flat space, $w = -1$, neutrinos relativistic until last scattering and non-relativistic at the BAO's redshifts, radiation's share of the distance to last scattering and changes of $r_*/r_d$ neglected), the neutrino hint is this disagreement. Lower the CMB's density of baryons and cold dark matter by 2.6 of its errors, 2.2 per cent, and the curvature hint vanishes, the neutrino mass returns to 0.06 eV, and the evolving-$w$ preference falls to noise. What is left fits as well as the DESI distances alone. So this cosmology predicts that the three hints go together; our refits lie on a line, equation (6), which the prediction says later fits should follow.
 
 The supernovae are separate. With the offset removed, a rolling field with $w \ge -1$ supplies 72 to 90 per cent of what they gain from evolving dark energy.
 
-The leaf's radius today is above $2.7\times10^{62}$ Planck lengths, or $1.7\times10^{62}$ with the offset removed, and the neutrino bound moves from 0.098 to 0.196 eV. Gravitational waves from inflation have $r = 16\varepsilon$, as large as the inflaton makes them. Whatever the inflaton, their spectrum cannot rise with frequency, because that would need the same $w < -1$ that is excluded today.
+The leaf's radius today is above $2.7\times10^{62}$ Planck lengths, or $1.7\times10^{62}$ with the offset removed, and the neutrino bound moves from 0.098 to 0.196 eV. Gravitational waves from inflation have $r = 16\varepsilon$, as large as the inflaton makes them. Whatever the inflaton, on every scale well inside the curvature radius their spectrum cannot rise with frequency, because that would need the same $w < -1$ that is excluded today.
 
 ## P13: What would show it wrong: fifteen tests of one leaf in flat four-space, and a new one from the first black holes
 
-Folder: `papers/physics/P13/`. Paper: `papers/physics/P13/paper/P13.md`. Concept DOI: 10.5281/zenodo.25722579 (https://doi.org/10.5281/zenodo.25722579). Also on .
+Folder: `papers/physics/P13/`. Paper: `papers/physics/P13/paper/P13.md`. Concept DOI: 10.5281/zenodo.25722579 (https://doi.org/10.5281/zenodo.25722579). Also on aiXiv 2612.11833 (https://aixiv.online/abs/2612.11833); Hexagon hexagon:2612.10682 (https://hexagonmath.org/abs/2612.10682); alphaXiv (https://www.alphaxiv.org/abs/2612.what-would-show-it-wrong-fifteen-tests).
 
 Kinematic selection has one postulate: matter lies on its own proper-time level sets in a flat Euclidean four-space with no time in it. Its gravity has no free parameter. This paper collects what would show it wrong.
 
-We list fifteen observations that it excludes, with the present limit on each and the experiment that comes next. They range from an open universe, or one that will fall back on itself, to a neutron electric dipole moment. We then ask what each would take down. The programme derives 57 things that standard physics assumes, and all of them rest on five parts of one stage: the closed leaf, its advance, a quarter turn, one field under one wall, and a positive measure. So no failure is local. A neutron moment from the strong force, for example, would also undo the origin of the Born rule.
+We list fifteen observations that it excludes, with the present limit on each and the experiment that comes next. They range from an open universe, or one that will fall back on itself, to a neutron electric dipole moment. We then ask what each would take down. The programme derives 57 things that standard physics assumes, and all of them rest on five parts of one stage: the closed leaf, its advance, a quarter turn, one field under one wall, and a positive measure. Section 2 traces each test to the part it would break and the other derivations that rest on that part; some have a second route as well. A neutron moment from the strong force, for example, would break the positive measure, on which the origin of the Born rule also rests.
 
-One test is new. Here the metric is made by one scalar field, and a black hole radiates that field beside the two graviton polarisations. For a hole hot enough to emit every known particle, gravity's part comes to 1.8 per cent of theirs, twenty times what general relativity has. If black holes dominated the universe before the light elements formed, they left dark radiation $\Delta N_{\rm eff} = 0.053$ to $0.113$, with no new particle and nothing to adjust. General relativity gives at most $0.006$. The present limit is $0.107$, so the heaviest such holes are already disfavoured.
+One test is new. Here the metric is made by one scalar field, and a black hole radiates that field beside the two graviton polarisations. For a hole hot enough to emit every known particle, gravity's part comes to 1.8 per cent of theirs, twenty times what general relativity has. If non-spinning, uncharged black holes dominated the universe before the light elements formed, and the bath they left came from their evaporation alone at one reheating temperature, they left dark radiation $\Delta N_{\rm eff} = 0.053$ to $0.113$, with no new particle and nothing to adjust. General relativity with the same holes gives at most $0.006$; spinning holes could raise it to $0.01$ to $0.03$, and KS's by about the same. The present limit is $0.107$, so in KS holes heavier than about $1.3\times10^8$ g are already disfavoured.
 
 We also correct a number that is easily misread: a hole of this kind evaporates in 0.34 of the usual time only if it is colder than every neutrino mass. For one ending today the factor is 0.89.
 
 ## P14: One light cone in four places: an expanding leaf, crossing shells, Buchdahl's bound and the translations of null infinity
 
-Folder: `papers/physics/P14/`. Paper: `papers/physics/P14/paper/P14.md`. Concept DOI: 10.5281/zenodo.25716965 (https://doi.org/10.5281/zenodo.25716965). Also on .
+Folder: `papers/physics/P14/`. Paper: `papers/physics/P14/paper/P14.md`. Concept DOI: 10.5281/zenodo.25716965 (https://doi.org/10.5281/zenodo.25716965). Also on aiXiv 2612.11829 (https://aixiv.online/abs/2612.11829); Hexagon hexagon:2612.10676 (https://hexagonmath.org/abs/2612.10676); alphaXiv (https://www.alphaxiv.org/abs/2612.one-light-cone-four-places).
 
 In kinematic selection the universe is one round three-sphere, the leaf, advancing through flat Euclidean four-space. No measurement made on one position of the leaf can say where the next one sits. This freedom of placement is five numbers: a growth $A$ and a shift $b$ of the centre, combined in the advance $N = A - b\cdot x$ of each point.
 
-These five numbers form a Minkowski space, although nothing in four-space is Lorentzian. We show that its light cone does the work in four places usually treated apart. A growing leaf never crosses its own past exactly when $(A, b)$ is timelike. Szekeres shells do not cross on the same condition. A uniform star exists exactly when its pair is timelike, and Buchdahl's bound is the light cone itself. At null infinity the pair is a translation, and its length is the spacetime interval. In every case the squared length is a curvature: that of the sphere rescaled by its own advance.
+These five numbers form a Minkowski space, although nothing in four-space is Lorentzian. We show that its light cone does the work in four places usually treated apart. A leaf advances outward at every point, as the forced advance requires, exactly when $(A, b)$ is future timelike, and then it never crosses its own past. Szekeres shells do not cross on the same condition. A uniform star exists exactly when its pair is timelike, and Buchdahl's bound is the light cone itself. At null infinity the pair is a translation, and its length is the spacetime interval. In every case the squared length is a curvature: that of the sphere rescaled by its own advance.
 
 In a star the two parts have a meaning. Growth is the inertial density $\rho + p$ and shift is the gravitating density $\rho + 3p$. The star's speed in this space is $\beta = (1 + 3w)/3(1 + w)$ at its centre, where $w = p/\rho$: $\tfrac13$ for dust, $\tfrac12$ for radiation, $\tfrac23$ for the stiffest causal matter, $1$ at Buchdahl's bound. A universe filled with the same matter expands as $t^{1-\beta}$ while its curvature is negligible.
 
-On a smooth leaf, four separate principles pick the same history: the centre at rest. Mass tilts the leaf and forces matter to slip along it. With lumps, then, the leaf is the matter's rest frame as nearly as the lumps allow, and not exactly.
+On a smooth round leaf, four separate principles pick the same history: the centre at rest. Mass tilts the leaf and forces matter to slip along it, and for dust around one mass, the case computed, no placement removes all the slip: with lumps the leaf is the matter's rest frame as nearly as they allow.
 
 ## P1: Charge on a closed leaf: Maxwell and gravitoelectromagnetism as one split, no net monopole or NUT charge, and why a neutral universe has three colours
 
-Folder: `papers/physics/P1/`. Paper: `papers/physics/P1/paper/P1.md`. Concept DOI: 10.5281/zenodo.25716887 (https://doi.org/10.5281/zenodo.25716887). Also on .
+Folder: `papers/physics/P1/`. Paper: `papers/physics/P1/paper/P1.md`. Concept DOI: 10.5281/zenodo.25716887 (https://doi.org/10.5281/zenodo.25716887). Also on aiXiv 2612.11813 (https://aixiv.online/abs/2612.11813); Hexagon hexagon:2612.10665 (https://hexagonmath.org/abs/2612.10665); alphaXiv (https://www.alphaxiv.org/abs/2612.charge-closed-leaf-maxwell-gem-three-colours).
 
 Take space to be one closed three-sphere, the leaf, advancing through flat Euclidean four-space, with time obtained by
 Osterwalder–Schrader reconstruction. We work out what this fixes about charge. Every two-form splits into a part with an
 index along the advance and a part inside the leaf. For electromagnetism the two parts are the electric and magnetic
 fields, and the reconstruction turns only the first. For the leaf's own motion they are the gravitoelectric field and
-frame dragging. Because the leaf is closed, Gauss's law leaves it no net electric charge, and its topology leaves it no
+frame dragging, and the same rule, one quarter turn per step along the advance, decides which turns: the pull sits on two
+steps and stays the real clock rate, and frame dragging sits on one and turns with the slip. Because the leaf is closed, Gauss's law leaves it no net electric charge, and its topology leaves it no
 net magnetic monopole charge and no gravitomagnetic (NUT) charge, by one argument. A weak instanton between two
 positions of the leaf creates $N_c$ quarks and one lepton per generation, with charge $N_cy_Q + y_L$. Both positions
 are neutral, so $N_cy_Q + y_L = 0$: with the measured hypercharges there are three colours, and the proton's charge
@@ -881,7 +887,7 @@ leaf.
 
 ## P2: One lattice for the wall: Hurwitz quaternions, reflection-positive gauge fields and fermions on a closed leaf, and the couplings measured at the cutoff
 
-Folder: `papers/physics/P2/`. Paper: `papers/physics/P2/paper/P2.md`. Concept DOI: 10.5281/zenodo.25716893 (https://doi.org/10.5281/zenodo.25716893). Also on .
+Folder: `papers/physics/P2/`. Paper: `papers/physics/P2/paper/P2.md`. Concept DOI: 10.5281/zenodo.25716893 (https://doi.org/10.5281/zenodo.25716893). Also on aiXiv 2612.11815 (https://aixiv.online/abs/2612.11815); Hexagon hexagon:2612.10667 (https://hexagonmath.org/abs/2612.10667); alphaXiv (https://www.alphaxiv.org/abs/2612.one-lattice-wall-hurwitz-quaternions).
 
 A physical cutoff has to do three things at once for interacting fields: keep gauge invariance, keep the positivity that
 lets a Euclidean theory be reconstructed in time, and keep one speed of light for every species through loops. A sharp
@@ -893,16 +899,18 @@ The first Lorentz violation is of order $(E/\Lambda)^4$, about $10^{-35}$ at the
 a closed three-sphere advancing through flat Euclidean four-space, with the cutoff at
 $\Lambda = \sqrt{6\pi}\,M_{\rm Pl}$. The lattice closes up on the sphere with the advance along a quaternion unit, and
 $SU(N)$ gauge theory on it is reflection positive, with a unique vacuum and a gap at every radius. The overlap Dirac
-fermion on the same lattice is reflection positive for $0 < M_0 < 0.58852587$: the threshold is exact, and positivity is
-checked across the momentum zone and in $SU(2)$ backgrounds. With the leaf in the sum the fermion's positivity survives
-the average over the gauge field, for every gauge group and representation and for every particle at one bare mass: the
-states that would spoil it carry more energy than one point of the leaf can hold. Precision electrodynamics is unchanged at
+fermion on the same lattice is reflection positive for $0 < M_0 < 0.58852587$: the threshold is exact at zero momentum,
+and positivity holds at every momentum checked across the zone and in $SU(2)$ backgrounds. With the leaf in the sum, at
+one bare mass for every particle, every quantum up to $\tfrac38$ of the cutoff, 1.6 Planck masses, has positive weight in
+every gauge field, for every gauge group and representation. The wrong sign belongs to the overlap's hidden partner,
+which stays virtual: a real one comes only in a pair, made inside its own horizon. Positivity at every energy is not
+claimed; it is known for no Ginsparg–Wilson operator in a gauge field. Precision electrodynamics is unchanged at
 any measurable level. The gauge couplings and the Higgs quartic at the cutoff are measured inputs, and we give their
 values. The size of the Yang–Mills gap on a large leaf is left open.
 
 ## P4: Strong CP without an axion: $\bar\theta = 0$ from a positive Euclidean measure, no elementary pseudoscalar, and the smallest instanton
 
-Folder: `papers/physics/P4/`. Paper: `papers/physics/P4/paper/P4.md`. Concept DOI: 10.5281/zenodo.25716897 (https://doi.org/10.5281/zenodo.25716897). Also on .
+Folder: `papers/physics/P4/`. Paper: `papers/physics/P4/paper/P4.md`. Concept DOI: 10.5281/zenodo.25716897 (https://doi.org/10.5281/zenodo.25716897). Also on aiXiv 2612.11817 (https://aixiv.online/abs/2612.11817); Hexagon hexagon:2612.10668 (https://hexagonmath.org/abs/2612.10668); alphaXiv (https://www.alphaxiv.org/abs/2612.strong-cp-without-axion-positive-measure).
 
 The strong force could violate CP through an angle $\bar\theta$, and the neutron's electric dipole moment says that it does
 not, to one part in $10^{10}$. Quantum field theory allows any value. We work where space is flat Euclidean four-space, matter
@@ -911,16 +919,20 @@ configurations of the four-space are then the physical objects and their weights
 which reconstruction needs, holds at every $\bar\theta$. Positivity of the weights does not: with the weak force switched off
 it holds only at $\bar\theta = 0$. We prove this at a finite cutoff, for overlap quarks on the Hurwitz lattice, in every
 gauge field and for every positive Higgs profile. The Kobayashi–Maskawa phase survives, since it enters only through the
-weak force. The same condition removes every elementary pseudoscalar that couples to $F\tilde F$ or to a quark's mass: the
-Peccei–Quinn field of the KSVZ and DFSZ axions, and the CP-odd Higgs particle of a second doublet. Composite ones such as
+weak force. The same condition removes every elementary pseudoscalar that couples to $F\tilde F$ or whose value turns the phase of the
+quarks' determinant: the Peccei–Quinn field of the KSVZ and DFSZ axions, and the CP-odd Higgs particle of a second doublet.
+A field whose turns cancel between quarks is allowed, and does nothing for strong CP. Composite ones such as
 the neutral pion are untouched, and the cosmic microwave background's isotropic polarisation rotation is zero. Weak
 interactions feed back $\bar\theta \approx 10^{-16}$, so the neutron's moment should be near $10^{-32}$ to
-$10^{-31}\,e$ cm. For induced gravity, a self-dual instanton carries no classical stress, its trace anomaly stiffens the
-gravitational kernel, and the cap on energy density stops instantons at about half to four fifths of a Planck length.
+$10^{-31}\,e$ cm. For induced gravity, a self-dual instanton carries no classical stress and its trace anomaly softens the
+gravitational kernel, which stays positive at the instanton's centre only if its size exceeds $(24b)^{1/4}/\Lambda$, about four
+lattice spacings ($0.93$ Planck lengths for pure $SU(3)$). The wall's lattice sets a second, lower floor: an instanton smaller
+than about two thirds of a spacing, $0.16$ Planck lengths, has no zero mode and carries no winding, at every value of the
+overlap's mass parameter that the wall allows; that floor is higher towards the bottom of the range.
 
-## P5: Neutrinos on a closed leaf: one length for every oscillation phase, no CP violation from heavy partners, and the mass sum in a closed universe
+## P5: Neutrinos on a closed leaf: one length for every oscillation phase, no net CP asymmetry from heavy partners, and the mass sum in a closed universe
 
-Folder: `papers/physics/P5/`. Paper: `papers/physics/P5/paper/P5.md`. Concept DOI: 10.5281/zenodo.25716902 (https://doi.org/10.5281/zenodo.25716902). Also on .
+Folder: `papers/physics/P5/`. Paper: `papers/physics/P5/paper/P5.md`. Concept DOI: 10.5281/zenodo.25716902 (https://doi.org/10.5281/zenodo.25716902). Also on aiXiv 2612.11819 (https://aixiv.online/abs/2612.11819); Hexagon hexagon:2612.10669 (https://hexagonmath.org/abs/2612.10669); alphaXiv (https://www.alphaxiv.org/abs/2612.neutrinos-closed-leaf-one-length).
 
 We ask what a geometric base fixes about neutrinos when their masses and mixings are measured inputs. Space is a closed
 three-sphere advancing through flat Euclidean four-space, and time is obtained by Osterwalder–Schrader reconstruction.
@@ -932,37 +944,41 @@ light ray: $L/E$ in flat space, an integral of the light-focusing factor in a st
 observable universe.
 
 Second, CP. The base's premise, that field configurations carry real positive weights once the weak force is switched off,
-already sets the strong angle to zero. Applied to a seesaw, it makes the heavy partners' couplings real up to CP parities.
-Heavy neutrinos then have no CP violation of their own, and if they made the matter in the universe, the phases came from
-the light neutrinos' mixing.
+already sets the strong angle to zero. Applied to a seesaw, the premise holds when $Y^\dagger Y$,
+the one combination of the couplings that the weight sees, is real. Every CP-odd part of the weight vanishes when the
+couplings are real up to CP parities, and outside that class it does not vanish at any coupling computed. Heavy-neutrino
+decay, summed over flavours, then leaves no matter excess. Flavour by flavour it can, so flavoured leptogenesis stays open.
 
 Third, the masses. Closed curvature and neutrino mass shorten the distance to the microwave background together, so a
 closed universe tightens the bound on the mass sum. DESI DR2 with Planck's distance priors gives 0.195 eV when flat and
 0.167 eV averaged over closed ones. A large leaf looks flat, and there the base shares flat $\Lambda$CDM's limits.
 
-## P8: The entropy of a leaf is the charge of its advance: an area law from the first moment of the mass, the sign of clumping, and a first law for stars at rest
+## P8: The entropy of a leaf is the charge of its dilation: an area law from the first moment of the mass, the sign of clumping, and a first law for stars at rest
 
-Folder: `papers/physics/P8/`. Paper: `papers/physics/P8/paper/P8.md`. Concept DOI: 10.5281/zenodo.25716926 (https://doi.org/10.5281/zenodo.25716926). Also on .
+Folder: `papers/physics/P8/`. Paper: `papers/physics/P8/paper/P8.md`. Concept DOI: 10.5281/zenodo.25716926 (https://doi.org/10.5281/zenodo.25716926). Also on aiXiv 2612.11822 (https://aixiv.online/abs/2612.11822); Hexagon hexagon:2612.10670 (https://hexagonmath.org/abs/2612.10670); alphaXiv (https://www.alphaxiv.org/abs/2612.entropy-leaf-charge-of-advance).
 
 Take space to be one closed three-dimensional hypersurface, the leaf, advancing along its normal through flat Euclidean
 four-space. Its curvature integrals carry an entropy $S$, given by the area law, an energy $E$ and a temperature $T$. We ask what matter does
 to them.
 
-On a leaf at rest, of any shape, $S = 2\pi\int h\rho\,dV$, where $\rho$ is the energy density and $h$ the distance from the origin to the tangent
-hyperplane. The integral is the charge that generates the advance, so the law is Wald's, with a change of scale in place of a horizon's boost.
+On a leaf at rest, of any shape, $S = 2\pi\int h\rho\,dV$, where $\rho$ is the energy density and $h = X\cdot\nu$ the signed distance from the origin to
+the tangent hyperplane. The integral is the charge of the dilation, the matter's energy carried along the dilation's normal speed $h$, and on the round leaf
+the dilation is the advance; read this way the law has Wald's form, with a change of scale in place of a horizon's boost.
 Moving the leaf by $\varphi$ along its normal costs $\delta S = 4\pi\int\varphi\rho\,dV$, and empty space costs nothing.
 
-Clumping matter changes the entropy by its gravitational self-energy over the temperature, $E_G/T$, times a number that depends only on what is held
-fixed: $-1$ at fixed energy, $+1$ at fixed volume, $+2$ at fixed enclosed four-volume. That settles an old puzzle about the sign. In every case $\Delta E = T\Delta S + E_G$.
+For a small dent, clumping matter changes the entropy by its gravitational self-energy over the temperature, $E_G/T$, times a number that depends only
+on what is held fixed: $-1$ at fixed energy, $+1$ at fixed volume, $+2$ at fixed enclosed four-volume, and in every case $\Delta E = T\Delta S + E_G$, to
+leading order. At fixed energy the result is exact at every size for a convex leaf, with $E_G = \tfrac12(E - 2TS)$. That settles an old puzzle about the sign.
 The number $E_G/T$ stays the same as the leaf advances, so a leaf never forgets a dent.
 
 For uniform stars of one mass at rest, compared at different radii, $dE = T\,dS$ exactly, with $T$ the temperature of the star's own cap of the leaf,
-and $E$ rises by twice the binding energy. Dust in free fall is different. Its leaf's energy barely changes and its entropy falls slightly. The entropy
-of collapse comes when matter is brought to rest and its binding energy leaves.
+and $E$ rises by twice the binding energy. Dust in free fall is different: its leaf's energy barely changes, and the entropy of the leaf around it falls
+slightly, while the whole leaf's advance gains far more. The entropy of the stars at rest is there once the matter is brought to rest and its binding
+energy has left; how it arrives, through shocks or radiation, is not computed here.
 
 ## P9: CPT and spin–statistics from the turns of a square: two theorems at finite lattice spacing, and exact CPT at an ultraviolet wall
 
-Folder: `papers/physics/P9/`. Paper: `papers/physics/P9/paper/P9.md`. Concept DOI: 10.5281/zenodo.25716947 (https://doi.org/10.5281/zenodo.25716947). Also on .
+Folder: `papers/physics/P9/`. Paper: `papers/physics/P9/paper/P9.md`. Concept DOI: 10.5281/zenodo.25716947 (https://doi.org/10.5281/zenodo.25716947). Also on aiXiv 2612.11824 (https://aixiv.online/abs/2612.11824); Hexagon hexagon:2612.10672 (https://hexagonmath.org/abs/2612.10672); alphaXiv (https://www.alphaxiv.org/abs/2612.cpt-spin-statistics-turns-of-square).
 
 CPT symmetry and the link between spin and statistics are proved in relativistic field theory from Lorentz boosts, continued to complex values. A
 physical short-distance cutoff breaks the boosts. What happens to the two theorems there?
@@ -974,8 +990,8 @@ that changes sign under the full turn must be a fermion, and one that does not m
 with interactions, for every spin.
 
 We apply them to a programme in which space is a closed three-sphere advancing through flat four-space, with a physical cutoff. On its lattice, the Hurwitz quaternions, both
-turns are exact. So CPT holds at the cutoff itself although boosts do not, every CPT-odd term is absent at every dimension, and particle and antiparticle
-masses are equal by the lattice's symmetry alone, and interacting fermions are reflection positive there with the leaf in the sum, so CPT acts on their states as well. A known way for chiral gauge theories to lose CPT needs a loop in space that cannot be shrunk, and a
+turns are exact. So CPT holds at the cutoff itself although boosts do not, every CPT-odd term is absent at every dimension, and every correlator of a particle
+equals its antiparticle's by the lattice's symmetry alone, so their masses are equal wherever the reconstruction gives states. With the leaf in the sum every fermion quantum up to $\tfrac38$ of the cutoff has positive weight in every gauge field. A known way for chiral gauge theories to lose CPT needs a loop in space that cannot be shrunk, and a
 three-sphere has none.
 
 A particle and an antiparticle that differ in mass, at any precision, would refute the programme.
@@ -988,7 +1004,7 @@ A closed hypersurface in flat four-space, and above all the round three-sphere, 
 Riemannian geometry and general relativity, quantum field theory, Bohmian mechanics, Liouville theory and log-gases,
 thermodynamics, information theory, number theory, twistors, optimal transport, contact geometry and fluids, quantum
 channels and kinematic space, and elasticity and topological phases. A programme built on such a hypersurface records
-these readings in a matrix of 37 objects by 13 fields, 481 cells; each filled cell cites the check that computes it or
+these readings in a matrix of 37 objects by 13 fields, 481 cells, every one with a reading; each cites the check that computes it or
 the result it reads, or is marked as a lead. This note explains why the matrix holds together. Three reasons carry most of it. First, one operator: on
 the unit three-sphere every rotation-invariant operator is a function of $B = \sqrt{-\Delta + 1}$, whose spectrum is
 the integers $n$ with multiplicity $n^2$, and the flat ambient fixes which functions appear, because its Green functions
@@ -1022,5 +1038,6 @@ dimension: for a closed hypersurface of $E^{n+1}$, the mean of the interior and 
 heat trace of its square, whatever the shape, because the flat Green function has no logarithm. At $n = 3$ the missing term is the first
 curvature term. In a curved four-manifold, with operator $-\Delta + V$, that term is the integral of $\bar R/6 - V$ over the hypersurface: it does not see
 how the hypersurface is bent, and it vanishes for the conformal Laplacian. Finally we run one theory of induced gravity on a round leaf in $E^{d+1}$, for every $d$, and find that its action and its
-energy give the same Newton constant at $d = 3$ and at no other $d$.
+energy give the same Newton constant at $d = 3$ and at no other $d$. In the same theory the tension's potential on the leaf's history, $\sqrt{\det\gamma}\,\mathrm{tr}\,\gamma^{-1}$, equals
+$\mathrm{tr}\,\gamma$ to second order about the flat metric exactly when the history has four dimensions.
 

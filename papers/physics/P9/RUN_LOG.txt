@@ -1,10 +1,10 @@
-# P9 run log — final run, 2026-12-28
+# P9 run log — final run, 2026-12-30
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| p9_checks | 17 | 17 | 0 | 0 | 59 s |
+| p9_checks | 20 | 20 | 0 | 0 | 59 s |
 | test_148_fermionic_RP | 4 | 4 | 0 | 0 | 1 s |
 | test_3022_ext9_cpt_so4 | 9 | 9 | 0 | 0 | 1 s |
 | test_3076_cpt_spin_stats_hurwitz | 8 | 8 | 0 | 0 | 12 s |
@@ -12,7 +12,7 @@ Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 | test_657_fermions_on_the_hurwitz_lattice | 6 | 6 | 0 | 0 | 3 s |
 | test_700_the_overlap_on_the_hurwitz_lattice | 11 | 11 | 0 | 0 | 22 s |
 
-Total: 63 checks, 0 failures.
+Total: 66 checks, 0 failures.
 
 ```
 ################ p9_checks.py   (exit 0, 59 s)
@@ -31,10 +31,13 @@ Total: 63 checks, 0 failures.
 [PASS] F1: half turn about a point of the reflection leaf = diag(+1,-1,-1,-1,-1), determinant 1, Y4 -> -Y4 (the advance reversed); -I4 about the centre = diag(-1,-1,-1,-1,+1): every leaf kept, the advance kept
 [PASS] F2: M^2 l^2 = 0.7, 2, 6 on 13 points: smallest/largest eigenvalue 2e-04; (KF,KG) = (G,F) to 0e+00; K keeps the outer hemisphere
 [PASS] F3: vertices and cube centres map to themselves for 2, 3 and 4 divisions of the edge, for all four axes (eight fixed centres)
+[PASS] F4: sites and bonds (edges, incidence, steps along the advance; 672, 1728 and 27960 at 3 divisions) carried to themselves for 2 and 3 divisions, all four axes; at the fixed centre -1 on all four directions of the history, determinant 1: a half turn; the cube map alone keeps the advance
+[PASS] H1: P+ correlator (1+m)^(-t-1) for t >= 0 to 1e-12 and exactly 0 for t < 0; at t = +3 and -3: 0.350128 and 0.0e+00
+[PASS] H2: S(-x) = g5 S(x) g5 to 0e+00; P- one way equals P+ the other to 0e+00; with -I4 kept and the hops reweighted to 1e-16; with -I4 broken it fails by 0.38
 [PASS] G1: odd ranks 1 to 9: [0, 0, 0, 0, 0]; invariant polynomials by degree 0, 2, ..., 12: [1, 1, 1, 2, 3, 3, 5], so k^2 alone until degree 6
 [PASS] G2: (E/Lambda)^4 = 1.27e-35 at 10^20 eV
 
-17/17 checks pass
+20/20 checks pass
 
 ################ test_148_fermionic_RP.py   (exit 0, 1 s)
 A0. Clifford + Hermiticity (independent build)

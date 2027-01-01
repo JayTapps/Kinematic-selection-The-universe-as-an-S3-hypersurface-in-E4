@@ -1,21 +1,21 @@
-# P11 run log — final run, 2026-12-28
+# P11 run log — final run, 2026-12-29
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| p11_checks | 14 | 14 | 0 | 0 | 5 s |
+| p11_checks | 14 | 14 | 0 | 0 | 9 s |
 | test_3017_items_6_to_13 | 9 | 9 | 0 | 0 | 1 s |
 | test_3019_ext6_cubic_AF_and_mellin | 7 | 7 | 0 | 0 | 1 s |
-| test_3073_twistors_soap_bubbles | 27 | 27 | 0 | 0 | 7 s |
+| test_3073_twistors_soap_bubbles | 27 | 27 | 0 | 0 | 12 s |
 | test_3090_modular_mutual_info_odd_spheres | 8 | 8 | 0 | 0 | 1 s |
 | test_627_zeta_tt_count | 5 | 5 | 0 | 0 | 1 s |
-| test_660_the_gap_harmonics | 11 | 11 | 0 | 0 | 2 s |
+| test_660_the_gap_harmonics | 11 | 11 | 0 | 0 | 3 s |
 
 Total: 81 checks, 0 failures.
 
 ```
-################ p11_checks.py   (exit 0, 5 s)
+################ p11_checks.py   (exit 0, 9 s)
 [PASS] P1: after the poles, the logarithm, the constant and the linear term, the remainder is below 4.67 u^2 for h = 0..3 (zero for h = 0, 1)
 [PASS] P2: counts [0, 1, 10, 35, 84] for h = 0..4
 [PASS] P3: L_X g = -2(b.x) g on the leaf; rank of the ten fields 10
@@ -57,7 +57,7 @@ ALL PASS
 
 ALL PASS
 
-################ test_3073_twistors_soap_bubbles.py   (exit 0, 7 s)
+################ test_3073_twistors_soap_bubbles.py   (exit 0, 12 s)
 ==============================================================================
 VERIFICATION SUITE: TWISTORS, CORRUGATED CR MATRICES, SOAP BUBBLES,
 HURWITZ D4 FOAM, ALL-HELICITY E4/E2 INFORMATION, EIBI-NMG, FLAMM & KERR
@@ -114,7 +114,7 @@ SUMMARY: 8/8 checks passed.
 
 ALL PASS
 
-################ test_660_the_gap_harmonics.py   (exit 0, 2 s)
+################ test_660_the_gap_harmonics.py   (exit 0, 3 s)
       u = 0.7: I - u/240 = 0.37920843681130121;  harmonics = 0.37920843681130121
       u = 1.0: I - u/240 = 0.120066161077268574;  harmonics = 0.120066161077268574
       u = 2.0: I - u/240 = 0.00160900367904252001;  harmonics = 0.00160900367904252001

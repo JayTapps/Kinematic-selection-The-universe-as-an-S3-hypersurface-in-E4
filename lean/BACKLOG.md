@@ -37,9 +37,9 @@ not stated and why. Claude audits the statements, signs second and merges. State
 
 Ticks: `[ ]` open, `[~]` on a branch, `[r]` waiting for Claude's review, `[x]` merged.
 
-0. `[~]` **MA's proofs** (card G-43). The 21 signed challenges, 61 theorems: T0 and T1 first, then T3.
+0. `[x]` **MA's proofs** (card G-43). The 21 signed challenges, 61 theorems: T0 and T1 first, then T3.
 
-1. `[ ]` **The constants and counts** (LEAN_PLAN's T2 rows; W3, §65, Prop 41.5, row 113, §71, MA §2.6). Mathlib
+1. `[x]` **The constants and counts** (LEAN_PLAN's T2 rows; W3, §65, Prop 41.5, row 113, §71, MA §2.6). Mathlib
    reaches all of it.
    - ζ(−1) = −1/12, so S = δ²/24 = −ζ(−1)δ²/2 on the ceiling family (`riemannZeta_neg_nat_eq_bernoulli`).
    - The last bit: S = 1/2 nat = 1/(2 ln 2) bits, with 0.72 < 1/(2 ln 2) < 0.73 (`Real.log_two_gt_d9`, `Real.log_two_lt_d9`).

@@ -27,6 +27,14 @@ import Mutants.MBExample62
 import Mutants.MBTheorem520
 import Mutants.MBProp521
 import Mutants.MBTheorem64
+import Mutants.ZetaCeiling
+import Mutants.LastBit
+import Mutants.TensionAlgebra
+import Mutants.ConformalFisherLadder
+import Mutants.S3ScalarHarmonics
+import Mutants.S3TTHarmonics
+import Mutants.S3Volume
+import Mutants.ZetaTTZero
 
 /-
 Root module for the mutation suite (`Mutants/<Name>.lean`).

@@ -12,7 +12,7 @@ hole's life and Born's rule in flat four-space* (2026).
 | `paper/F1.md`, `paper/F1.pdf`, `paper/F1_figure1.png` to `paper/F1_figure5.png` | the paper source, its PDF and its five figures |
 | `scripts/` | the six `_checks.py` scripts, the five `_figure.py` scripts that draw the figures, and tests 256, 262, 292, 317 to 321, 610 to 612, 614, 622, 631, 633, 652 to 655, 658 to 661, 667 to 670, 679, 683, 684, 689, 702, 707, 708, 3021, 3023, 3024, 3029, 3033, 3047 and 3062 |
 | `libraries/ks_speclib.py` | the spectral library test 262 imports |
-| `RUN_LOG.txt` | the output of the final run of every script under `python3 -I` (515 checks, 0 failures) |
+| `RUN_LOG.txt` | the output of the final run of every script under `python3 -I` (516 checks, 0 failures) |
 | `README.md` | this file |
 
 Appendix V of the paper indexes every displayed result against the script and check that verify it. The `_checks` and

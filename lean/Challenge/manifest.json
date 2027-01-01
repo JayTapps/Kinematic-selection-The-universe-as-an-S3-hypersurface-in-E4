@@ -582,6 +582,114 @@
         "KS.Defs.radGraphDeltaBeta",
         "KS.Defs.radGraphExcess"
       ]
+    },
+    {
+      "id": "T2-Zeta",
+      "status": "active",
+      "challenge_module": "Challenge.ZetaCeiling",
+      "solution_module": "KS.Constants.Zeta",
+      "theorem_names": [
+        "KS.Challenge.ks_riemannZeta_neg_one",
+        "KS.Challenge.ks_riemannZeta_neg_one_re",
+        "KS.Challenge.ks_ceiling_family_entropy_zeta",
+        "KS.Challenge.ks_charged_ceiling_entropy",
+        "KS.Challenge.ks_evaporation_end_ratio"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T2-LastBit",
+      "status": "active",
+      "challenge_module": "Challenge.LastBit",
+      "solution_module": "KS.Constants.LastBit",
+      "theorem_names": [
+        "KS.Challenge.ks_last_bit_entropy",
+        "KS.Challenge.ks_last_bit_mass_ratio",
+        "KS.Challenge.ks_last_bit_bits_bounds"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T2-Tension",
+      "status": "active",
+      "challenge_module": "Challenge.TensionAlgebra",
+      "solution_module": "KS.Constants.Tension",
+      "theorem_names": [
+        "KS.Challenge.ks_tension_planck_units",
+        "KS.Challenge.ks_tension_general_units",
+        "KS.Challenge.ks_tension_forces_G_Lambda_sq",
+        "KS.Challenge.ks_tension_wall_moments"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T2-FisherLadder",
+      "status": "active",
+      "challenge_module": "Challenge.ConformalFisherLadder",
+      "solution_module": "KS.Constants.FisherLadder",
+      "theorem_names": [
+        "KS.Challenge.ks_fisher_ladder_sq_iff",
+        "KS.Challenge.ks_fisher_ladder_product_iff",
+        "KS.Challenge.ks_fisher_ladder_pullback_iff",
+        "KS.Challenge.ks_fisher_metric_origin_values",
+        "KS.Challenge.ks_fisher_ladder_first_five"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T2-S3Scalar",
+      "status": "active",
+      "challenge_module": "Challenge.S3ScalarHarmonics",
+      "solution_module": "KS.Spectra.S3",
+      "theorem_names": [
+        "KS.Challenge.ks_homog_poly_count_four",
+        "KS.Challenge.ks_s3_scalar_count_identity",
+        "KS.Challenge.ks_s3_scalar_eigenvalue",
+        "KS.Challenge.ks_homog_poly_finrank_four",
+        "KS.Challenge.ks_harmonic_poly_finrank_four"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T2-S3TT",
+      "status": "active",
+      "challenge_module": "Challenge.S3TTHarmonics",
+      "solution_module": "KS.Spectra.S3",
+      "theorem_names": [
+        "KS.Challenge.ks_s3_tt_count_chiral_split",
+        "KS.Challenge.ks_s3_tt_pos_iff",
+        "KS.Challenge.ks_s3_tt_york_balance",
+        "KS.Challenge.ks_s3_tt_first_values",
+        "KS.Challenge.ks_s3_tt_shell_sum"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T3-S3Vol",
+      "status": "active",
+      "challenge_module": "Challenge.S3Volume",
+      "solution_module": "KS.Constants.S3Volume",
+      "theorem_names": [
+        "KS.Challenge.ks_b4_volume",
+        "KS.Challenge.ks_b4_volume_toReal",
+        "KS.Challenge.ks_s3_volume_hasDerivAt",
+        "KS.Challenge.ks_s3_volume_unit"
+      ],
+      "definition_names": []
+    },
+    {
+      "id": "T2-ZetaTT0",
+      "status": "active",
+      "challenge_module": "Challenge.ZetaTTZero",
+      "solution_module": "KS.Constants.ZetaTT",
+      "theorem_names": [
+        "KS.Challenge.ks_riemannZeta_zero",
+        "KS.Challenge.ks_riemannZeta_neg_two",
+        "KS.Challenge.ks_zeta_TT_zero",
+        "KS.Challenge.ks_zeta_TT_zero_re",
+        "KS.Challenge.ks_dim_so41"
+      ],
+      "definition_names": []
     }
   ]
 }

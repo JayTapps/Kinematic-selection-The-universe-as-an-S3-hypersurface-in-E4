@@ -11,7 +11,7 @@
 | `paper/S6.pdf`, `paper/S6.md` | the paper and its source |
 | `supplement/P16.pdf`, `supplement/P16.md` | the supplement: *The Kinematic Selection matrix in thirteen fields: catalogue and atlas*, all 481 cells with their sources, checks and links |
 | `supplement/atlas_13col.html` | the interactive atlas, one self-contained page (open it in a browser); also at tools.research.jtapps.co.uk |
-| `scripts/` | the verification scripts: tests 685, 686, 687, 688, 3071, 3072, 3073 and 3102 |
+| `scripts/` | the verification scripts: tests 685, 686, 687, 688, 745 to 754, 3071, 3072, 3073 and 3102 |
 | `RUN_LOG.txt` | the output of the final run of every script |
 | `README.md` | this file |
 

@@ -1,66 +1,66 @@
-# F1 run log — final run, 2026-12-28
+# F1 run log — final run, 2026-12-30
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| f1_checks | 15 | 15 | 0 | 0 | 67 s |
+| f1_checks | 15 | 15 | 0 | 0 | 62 s |
 | f1_figure | 1 | 1 | 0 | 0 | 1 s |
-| f2_checks | 16 | 16 | 0 | 0 | 6 s |
-| f3_checks | 19 | 19 | 0 | 0 | 22 s |
+| f2_checks | 17 | 17 | 0 | 0 | 5 s |
+| f3_checks | 19 | 19 | 0 | 0 | 15 s |
 | f3_figure | 1 | 1 | 0 | 0 | 1 s |
-| f4_checks | 17 | 17 | 0 | 0 | 7 s |
+| f4_checks | 17 | 17 | 0 | 0 | 6 s |
 | f4_figure | 1 | 1 | 0 | 0 | 1 s |
-| f5_checks | 16 | 16 | 0 | 0 | 71 s |
+| f5_checks | 16 | 16 | 0 | 0 | 65 s |
 | f5_figure | 1 | 1 | 0 | 0 | 1 s |
-| p15_checks | 15 | 15 | 0 | 0 | 42 s |
+| p15_checks | 15 | 15 | 0 | 0 | 39 s |
 | p15_figure | 1 | 1 | 0 | 0 | 1 s |
 | test_256_kernel_defines_metric | 9 | 9 | 0 | 0 | 10 s |
-| test_262_primordial_tensor_conformal_stack | 6 | 6 | 0 | 0 | 1 s |
+| test_262_primordial_tensor_conformal_stack | 6 | 6 | 0 | 0 | 2 s |
 | test_292_evaporation_endpoint_no_remnant | 4 | 4 | 0 | 0 | 1 s |
 | test_3021_ext8_unruh_rindler | 10 | 10 | 0 | 0 | 1 s |
 | test_3023_ext10_multinode_bell_decoherence | 23 | 23 | 0 | 0 | 1 s |
 | test_3024_ext11_imcf_penrose_row57 | 14 | 14 | 0 | 0 | 1 s |
 | test_3029_ext16_qnm_greybody_echoes_row75 | 28 | 28 | 0 | 0 | 2 s |
 | test_3033_ext19_statmech_gsl | 20 | 20 | 0 | 0 | 1 s |
-| test_3047_m6_signed_kubota_R4 | 13 | 13 | 0 | 0 | 24 s |
+| test_3047_m6_signed_kubota_R4 | 13 | 13 | 0 | 0 | 22 s |
 | test_3062_row70_gw_energy_k_wedge_k | 12 | 12 | 0 | 0 | 2 s |
 | test_317_uniform_star_interior | 8 | 8 | 0 | 0 | 9 s |
-| test_318_lapse_inside_matter | 8 | 8 | 0 | 0 | 22 s |
+| test_318_lapse_inside_matter | 8 | 8 | 0 | 0 | 21 s |
 | test_319_radiative_sector | 7 | 7 | 0 | 0 | 7 s |
 | test_320_rotating_sector | 6 | 6 | 0 | 0 | 3 s |
 | test_321_cosmological_sector | 4 | 4 | 0 | 0 | 2 s |
 | test_610_quantum_potential | 7 | 7 | 0 | 0 | 2 s |
-| test_611_one_wall | 17 | 17 | 0 | 0 | 5 s |
+| test_611_one_wall | 17 | 17 | 0 | 0 | 4 s |
 | test_612_time_from_reconstruction | 12 | 12 | 0 | 0 | 1 s |
 | test_614_bridge_one_leaf | 7 | 7 | 0 | 0 | 9 s |
 | test_622_advance_forced | 12 | 12 | 0 | 0 | 1 s |
 | test_631_gemini_extensions_two | 7 | 7 | 0 | 0 | 2 s |
 | test_633_flat_ambient_forced | 6 | 6 | 0 | 0 | 1 s |
-| test_652_massive_positivity_the_turn | 17 | 17 | 0 | 0 | 49 s |
+| test_652_massive_positivity_the_turn | 17 | 17 | 0 | 0 | 48 s |
 | test_653_the_tension_does_not_gravitate | 12 | 12 | 0 | 0 | 2 s |
-| test_654_the_page_turnover | 11 | 11 | 0 | 0 | 63 s |
+| test_654_the_page_turnover | 11 | 11 | 0 | 0 | 59 s |
 | test_655_the_conditional_wavefunction | 9 | 9 | 0 | 0 | 24 s |
 | test_658_the_quarter_turn_of_the_budget | 10 | 10 | 0 | 0 | 1 s |
 | test_659_the_count_gives_G | 13 | 13 | 0 | 0 | 1 s |
 | test_660_the_gap_harmonics | 11 | 11 | 0 | 0 | 2 s |
-| test_661_the_steiner_quartic | 6 | 6 | 0 | 0 | 8 s |
+| test_661_the_steiner_quartic | 6 | 6 | 0 | 0 | 9 s |
 | test_667_rotation_curve_seam | 4 | 4 | 0 | 0 | 1 s |
-| test_668_skyrme_gauss_map | 5 | 5 | 0 | 0 | 24 s |
-| test_669_action_to_einstein | 8 | 8 | 0 | 0 | 38 s |
-| test_670_bunch_davies_is_the_measures_vacuum | 7 | 7 | 0 | 0 | 42 s |
-| test_679_row80_kerr_leaves_at_fast_horizons | 9 | 9 | 0 | 0 | 158 s |
-| test_683_shared_bit_price_is_the_ladder_energy | 8 | 8 | 0 | 0 | 22 s |
+| test_668_skyrme_gauss_map | 5 | 5 | 0 | 0 | 20 s |
+| test_669_action_to_einstein | 8 | 8 | 0 | 0 | 33 s |
+| test_670_bunch_davies_is_the_measures_vacuum | 7 | 7 | 0 | 0 | 43 s |
+| test_679_row80_kerr_leaves_at_fast_horizons | 9 | 9 | 0 | 0 | 146 s |
+| test_683_shared_bit_price_is_the_ladder_energy | 8 | 8 | 0 | 0 | 21 s |
 | test_684_the_price_is_heard | 8 | 8 | 0 | 0 | 1 s |
 | test_689_kerr_doran_ceiling_adapted_base | 5 | 5 | 0 | 0 | 2 s |
 | test_702_complete_emission_at_the_ceiling | 8 | 8 | 0 | 0 | 1 s |
-| test_707_the_metric_tensor_modes | 12 | 12 | 0 | 0 | 68 s |
+| test_707_the_metric_tensor_modes | 12 | 12 | 0 | 0 | 57 s |
 | test_708_the_stretch_quantum | 9 | 9 | 0 | 0 | 7 s |
 
-Total: 515 checks, 0 failures.
+Total: 516 checks, 0 failures.
 
 ```
-################ f1_checks.py   (exit 0, 67 s)
+################ f1_checks.py   (exit 0, 62 s)
 [PASS] P1 one number x = kappa/Lambda  --  M = T at x = 0.2887, one nat and the quadrupole at x = 0.2041, end at x = 1
 [PASS] P2 the leaf at rest is one paraboloid with one minimal sphere  --  A'' = 4 pi, vertex curvature 1/4M
 [PASS] P3 each kind of quantum; Page's powers  --  corrugon 7.4387e-05, beta 1.8543; light 3.3639e-05, beta 1.5003; stretch 3.8367e-06, beta 1.3482; nu 4.0918e-05, beta 1.6390
@@ -88,7 +88,7 @@ Total: 515 checks, 0 failures.
 ################ f1_figure.py   (exit 0, 1 s)
 [PASS] F1: leaf, light rises to the end, corrugon turns at 0.724 tau; GR, light turns at 0.595 tau
 
-################ f2_checks.py   (exit 0, 6 s)
+################ f2_checks.py   (exit 0, 5 s)
 [PASS] P1 the area is the stationary value of the form, n = 3..7
 [PASS] P2 second order for every component, n = 3, 4, 5
 [PASS] P3 the flat state and one mass for every component  --  lam = sigma/mu, mass^2 = 16 pi G mu, mu = sigma - 2c/(n-2)
@@ -102,13 +102,14 @@ Total: 515 checks, 0 failures.
 [PASS] P11 one Newton constant only at d = 3  --  d = 2..6: 0.000, 1.000, 2.945, 5.600, 8.836
 [PASS] P12 another field's vacuum energy only changes the tension  --  the constant is -(n - 2) times the kinetic coefficient again
 [PASS] P13 one sum gives both terms, with i for each bend, only at G Lambda^2 = 6 pi  --  curvature coefficient over Lambda^2/24 pi^2: 1.000006 round, 1.000002 on S^2 x line
+[PASS] P14 at mu = 0 no flat metric is stationary  --  integrand (sigma/2) n lam^(n/2-1), derivative lambda**(n/2 - 2)*n*sigma*(n - 2)/4; sigma/mu -> oo as mu -> 0+
 [PASS] C1 [control] any other zero-point term leaves a Planck-size mass  --  c = 1/2 sigma: 7.5 m_P, c = -1/8 sigma: 11.3 m_P, c = -3/8 sigma: 12.5 m_P
 [PASS] C2 [control] the Fierz-Pauli tensor jumps by 4/3 as the mass goes to zero, this one does not  --  static response: 1.00000 here, 1.33333 with Fierz-Pauli
 [PASS] C3 [control] without the turn the curvature term repels, and no positive G fits
 
-16 checks, 16 pass, 0 fail
+17 checks, 17 pass, 0 fail
 
-################ f3_checks.py   (exit 0, 22 s)
+################ f3_checks.py   (exit 0, 15 s)
 [PASS] P1 with a preparation below and its mirror image above, the weight on the leaf is a square  --  78125 histories; independence 1e-17; largest difference 8e-17
 [PASS] P2 two preparations: conj(psi_H) psi_F at every point of the leaf  --  8e-17
 [PASS] C1 [control] a weight that reaches across the leaf: no square, and negative chances  --  200 of 200 preparations negative; rank at the middle value 5 instead of 1
@@ -134,7 +135,7 @@ Total: 515 checks, 0 failures.
 ################ f3_figure.py   (exit 0, 1 s)
 [PASS] F1: hbar/E_G = 11.6 ms, gate 25.0 s; at 1% entanglement (t = 0.16 s) the coherence left is 1e-06
 
-################ f4_checks.py   (exit 0, 7 s)
+################ f4_checks.py   (exit 0, 6 s)
 [PASS] P1 only the path in a line closes in imaginary time  --  remainders line 0, line with drift 8, line with rotation 95, circle 5.4, null rotation 4, rest 6.2
 [PASS] P2 one law, hbar c/k_B over the length  --  2.290 mm K; Sun's mass 37.1 km, 61.7 nK; 1 g: 6.09 light years, 3.98e-20 K; l = 17.3 Gly: 2.2e-30 K
 [PASS] P3 grad u = A w, w parallel where u = 0, and on the Flamm leaf Hess N = N Ric with N = u  --  A(w, w) = -1/4M at the throat
@@ -158,7 +159,7 @@ Total: 515 checks, 0 failures.
 ################ f4_figure.py   (exit 0, 1 s)
 [PASS] F1: curvature at the throat 0.2500 (leaf), 0.2500 (circle), in units of 1/GM; radii 2 and 4
 
-################ f5_checks.py   (exit 0, 71 s)
+################ f5_checks.py   (exit 0, 65 s)
 [PASS] P1 the energy seen is the density over the shadow in flat space, and a divergence  --  residual 1e-165 at three points of a general graph
 [PASS] P2 the energy seen is the mass written on the horizon, and as much lies behind  --  six directions, masses 0.7443 to 0.8494, largest error 3e-13
 [PASS] P3 Kottler: the two horizons' masses differ by the energy between them
@@ -182,7 +183,7 @@ Total: 515 checks, 0 failures.
 ################ f5_figure.py   (exit 0, 1 s)
 [PASS] F1: 1 for the sphere, 1.2732 for a needle, 1.2732 for a disc; 4/pi = 1.2732
 
-################ p15_checks.py   (exit 0, 42 s)
+################ p15_checks.py   (exit 0, 39 s)
 [PASS] P1: the cubic is carried by [[C, -cS], [S, C]] for c = 1, 0, -1 and arbitrary curvatures; derivative = ladder
 [PASS] P2: char. poly (L**2 + c)*(L**2 + 9*c); N^4 = 0, N^3 != 0
 [PASS] P3: every rung reverses after pi; 500 random leaves and combinations rise and fall equally (worst ratio 1.000000)
@@ -285,7 +286,7 @@ SEVERITY. C0 for P1c, P2a, P2b, P4 (arithmetic and definitions); C1 for P1a,
 P1b, P1d, P1e, P2c (classical identities, now actually computed). Nothing here
 is evidence for the framework; it fixes what the corpus says the kernel does.
 
-################ test_262_primordial_tensor_conformal_stack.py   (exit 0, 1 s)
+################ test_262_primordial_tensor_conformal_stack.py   (exit 0, 2 s)
   [E4] Vol(S^3) = 19.7392088022;  Rayleigh quotients l=1,2,3: 3.00000000, 8.00000000, 15.00000000
 [PASS] P0 [E4] round-S^3 background (ks_speclib)
   [E4] -d_a(a^3 d_a f) + lambda a f = -ft'' + (lambda + 1) ft;  general b(eta): + b''/b;  e^eta: b''/b = 1
@@ -344,7 +345,7 @@ RUNNING test_292_evaporation_endpoint_no_remnant
 ALL ASSERTIONS IN test_292 PASSED.
 ========================================================================
 
-/home/claude/kinematic-selection-archive/working docs/current/physics_drafts_dec26/F1_joint_bundle/scripts/test_292_evaporation_endpoint_no_remnant.py:6: SyntaxWarning: invalid escape sequence '\L'
+/home/claude/kinematic-selection-archive/papers/physics papers/F1_bundle/scripts/test_292_evaporation_endpoint_no_remnant.py:6: SyntaxWarning: invalid escape sequence '\L'
   P1: At the ceiling endpoint M_end = 1 / (4 \Lambda_ceiling), where the Flamm vertex
 
 ################ test_3021_ext8_unruh_rindler.py   (exit 0, 1 s)
@@ -496,7 +497,7 @@ ALL PASS
 
 ALL PASS
 
-################ test_3047_m6_signed_kubota_R4.py   (exit 0, 24 s)
+################ test_3047_m6_signed_kubota_R4.py   (exit 0, 22 s)
 === test_3047_m6_signed_kubota_R4.py ===
 [PASS] P1a: Symbolic Schur-complement & Reilly identities <T_r w, Kw> = kappa_w * sigma_r(K_proj) (r=0,1,2)  (all 6 polynomial differences identically 0)
 [PASS] P1b: Exact S^2_x averages give (1/3)sigma_1, (2/3)sigma_2, sigma_3  (avgs = (k1/3 + k2/3 + k3/3, 2*k1*k2/3 + 2*k1*k3/3 + 2*k2*k3/3, k1*k2*k3))
@@ -548,7 +549,7 @@ P6  no rigid stack gives ordinary matter's lapse; growth plus restacking does
 
 test_317: ALL PASS
 
-################ test_318_lapse_inside_matter.py   (exit 0, 22 s)
+################ test_318_lapse_inside_matter.py   (exit 0, 21 s)
 P1  radial light: the rigid stack is 'unfocused', and the lapse identity is Jacobson's null equation
   [PASS] d2r/dlam2 and R_kk are both (ln N sqrt g_rr)'; R_kk = 8 pi (rho + p_r) E^2/N^2
 P2  Newton inside a body: the inner mass (tilt) plus the outer shells (focusing)
@@ -629,10 +630,10 @@ P6  [exact] the dent channel: dQ = (n^2 - 1) d rho/(4 rho0 a^2)
   [PASS] first-order Q of rho0(1 + e U_{n-1}) is (n^2 - 1) e U_{n-1}/(4a^2), n = 2..6
 P7  [exact + numeric] W_2(rho^2 gamma) = 3 int rho + Fisher; the log-Sobolev bound
   [PASS] rho^3 R = rho(6 - 4 Lap zeta - 2|grad zeta|^2); EL of Fisher = -4 Lap sqrt(rho)/sqrt(rho); W_2 = 3 int rho + I; int rho ln rho <= I/6  -- W_2 rel dev 3.4e-11; entropies 2.9964 <= 4.6249, 37.2237 <= 65.6171
-run time 1.1 s
+run time 1.4 s
 test_610: ALL PASS
 
-################ test_611_one_wall.py   (exit 0, 5 s)
+################ test_611_one_wall.py   (exit 0, 4 s)
 P1  [exact] the flat ceiling
   [PASS] <|grad f|^2> = Lambda^4/(16 pi^2 sigma)  -- Lambda**4/(16*pi**2*sigma)
 P2  [exact] conformal coupling on the stack is automatic
@@ -662,7 +663,7 @@ P11 [numeric] the physical leaf: bumps split the levels, and the sharp cut has t
 P12 [exact] the staircase averaged with weight X^p: K^2 coefficient (3 - p)/24, and p = q under the expansion
   [PASS] weight X^p: K^4/8 + ((3 - p)/24) K^2 + (p-1)(p-2)(p+12)/1440, P10's at p = 0, -1  -- K^2: -(p - 3)/24; K^0: (p - 2)*(p - 1)*(p + 12)/1440
   [PASS] weight dt/da = 1/(aH) has exponent q; G = 6/(3 - q) x 6 pi/Lambda^2; today 1.70, Gdot/G, G_BBN/G_0  -- q0 = -0.5275, G_eff/G today 1.701, Gdot/G = -1.897e-11/yr, G_BBN/G_0 = 1.764
-run time 4.2 s
+run time 4.0 s
 test_611: ALL PASS
 
 ################ test_612_time_from_reconstruction.py   (exit 0, 1 s)
@@ -708,7 +709,7 @@ P6  [numeric] the degree bar on pinch-off
   [PASS] W3 = 2 pi^2 along a smooth family (20 ellipsoids); two components would give 4 pi^2  -- max dev 2.6e-13
 P7  [numeric] a non-convex leaf: W3 = 2 pi^2 still (degree 1)
   [PASS] peanut leaf (K of both signs): W3 = 2 pi^2, degree 1  -- W3/(2 pi^2) - 1 = -3.1e-13; K from -2.500 to 5.411
-run time 8.3 s
+run time 8.6 s
 test_614: ALL PASS
 
 ################ test_622_advance_forced.py   (exit 0, 1 s)
@@ -749,7 +750,7 @@ PASS  P5 S^4: not cot r/2pi, not 1/(2 pi sin r); zero at tan^2 r = 1/2
 
 ALL PASS
 
-################ test_652_massive_positivity_the_turn.py   (exit 0, 49 s)
+################ test_652_massive_positivity_the_turn.py   (exit 0, 48 s)
 PASS P1 K_{iOm}(mu e^u) is an eigenfunction of -d_u^2 + mu^2 e^{2u} with eigenvalue Om^2   (max rel err 3.14e-29)
 PASS P2 the full turn: (1/pi^2) int cosh(Om(pi-dth)) K K dOm = K0(mu d)/2pi (incl. dth = pi)   (max rel err 1.34e-15)
 PASS C1 [control] cosh(Om dth) in place of cosh(Om(pi - dth)) breaks the identity   (rel err 0.859)
@@ -785,7 +786,7 @@ ALL PASS
 
 12/12 checks passed
 
-################ test_654_the_page_turnover.py   (exit 0, 63 s)
+################ test_654_the_page_turnover.py   (exit 0, 59 s)
 === test_654: the Page turnover ===
 [PASS] P1 M_Page = sqrt(beta/(1+beta)) M_0; beta = 1 gives M_0/sqrt2; t_Page/tau = 1 - (beta/(1+beta))^(3/2)  --  M_Page = M_0*sqrt(beta)/sqrt(beta + 1), t_Page/tau = -beta**(3/2)/(beta + 1)**(3/2) + 1
 [PASS] P2 s(Gamma n) > Gamma n x mode by mode (bosons and fermions, 0 < Gamma <= 1): Sdot > P/T, beta > 1 strictly  --  identities to 5.6e-17; s'' = -1/n(1+n), -1/n(1-n); min relative excess B 1.667e-02, F 1.667e-02
@@ -872,7 +873,7 @@ PASS  P7 it vanishes at either end
 
 ALL PASS
 
-################ test_661_the_steiner_quartic.py   (exit 0, 8 s)
+################ test_661_the_steiner_quartic.py   (exit 0, 9 s)
       round leaf: [-1.0002+0.j     -1.    +0.0002j -1.    -0.0002j -0.9998+0.j    ]
       l = 2, eps = 0.02: convex True; zeros [-1.07961+0.j      -0.9763 +0.01579j -0.9763 -0.01579j -0.96779+0.j     ]; Newton gaps ['1.44e-02', '1.53e-02', '1.62e-02']
       l = 2, eps = 0.05: convex True; zeros [-1.19903+0.j      -0.94075+0.03948j -0.94075-0.03948j -0.91948+0.j     ]; Newton gaps ['7.41e-02', '8.67e-02', '1.01e-01']
@@ -899,7 +900,7 @@ PASS  P4 each seam of Proposition 39.6 is its lump's rotation-curve peak
 
 ALL PASS
 
-################ test_668_skyrme_gauss_map.py   (exit 0, 24 s)
+################ test_668_skyrme_gauss_map.py   (exit 0, 20 s)
 PASS  P1 sigma_1(K^2) = |K|^2, sigma_2(K^2) = |adj K|^2 = tr M^2, sigma_3(K^2) = det M
       ellipsoid: int det K dV / 2 pi^2 = 1.0000000000
 PASS  P2 the Gauss map's strain is K^2 (finite differences on an ellipsoid of E^4); its degree is 1
@@ -911,7 +912,7 @@ PASS  P5 canon's round-leaf coefficients: l^2 = 31 G/360 pi, Lambda l = sqrt(31/
 
 ALL PASS
 
-################ test_669_action_to_einstein.py   (exit 0, 38 s)
+################ test_669_action_to_einstein.py   (exit 0, 33 s)
       at {tau: 1/3, r: 1/2}: EL_A = 1.06873423803
       at {tau: -2/5, r: 7/4}: EL_A = 0.963543247054
 PASS  P1 Hilbert: the Euler-Lagrange expressions of sqrt(g) R are -sqrt(g) G^ab (A, B, C, D, two points)
@@ -927,7 +928,7 @@ PASS  P6(c) inside matter the correction is O(R/Lambda^2): about 1e-79 at nuclea
 
 ALL PASS
 
-################ test_670_bunch_davies_is_the_measures_vacuum.py   (exit 0, 42 s)
+################ test_670_bunch_davies_is_the_measures_vacuum.py   (exit 0, 43 s)
 [PASS] P1 G_E solves the S^4 equation off the diagonal (5 masses, 4 points each)   (max residual 3.87e-41)
 [PASS] P2 G_E -> 1/(4 pi^2 s^2) at short distance   (max |ratio - 1| 5.46e-9)
 [PASS] P3 G_E finite at the antipode Z = -1   (0.357569, 0.0139702, 0.00633257, 0.000786165, 2.18523e-5)
@@ -937,7 +938,7 @@ ALL PASS
 [PASS] P7 M^2 l^2 = 2 (m = 0, xi = 1/6): G_E = 1/(8 pi^2 l^2 (1 - Z)), the conformal vacuum   (max dev 1.14e-39)
 ALL PASS
 
-################ test_679_row80_kerr_leaves_at_fast_horizons.py   (exit 0, 158 s)
+################ test_679_row80_kerr_leaves_at_fast_horizons.py   (exit 0, 146 s)
 [PASS] P1  the infalling leaf's section r = r_+ is Smarr's horizon metric at every spin
 [PASS] P2  the infalling leaf at r_+: R, det M match Theorems 32.3, 32.4a, and det M < 0 at every spin   (worst relative difference 2.5e-31)
 [PASS] P3  the bridge's throat is totally geodesic, and its plane's sectional curvature is Smarr's K_S   (K_S = -(a2 + r_p**2)*(3*a2*x**2 - r_p**2)/(a2*x**2 + r_p**2)**3)
@@ -949,7 +950,7 @@ ALL PASS
 [PASS] C3  [control] without the lift the l = 2 trace is not absorbed (a flat base cannot do what Flamm's does)   (trace left over: -2*M*(4*M + rho**2)/(2*M + rho**2)**2)
 OVERALL: PASS
 
-################ test_683_shared_bit_price_is_the_ladder_energy.py   (exit 0, 22 s)
+################ test_683_shared_bit_price_is_the_ladder_energy.py   (exit 0, 21 s)
 [PASS] P1  sqrt(2pi) E max<g,s> is a segment's length, half a triangle's perimeter, and V_1 = (3/4pi) int h in R^4   (segment 0.9999; triangle 1.4583 vs 1.4587; ellipsoid Gaussian width 5.57462 vs V_1 5.57343)
 [PASS] P2  on the ellipsoid leaf, from its fundamental forms alone: E = W_2/(4 pi) equals V_1, the price of a shared bit   (E = 5.57343468, V_1 = 5.57343468, W_3/2pi^2 = 1.000000000)
 [PASS] P3  shape is free: with l = 2 and l = 3 content at finite amplitude E = 3pi/2 = (3pi/2) hbar; W_1 moves   (E = 4.712388980 (3pi/2 = 4.712388980), hbar = 1.0000000000, W_1 = 59.11276 vs round 59.21763)
@@ -1002,7 +1003,7 @@ C3  [control] without the ceiling the number of emissions is unbounded
 
 0 failure(s); 0.3 s
 
-################ test_707_the_metric_tensor_modes.py   (exit 0, 68 s)
+################ test_707_the_metric_tensor_modes.py   (exit 0, 57 s)
 === test_707: the metric's tensor modes ===
 [PASS] P1 the conformal piece (1+h)^2 gamma has no TT part: the single-leaf metric's TT part is (dh x dh)^TT  --  P_TT(phi delta) = 0 componentwise
 [PASS] P2 two corrugons: s >= 0, zero only collinear; TT norm^2 = s^2/24 exactly in K's rest frame  --  24*ratio in [1.000000000000, 1.000000000000] over 2000 random pairs

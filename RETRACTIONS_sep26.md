@@ -250,7 +250,7 @@ $P_3$ multipliers (36.5).
 *Why they fail.* The native measure lives on the admitted scalar lifts, where $F \equiv 0$; the Hessian is negative and
 KS supplies no kinetic term; matching spectra is not a map between representations.
 *What stands.* 36.5 has no reading in KS (§87.6).
-*Repaired by another route for 31.7 and 36.3 (commit `COMMITHASH`).* Not as readings of the lift's measure: $F$ and $J$ are observables of the stretch
+*Repaired by another route for 31.7 and 36.3 (commit `1a1b8db2`).* Not as readings of the lift's measure: $F$ and $J$ are observables of the stretch
 quantum, the TT part of the leaf's own metric, which the area's square root integrates (Remark 34k.4), and that supplies the ensemble the
 first attempt lacked (§114.4, `test_747`). 31.6 is read the same way.
 
@@ -331,6 +331,38 @@ leaf's own metric, and the pairs bound through it give a TT pole (`test_708`).
 *What stands.* The stretch quantum, with the TT propagator $32\pi G/k^2$ and the continuum above it (row 44), and
 $r = 16\varepsilon$ with the hosted inflaton's $\varepsilon$ (row 11).
 
+**F37. Exact reflection positivity of the Hurwitz-unit overlap after the gauge average, by the two seas** (row 163;
+the route reads taking a sign as measuring; card G-37, Gemini's, checked by Claude).
+*Why it fails.* The route builds the two filled seas leaf by leaf along the advance, so that the reflected form is a
+norm. After the gauge average, under the site reflection along a Hurwitz unit, $\det D_{\rm ov}[U_+, \theta V_+]$ fails
+Cauchy–Schwarz for one link in the layer next to the plane, at every $M_0$ tested in $(0, M_0^*)$. Every crossing
+triangle runs through plane-adjacent links, so no gauge coupling restores it (`test_3106` P4). The hypercubic overlap
+fails the same way under site reflection at $M_0 = 0.5$ (`claude_check_g37`, written without `test_3106`'s code). The
+cause is the overlap's Pauli–Villars quotient (Kikukawa and Usui 2010, §VI).
+*What stands.* The identity: the determinant is the two seas' overlap, the reflection swaps them, and the sign is the
+difference of their projectors (`test_3104`). Positivity in every fixed reflection-symmetric background, with a positive
+transfer operator built from $P_+$ (`test_3106` P1–P3). Row 163 at the board's scope (§109.4): every quantum up to
+$\tfrac38\Lambda$ has positive weight in every gauge field, and the hidden partner stays virtual, real only in a pair
+inside its own horizon (`test_735`–`test_738`, `test_781`–`test_783`).
+
+**F38. The density cap from the kernel's advance stiffness, $\sigma - \rho$** (Proposition 34k.1's kernel written as
+$\sigma\delta + T$; Propositions 40.3 and 40.4, W6's censorship, row 163's cap on one spot; found by Opus 5.6, note `o76`, and
+checked from the action by Opus 5.5 and Gemini).
+*Why it fails.* Expanding $\sigma\int\sqrt{\det g} + S^{\rm matter}[\Phi, g]$ with $g = \delta + \partial f\,\partial f$ and
+$T^{\mu\nu} = -(2/\sqrt g)\,\delta S/\delta g_{\mu\nu}$ gives the kernel $\sigma\delta - T$. For static matter the advance stiffness is then $\sigma + \rho$
+and the leaf stiffnesses $\sigma - t_i$: density stiffens the advance and never makes the kernel fail, and the written sign
+made corrugations in matter faster than light, $(\sigma + p)/(\sigma - \rho) > 1$, against Carter's $T/U \le 1$ (`test_794` K1, K2, C1).
+The routes that rested on $\sigma - \rho$ fail as made: the density cap "from the measure", W6's "the measure fails past
+$\sigma$", the walled trace bound as the reason the cap is reached only behind a horizon, the leaf softening under one
+partner as the cap on one spot (`test_735` part 2, `test_781` P1), and the anomaly stiffening the kernel (`test_284`,
+`test_294`).
+*What stands.* Every conclusion, on other legs: the kernel caps every stress (Proposition 40.3); the density cap at rest
+from the leaf's shape, with one spot below $\tfrac38\Lambda$ (Proposition 40.3a, `test_794` K7); the density cap on the fall,
+$\rho \le \sigma\sup\lvert V\rvert^2$, so $\sigma$ is passed only behind a horizon and the first horizon weighs at least $\pi M_{\rm end}$
+(Proposition 40.3b, §76, `test_795`, `test_796`); the instanton floor, now from the softened kernel at $(24b)^{1/4}/\Lambda$ and from
+the lattice (Proposition 40.4, `test_794` K8); $G$ with matter, light's cap and Einstein's equations, unchanged
+(`test_794` K5, K6). The walled trace bound itself holds as an inequality (`test_703`).
+
 ## Mathematics
 
 **M1. The inverse-free symbol's rank rises to 3 at the degenerate locus** (`test_233` P3).
@@ -353,8 +385,8 @@ indefinite leaves exist (M3).
 *Why it fails.* For a radial graph $k_{\rm mer} = (r^2 + 2r'^2 - rr'')/(r^2 + r'^2)^{3/2}$, which equals $\psi'$ only where
 $(\ln r)'' = 0$ (`test_267`). $r = 1 + \varepsilon\cos2\chi$ is embedded for every $\varepsilon < 1$ and indefinite on an
 equatorial band for $\varepsilon > 1/5$ (`test_255`).
-*What stands.* Embedded indefinite realizable leaves exist; whether every one connects to the convex branch is open
-(§26c; ledger row 67).
+*What stands.* Embedded indefinite realizable leaves exist, and every one joins the round leaf through leaves
+(Theorem 26c.6; ledger row 67).
 
 **M4. The third family's prefactor $\mathfrak D$ vanishes exactly on constant-curvature bases.**
 *Why it fails.* $\mathfrak D \propto (Q - P)$ is excluded by measurement (the ratio runs from $-4.4$ to $-30$).

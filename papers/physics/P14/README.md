@@ -9,7 +9,7 @@
 | path | what |
 |---|---|
 | `paper/P14.md`, `paper/P14.pdf` | the paper source and its PDF |
-| `scripts/` | tests 177, 302, 318, 632, 3026 and 3080, and `p14_checks.py` |
+| `scripts/` | tests 177, 302, 318, 632, 756, 3026 and 3080, and `p14_checks.py` |
 | `RUN_LOG.txt` | the output of the final run of every script under `python3 -I` (67 checks, 0 failures) |
 | `README.md` | this file |
 | `HANDOFF.md` | drafting handoff: what the review changed, ledger map |

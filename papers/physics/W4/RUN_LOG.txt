@@ -1,4 +1,4 @@
-# W4 run log — final run, 2026-12-28
+# W4 run log — final run, 2026-12-30
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
@@ -7,20 +7,22 @@ Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 | test_3021_ext8_unruh_rindler | 10 | 10 | 0 | 0 | 1 s |
 | test_612_time_from_reconstruction | 12 | 12 | 0 | 0 | 1 s |
 | test_622_advance_forced | 12 | 12 | 0 | 0 | 1 s |
-| test_631_gemini_extensions_two | 7 | 7 | 0 | 0 | 2 s |
-| test_652_massive_positivity_the_turn | 17 | 17 | 0 | 0 | 48 s |
-| test_656_the_hurwitz_lattice | 8 | 8 | 0 | 0 | 5 s |
-| test_658_the_quarter_turn_of_the_budget | 10 | 10 | 0 | 0 | 1 s |
-| test_670_bunch_davies_is_the_measures_vacuum | 7 | 7 | 0 | 0 | 41 s |
-| test_700_the_overlap_on_the_hurwitz_lattice | 11 | 11 | 0 | 0 | 20 s |
-| test_735_the_cap_out_of_the_leafs_own_integral | 10 | 10 | 0 | 0 | 2 s |
-| test_736_the_cut_written_out | 9 | 9 | 0 | 0 | 54 s |
-| test_737_light_states_in_every_gauge_field | 13 | 13 | 0 | 0 | 437 s |
-| test_738_the_hidden_partners_energy | 10 | 10 | 0 | 0 | 40 s |
-| test_739_the_kernel_sees_averages | 5 | 5 | 0 | 0 | 2 s |
+| test_631_gemini_extensions_two | 7 | 7 | 0 | 0 | 3 s |
+| test_652_massive_positivity_the_turn | 17 | 17 | 0 | 0 | 69 s |
+| test_656_the_hurwitz_lattice | 8 | 8 | 0 | 0 | 8 s |
+| test_658_the_quarter_turn_of_the_budget | 10 | 10 | 0 | 0 | 2 s |
+| test_670_bunch_davies_is_the_measures_vacuum | 7 | 7 | 0 | 0 | 65 s |
+| test_700_the_overlap_on_the_hurwitz_lattice | 11 | 11 | 0 | 0 | 34 s |
+| test_735_the_cap_out_of_the_leafs_own_integral | 10 | 10 | 0 | 0 | 3 s |
+| test_736_the_cut_written_out | 9 | 9 | 0 | 0 | 72 s |
+| test_737_light_states_in_every_gauge_field | 13 | 13 | 0 | 0 | 719 s |
+| test_738_the_hidden_partners_energy | 10 | 10 | 0 | 0 | 73 s |
 | test_741_the_wall_in_the_commutator | 4 | 4 | 0 | 0 | 1 s |
+| test_781_o66_who_the_leaf_answers_to | 5 | 5 | 0 | 0 | 3 s |
+| test_782_o67_what_can_spoil_the_sign | 4 | 4 | 0 | 0 | 31 s |
+| test_783_gemini_row163_options | 5 | 5 | 0 | 0 | 1 s |
 
-Total: 145 checks, 0 failures.
+Total: 154 checks, 0 failures.
 
 ```
 ################ test_3021_ext8_unruh_rindler.py   (exit 0, 1 s)
@@ -62,7 +64,7 @@ P11 [exact] parallel copies: outward forever, inward to a focal point
   [PASS] k/(1 + dk) solves dk/dd = -k^2, positive for d > 0, divergent at d = -1/k; (1, 1/2, 1/3) focus first at -1
 P12 [exact] the nucleated leaf grows after continuation
   [PASS] x^2 + tau^2 = R^2 at tau = i t is r^2 - t^2 = R^2; dr/dt = 0 at nucleation, > 0 after, -> 1
-run time 0.4 s
+run time 0.7 s
 test_612: ALL PASS
 
 ################ test_622_advance_forced.py   (exit 0, 1 s)
@@ -81,7 +83,7 @@ test_612: ALL PASS
 
 ALL PASS
 
-################ test_631_gemini_extensions_two.py   (exit 0, 2 s)
+################ test_631_gemini_extensions_two.py   (exit 0, 3 s)
 [PASS] P1 I = eN: I^2 = -1, eI = N, NI = -e, ~I = -I; w = e dX = dl + dn I, w ~w = dl^2 + dn^2
 [PASS] P2 omega = theta T torsion-free; Gauss and Codazzi for b = theta T; A+ = 2 theta T flat, A- = 0; CS(A+) = 1   (CS(A+) = 1)
 [PASS] P3 Ric = s1 K - K^2, R = 2 s2, G = -adj K, tr(adj K K) = 3 det K; det(I + tK) = 1 + t s1 + t^2 s2 + t^3 s3; the unit sphere's collar is (pi^2/2)((1+d)^4 - 1)
@@ -92,7 +94,7 @@ ALL PASS
 
 ALL PASS
 
-################ test_652_massive_positivity_the_turn.py   (exit 0, 48 s)
+################ test_652_massive_positivity_the_turn.py   (exit 0, 69 s)
 PASS P1 K_{iOm}(mu e^u) is an eigenfunction of -d_u^2 + mu^2 e^{2u} with eigenvalue Om^2   (max rel err 3.14e-29)
 PASS P2 the full turn: (1/pi^2) int cosh(Om(pi-dth)) K K dOm = K0(mu d)/2pi (incl. dth = pi)   (max rel err 1.34e-15)
 PASS C1 [control] cosh(Om dth) in place of cosh(Om(pi - dth)) breaks the identity   (rel err 0.859)
@@ -112,7 +114,7 @@ PASS P7c reflection through de Sitter's reflection leaf is positive for every m 
 PASS C2 [control] the same well off the reflection leaf breaks positivity   (min/max eig -0.006)
 ALL PASS
 
-################ test_656_the_hurwitz_lattice.py   (exit 0, 5 s)
+################ test_656_the_hurwitz_lattice.py   (exit 0, 8 s)
 === test_656: the Hurwitz lattice ===
 [PASS] P1 W(B4) (384) and W(F4) (1152) contain the advance reflection, the quarter turn into the leaf and -I; W(F4) permutes the 24 Hurwitz units, a group under multiplication  --  |B4| = 384, |F4| = 1152, units permuted: True, closed: True
 [PASS] P2 invariant tensors: W(F4) has O(4)'s through rank 4 and only a symmetric extra at rank 6; W(B4) has a symmetric extra at rank 4 and non-symmetric extras at rank 6  --  F4: N2..N6 = 1,0,3,0,16, Sym4 1, Sym6 2; B4: N2,N4,N6 = 1,4,31, Sym4 2, Sym6 3; O(4) pairings rank 15/15
@@ -125,7 +127,7 @@ ALL PASS
 
 8 checks, 8 pass, 0 fail
 
-################ test_658_the_quarter_turn_of_the_budget.py   (exit 0, 1 s)
+################ test_658_the_quarter_turn_of_the_budget.py   (exit 0, 2 s)
 === test_658: the quarter turn of the budget ===
 [PASS] P1 the tilt continues to the rapidity: cos a = gamma, sin a = -i gamma beta, tan a = -i beta, |v| < 1  --  a = -i eta
 [PASS] P2 the unit circle continues to the unit hyperboloid, u.u = -1; the metric diag(1,1) becomes diag(-1,1)  --  u.u = -1, pulled back metric = [-1, 0, 0, 1]
@@ -140,7 +142,7 @@ ALL PASS
 
 10 checks, 10 pass, 0 fail
 
-################ test_670_bunch_davies_is_the_measures_vacuum.py   (exit 0, 41 s)
+################ test_670_bunch_davies_is_the_measures_vacuum.py   (exit 0, 65 s)
 [PASS] P1 G_E solves the S^4 equation off the diagonal (5 masses, 4 points each)   (max residual 3.87e-41)
 [PASS] P2 G_E -> 1/(4 pi^2 s^2) at short distance   (max |ratio - 1| 5.46e-9)
 [PASS] P3 G_E finite at the antipode Z = -1   (0.357569, 0.0139702, 0.00633257, 0.000786165, 2.18523e-5)
@@ -150,7 +152,7 @@ ALL PASS
 [PASS] P7 M^2 l^2 = 2 (m = 0, xi = 1/6): G_E = 1/(8 pi^2 l^2 (1 - Z)), the conformal vacuum   (max dev 1.14e-39)
 ALL PASS
 
-################ test_700_the_overlap_on_the_hurwitz_lattice.py   (exit 0, 20 s)
+################ test_700_the_overlap_on_the_hurwitz_lattice.py   (exit 0, 34 s)
 [PASS] P1: A hermitian; (A + sqrt2 C)^2 = (4r^2C^2 + 2|S|^2) I, so spec A = -sqrt2 C +/- sqrt(4r^2C^2 + 2|S|^2)
 [PASS] P2: crossing triangles: 1240 self-mirrored (-1/2, 0, 1/2), 0 others; scalar Hankel min/max = -6.7e-15
 [PASS] P3: (9/4)H_W^2 = f(x) identically: True; M0* = 0.588525872, double root at x = 1.205737 > 1
@@ -165,7 +167,7 @@ ALL PASS
 SUMMARY: 11/11 PASS
 OVERALL: PASS
 
-################ test_735_the_cap_out_of_the_leafs_own_integral.py   (exit 0, 2 s)
+################ test_735_the_cap_out_of_the_leafs_own_integral.py   (exit 0, 3 s)
 == 1. the determinant and its hidden fields, on any leaf
 PASS L1 the determinant is the local fields' over the hidden fields', for six leaves and gauge fields  | worst 2e-12; 16 poles against the exact sign function: 7e-06
 == 2. the leaf over one partner
@@ -192,7 +194,7 @@ PASS L9 but past the cap that sum's own leaf steps are not positive, whatever th
 PASS L10 the hidden fields' lightest state is o27's partner, at the pole s = 0, and the other poles' are heavier  | 0.362, 0.631, 1.103; then 0.6320, 0.6356, 0.6483
 10/10
 
-################ test_736_the_cut_written_out.py   (exit 0, 54 s)
+################ test_736_the_cut_written_out.py   (exit 0, 72 s)
 == 1. the cut
 PASS C1 only the unit along the advance jumps the cut
 PASS C2 the stops change nothing: the same determinant, for SU(3) fields from weak to wild  | 1e-12
@@ -209,7 +211,7 @@ PASS C8 with no hidden quantum at the cut the hidden fields' kernel is one side 
 PASS C9 one matter particle in a mirror-symmetric field: the overlap's has no wrong sign, one of the local form's heavy fields has. So the heavy matter quanta have to go as well, and they are over the same line (Step 2)  | overlap least +1e-03, +2e-03, +7e-03; heavy field -0.13, -0.07, -0.06
 9/9
 
-################ test_737_light_states_in_every_gauge_field.py   (exit 0, 437 s)
+################ test_737_light_states_in_every_gauge_field.py   (exit 0, 719 s)
 == 1. the bound, for every link field
 PASS B1 the closed form is the bound at mu = 1/4, and at the cap E = 3/8 it is positive for every M0 below 2.06  | 0.365 at 0.6, 0.265 at 1, 0.040 at 1.9
 PASS B2 and for complex levels too, whatever their imaginary part, for every M0 below 1.95
@@ -238,7 +240,7 @@ PASS R1 they exist: rough fields made by hand. None of the wall's own fields in 
 PASS R2 a hidden quantum under the cap still shows at the cap, so looking at E = 3/8 alone is enough
 13/13
 
-################ test_738_the_hidden_partners_energy.py   (exit 0, 40 s)
+################ test_738_the_hidden_partners_energy.py   (exit 0, 73 s)
 == 1. the light states, for every n
 PASS E1 both identities, for n = 1, 2, 3 and 8, in 40 fields, half of them rare; and the floor under the weight  | 2e-14; least margin 0.111
 PASS E2 so what crosses a step with energy up to the cap is positive at every n, and any limit of positive forms is positive  | least/largest -7e-15
@@ -269,18 +271,40 @@ PASS F3 for the quark doublet it is over the cap by 1.4 times at the foot and ov
 PASS F4 and it gives the lower edges of the window for all five particles
 10/10
 
-################ test_739_the_kernel_sees_averages.py   (exit 0, 2 s)
-PASS V1 in every state of definite energy, any mixture of equal energies included, the field's average share is >= 0 at every cell  | least 0e+00, over all 35 levels
-PASS V2 control: a mixture of different energies can borrow at a cell, so it is the definite energy that does it  | -0.07
-PASS V3 the kernel's lost stiffness is the average share, in a strongly nonlinear field that travels  | [-0.02   -0.0028 -0.0005] against [-0.0207 -0.0028 -0.0005]
-PASS V4 there, well past leading order, the averages away from the partner can dip a little below zero, by about two per cent in all, and the partner's own cell then holds more, not less  | on its cell 1.153 of 1.129, the others [-0.0207 -0.0028 -0.0005]
-PASS V5 so for the quark doublet in the middle of the window every state with a hidden partner is over the cap, wherever its shares lie within 2.2 steps  | 1.07 and 1.16 times the cap at the least; 3.1 and 3.3 with the energy at the partner
-5/5
-
 ################ test_741_the_wall_in_the_commutator.py   (exit 0, 1 s)
 PASS P1 the closed form of the walled Wightman function equals the mode integral  | max difference 9.8e-18
 PASS P2 the commutator's closed form holds, and at r = 2, t = 1, L = pi/2 it is -i/(6 pi^2)  | value -0.016887 i, -1/(6 pi^2) = -0.016887
 PASS P3 smeared at spacelike separation, the wall changes the commutator by less than any power of 1/(L s)  | |C_wall - C_inv| from 1.7e-07 (s = 2.0) to 1.6e-12 (s = 4.0); slope of its log in (L s)^2: -0.88
 PASS C1 control: at timelike separation the walled commutator is unsuppressed, far above the spacelike wall effect  | |C| = 1.55e-05 at T = 40 against 8.0e-10 at spacelike separation (s = 3)
 4/4
+
+################ test_781_o66_who_the_leaf_answers_to.py   (exit 0, 3 s)
+   share c   exact, spread over 1, 2, 3 places      average reading, 2 and 3 places
+   0.30      0.098 0.098 0.098      0.085 0.081
+   0.60      0.291 0.295 0.295      0.195 0.177
+   0.90      1.081 1.108 1.108      0.348 0.293
+   0.97      2.387 2.441 2.444      0.393 0.323
+PASS P1 spreading a partner over the leaf does not get it under the cap  | evenly spread (1/N at each place) and still at least the single-place energy 2.39 at c = 0.97
+   a cut on virtual energy: (c_e - c_gamma)/c = alpha/15 pi = 1.55e-04, the same at 3/8 as at any other height; bounds near 1e-15
+PASS P3 so the leaf may not take virtual quanta out  | over the bounds by 2e+11 (canon 109.4, C1 and test_656)
+PASS P4 a real pair is far over the cap where it is made, and deep inside its own horizon  | 2.9 caps, horizon 41 steps, 4.7 Planck masses; at mid-window 6.7 caps, 94 steps
+PASS P5 below the pair's threshold every level is real with positive weight, on every leaf and at every coupling tried  | lowest bad level sits -0.018 to -0.000 from the threshold
+PASS C1 control: a visible quantum above the threshold mixes with the bad pair and goes complex  | 40 complex levels
+5/5 pass
+
+################ test_782_o67_what_can_spoil_the_sign.py   (exit 0, 31 s)
+PASS P1 wrong-sign pairs out of the vacuum never destabilise it: the pair's level is 2 sqrt(e^2 + g^2)  | g=0.1: 2.0100, vacuum's norm 1.00; g=0.5: 2.2361, vacuum's norm 0.89; g=1.0: 2.8284, vacuum's norm 0.71; g=2.0: 4.4721, vacuum's norm 0.45
+PASS C1 control: with the right sign the same pairs do, at g = e
+PASS P2 the bound is broken by the leaf's size and nothing happens to the light levels  | 2 places: |B| 0.58 against 0.35, 3 light levels, all real and positive; 4 places: |B| 1.11 against 0.35, 5 light levels, all real and positive; 6 places: |B| 1.64 against 0.35, 7 light levels, all real and positive; 8 places: |B| 2.16 against 0.35, 9 light levels, all real and positive
+PASS P3 many light quanta over the threshold: levels go complex, by the quanta meeting at a point  | pair made in a fixed time: 9.0e-03 on 5, 5.0e-03 on 9, 2.6e-03 on 17, 1.4e-03 on 33, as N^-1.00; none if they never meet
+4/4 pass
+
+################ test_783_gemini_row163_options.py   (exit 0, 1 s)
+[PASS] C1 Vacuum local-energy fluctuations exceed the cap (operator cap shreds vacuum)   (1-dof SD=0.816 sigma (P>1s=0.103); 16-gluon SD=3.27 sigma (P>1s=0.349); Z^3 1-dof SD=0.452 > 0.375)
+[PASS] C2 Level attraction pulls negative-norm ghost strictly below bare 2E_1 (G'(z2) < 0); collision at 2b = d - a   (z1=0.1952 (G'=+0.949), ghost z2=1.0348 < 1.08 (G'=-18.57); at b=0.47 complex +-i*0.0684)
+[PASS] C3 Adamjan-Langer-Tretter: ||B|| < Delta/2 keeps all m light states real & positive below midpoint   (min Z=0.8947 >= 0.1900, Schur err=1.0e-15, ghosts pulled < E_thr: 10)
+[PASS] C4 Multi-particle crossing: 4 light particles (each 0.27 < 3/8, total 1.08) + eps=1e-6 to ghost pair -> complex   (eigs = 1.08 +- 1.0e-06i)
+[PASS] C5 o66 P5 diagnostic: negative-norm ghost sits strictly below bare thr (-0.018), while light band <0.70 is 100% real & positive   (lowest ghost shift = -0.0144 below thr=0.84; bad states <0.70: 0)
+
+SUMMARY: 5/5 checks passed.
 ```

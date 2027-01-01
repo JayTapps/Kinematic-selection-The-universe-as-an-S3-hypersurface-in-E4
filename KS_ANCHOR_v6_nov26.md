@@ -122,7 +122,8 @@ The programme summary (`PROGRAMME_SUMMARY_sep26.md`) gives them by topic with th
   no drift and $\det\mathbb M < 0$ everywhere for $a \ne 0$; collapsing dust tracked on the ladder (row 182) and stopped
   by the density cap with no singularity, the cap again from the leaf's shape alone (row 134); censorship under the cap; the hoop
   conjecture for a leaf at rest (row 25); Penrose on the closed leaf for any number of holes with convex edges (row 154); every stationary temperature from one Euclidean circumference law (row 179); Wald's
-  $TS = M/2$ and the static star's Komar charge; the Einstein–Rosen bridge as one smooth leaf, the Page curve turning at
+  $TS = M/2$ and the static star's Komar charge; a binary black hole as one leaf, its binding energy the angle between the holes' normals (row 71);
+  the Einstein–Rosen bridge as one smooth leaf, the Page curve turning at
   $\sqrt{\beta/(1+\beta)}\,M_0 = 0.796\,M_0$ (evaporation time $0.335\,\tau_{\rm GR}$ for a hole colder than
   every neutrino mass, $0.89$ for one ending today; the corrugon brings the information back and light alone never does), 't Hooft's brick wall at
   $\Lambda/2\pi$, evaporation ending at $M = 1/4\Lambda$ with no remnant, horizon shear freezing at $S = 1$ nat, and no
@@ -138,7 +139,7 @@ The programme summary (`PROGRAMME_SUMMARY_sep26.md`) gives them by topic with th
   CP violation of their own (row 211); for all interacting fields (Yang–Mills and QED) the wall is
   the 4D Hurwitz lattice at $1/\Lambda$ with no anisotropic operator through dimension 6 (first Lorentz violation
   $O((E/\Lambda)^4)$), leaving precision QED unchanged to $O(m^2/\Lambda^2)$, its overlap fermions reflection positive
-  along a Hurwitz unit, and after the gauge average with the leaf in the sum (row 163); closed-leaf neutrality forcing $N_cy_Q + y_L = 0$; Schrödinger's equation, the Born rule, the
+  along a Hurwitz unit, and with the leaf in the sum for every quantum up to $\tfrac38\Lambda$ in every gauge field, the wrong-sign partner virtual (row 163); closed-leaf neutrality forcing $N_cy_Q + y_L = 0$; Schrödinger's equation, the Born rule, the
   particle as the node, measurement as the conditional wavefunction with no collapse rate and no spontaneous radiation
   (row 26), Markov screening along the advance (row 167), multi-node superadditivity, no signalling, closed-leaf
   Diósi–Penrose energy and positive BMV entanglement from the leaf's history; Weil's explicit formula, trivial zeros as
@@ -180,9 +181,9 @@ Each of these failed and is in `RETRACTIONS_sep26.md`; none is carried anywhere.
   Cao–Hirsch–Inauen ($1/7$ at $n = 3$).
 - The selection result does not solve the general problem of isometrically embedding three-manifolds in $\mathbb R^4$.
   What MA and MB prove about the operator, and what the derivation proves about which physical leaves pass, is
-  stated at exactly the scope proved; the global bound $J \le 2\pi^2$ on $\mathcal U(S^3)$ (ledger row 187) and
-  quantitative almost-rigidity (row 78) are among the unsolved problems, and the manifold chart modulo
-  diffeomorphisms near the round metric is proved (rows 69, 185).
+  stated at exactly the scope proved; the global bound $J \le 2\pi^2$ on $\mathcal U_+(S^3)$ (ledger row 187) is proved for
+  every metric with a tight filling and has one step left, that the tightest filling exists and is $C^2$, and quantitative almost-rigidity at the linear rate (row 78), the criterion across a fold's seam (row 68)
+  and the manifold chart modulo diffeomorphisms near the round metric (rows 69, 185) are proved.
 - The referee burden left is mostly physics: whether the physical leaf is what the postulate says it is, and what
   sets the cutoff length.
 

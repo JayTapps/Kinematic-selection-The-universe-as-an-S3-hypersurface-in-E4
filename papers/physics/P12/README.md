@@ -9,7 +9,7 @@
 | path | what |
 |---|---|
 | `paper/P12.md`, `paper/P12.pdf`, `paper/P12_fig1.png` | the paper source, its PDF and its figure |
-| `scripts/` | tests 303, 322, 613, 653, 669 and 681, `p12_checks.py`, `p12_supernovae.py` and `p12_figure.py` |
+| `scripts/` | tests 303, 322, 613, 653, 669, 681 and 758, `p12_checks.py`, `p12_supernovae.py` and `p12_figure.py` |
 | `RUN_LOG.txt` | the output of the final run of every script under `python3 -I` (85 checks, 0 failures) |
 | `SUPERNOVA_LOG.txt` | the output of `p12_supernovae.py` with the public supernova data |
 | `README.md` | this file |

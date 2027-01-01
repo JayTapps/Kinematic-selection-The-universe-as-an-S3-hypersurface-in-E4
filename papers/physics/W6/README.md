@@ -9,7 +9,7 @@
 | path | what |
 |---|---|
 | `paper/W6.pdf`, `paper/W6.md` | the paper and its source |
-| `scripts/` | the verification scripts: tests 615 and 703 |
+| `scripts/` | the verification scripts: tests 615, 703, 794, 795 (Claude Opus 5.6) and 796 (Gemini) |
 | `RUN_LOG.txt` | the output of the final run of every script |
 | `README.md` | this file |
 

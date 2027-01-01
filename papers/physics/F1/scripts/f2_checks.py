@@ -32,6 +32,10 @@ stationary value over gamma of (sigma/2) sqrt(gamma) [gamma^{mn} g_mn - (n - 2)]
      source in E^4 and needs the zero-point curvature energy after the turn. The sum's curvature coefficient is computed on the
      round leaf and on S^2 x line. (Added 24 December.)
 
+  P14 [exact, n symbolic] At mu = 0, c = (n - 2) sigma/2, the integrand on gamma = lam delta is (sigma/2) n lam^(n/2 - 1), whose
+     derivative is positive for every lam > 0 and n >= 3: no flat stationary metric, and the solution sigma/mu of P3 runs off
+     as mu -> 0+. (Added 30 December, after Hexagon's note on Section 5.)
+
   C1 [control] c = sigma/2, c = -sigma/8 (ln Z, isotropic wall) and c = -3 sigma/8 (the entropy) leave a Planck-size mass at d = 3.
   C2 [control] A Fierz-Pauli mass has a different tensor and a jump: T T' enters with 1/3, not 1/2, however small the mass.
   C3 [control] Without the turn the curvature term has the repulsive sign, and no positive G fits.
@@ -229,6 +233,16 @@ check("P13 one sum gives both terms, with i for each bend, only at G Lambda^2 = 
       rate0 == 0 and rate1 == 0 and g_sol == [6 * sp.pi / L_**2] and sp.expand(gauss_R - kk) == 0
       and sp.simplify(need - (L_**2 / (24 * sp.pi**2)) * s2) == 0 and abs(c_round - 1) < 1e-4 and abs(c_cyl - 1) < 1e-4,
       f"curvature coefficient over Lambda^2/24 pi^2: {c_round:.6f} round, {c_cyl:.6f} on S^2 x line")
+
+nn, lm, sg = sp.symbols('n lambda sigma', positive=True)
+cc = (nn - 2) * sg / 2
+integ = sg / 2 * nn * lm**(nn / 2 - 1) + (cc - (nn - 2) / 2 * sg) * lm**(nn / 2)
+dint = sp.simplify(sp.diff(integ, lm))
+mu_ = sp.symbols('mu', positive=True)
+ok14 = sp.simplify(integ - sg / 2 * nn * lm**(nn / 2 - 1)) == 0 and all(sp.simplify(dint.subs(nn, k)) .is_positive for k in (3, 4, 5, 6, 7))
+check("P14 at mu = 0 no flat metric is stationary",
+      ok14 and sp.limit(sg / mu_, mu_, 0, '+') == sp.oo,
+      f"integrand (sigma/2) n lam^(n/2-1), derivative {dint}; sigma/mu -> oo as mu -> 0+")
 
 # ---------------------------------------------------------------- controls
 cm = {str(q): float(sp.sqrt(16 * sp.pi * sp.Rational(9, 4) * (1 - q))) for q in (sp.Rational(1, 2), -sp.Rational(1, 8), -sp.Rational(3, 8))}

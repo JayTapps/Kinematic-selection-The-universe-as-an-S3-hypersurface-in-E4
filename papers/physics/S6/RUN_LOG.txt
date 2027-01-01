@@ -1,22 +1,32 @@
-# S6 run log — final run, 2026-12-22
+# S6 run log — final run, 2026-12-29
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| test_3071_matrix_cols_9_to_13_expansion | 17 | 17 | 0 | 0 | 8 s |
-| test_3072_matrix_cols_9_13_baseline | 25 | 25 | 0 | 0 | 4 s |
-| test_3073_twistors_soap_bubbles | 27 | 27 | 0 | 0 | 6 s |
-| test_3102_s6_v2_checks | 7 | 7 | 0 | 0 | 1 s |
-| test_685_matrix_cols_9_13_remaining_cells | 6 | 6 | 0 | 0 | 1 s |
-| test_686_three_in_four | 10 | 10 | 0 | 0 | 1 s |
-| test_687_further_explore_independent_checks | 6 | 6 | 0 | 0 | 3 s |
-| test_688_d_star_tensor_ladder | 9 | 9 | 0 | 0 | 5 s |
+| test_3071_matrix_cols_9_to_13_expansion | 17 | 17 | 0 | 0 | 17 s |
+| test_3072_matrix_cols_9_13_baseline | 25 | 25 | 0 | 0 | 7 s |
+| test_3073_twistors_soap_bubbles | 27 | 27 | 0 | 0 | 11 s |
+| test_3102_s6_v2_checks | 7 | 7 | 0 | 0 | 3 s |
+| test_685_matrix_cols_9_13_remaining_cells | 6 | 6 | 0 | 0 | 4 s |
+| test_686_three_in_four | 10 | 10 | 0 | 0 | 2 s |
+| test_687_further_explore_independent_checks | 6 | 6 | 0 | 0 | 6 s |
+| test_688_d_star_tensor_ladder | 9 | 9 | 0 | 0 | 11 s |
+| test_745_the_ladder_and_the_continuum | 19 | 19 | 0 | 0 | 4 s |
+| test_746_instantons_as_moving_lumps | 16 | 16 | 0 | 0 | 3 s |
+| test_747_the_stretch_quantum_and_the_leafs_shape | 22 | 22 | 0 | 0 | 4 s |
+| test_748_light_as_transport | 13 | 13 | 0 | 0 | 2 s |
+| test_749_the_way_to_the_antipode | 14 | 14 | 0 | 0 | 1 s |
+| test_750_the_ladder_of_streamlines | 20 | 20 | 0 | 0 | 5 s |
+| test_751_the_end_of_evaporation_from_the_ladder | 10 | 10 | 0 | 0 | 2 s |
+| test_752_the_full_turns_bit_and_youngs_law | 10 | 10 | 0 | 0 | 1 s |
+| test_753_nodes_as_lines | 13 | 13 | 0 | 0 | 44 s |
+| test_754_absolute_curvature_is_a_four_charge_gas | 14 | 14 | 0 | 0 | 20 s |
 
-Total: 107 checks, 0 failures.
+Total: 258 checks, 0 failures.
 
 ```
-################ test_3071_matrix_cols_9_to_13_expansion.py   (exit 0, 8 s)
+################ test_3071_matrix_cols_9_to_13_expansion.py   (exit 0, 17 s)
 ================================================================================
 TEST 3071: COLUMNS 9-13 EXPANSION CELLS (EXACT SYMBOLIC & 55-DIGIT MPMATH)
 ================================================================================
@@ -41,7 +51,7 @@ TEST 3071: COLUMNS 9-13 EXPANSION CELLS (EXACT SYMBOLIC & 55-DIGIT MPMATH)
 SUMMARY: 17/17 PASS, 0 FAIL
 ================================================================================
 
-################ test_3072_matrix_cols_9_13_baseline.py   (exit 0, 4 s)
+################ test_3072_matrix_cols_9_13_baseline.py   (exit 0, 7 s)
 ==============================================================================
 VERIFICATION SUITE: WILD MIRRORS + COLUMNS 9-13 CELL EXPLORATION
 ==============================================================================
@@ -74,7 +84,7 @@ VERIFICATION SUITE: WILD MIRRORS + COLUMNS 9-13 CELL EXPLORATION
 SUMMARY: 25/25 PASS, 0 FAIL
 ==============================================================================
 
-################ test_3073_twistors_soap_bubbles.py   (exit 0, 6 s)
+################ test_3073_twistors_soap_bubbles.py   (exit 0, 11 s)
 ==============================================================================
 VERIFICATION SUITE: TWISTORS, CORRUGATED CR MATRICES, SOAP BUBBLES,
 HURWITZ D4 FOAM, ALL-HELICITY E4/E2 INFORMATION, EIBI-NMG, FLAMM & KERR
@@ -110,7 +120,7 @@ HURWITZ D4 FOAM, ALL-HELICITY E4/E2 INFORMATION, EIBI-NMG, FLAMM & KERR
 SUMMARY: 27/27 PASS, 0 FAIL
 ==============================================================================
 
-################ test_3102_s6_v2_checks.py   (exit 0, 1 s)
+################ test_3102_s6_v2_checks.py   (exit 0, 3 s)
 ========================================================================
 test_3102_s6_v2_checks.py
 ========================================================================
@@ -124,7 +134,7 @@ test_3102_s6_v2_checks.py
 ========================================================================
 SUMMARY: 7/7 PASS
 
-################ test_685_matrix_cols_9_13_remaining_cells.py   (exit 0, 1 s)
+################ test_685_matrix_cols_9_13_remaining_cells.py   (exit 0, 4 s)
 [PASS] P1 cell 24.12: nine modes at n = 3 share -(9/2) ln(1 - e^(-6u)) = (9/2) ln(1/6u) + O(u)   (limit of the difference 0)
 [PASS] P2 cell 13.12: tanh r = e^(-4 pi M omega) at beta = 8 pi M; pure at zero slope   (tanh r = exp(-4*pi*M*omega), w(0) = 0, tr rho^2 = 1)
 [PASS] P3 cells 31.9, 31.11: a Levi-flat direction exists iff the TT symbol has a characteristic covector   (2000/2000 agree; 485 definite T_1 with neither)
@@ -133,7 +143,7 @@ SUMMARY: 7/7 PASS
 [PASS] C1 [control] the draft's ln(1/2u) leaves a constant -(9/2) ln 3   (offset log(sqrt(3)/243))
 ALL PASS
 
-################ test_686_three_in_four.py   (exit 0, 1 s)
+################ test_686_three_in_four.py   (exit 0, 2 s)
 [PASS] P1 n(n+1)/2 = n^2(n^2-1)/12 only at n = 3; there adj(M)/sqrt(det M) = sign(det K) K with M = -G   (equal at [3]; max deviation 5.0e-14)
 [PASS] P2 G = -T_2(K) for n = 2..6; adj K = -G only at n = 3   (n=2: |G+T2| 9e-16, |adjK+G| 2.7e+00; n=3: |G+T2| 4e-15, |adjK+G| 8.9e-16; n=4: |G+T2| 1e-14, |adjK+G| 1.6e+01; n=5: |G+T2| 2e-14, |adjK+G| 3.6e+01; n=6: |G+T2| 2e-14, |adjK+G| 8.9e+01)
 [PASS] P3 sigma_2(K) dV = sigma_(n-2)(K^-1) dnu (n = 3..6); e_(n-2) additive only at n = 3   (pointwise max rel. dev 5.3e-16; additive at [3])
@@ -146,7 +156,7 @@ ALL PASS
 [PASS] C2 [control] Delta ln r = 2/r^2 in four dimensions; the 2-form star scales at D = 3, 5   (Delta ln r = 2/r**2)
 ALL PASS
 
-################ test_687_further_explore_independent_checks.py   (exit 0, 3 s)
+################ test_687_further_explore_independent_checks.py   (exit 0, 6 s)
 [PASS] P1 Doran leaf: d(phi~) is an eigen-1-form of M; d/d(phi~) is not an eigenvector  (M^ph_r=0, M^ph_x=0, M^ph_ph-lam=0, M^r_ph=0.0018121201, M^x_ph=-0.0036895780)
 [PASS] P2 DtN half-sum: R/6 - <q0> = (n-3)[|K^tf|^2/(4(n+2)) - R/(12n)] on ten cylinders; zero at n = 3  (S^1xR^1:-1/32, S^1xR^2:0, S^2xR^1:0, S^1xR^3:1/32, S^2xR^2:0, S^3xR^1:-3/32, S^2xR^3:2/105, S^3xR^2:-4/35, S^4xR^1:-12/35, S^3xR^0:0)
 [PASS] P3 Sol embeds in AdS_4(-1): <X,X> = -1, induced metric Sol, unit timelike normal, K = +-diag(sqrt2 e^-z, -sqrt2 e^z, 0)  (K diag = [-sqrt(2)*exp(-z), sqrt(2)*exp(z), 0])
@@ -155,7 +165,7 @@ ALL PASS
 [PASS] C1 control: dropping |K^tf|^2 from the prediction fails on a cylinder
 ALL PASS
 
-################ test_688_d_star_tensor_ladder.py   (exit 0, 5 s)
+################ test_688_d_star_tensor_ladder.py   (exit 0, 11 s)
 [PASS] P1 Q_d* (active sets) = numerical simplex maximum  (max deviation 2.81e-07)
 [PASS] P2 interior: Q_d* = L - (d-2)^2 R_eff (random vectors; symbolic at equal arms)
 [PASS] P3 d = 3: Q_3* = L - R_eff on every arm vector (OpenAI's tripod rate)
@@ -166,4 +176,195 @@ ALL PASS
 [PASS] C1 control: the resistor formula misses d^2/4 at d = 4  (12/(L-R) = 3.2000)
 [PASS] C2 control: L - (d-2) R_eff fails at d = 5
 9/9 checks passed
+
+################ test_745_the_ladder_and_the_continuum.py   (exit 0, 4 s)
+PASS P1a continuum - ignitions is d/dt ln E e^{tU}   1.67e-16
+PASS P1b kappa_{k+1} = -zeta(-k), k = 1..11   ['1/2', '1/12', '0', '-1/120', '0', '1/252', '0', '-1/240']
+PASS P1c the mean is the step's half, kappa_1 = 1/2 = -zeta(0)
+PASS P2a the cheapest of all plans costs 1/12 a rung   0.083281, grid value 0.083281
+PASS P2b with Brenier's cost |x-y|^2/2 that is 1/24, the hole's last entropy
+PASS P3 the leaf's 31/240 is half the cell's third moment minus its fourth cumulant   E[U^3] = 1/4, kappa_4 = -1/120
+PASS P4a the tip term is (1/12)(a - 1/a)   (a - 1)*(a + 1)/(12*a)
+PASS P4b the sum over harmonics itself, three angles   [('0.5', '-0.125'), ('1.5', '0.06944443'), ('3', '0.2222221')]
+PASS P4c it is cost(a) - cost(1/a), with cost(a) = a/12 a unit of frequency
+PASS P5a 1/6 nat for each horizon mode
+PASS P5b that is A/4G at G Lambda^2 = 6 pi
+PASS P5c M/T = -zeta(-1)(Lambda/kappa)^2 for every hole   1/12
+PASS P5d the horizon modes: sum_{l<n}(2l+1) = n^2
+PASS P5e at the end (r_h Lambda)^2 = 1/4: S = 1/24
+PASS P6 -zeta(-1, theta) = [(theta - 1/2)^2 - 1/12]/2   theta = 1: 1/8 - 1/24 = 1/12; theta = 1/2: -1/24
+PASS P7 the Hurwitz lattice costs 13/60 a site, the cubic one more   0.216667 against 0.235702 at the same density
+PASS C1 control: random rungs, the cost a rung grows with the length   8.2 at 50, 67.2 at 400
+PASS C2 control: a triangular cell gives 1/24 and -1/960, not zeta's
+PASS C3 control: no tip term on the smooth plane, and only there
+
+19/19 checks pass
+
+################ test_746_instantons_as_moving_lumps.py   (exit 0, 3 s)
+PASS P1a F^a_ml F^a_nl = e delta_mn for self-dual F, 3, 8 and 24 colours
+PASS P1b so |j|^2 <= e |a|^2, and F X attains it   largest of 9 random: 0.851
+PASS C1 control: one bare plane of field has stress and reaches 2
+PASS C2 control: mixed duality fails by the stress tensor, traceless and dual times antidual
+PASS P2a the two-instanton field is self-dual at its points: zero stress   1.35e-27
+PASS P2b d_t e = d_m (F^a_mn a^a_n) while both instantons move and change size   1.23e-25
+PASS P2c and |j|^2 <= e |a|^2 there   0.7797
+PASS P3a mass 1 and <|x|^2> = 2 s^2
+PASS P3b x -> X2 + (s2/s1)(x - X1) carries one to the other: W2^2 = |dX|^2 + 2(s2 - s1)^2
+PASS P3c the L2 metric over S is the same: |F X|^2 = e |X|^2 with X = 1 and X = x/s
+PASS P4 a gauge rotation's current has no divergence, and is not zero
+PASS P5a at the round point both are 4/5 of hyperbolic space, a quarter of Fisher's 16/5
+PASS P5b away from it the W2 speed, from the quantiles, is the L2 metric over S   ['0.8000/0.8000', '0.5609/0.5609', '0.2158/0.2157']
+PASS P5c a small instanton there is R^4's: 2 ds^2 along its size and dX^2 along its place   1.9958, 0.9997
+PASS P6 from the round point to a point: finite, and longer than the straight W2 distance   length 1.6853, W2 distance 1.6470, in radii of S^4
+PASS C3 control: Fisher's metric is a different one, its ratio to this runs to zero   ['0.2500', '0.1753', '0.0674', '0.0001']
+
+16/16 checks pass
+
+################ test_747_the_stretch_quantum_and_the_leafs_shape.py   (exit 0, 4 s)
+PASS P1a the two solutions are r^(n-1), r^(-n-1), and <|h_n|^2> = 16 pi G/(n a^2)
+PASS P1b the same from inverting a chain of leaves   2n x inverse = 1.000000, 1.000000
+PASS P2a M = 1 and J = 2 pi^2 at the round leaf
+PASS P2b J's second-order term on level 3 is -(1/16) P1 P3 = -9/2
+PASS P2c M's first variation there is -(n^2 - 1)h/2 = -4h
+PASS P3a P1 cancels: each mode lowers J by (pi G/a^2) P3
+PASS P3b Tr P3 up to level N is 240 C(N+3, 6)   N*(N - 2)*(N - 1)*(N + 1)*(N + 2)*(N + 3)/3
+PASS P4 with G Lambda^2 = 6 pi the coefficient is exactly 1
+PASS P5 the ripples in M reach size 1 at N^3 = Lambda a/2: <|dM|^2> = 4 N^6/(Lambda a)^2   4.0030
+PASS P6 the finite part, -191/252, from the unit cell's cumulants
+PASS P7a J's (mu+2)(mu+3) is massless x partially massless at D = 3; at D = 4 the rule gives Weyl gravity's (mu+2)(mu+4)
+PASS P7b along a finite lift J stays 2 pi^2: the lift is J's own gauge symmetry   ['19.73921', '19.73921', '19.73921']
+PASS P8a U = (a/32 pi G)<F, (P1 P3)^-1 F>
+PASS P8b heat: <|F_n|^2> -> 16 pi G (T/a) n^2 (n^2 - 1), and T/2 a mode in U
+PASS P8d the exact law at any temperature
+PASS P8c the mode's whole energy, w/2 + w/(e^{w/T} - 1), is twice U
+PASS P9a relative entropy of a wave at full swing is 2 nats a quantum, and 1 averaged over its phase
+PASS P9b it is the same read through F: F is invertible on TT, singular values n(n^2-1)/sqrt2 > 0
+PASS P10 the entropy shift is ln det(P3/sqrt2) = -14.0372 - 5 ln 2, with ten modes in the count, and ln det P3 = 3 zeta(3)/2 pi^2 - 4 ln 2 - 10 ln pi   count 10.0, ln det P3 = -14.03719684, shift -17.502933
+PASS C1 control: the static leaf's covariance doesn't cancel, and its trace is no polynomial   seventh difference 1.44e-03 against 0e+00
+PASS C2 control: a Gaussian wall leaves sqrt2
+PASS C3 control: the uniform lift leaves J alone, exactly
+
+22/22 checks pass
+
+################ test_748_light_as_transport.py   (exit 0, 2 s)
+PASS P1a T^2 = tau^2 1 and tau = 2|f+||f-|
+PASS P1b e + tau = (|f+| + |f-|)^2 bounds |F a|^2/|a|^2, and is reached
+PASS P2 the turn carries tau^2 to u^2 - |S|^2
+PASS P3 the budget: v^2 + (tau/u)^2 = 1, with v = 1 for a plane wave
+PASS P4 crossing beams move at cos(theta/2) and keep sin(theta/2)
+PASS P5a W2^2 of a small pattern is <(drho/rho)^2>/(n^2 - 1), so U = rho0 M W2^2/2 with M the background's total   ['1.0000', '0.9998', '1.0000', '0.9998']
+PASS P6 charge and opposite charge at the antipode: int |E| = q pi a = q W1
+PASS P7 the most a lift with slope at most 1 can couple to the pattern is W1   3.397133 = 3.397133
+PASS P8a cost = length: the energy is the distance, k = 1..4, and the cheapest pairing for three pairs   [1. 2. 3. 4.], 17.000000 = 17
+PASS P8b cost = square: the energy levels off, as Coulomb's does   [0.1664 0.2089 0.2228 0.2276]
+PASS C1 control: one bare charge on a closed leaf has no field
+PASS C2 control: the identity holds in three and four dimensions and fails in five
+PASS C3 control: a photon with mass breaks it
+
+13/13 checks pass
+
+################ test_749_the_way_to_the_antipode.py   (exit 0, 1 s)
+PASS P1 Hopf flows: A^2 = -1, one speed everywhere, great circles, volume kept, and exp(pi A) = -1
+PASS P2 the volume stays fixed for all t only if trace = 0 and determinant = 1
+PASS P3 A^2 = -|p|^2 - |q|^2 + 2 L_p R_q, and the nine L_iR_j are independent of 1: so p = 0 or q = 0
+PASS P4 one left and one right through each point and direction; m(m-1) - (2m-2) = (m-1)(m-2) on S^{2m-1}
+PASS P5a the lifts cover the flows and end on gamma5 for one hand, -gamma5 for the other, whichever flow is used   [1, 1, 1, 1, -1, -1, -1, -1]
+PASS P5b out by one hand and back by the other is a full turn, -1; out and back by the same hand is nothing
+PASS P6a both nodes arrive swapped, each frame turned through t about its motion, + for one hand and - for the other
+PASS P6b spin 1/2: parallel transport -1, twist -1, so the Hopf swap acts as +1 and its phase is eps alone, either hand
+PASS P7 the cheapest plan is a relabelling, N = 2 to 5   ['2.77261', '0.66631', '1.15503', '1.58940']
+PASS P8 Fermi pressure is convex along three transports   ['1.3e-03', '3.1e-03', '2.4e-03']
+PASS P9 trace 0 and determinant 1 mean r^2 = 1 + p^2 + q^2, so the turning never reaches zero
+PASS C1 control: a half turn in one plane leaves half the leaf where it was
+PASS C2 control: speeds (1, 3) get there at 5 times the action
+PASS C3 control: the half turn in one plane swaps its nodes with no twist and leaves -1 from the spin
+
+14/14 checks pass
+
+################ test_750_the_ladder_of_streamlines.py   (exit 0, 5 s)
+PASS P1 linking number = p q = T^2 (v . curl v)/8 pi^2, at two speeds   {(1, 1): '1.000', (1, 2): '2.000', (2, 3): '6.000'}
+PASS C2 control: two unlinked circles give 0
+PASS P2 after one period a spinor carried by the flow is multiplied by (-1)^(1 + Lk)   {(1, 1): 1, (1, -1): 1, (1, 2): -1, (1, 3): 1, (2, 3): -1, (3, 5): 1, (2, -5): -1}
+PASS P3 the swap's phase with eps = (-1)^{2s} is (-1)^{2s Lk}
+PASS C4 control: an axis circle at speed 1 gives the sign, one at speed 2 or more does not   {(1, 1): 0.0, (1, -1): 0.0, (1, 2): 0.0, (1, 3): 0.0, (2, 3): 1.0, (3, 5): 0.866, (2, -5): 1.0}
+PASS C5 control: parallel transport round a Hopf circle gives -1, the flow gives +1
+PASS P4a the left rotations have curl 2 and the right ones -2 (or the mirror)   2
+PASS P4b every sum of rotations is steady: v x curl v is a gradient, so nothing drives it
+PASS P5a the next level is curl 3, eight of each hand, and it strains   {3: 8, 0: 4}
+PASS P5b mixed with a rotation it is not steady
+PASS C3 control: on its own it is steady
+PASS P5c the order: sqrt3 < 2 < sqrt8 < 3
+PASS P6 helicity density 2(|p|^2 - |q|^2), the same everywhere; zero for a turn in one plane, which has Lk = 0
+PASS P7a a set of n1 + n2 streamline quanta is a harmonic of level n = n1 + n2 + 1: sqrt(-Delta + 1) = n
+PASS P7b n states a level, and n left times n right is the leaf's n^2
+PASS P7d among the spheres S^{2m-1} only the leaf has (harmonics) = (streamline states)^2 and zero point m/2 = shift m - 1
+PASS P7c the zero point is 1 = (1 + Lk)/2 = R/6
+PASS P8 round leaf: mean -1, then the unit cell's cumulants 1/12, 0, -1/120   ['-0.99976', '0.08333', '0.00000', '-0.00833']
+PASS P9 variance: (1,2) 1/12; (1,3/2) 1/48; golden ratio, none   0.08333, 0.02083, 1.2e-07
+PASS C1 control: the mean is -(a + b)/2 each time   ['-0.9998', '-1.4995', '-1.2496', '-1.3086']
+
+20/20 checks pass
+
+################ test_751_the_end_of_evaporation_from_the_ladder.py   (exit 0, 2 s)
+PASS P1 counting modes under the step: G Lambda^2 = 6 pi and S = (1/6)(r_h Lambda)^2 = A/4G
+PASS C1 control: half ln det with a proper-time cutoff gives 12 pi and 1/12, and A/4G as well
+PASS P2 counting modes on cones: what is left at the tip is (1/12)(a - 1/a)   {1.0: (np.float64(-0.0), 0.0), 2.0: (np.float64(0.125), 0.125), 3.0: (np.float64(0.2222), 0.2222)}
+PASS P3a the leaf's two sums: sum n^3 = (sum n)^2 at every N
+PASS P3b M_end/T_end = (1/12)(sum n)/sqrt(sum n^3) = 1/12 for N = 1, 2, 3, 10, 1000
+PASS P4 sigma G^2 = (9/2) M1/M0^2 = (9/4) sum n^3/(sum n)^2 = 9/4
+PASS P5 the unit cell: E[U^3] = 1/4 = E[U]^2
+PASS P6 the step is the only positive weight: given 1, ..., 1 up to n - 1, the next is 1
+PASS C2 control: other walls miss it   (sqrt(2)/2, sqrt(5)/3)
+PASS C3 control: in four and five dimensions the pair fails
+
+10/10 checks pass
+
+################ test_752_the_full_turns_bit_and_youngs_law.py   (exit 0, 1 s)
+PASS P1 no antisymmetric state gets below ln N, and a Slater state sits on it   {2: (np.float64(0.9789), np.float64(0.6931)), 3: (np.float64(1.4609), np.float64(1.0986))}
+PASS C1 control: bosons reach 0
+PASS P2 filled shells N = 1, 5, 14: entropy ln N exactly, the least a spectrum capped at 1/N allows
+PASS P3 usable entanglement of N shared fermions: N - 1 bits   [0. 1. 2. 3. 4. 5.]
+PASS C2 control: for a pair of even modes the full turn is 1 and the whole bit stays
+PASS P4 [r'] = -4 pi G r s from R = 16 pi G rho (R = 6 on the unit S^3)
+PASS P5 cos(theta) = sqrt(f) on the leaf, so the mirrored leaf has cos(theta) = -2 pi G r s, and s = 0 is 90 degrees
+PASS P6 a ceiling layer one cutoff thick needs cos(theta) = (3/2) Lambda r inside, more than 1 past Lambda r = 2/3   3*Lambda*r/2
+PASS P7 the neck's shape reads the density at the horizon
+PASS C3 control: a soap-film neck needs rho_h = -rhobar
+
+10/10 checks pass
+
+################ test_753_nodes_as_lines.py   (exit 0, 44 s)
+PASS P1 the determinant of two nodes' lines is |x - y|^2
+PASS P2 Om(L_x) = |x|^2 - 1, and Om is nondegenerate
+PASS P3 six points on one leaf: determinant zero; one moved off: not
+PASS P4 five fermions' ground state vanishes when the nodes share a 2-sphere
+PASS C3 control: generic nodes: it does not
+PASS P5 the reflected covariance is 1/det(1 - X Y*)
+PASS P6 first coefficient to fail: lam(lam - 1)/2, negative just for 0 < lam < 1   (lambda*(lambda - 1)/2, lambda*(lambda - 1)*(lambda + 1)/3, lambda**2*(lambda - 1)*(lambda + 1)/12)
+PASS P7 at lam = 1 every extra exponential is zero, r^l alone for harmonic l
+PASS C1 control: lam = 1/2 is not positive, 1, 3/2 and 2 are   {0.5: '-4.2e-02', 1: '1.1e-02', 1.5: '3.4e-02', 2: '6.0e-02'}
+PASS C2 control: one harmonic's correlation multiplies along the advance at lam = 1 and not at 2
+PASS P8 fibre average (2/3)|T traceless|^2 in E^4: zero only for a tension
+PASS C4 control: (rho + p)^2/2, so radiation and dust fail in E^4; on the leaf every pressure passes
+PASS P9 the fibre mean of tau = V.T1(K).V/4 is H/6, so Dp = sigma H = 6 sigma <tau>
+
+13/13 checks pass
+
+################ test_754_absolute_curvature_is_a_four_charge_gas.py   (exit 0, 20 s)
+PASS P1 det K dV = det(I + pp - H)/(1 + p^2)^2 dsigma on a generic leaf   2.52654027
+PASS P2 slope s^2, off-diagonal b, cross b + s^2, diagonal 3b + s^2, slope and shape independent   [ 0.0537  0.0888  0.143   0.3202 -0.    ] against [0.0537 0.0887 0.1424 0.3198 0.    ]
+PASS C1 control: b has no part from the dilation or the translations
+PASS P3 div(p/(1 + p^2)) = (3 + p^2)/(1 + p^2)^2, so the signed mean is 1 at every roughness
+PASS P3 the same on simulated leaves   0.9995 +- 0.0022
+PASS C3 control: a shift of variance b alone gives the wrong degree   0.5921
+PASS P4 four charges give D(x) (exact), and D(x) is E|det(x - G)| (sampled)   [3.38514, 4.2317, 12.6429]
+PASS C2 control: complex (beta = 2) charges miss D(1)   2.763 against 4.232
+PASS P5 absolute curvature of simulated closed leaves / 2 pi^2, against the formula   1.0489 +- 0.0022 against 1.0480
+PASS P5 where the leaf is level (slope and shape are independent): four charges, no tilt   1.2289 +- 0.0026 against 1.2290
+PASS P6 from E^4: signed total 1, absolute total more   1.000000000000, 3.0472
+PASS P7 log of the excess falls as -1/(2(3b + s^2)), here -1/8b   [-0.1346, -0.1303]
+PASS P8 four charges reproduce the peak count of a smooth field   4.453036
+PASS P8 at the wall s^2 -> 1/3, b -> (2/45)(Lambda a)^2, and each direction is faced 0.0150 (Lambda a)^3 times   0.01504; at Lambda a = 150, 0.01536
+
+14/14 checks pass
 ```

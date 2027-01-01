@@ -10,7 +10,7 @@
 |---|---|
 | `paper/S7.pdf`, `paper/S7.md` | the paper and its source |
 | `paper/figure1.pdf`, `paper/figure1.png` | Figure 1, drawn by `figure.py` |
-| `scripts/` | the verification scripts: `s7_checks.py` and tests 659, 686, 687, 695, 696 and 697 |
+| `scripts/` | the verification scripts: `s7_checks.py` and tests 659, 686, 687, 695, 696, 697 and 793 |
 | `RUN_LOG.txt` | the output of the final run of every script |
 | `README.md` | this file |
 

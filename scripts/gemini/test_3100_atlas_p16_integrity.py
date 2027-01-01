@@ -37,7 +37,7 @@ S6_DEPOSITED = {  # sha256 of S6 version 1.2's supplement (as deposited)
 
 CLAIMS = [
     ("P1", "S6_bundle/supplement holds the working P16.md and atlas_13col.html, or S6 version 1.2's as deposited, byte for byte"),
-    ("P2", "Embedded atlas DATA matches graph_13col.json with 481 cells (480 filled, one blank, 36.5; 29 December)"),
+    ("P2", "Embedded atlas DATA matches graph_13col.json with 481 cells, all filled, 36.5 the last (checked, test_754; 29 December)"),
     ("P3", "Zero row refs > 37 and zero bogus split 3-digit ledger row refs in DATA and P16.md"),
     ("P4", "Zero theorem-number cell refs (11.2->32.3/32.4, 34.1->7.8/7.9) in DATA and P16.md compositions"),
     ("P5", "Zero false-positive hubs (steiner on W2, n_6pi on 16pi, n_m5 on -5, n_bern on Bernoulli pressure, Q on 14.2/19.12, n_sb on 10.6)"),
@@ -187,7 +187,7 @@ def main():
     )
     check(
         "P2",
-        core_match and len(graph_data["cells"]) == 481 and filled == 480 and blanks_1_8 == 1 and blanks_9_13 == 0 and cells_map["36.5"]["evidence"] == "blank",
+        core_match and len(graph_data["cells"]) == 481 and filled == 481 and blanks_1_8 == 0 and blanks_9_13 == 0 and cells_map["36.5"]["evidence"] == "checked",
         f"core_match={core_match}, cells={len(graph_data['cells'])}, filled={filled}, "
         f"blanks=({blanks_1_8}+{blanks_9_13})",
     )

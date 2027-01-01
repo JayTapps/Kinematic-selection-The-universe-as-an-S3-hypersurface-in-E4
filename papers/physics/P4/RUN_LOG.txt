@@ -1,19 +1,20 @@
-# P4 run log — final run, 2026-12-28
+# P4 run log — final run, 2026-12-29
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| p4_checks | 12 | 12 | 0 | 0 | 95 s |
-| test_277_monopole_exclusion_vs_ym_winding | 5 | 5 | 0 | 0 | 2 s |
+| p4_checks | 12 | 12 | 0 | 0 | 173 s |
+| test_277_monopole_exclusion_vs_ym_winding | 5 | 5 | 0 | 0 | 3 s |
 | test_285_instanton_anomaly_sign | 7 | 7 | 0 | 0 | 1 s |
-| test_3075_strong_cp_and_instanton_floor | 12 | 12 | 0 | 0 | 18 s |
-| test_700_the_overlap_on_the_hurwitz_lattice | 11 | 11 | 0 | 0 | 21 s |
+| test_3075_strong_cp_and_instanton_floor | 12 | 12 | 0 | 0 | 31 s |
+| test_700_the_overlap_on_the_hurwitz_lattice | 11 | 11 | 0 | 0 | 39 s |
+| test_776_the_walls_smallest_instanton | 6 | 6 | 0 | 0 | 406 s |
 
-Total: 47 checks, 0 failures.
+Total: 53 checks, 0 failures.
 
 ```
-################ p4_checks.py   (exit 0, 95 s)
+################ p4_checks.py   (exit 0, 173 s)
 PASS P1 CS of the identity map is one unit  CS = -1
 PASS C1 the first draft's formula gives half a unit  1/2
 PASS P2 weight = positive x exp(i arg det M x index), at finite cutoff  200 cases, indices [-2, -1, 0, 1, 2], largest error 3e-15
@@ -29,7 +30,7 @@ PASS P6 numbers  theta-bar < 1.22e-10; 1e-16 gives 1.5e-32 e cm; action 343; flo
 
 p4_checks: 12/12 pass
 
-################ test_277_monopole_exclusion_vs_ym_winding.py   (exit 0, 2 s)
+################ test_277_monopole_exclusion_vs_ym_winding.py   (exit 0, 3 s)
 [PASS] P1 [E4] div(curl A) = 0 identically
 [PASS] P2 [E4] north patch: (1 - cos)^2/sin^2 = tan^2(theta/2), singular at theta = pi
 [PASS] P2 [E4] south patch: (1 + cos)^2/sin^2 = cot^2(theta/2), zero at theta = pi
@@ -49,7 +50,7 @@ test_277: ALL PASS
 
 test_285: ALL PASS
 
-################ test_3075_strong_cp_and_instanton_floor.py   (exit 0, 18 s)
+################ test_3075_strong_cp_and_instanton_floor.py   (exit 0, 31 s)
 ================================================================================
 TEST 3075: STRONG CP, NO FUNDAMENTAL AXION, WEAK CP, AND INSTANTON FLOOR (P4)
 ================================================================================
@@ -69,7 +70,7 @@ TEST 3075: STRONG CP, NO FUNDAMENTAL AXION, WEAK CP, AND INSTANTON FLOOR (P4)
 test_3075: ALL PASS (12/12 checks)
 ================================================================================
 
-################ test_700_the_overlap_on_the_hurwitz_lattice.py   (exit 0, 21 s)
+################ test_700_the_overlap_on_the_hurwitz_lattice.py   (exit 0, 39 s)
 [PASS] P1: A hermitian; (A + sqrt2 C)^2 = (4r^2C^2 + 2|S|^2) I, so spec A = -sqrt2 C +/- sqrt(4r^2C^2 + 2|S|^2)
 [PASS] P2: crossing triangles: 1240 self-mirrored (-1/2, 0, 1/2), 0 others; scalar Hankel min/max = -6.7e-15
 [PASS] P3: (9/4)H_W^2 = f(x) identically: True; M0* = 0.588525872, double root at x = 1.205737 > 1
@@ -83,4 +84,14 @@ test_3075: ALL PASS (12/12 checks)
 [PASS] C3: 24-unit Wilson free: min = -2.355e-02; overlap M0 = 0.9, g = 0.3: min = -1.074e-04
 SUMMARY: 11/11 PASS
 OVERALL: PASS
+
+################ test_776_the_walls_smallest_instanton.py   (exit 0, 406 s)
+PASS P1 the lattice field: unit quaternions and H Hermitian  |link| - 1 <= 2e-15; |H - H^+| <= 0e+00; the tail at the box's edge: links within 0.215 of 1
+PASS P2 winding one on the wall's lattice: instanton +1, anti-instanton -1, either boundary condition  antiperiodic +1, -1; periodic +1, -1
+PASS P3 the threshold: index 0 below rho_c and 1 above, rho_c falling as M0 rises  M0 = 1.0: rho_c in (1.125, 1.150); M0 = 1.5: rho_c in (0.850, 0.875); M0 = 1.94: rho_c in (0.750, 0.800)
+PASS P4 the centre: site, deep hole and generic thresholds at M0 = 1.94 agree within 0.1  site: (0.675, 0.700); hole: (0.750, 0.800); generic: (0.750, 0.800); floor at M0 = 1.94: 0.675
+PASS C1 control: a rho = 0.3 instanton and the free field have index 0 across the window  [0, 0, 0, 0, 0]
+PASS P5 the larger box (side 5): the M0 = 1.94 bracket holds; lower in the window the count comes at smaller sizes than side 4 allows  M0 = 1.94: index 0 at rho = 0.730, 1 at 0.820; M0 = 1.0, rho = 1.10: 1; M0 = 0.7, rho = 1.5: 1
+
+6/6 checks pass  (406 s)
 ```

@@ -19,6 +19,13 @@ import KS.MA.Chiral
 import KS.MA.Symbol
 import KS.MA.Shells
 import KS.MA.SymbolProlong
+import KS.Constants.Zeta
+import KS.Constants.LastBit
+import KS.Constants.Tension
+import KS.Constants.FisherLadder
+import KS.Constants.S3Volume
+import KS.Constants.ZetaTT
+import KS.Spectra.S3
 
 -- G-41: Proved MB (v5.2) Tier-1 & Tier-2 theorems (13 active challenges, 28 theorems)
 #print axioms KS.Challenge.mb_prop515_diagonal_eigenvalues
@@ -114,3 +121,41 @@ import KS.MA.SymbolProlong
 #print axioms KS.Challenge.ma_theoremC2_rank5
 #print axioms KS.Challenge.ma_theoremC3_ker_eq_immersions
 #print axioms KS.Challenge.ma_theoremC3_cartan_test
+
+-- G-44 Item 1: Proved constants and counts (8 active challenges, 36 theorems)
+#print axioms KS.Challenge.ks_riemannZeta_neg_one
+#print axioms KS.Challenge.ks_riemannZeta_neg_one_re
+#print axioms KS.Challenge.ks_ceiling_family_entropy_zeta
+#print axioms KS.Challenge.ks_charged_ceiling_entropy
+#print axioms KS.Challenge.ks_evaporation_end_ratio
+#print axioms KS.Challenge.ks_last_bit_entropy
+#print axioms KS.Challenge.ks_last_bit_mass_ratio
+#print axioms KS.Challenge.ks_last_bit_bits_bounds
+#print axioms KS.Challenge.ks_tension_planck_units
+#print axioms KS.Challenge.ks_tension_general_units
+#print axioms KS.Challenge.ks_tension_forces_G_Lambda_sq
+#print axioms KS.Challenge.ks_tension_wall_moments
+#print axioms KS.Challenge.ks_fisher_ladder_sq_iff
+#print axioms KS.Challenge.ks_fisher_ladder_product_iff
+#print axioms KS.Challenge.ks_fisher_ladder_pullback_iff
+#print axioms KS.Challenge.ks_fisher_metric_origin_values
+#print axioms KS.Challenge.ks_fisher_ladder_first_five
+#print axioms KS.Challenge.ks_homog_poly_count_four
+#print axioms KS.Challenge.ks_s3_scalar_count_identity
+#print axioms KS.Challenge.ks_s3_scalar_eigenvalue
+#print axioms KS.Challenge.ks_homog_poly_finrank_four
+#print axioms KS.Challenge.ks_harmonic_poly_finrank_four
+#print axioms KS.Challenge.ks_s3_tt_count_chiral_split
+#print axioms KS.Challenge.ks_s3_tt_pos_iff
+#print axioms KS.Challenge.ks_s3_tt_york_balance
+#print axioms KS.Challenge.ks_s3_tt_first_values
+#print axioms KS.Challenge.ks_s3_tt_shell_sum
+#print axioms KS.Challenge.ks_b4_volume
+#print axioms KS.Challenge.ks_b4_volume_toReal
+#print axioms KS.Challenge.ks_s3_volume_hasDerivAt
+#print axioms KS.Challenge.ks_s3_volume_unit
+#print axioms KS.Challenge.ks_riemannZeta_zero
+#print axioms KS.Challenge.ks_riemannZeta_neg_two
+#print axioms KS.Challenge.ks_zeta_TT_zero
+#print axioms KS.Challenge.ks_zeta_TT_zero_re
+#print axioms KS.Challenge.ks_dim_so41

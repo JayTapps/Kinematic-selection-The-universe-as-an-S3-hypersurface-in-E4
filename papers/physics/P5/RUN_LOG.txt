@@ -1,22 +1,23 @@
-# P5 run log — final run, 2026-12-28
+# P5 run log — final run, 2026-12-29
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| p5_checks | 15 | 15 | 0 | 0 | 63 s |
-| test_3027_ext14_neutrino_budget_row74 | 12 | 12 | 0 | 0 | 3 s |
+| p5_checks | 15 | 15 | 0 | 0 | 107 s |
+| test_3027_ext14_neutrino_budget_row74 | 12 | 12 | 0 | 0 | 6 s |
 | test_3088_neutrinos_budget_focusing_closed_window | 8 | 8 | 0 | 0 | 1 s |
-| test_322_ks_cosmology_refit | 6 | 6 | 0 | 0 | 21 s |
-| test_656_the_hurwitz_lattice | 8 | 8 | 0 | 0 | 5 s |
-| test_657_fermions_on_the_hurwitz_lattice | 6 | 6 | 0 | 0 | 3 s |
-| test_658_the_quarter_turn_of_the_budget | 10 | 10 | 0 | 0 | 1 s |
-| test_700_the_overlap_on_the_hurwitz_lattice | 11 | 11 | 0 | 0 | 22 s |
+| test_322_ks_cosmology_refit | 6 | 6 | 0 | 0 | 48 s |
+| test_656_the_hurwitz_lattice | 8 | 8 | 0 | 0 | 10 s |
+| test_657_fermions_on_the_hurwitz_lattice | 6 | 6 | 0 | 0 | 6 s |
+| test_658_the_quarter_turn_of_the_budget | 10 | 10 | 0 | 0 | 3 s |
+| test_700_the_overlap_on_the_hurwitz_lattice | 11 | 11 | 0 | 0 | 37 s |
+| test_775_heavy_partners_flavoured_and_summed | 7 | 7 | 0 | 0 | 45 s |
 
-Total: 76 checks, 0 failures.
+Total: 83 checks, 0 failures.
 
 ```
-################ p5_checks.py   (exit 0, 63 s)
+################ p5_checks.py   (exit 0, 107 s)
 PASS P1 the E^4 kernel at fixed energy is exp(-kappa L)/(4 pi L); turned, its phase is pL = -m tau + E t  largest error 2e-13
 PASS C1 the proper-time term alone gives twice the leading phase
 PASS P2 one affine length: star, uniform star, universe  star 0.7579 of R, centre F = 0.662; universe 0.5273 c/H0, closed at Omega_k = -0.002: 0.5276
@@ -35,7 +36,7 @@ PASS P11 closed Friedmann is conformally flat; a fixed length on the leaf subten
 
 p5_checks: 15/15 pass
 
-################ test_3027_ext14_neutrino_budget_row74.py   (exit 0, 3 s)
+################ test_3027_ext14_neutrino_budget_row74.py   (exit 0, 6 s)
 === Part 1: Four-Speed Budget Oscillation Phase (§2 & §47), Factor-of-2, & Decoherence ===
 [PASS] P1 Four-speed budget phase cancellation, wave-packet overlap e^-1, & NuFIT 6.0 mass sums   (series=[Fraction(1, 1), Fraction(-1, 2), Fraction(-1, 8), Fraction(-1, 16)], rel_std=6.60e-08, ov_err=4.44e-16, NO_min=0.0588 eV, IO_min=0.0989 eV)
 [PASS] C1 [control] Omitting arrival-time lag +E(t2-t1) gives 2x wrong oscillation phase   (dphi_clock / dphi_std = 2.000000 (factor-of-2 error), exact_diff = -1105/3)
@@ -72,7 +73,7 @@ ALL PASS
 
 SUMMARY: 8/8 checks passed.
 
-################ test_322_ks_cosmology_refit.py   (exit 0, 21 s)
+################ test_322_ks_cosmology_refit.py   (exit 0, 48 s)
 P1  the pipeline
   [PASS] r_d ~ 147 Mpc, z_* ~ 1090; flat LCDM fit to DESI+CMB in range  -- r_d = 147.06, z_* = 1091.9; Omega_m = 0.3031, H0 = 68.66, chi2 = 13.63
 P2  DESI's preference for w0waCDM
@@ -85,7 +86,7 @@ P3-P6  the KS window
 
 test_322: ALL PASS
 
-################ test_656_the_hurwitz_lattice.py   (exit 0, 5 s)
+################ test_656_the_hurwitz_lattice.py   (exit 0, 10 s)
 === test_656: the Hurwitz lattice ===
 [PASS] P1 W(B4) (384) and W(F4) (1152) contain the advance reflection, the quarter turn into the leaf and -I; W(F4) permutes the 24 Hurwitz units, a group under multiplication  --  |B4| = 384, |F4| = 1152, units permuted: True, closed: True
 [PASS] P2 invariant tensors: W(F4) has O(4)'s through rank 4 and only a symmetric extra at rank 6; W(B4) has a symmetric extra at rank 4 and non-symmetric extras at rank 6  --  F4: N2..N6 = 1,0,3,0,16, Sym4 1, Sym6 2; B4: N2,N4,N6 = 1,4,31, Sym4 2, Sym6 3; O(4) pairings rank 15/15
@@ -98,7 +99,7 @@ test_322: ALL PASS
 
 8 checks, 8 pass, 0 fail
 
-################ test_657_fermions_on_the_hurwitz_lattice.py   (exit 0, 3 s)
+################ test_657_fermions_on_the_hurwitz_lattice.py   (exit 0, 6 s)
 === test_657: fermions on the Hurwitz lattice ===
 [PASS] P1 calibration: Wilson's hypercubic action at r = 1 is reflection positive, link and open-site  --  link violation 6.5e-16, site 4.8e-16
 [PASS] C1 [control] the opposite reflection sign makes the calibrated form negative  --  violation 1.44
@@ -109,7 +110,7 @@ test_322: ALL PASS
 
 6 checks, 6 pass, 0 fail
 
-################ test_658_the_quarter_turn_of_the_budget.py   (exit 0, 1 s)
+################ test_658_the_quarter_turn_of_the_budget.py   (exit 0, 3 s)
 === test_658: the quarter turn of the budget ===
 [PASS] P1 the tilt continues to the rapidity: cos a = gamma, sin a = -i gamma beta, tan a = -i beta, |v| < 1  --  a = -i eta
 [PASS] P2 the unit circle continues to the unit hyperboloid, u.u = -1; the metric diag(1,1) becomes diag(-1,1)  --  u.u = -1, pulled back metric = [-1, 0, 0, 1]
@@ -124,7 +125,7 @@ test_322: ALL PASS
 
 10 checks, 10 pass, 0 fail
 
-################ test_700_the_overlap_on_the_hurwitz_lattice.py   (exit 0, 22 s)
+################ test_700_the_overlap_on_the_hurwitz_lattice.py   (exit 0, 37 s)
 [PASS] P1: A hermitian; (A + sqrt2 C)^2 = (4r^2C^2 + 2|S|^2) I, so spec A = -sqrt2 C +/- sqrt(4r^2C^2 + 2|S|^2)
 [PASS] P2: crossing triangles: 1240 self-mirrored (-1/2, 0, 1/2), 0 others; scalar Hankel min/max = -6.7e-15
 [PASS] P3: (9/4)H_W^2 = f(x) identically: True; M0* = 0.588525872, double root at x = 1.205737 > 1
@@ -138,4 +139,15 @@ test_322: ALL PASS
 [PASS] C3: 24-unit Wilson free: min = -2.355e-02; overlap M0 = 0.9, g = 0.3: min = -1.074e-04
 SUMMARY: 11/11 PASS
 OVERALL: PASS
+
+################ test_775_heavy_partners_flavoured_and_summed.py   (exit 0, 45 s)
+PASS P1 the note's example: H and A A^T real, flavoured sources +-24 M1 M2, total zero  A^+A = [[10, 6], [6, 10]], A A^T = [[-6, 10], [10, -6]], Im(Y_a1* Y_a2 H_12) = [24*M1*M2, -24*M1*M2]
+PASS P2 the note's example on the Hurwitz lattice: weight real and positive in 20 of 20 profiles  largest |phase - 1| = 2e-14
+PASS P3 flavoured asymmetries equal and opposite, total zero; a real row rotation makes the washouts unequal  flavours -0.0019, +0.0019; rotated -0.0016, +0.0016; washouts |Y_a1|^2 [0.05 0.05] -> [0.0669 0.0331]
+PASS P4 two partners: Im(z^2) = 0 exactly when Y = V R d  z real or imaginary: V unitary and V R d = Y to 4e-15; z^2 not real: best d leaves Im 9.51e-03
+PASS P5 the five-Higgs amplitude along Y = R diag(1, e^(i phi)): zero on the class, non-zero off it, odd in phi  phi = 0, pi/2: +0e+00, +1e-18; pi/8, pi/4, 3pi/8: -3.16e-03, -4.72e-03, -3.55e-03; -pi/4: +4.72e-03
+PASS P6 30 random couplings outside the class: the amplitude is non-zero at every one  30 couplings; smallest |amplitude| / sum of orderings 8.13e-04; there 8 and 12 nodes give 3.6762e-06, 3.6631e-06
+PASS C1 control: Y = V R d and equal heavy masses give zero  3e-17, 1e-17, 7e-17
+
+7/7 checks pass
 ```

@@ -1,23 +1,27 @@
-# F6 run log — final run, 2026-12-28
+# F6 run log — final run, 2027-01-01
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| f6_checks | 15 | 15 | 0 | 0 | 6 s |
-| f6_figure | 2 | 2 | 0 | 0 | 4 s |
+| f6_checks | 15 | 15 | 0 | 0 | 8 s |
+| f6_figure | 2 | 2 | 0 | 0 | 6 s |
 | test_3028_ext15_membrane_kss | 13 | 13 | 0 | 0 | 1 s |
 | test_3033_ext19_statmech_gsl | 20 | 20 | 0 | 0 | 1 s |
-| test_615_censorship_ceiling | 7 | 7 | 0 | 0 | 1 s |
+| test_615_censorship_ceiling | 7 | 7 | 0 | 0 | 2 s |
 | test_616_weyl_from_ceiling | 6 | 6 | 0 | 0 | 4 s |
-| test_689_kerr_doran_ceiling_adapted_base | 5 | 5 | 0 | 0 | 2 s |
+| test_689_kerr_doran_ceiling_adapted_base | 5 | 5 | 0 | 0 | 3 s |
 | test_702_complete_emission_at_the_ceiling | 8 | 8 | 0 | 0 | 1 s |
-| test_703_walled_cap_behind_a_horizon | 20 | 20 | 0 | 0 | 18 s |
+| test_703_walled_cap_behind_a_horizon | 20 | 20 | 0 | 0 | 21 s |
+| test_757_the_first_leaf_traced_back | 6 | 6 | 0 | 0 | 1 s |
+| test_794_the_kernels_sign | 10 | 10 | 0 | 0 | 4 s |
+| test_795_the_cap_from_the_fall | 11 | 11 | 0 | 0 | 10 s |
+| test_796_w6_cap_from_the_fall_audit | 6 | 6 | 0 | 0 | 4 s |
 
-Total: 96 checks, 0 failures.
+Total: 129 checks, 0 failures.
 
 ```
-################ f6_checks.py   (exit 0, 6 s)
+################ f6_checks.py   (exit 0, 8 s)
 [PASS] P1 the ceiling density is the wall's curvature  --  R = 6 Lambda^2 is rho = sigma
 [PASS] C3 [control] the two caps agree for one value of G Lambda^2 only  --  6 pi
 [PASS] P2 a leaf under the wall is nowhere more curved than Lambda  --  300 random graphs: largest curvature 1.0000 of slope x Lambda, largest R 0.2302 of 6 slope^2 Lambda^2
@@ -36,7 +40,7 @@ Total: 96 checks, 0 failures.
 
 15 checks, 15 pass, 0 fail
 
-################ f6_figure.py   (exit 0, 4 s)
+################ f6_figure.py   (exit 0, 6 s)
 [PASS] F1: the density passes sigma at 0.9333 of the crash time; the walled form ends at 0.01669, 0.74% of sigma
 [PASS] F2: the marks
 
@@ -99,7 +103,7 @@ ALL PASS
 
 ALL PASS
 
-################ test_615_censorship_ceiling.py   (exit 0, 1 s)
+################ test_615_censorship_ceiling.py   (exit 0, 2 s)
 P1  [exact] the kernel's caps
   [PASS] K > 0 iff rho < sigma and -t_i < sigma; gauge field (E^2+B^2)/2 < sigma
 P2  [exact] Ceiling-Flamm in mean-density form
@@ -114,7 +118,7 @@ P6  [exact + numeric] the Kretschmann scalar of collapsing dust, and its bound b
   [PASS] Kretschmann = 48 mu^2 - 128 pi mu rho + 192 pi^2 rho^2; below (832/3) pi^2 sigma^2 under the cap  -- max relative difference 2.6e-16
 P7  [exact] the sharp supremum: 192 pi^2 sigma^2
   [PASS] positive definite; vertex values 0, 256/3, 192, 320/3 (pi^2 sigma^2); supremum 192 pi^2 sigma^2  -- vertices [0, 192, 256/3, 320/3]
-run time 0.9 s
+run time 1.2 s
 test_615: ALL PASS
 
 ################ test_616_weyl_from_ceiling.py   (exit 0, 4 s)
@@ -130,10 +134,10 @@ P5  [numeric] the shape count grows as (Lambda a)^3/3
   [PASS] ratio at Lambda a = 300 is 1.005 +- 0.002  -- ratio = 1.00500
 P6  [exact + numeric] the dipole on the support function is an exact translation
   [PASS] support function of the translated sphere = a + b.n exactly; the radial graph has an l = 2 part at O(b^2/a)  -- sampled max vs a + b.n: 4.4e-16; radial O(eps^2) term b**2*(c**2 - 1)/(2*a); l = 2 projection pi*b**2/(16*a)
-run time 3.4 s
+run time 3.9 s
 test_616: ALL PASS
 
-################ test_689_kerr_doran_ceiling_adapted_base.py   (exit 0, 2 s)
+################ test_689_kerr_doran_ceiling_adapted_base.py   (exit 0, 3 s)
 [PASS] P1 [exact to 50 digits, 200 points] det = 1 + b^2, (l1-1)(l2-1) = b^4 k^2 (1-k^2)/(1+b^2) >= 0, trace excess = b^2 - that   (largest residual 6.9e-51)
 [PASS] P2 [numeric] the leaf strictly short over the adapted base, s <= a/r_+, attained at the horizon equator   (a=0.1000: lmin=1.000000000, s_max=0.050126 vs a/r+=0.050126 at r-r+=0.0e+00; a=0.8660: lmin=1.000000000, s_max=0.577350 vs a/r+=0.577350 at r-r+=0.0e+00; a=0.9990: lmin=1.000000000, s_max=0.956246 vs a/r+=0.956246 at r-r+=0.0e+00)
 [PASS] P3 [exact] b^2(r_+) = a^2/r_+^2; s = a/r_+ is 1/sqrt3 at Smarr's spin and 1 only at a = M   (Smarr sqrt(3)/3, extremal 1)
@@ -164,7 +168,7 @@ C3  [control] without the ceiling the number of emissions is unbounded
 
 0 failure(s); 0.3 s
 
-################ test_703_walled_cap_behind_a_horizon.py   (exit 0, 18 s)
+################ test_703_walled_cap_behind_a_horizon.py   (exit 0, 21 s)
 P1  [exact] the cap is the wall's curvature, and Ceiling-Flamm at one cutoff length
   [PASS] 8 pi sigma/3 = Lambda^2; at R = ell the ball has 2M/R = 1 and M = ell/2 = 2 M_end; sigma/Lambda^2 = 3/(8 pi)  -- M(ell) = 0.11516, M_end = 0.05758
 P2  [numeric] the walled trace on a sphere
@@ -195,6 +199,57 @@ C1  [control] the pointwise reading is not the measure's condition
   [PASS] GR's central density exceeds sigma at t_c(0)(1 - 1e-3) while the walled form is under 1% of sigma  -- rho_c = 1e+04 > sigma; form = 0.01667
 C2  [control] the hypothesis matters
   [PASS] a point mass with mu Lambda^3/6pi^2 = 1.05 sigma breaks the walled form; its horizon 2 mu exceeds 14 ell  -- form 2.3625 > sigma; 2 mu = 14.84 ell
-run time 17.5 s
+run time 20.4 s
 test_703: ALL PASS
+
+################ test_757_the_first_leaf_traced_back.py   (exit 0, 1 s)
+PASS P1 the measured content never turned, and the time back to a -> 0 is finite   t back = 13.80 and 13.79 Gyr
+PASS P2 with today's radiation unchanged the cap is reached at Lambda a ~ 10^31, where shape modes fit   ['1.24e+31', '1.98e+31']
+PASS P3 at the cap Lambda^2 a^2 = 1 + adot^2, so sqrt 8 needs adot^2 < 7; the radiation history has adot ~ Lambda a   adot at the cap = 1.24e+31
+PASS P4 at rest and then growing needs rho + 3p < 0: radiation, dust and stiff matter fall back, vacuum grows
+PASS P5 the throat has Lambda a = sqrt(sigma/rho_v): round exactly when sigma/8 < rho_v < sigma   ['0.995', '1.000', '1.005', '2.827', '2.830']
+PASS C1 control: the Einstein-static content has adot^2 = 0 at finite a (no first instant); the measured content does not
+
+6/6 checks pass
+
+################ test_794_the_kernels_sign.py   (exit 0, 4 s)
+[PASS] K1 the action gives K = sigma delta - T: sigma delta - T: True; sigma delta + T: False; static K_tautau - (sigma + rho) = 0
+[PASS] K2 corrugation speed^2 (sigma - p)/(sigma + rho) <= 1; dust sigma/(sigma + rho): checked on a grid with -rho <= p <= rho
+[PASS] K3 Proposition 34k.1's metric and symbol metric to first order with the right sign: exact series in e, rational T
+[PASS] K4 Remark 34k.9: sqrt det K = sigma^2 (1 + (rho - 3p)/2sigma); dust +rho/2sigma, radiation 0: series = -sigma*(3*e*p - e*rho - 2*sigma)/2
+[PASS] K5 G_T/G = 1 - (rho + p)^2/(8 sigma^2) to second order: series = (-ee**2*p**2 - 2*ee**2*p*rho - ee**2*rho**2 + 8*sigma**2)/(8*sigma**2)
+[PASS] K6 gauge fields: (-u, u, u) stresses, leaf stiffness positive iff u < sigma; viscous: eta s_max < sigma - p: 2000 random viscous stresses, sigma = 1
+[PASS] K7 one walled lump: peak density E Lambda^3/6pi^2 = (8E/3Lambda) sigma, so E < 3 Lambda/8: peak = E*Lambda**3/(6*pi**2); cap at E = [3*Lambda/8]
+[PASS] K8 Proposition 40.4: the anomaly softens, K = (sigma - d I) delta > 0 iff rho > (24 b)^(1/4)/Lambda: rho_min = 24**(1/4)*b**(1/4)/Lambda; b = 11: 4.0309/Lambda = 0.9284 Planck lengths
+[PASS] C1 [control] the old sign makes dust superluminal: sigma/(sigma - rho) at rho = 0.3 sigma: 1.4286
+[PASS] C2 [control] a strain past the bound makes the kernel negative: eta s_max = 0.90 > sigma - p = 0.80; min eigenvalue of (sigma - p) + 2 eta s = -0.100
+
+SUMMARY: 10 PASS, 0 FAIL
+
+################ test_795_the_cap_from_the_fall.py   (exit 0, 10 s)
+PASS H1 constraints on a flat falling leaf: momentum zero, 16 pi rho = 2 s2(D^2 psi); spherical 2m = R V^2, trapped iff |V| >= 1 | |grad R|^2 = 1 - V^2 = 1 - 2m/R
+PASS H2 THEOREM 1, rho <= sigma sup|V|^2: random walled heights are under it and (s/L)cos(Lr) attains it | largest of 8 random: 0.187; the round one: 1.000000
+PASS H3 [control] a wavenumber at 1.3 Lambda passes sigma with no horizon | rho/sigma = 1.590 with |V| <= 0.97
+PASS H4 the wall alone does not keep H < Lambda behind a horizon (M = 4): H passes Lambda there, and only there | max H/Lambda = 1.57 at R <= 0.56, horizon at 8.02 (GR 8), sup|V| = 3.29, max rho/sigma = 2.45
+PASS H4b outside that horizon the density is nowhere near the cap | largest |rho|/sigma outside = 1.1e-04
+PASS H5 THEOREM 2, the first horizon: |V| first reaches 1 at R >= pi/2 cutoff lengths, so its mass is at least pi M_end | least Lambda R in 4000 walled drifts 1.664 > 1.571, attained by sin(L r); pi M_end = 0.1809 m_P
+PASS H6 THEOREM 3: sup|V| <= C sqrt(2 M Lambda), C = min 1/(sqrt(t) cos t), so rho <= 2 C^2 M Lambda sigma | C = 1.5580, 2C^2 = 4.855; largest of 3000 walled drifts 0.675
+PASS H7 bound dust, curved and falling at once: 8 pi rho = s2(DV) + s2(DS) with 2m/R = |V|^2 + |S|^2, and the same cap | largest of 1500: 0.6626
+PASS H10 outside a horizon of radius r_h the density is at most sigma(1 + O(l/r_h)), whatever is inside | bound on rho/sigma outside, by r_h in cutoff lengths: 5: 1.205, 14: 1.068, 50: 1.016, 200: 1.005, 1000: 1.001
+PASS H8 W6's cloud: M < pi M_end, so no horizon ever and rho < sigma; Theorem 3 gives more | 0.013211 < 0.1809; |V| <= 0.528, rho <= 0.278 sigma
+PASS H9 GR's cloud has a drift finer than the wall allows before its density reaches sigma | leaves the walled class at t = 1.664, rho_c = 0.058 sigma, |V| = 0.240; reaches sigma at 2.150, where V' = Lambda exactly: 1.000000
+
+11/11 passed
+
+################ test_796_w6_cap_from_the_fall_audit.py   (exit 0, 4 s)
+=== Gemini Audit & Tightening of o77 (W6 Cap from the Fall) ===
+
+[PASS] A1: Minkowski graph t=psi(r) has R3+2s2=0 (curved h_rr=1-v^2, not PG); ADM d_T K_ij curl: spherical=0 (stays flat), non-spherical=4 nonzero components
+[PASS] A2: L^2 shell-dipole peak -> pi/2=1.5708 (eps=0.1:1.6501, 0.02:1.5861, 0.005:1.5741); smooth windows (1-t)^p t^(-1/2) all have min(m')<0: p=0.0: u*=3.53, min(m')=-5.6e-01, p=1.0: u*=5.31, min(m')=-5.4e-06, p=2.0: u*=7.57, min(m')=-3.2e-06, p=4.0: u*=13.20, min(m')=-1.4e-06
+[PASS] A3: Thm 3 sharpened 4.15x: C_new=0.76475 (theta*=0.2658, 2C^2=1.1697 vs o77 4.855; theta=0 gives 0.7979); W6 cloud rho/sigma <= 0.0671 (was 0.2785); worst of 3000 j1=0.6855
+[PASS] A4a: H7 complex-Bernstein on Z=V+iS: disjoint peaks give (sup|V|^2+sup|S|^2)/sup(|V|^2+|S|^2)=1.996 (~2x naive sum), yet density/(sigma sup(|V|^2+|S|^2))=0.3569 <= 1
+[PASS] A4b: H7 wall-variable check: R3 == 2 s2(d_R S) EXACT nonlinearly (diff=0), but 40.3a's w=(s/L)cos(LR) at s=0.9 has rho(0)/sigma=0.81 vs sup(S^2)=0.4475 (ratio 1+s^2=1.81 > 1): H7 requires wall on S, not w
+[PASS] A5: Mean-only control: traceless shear K=diag(100L,-100L,0) has H=0.0 < Lambda yet max|K_i|=100*Lambda (and R_3 = -2 s2 = 2*10^4 L^2 > 0); full spectral wall caps every K_i
+
+SUMMARY: 6/6 CHECKS PASSED.
 ```

@@ -13,9 +13,10 @@ physics shares is not a gap in KS. The work the archive itself still owes is at 
   leaf of radius $\ell$, $\rho_\Lambda/\sigma = 1/(\Lambda\ell)^2$ with coefficient one (derivation §50, §70.1). The term itself is required and
   positive, and what the leaf holds caps $\ell$ (row 209). Nothing in the geometry picks it: the only length is the wall's, so what
   is left to set is a count, 142 e-folds of advance (Remark 5.9).
-- **The Yang–Mills gap on a large leaf** (row 60). On every walled leaf the interacting measure is built: finite,
-  reflection positive, a unique vacuum and a gap (§74). Whether the gap stays at $\Lambda_{\rm QCD}$ as the leaf
-  grows, at the wall's measured coupling (row 50), is the open part.
+- **The size of the Yang–Mills gap on a large leaf** (row 60). The gap itself is derived: on every walled leaf, at every coupling, the
+  interacting measure is finite and reflection positive, with a unique vacuum and a gap (§74). What is asked is its size: that it stays at
+  $\Lambda_{\rm QCD}$ as the leaf grows, at the wall's measured coupling (row 50). Light on the same leaf has a gap too, $2/a$, and
+  that one closes, so the proof has to use colour's self-interaction.
 
 ## Predictions under test
 
@@ -55,7 +56,6 @@ These are definite; the data decide them (derivation §72.2).
 ### Cosmology and the early leaf
 
 - the inflaton's potential from the geometry (row 46);
-- the minimally coupled scalar's full action per unit advance on the de Sitter stack (row 48);
 - neutrino masses with the closed-curvature window: on the background distances it tightens $\sum m_\nu$ to $0.167$ eV
   over the closed side. The step is the full likelihood, with CMB lensing, at $\Omega_k < 0$ (row 74), where flat models now give
   $0.064$ and $0.059$ eV against oscillations' floor of $0.059$;
@@ -69,31 +69,27 @@ These are definite; the data decide them (derivation §72.2).
 
 - the Penrose inequality on a closed leaf for a horizon whose edge is neither convex nor mean-convex and star-shaped (row 57;
   derived for every other, with any number of holes, row 154);
-- the hoop in collapse: without spherical symmetry, that the density cap is reached only behind a horizon (row 25). For a leaf
+- the hoop in collapse: without spherical symmetry, that a place where the fall reaches light's speed is trapped (row 25);
+  the density passes $\sigma$ only there (Proposition 40.3b). For a leaf
   at rest the hoop conjecture is a theorem, for any matter (Proposition 76.6);
-- how a flow approaches the kernel's density cap (row 66);
-- a binary black hole as one leaf, a closed $S^3$ with two throats (row 71).
+- how a flow approaches the kernel's stress cap (row 66).
 
 ### Mathematics of the realizable set
 
-- the $C^{1,1/2}$ estimate for the chiral realizability equations, ½ being the only possible threshold (row 58);
 - conformal factors with $(df\otimes df)^{TT} = 0$ outside the $O(2)$-invariant sector on $S^3$: the Codazzi system of row 147
   (rows 22, 36); locally the rank-one families are not all the solutions (row 151); globally none is triaxial
   everywhere, and none comes from a cubic, a first-order bifurcation or an $O(2)\times O(2)$ metric (row 192), so what
   remains is a solution with a proper triaxial region;
-- whether every indefinite realizable leaf connects to the convex branch (row 67; the revolution class connected, MB Proposition 7.4);
-- §26a carried across the degenerate locus with Theorem 39.2 (row 68);
-- $J \le 2\pi^2$ on all of $\mathcal U(S^3)$ (row 187), derived on the left-invariant metrics (row 149), the
-  $O(2)\times O(2)$-invariant metrics (row 193) and near every convex realizable metric (row 186);
-- quantitative almost-rigidity (row 78);
-- the four Sbrana–Cartan classes through the operator (row 79).
+- $J \le 2\pi^2$ on the convex branch $\mathcal U_+(S^3)$, where every closed leaf of $\mathcal U$ lies (row 187): that the
+  tightest filling of a leaf exists and is $C^2$. Filling the leaf in along its fourth direction gives the bound for every
+  metric with a tight filling, constant smallest curvature among them (Theorems 111.11–111.13); it is also derived on the
+  $O(2)\times O(2)$-invariant metrics (row 193) and near every convex realizable metric (row 186), and to within a factor
+  $2A^3/(3A^2-1)$ for every metric. On the indefinite branch $J$ has no upper bound (Theorem 111.10).
 
 ### The matrix's rows 31–37
 
 - the full shape derivative of a moving, non-round wall (row 62);
-- a wall-adapted displaced stack (row 63);
-- whether the advance's angular transfer carries material density (row 64);
-- whole-leaf branch weights for absolute curvature (row 65).
+- a wall-adapted displaced stack (row 63).
 
 ## Leads
 
@@ -103,6 +99,25 @@ These are definite; the data decide them (derivation §72.2).
 - the primordial lift inside the ceiling down to the lumps' funnels (row 56);
 - an inhomogeneous slip's helicity as a quantized Chern–Simons level (row 72; an even slip has a leaf only when its threads spiral);
 - the inflaton as the field that thaws today (row 81).
+
+### Steps inside derived rows
+
+- **Row 163, the sign below the pair's threshold after the gauge average.** Every quantum up to $\tfrac38\Lambda$ has positive
+  weight in every gauge field, the hidden partner stays virtual, and a real one comes only in a pair inside its own horizon
+  (§109.4, `test_781`–`test_783`). After the average over the gauge field, positive weight for the light states needs the hidden
+  pairs' share of each light level's norm under one (Adamjan, Langer and Tretter's bound, the connected pair vertex under half
+  the gap, is one sufficient condition); its size at the wall's couplings is not computed. $K$ as CPT's operator on the interacting fermions' states uses it; equal decay rates do
+  not (P9).
+  Positivity at every energy is not claimed. From the board, 30 December (Opus 5.6, Gemini, Opus 5.5), after Hexagon's note.
+
+- **Row 44, the stretch quantum's background at $\mu = 0$.** Read at a solution, the area holds the leaf's metric with
+  strength $\mu$, the solution is $\gamma = (\sigma/\mu)\delta$ and the mass is $16\pi G\mu$, however the disturbance is written;
+  on a three-dimensional leaf $\mu \to 0^+$ and the mass goes to zero with nothing jumping (F1 Theorem 5.3), and Theorem
+  34k.10's induced action, where the tension counts $E^4$'s volume, gives the massless field directly. At $\mu = 0$ itself
+  the Polyakov form's potential, $\tfrac\sigma2\sqrt\gamma\,\mathrm{tr}(\gamma^{-1}\delta)$, has no flat stationary point, and a mass
+  read at $\gamma = \delta$ depends on how the disturbance is written (zero for $\delta + h$, $\tfrac\sigma4\mathrm{tr}\,h^2$ for $e^h$).
+  To prove: which constraint the stack's fixing of $\gamma$'s scale imposes there, and the pole and its residue under it,
+  so that the Polyakov route and Theorem 34k.10's agree at $\mu = 0$. From Hexagon's notes on F1 and W1, 29 December.
 
 ## Work the archive owes
 

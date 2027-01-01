@@ -1,23 +1,24 @@
-# P12 run log — final run, 2026-12-28
+# P12 run log — final run, 2026-12-29
 
 Python 3.13.18, numpy 2.5.3, sympy 1.14.0, scipy 1.18.1, mpmath 1.3.0.
 
 | script | checks | pass | fail | exit | run time |
 |---|---|---|---|---|---|
-| p12_checks | 19 | 19 | 0 | 0 | 64 s |
-| p12_figure | 0 | 0 | 0 | 0 | 37 s |
+| p12_checks | 19 | 19 | 0 | 0 | 162 s |
+| p12_figure | 0 | 0 | 0 | 0 | 87 s |
 | p12_supernovae | 0 | 0 | 0 | 0 | 1 s |
-| test_303_master_brief_checked | 24 | 24 | 0 | 0 | 2 s |
-| test_322_ks_cosmology_refit | 6 | 6 | 0 | 0 | 20 s |
-| test_613_closed_leaf_cosmology | 9 | 9 | 0 | 0 | 2 s |
-| test_653_the_tension_does_not_gravitate | 12 | 12 | 0 | 0 | 2 s |
-| test_669_action_to_einstein | 8 | 8 | 0 | 0 | 36 s |
-| test_681_row73_fnl_from_the_lift | 7 | 7 | 0 | 0 | 3 s |
+| test_303_master_brief_checked | 24 | 24 | 0 | 0 | 3 s |
+| test_322_ks_cosmology_refit | 6 | 6 | 0 | 0 | 42 s |
+| test_613_closed_leaf_cosmology | 9 | 9 | 0 | 0 | 3 s |
+| test_653_the_tension_does_not_gravitate | 12 | 12 | 0 | 0 | 3 s |
+| test_669_action_to_einstein | 8 | 8 | 0 | 0 | 52 s |
+| test_681_row73_fnl_from_the_lift | 7 | 7 | 0 | 0 | 4 s |
+| test_758_tensor_tilt_on_a_closed_leaf | 4 | 4 | 0 | 0 | 1 s |
 
-Total: 85 checks, 0 failures.
+Total: 89 checks, 0 failures.
 
 ```
-################ p12_checks.py   (exit 0, 64 s)
+################ p12_checks.py   (exit 0, 162 s)
 [PASS] P1: distances against CAMB 4.2e-07; evolving w gains 8.08 (published 8.0), 2.37 sigma, at (-0.44, -1.65); Omega_k = 0.00255, gain 4.48; mnu = -0.130 eV, gain 4.89
 [PASS] P2: best chi^2 with the mass free, s = 0..4: [10.339 10.339 10.317 10.312 10.313]; at fixed mass [15.23 12.17 10.57 10.44 11.77]; cosines with the shift {'Ok': -0.9136, 'mnu': 1.0, 'w0': 0.6321, 'wa': 0.7506}
 [PASS] P3: BAO alone: Omega_m = 0.2972, chi^2 = 10.28. BAO and theta_*: Omega_m = 0.2954, h r_d = 101.65 Mpc, h = 0.6901; omega_m = 0.14068 against omega_bc = 0.14208, so mnu = -0.130 eV (fit -0.130); per unit s, +0.067 eV by (4), fit +0.071
@@ -40,13 +41,13 @@ Total: 85 checks, 0 failures.
 
 ALL PASS
 
-################ p12_figure.py   (exit 0, 37 s)
+################ p12_figure.py   (exit 0, 87 s)
 wrote P12_fig1.png
 
 ################ p12_supernovae.py   (exit 0, 1 s)
 SKIPPED: give the path of the public supernova data (see the docstring); the paper's run is SUPERNOVA_LOG.txt
 
-################ test_303_master_brief_checked.py   (exit 0, 2 s)
+################ test_303_master_brief_checked.py   (exit 0, 3 s)
 P1  Theorem 15.1(a'): the exceptional set is real
   [PASS] K = diag(-2, 1, 0) satisfies all three Codazzi equations at lambda = (1, 4, 9)
   [PASS] and is not umbilic, while a generic diagonal K fails there
@@ -82,7 +83,7 @@ P8  a real shape operator carries no CP phase
 
 test_303: ALL PASS
 
-################ test_322_ks_cosmology_refit.py   (exit 0, 20 s)
+################ test_322_ks_cosmology_refit.py   (exit 0, 42 s)
 P1  the pipeline
   [PASS] r_d ~ 147 Mpc, z_* ~ 1090; flat LCDM fit to DESI+CMB in range  -- r_d = 147.06, z_* = 1091.9; Omega_m = 0.3031, H0 = 68.66, chi2 = 13.63
 P2  DESI's preference for w0waCDM
@@ -95,7 +96,7 @@ P3-P6  the KS window
 
 test_322: ALL PASS
 
-################ test_613_closed_leaf_cosmology.py   (exit 0, 2 s)
+################ test_613_closed_leaf_cosmology.py   (exit 0, 3 s)
 P1  [exact] the tension's stress (w = -1; sweep counts E^4 distance and does not gravitate, see test_653)
   [PASS] T = -sigma g: p = -rho, w = -1; proper-time sweep -S_E(tau = it) = i S_L
 P2  [exact] the lift is the closed-slice curvature perturbation
@@ -114,10 +115,10 @@ P8  [exact] the selection rule: two corrugations reach TT level L only from l1 +
   [PASS] min l1 + l2 = L + 2 for L = 2..60, so n1 + n2 >= L + 4 > sqrt(L(L + 2))  -- L = 2, 3, 10, 60: 4, 5, 12, 62
 P9  [exact] no elementary axion: eps F F is odd under the reflection, and the coupling is a phase
   [PASS] eps F F odd under x4 -> -x4; the reflected two-point kernel is positive; the coupling is the phase i  -- eps F F = 8*(F01*F23 - F02*F13 + F03*F12)
-run time 1.4 s
+run time 2.4 s
 test_613: ALL PASS
 
-################ test_653_the_tension_does_not_gravitate.py   (exit 0, 2 s)
+################ test_653_the_tension_does_not_gravitate.py   (exit 0, 3 s)
 [PASS] P1 kernel: K = (sigma+c)I gives g = (sigma+c)I, flat; control c0 + c1 x1 curves it   (R = 0; control R = 3*c1**2/(2*(c0 + c1*x1 + sigma)**3))
 [PASS] P2 first-order form gives (sigma + c) delta
 [PASS] P3 null equation: lambda g_ab gives T_kk = 0; fluid gives (rho+p)(u.k)^2; control dust > 0   (T_kk(vacuum) = 0; dust control = 0.582406)
@@ -133,7 +134,7 @@ test_613: ALL PASS
 
 12/12 checks passed
 
-################ test_669_action_to_einstein.py   (exit 0, 36 s)
+################ test_669_action_to_einstein.py   (exit 0, 52 s)
       at {tau: 1/3, r: 1/2}: EL_A = 1.06873423803
       at {tau: -2/5, r: 7/4}: EL_A = 0.963543247054
 PASS  P1 Hilbert: the Euler-Lagrange expressions of sqrt(g) R are -sqrt(g) G^ab (A, B, C, D, two points)
@@ -149,7 +150,7 @@ PASS  P6(c) inside matter the correction is O(R/Lambda^2): about 1e-79 at nuclea
 
 ALL PASS
 
-################ test_681_row73_fnl_from_the_lift.py   (exit 0, 3 s)
+################ test_681_row73_fnl_from_the_lift.py   (exit 0, 4 s)
 [PASS] P1  the lift r = a e^zeta and the de Sitter slice t = tau + zeta/H: the same graph, the advance's square turned
 [PASS] P2  the in-in integrals with Bunch-Davies modes give Maldacena's bracket; the tau -> 0 divergences cancel   (1/tau0, log, gamma coefficients: 0, 0, 0; B/Maldacena = 1)
 [PASS] P3  squeezed (5/12)(1 - n_s); equilateral +(25/36) eps; folded +(1/12) eps   (squeezed 5*epsilon/2 - 5*eta_V/6, equilateral 115*epsilon/36 - 5*eta_V/6, folded 31*epsilon/12 - 5*eta_V/6)
@@ -158,4 +159,12 @@ ALL PASS
 [PASS] C1  [control] without vertex 3 the squeezed limit holds but the equilateral moves; without vertex 2 the squeezed breaks   (equilateral shift -10*epsilon/27, squeezed shift without vertex 2 -5*epsilon/8)
 [PASS] C2  [control] a non-Bunch-Davies admixture grows as 1/(k1 + k2 - k3) toward the folded shape; Bunch-Davies has none   (|I| = 10, 100, 1000)
 OVERALL: PASS
+
+################ test_758_tensor_tilt_on_a_closed_leaf.py   (exit 0, 1 s)
+PASS P1 dH/dt = -4 pi G (rho + p) + 1/a^2 on a closed leaf, so epsilon carries -1/(aH)^2
+PASS C1 control: the flat form misses the curvature term
+PASS P3 at pulsar-timing frequencies the curvature part is below 1e-24   2.8e-25
+PASS P4 on the largest CMB scales the curvature part is about |Omega_k|-sized (0.006 at ell = 2); from ell = 30 below 1e-4   ell = 2: 0.0056; ell = 10: 2.3e-04; ell = 30: 2.5e-05
+
+4/4 checks pass
 ```
