@@ -112,7 +112,7 @@ Gravity in KS is one Euclidean action, one wall and the reconstruction, with no 
 
 | file | what it holds |
 |---|---|
-| `STATUS_LEDGER.md` | the status of every result (212 rows: 189 derived, forced or forbidden; 13 unsolved, 4 leads, and 6 others: the postulate, three hosted, one allowed, one artefact), with its routes, its checks and every place it is stated; every other document is written from it |
+| `STATUS_LEDGER.md` | the status of every result (212 rows: 190 derived, forced or forbidden; 13 unsolved, 3 leads, and 6 others: the postulate, three hosted, one allowed, one artefact), with its routes, its checks and every place it is stated; every other document is written from it |
 | `OPEN_PROBLEMS.md` | the problems the programme has not solved and its leads, each a ledger row, and the work the archive carries |
 | `RETRACTIONS_sep26.md` | the ideas that failed, why they fail, and what stands in their place; the deposits that carry one |
 | `derivation/KS_complete_mathematical_derivation_v4.md` | the master derivation: every result with its proof |

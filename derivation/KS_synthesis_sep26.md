@@ -694,10 +694,11 @@ minimum, the throat a two-sphere, and $Z$ the Euclidean cigar radius. *§28, §3
 
 **Collapsing dust threads the horizon and is held by the density cap, with no
 singularity**. **On the fall the wall caps the density by the fall's slope**, $\rho \le \sigma\sup\lvert V\rvert^2$, the leaf-shape proof run on the
-fall's potential *(Proposition 40.3b, `test_795`, `test_796`; found by Opus 5.6)*. In spherical symmetry $2m/R = \lvert V\rvert^2$, so **the density
-passes $\sigma$ only behind a horizon**; the first horizon weighs at least $\pi M_{\rm end}$, the density stays below $1.17\,M\Lambda\sigma$ at
-every advance, and outside a horizon of radius $r_h$ it is at most $\sigma(1 + O(\ell/r_h))$, so **the maximal density is never
-visible** *(§76, row 134; paper W6)*. The kernel, $\sigma\delta - T$, caps every stress, not the density *(Proposition 40.3)*. **The cap follows again from the leaf's shape alone**, for matter of any shape *(Proposition 40.3a,
+fall's potential *(Proposition 40.3b, `test_795`, `test_796`; found by Opus 5.6)*. In spherical symmetry $2m/R = \lvert V\rvert^2$, so the density
+stays below $\sigma$ until a horizon forms; at an untrapped sphere two of the fall's three rates are $V/R$, so outside a horizon that
+holds the mass it is below $0.54\,\sigma$ and **the density passes $\sigma$ only behind the horizon** *(Proposition 40.3c, `test_798`)*; the
+first horizon weighs at least $\pi M_{\rm end}$, and the density stays below $1.17\,M\Lambda\sigma$ at every advance, on every leaf
+*(§76, row 134; paper W6)*. The kernel, $\sigma\delta - T$, caps every stress, not the density *(Proposition 40.3)*. **The cap follows again from the leaf's shape alone**, for matter of any shape *(Proposition 40.3a,
 `test_721`)*, and for a leaf at rest Thorne's hoop conjecture is a theorem *(Proposition 76.6, row 25)*. *§29, §76.* **For stars at rest the ladder keeps the books**: the smaller a star of given mass, the higher $W_0, W_1, W_2$ at pinned
 $W_3 = 2\pi^2$, and the heat of the leaf's first law is the binding energy *(Proposition 29.4, row 182, `test_709`)*. **The Big Bang is where the leaf's history begins, its first position**: a time, not a place,
 with nothing singular about the surrounding geometry. Built from the bottom up, the first leaf is nucleated at rest (Theorem 3.1)
@@ -856,9 +857,9 @@ $a_0/\ell \ge 17.3$. *§85.*
 Steiner ladder, $\ell = 1$ — carry every sector from one postulate without adjustment *(§55, coherence register)*.
 **Thirty-seven objects in thirteen fields** form the octality matrix: all 481 of its cells have a reading,
 and all seventeen December sections (§§94–110) fit inside the existing thirty-seven objects with no new row. Fields 9–13 read the same
-objects in twistor space, optimal transport, contact geometry and Euler flow, quantum information and elasticity: 130 of their 185 cells name
-the check that computes them, 35 cite canon, a proposition or the literature, and 20 are leads
-(`test_3071`–`test_3073`, `test_685`, `test_745`–`test_754`). The last cell, 36.5, reads absolute curvature as a log-gas: for the vacuum's
+objects in twistor space, optimal transport, contact geometry and Euler flow, quantum information and elasticity: 148 of their 185 cells name
+the check that computes them, 35 cite canon, a proposition or the literature, and 2 are leads
+(`test_3071`–`test_3073`, `test_685`, `test_745`–`test_754`, `test_799`–`test_801`). The last cell, 36.5, reads absolute curvature as a log-gas: for the vacuum's
 Gaussian leaf the shape is a GOE matrix and $\lvert\det K\rvert$ the repulsion of a fourth charge at the leaf's own curvature. *§55, §61, §§65–67, §§78–79, §§86–87, §114.*
 
 **What the last eighteen cells say** *(§114)*. The ignitions and their continuum differ by one unit cell, whose cumulants are Bernoulli's numbers. An

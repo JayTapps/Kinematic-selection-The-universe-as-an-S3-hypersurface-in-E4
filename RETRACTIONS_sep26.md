@@ -363,6 +363,27 @@ $\rho \le \sigma\sup\lvert V\rvert^2$, so $\sigma$ is passed only behind a horiz
 the lattice (Proposition 40.4, `test_794` K8); $G$ with matter, light's cap and Einstein's equations, unchanged
 (`test_794` K5, K6). The walled trace bound itself holds as an inequality (`test_703`).
 
+**F39. The dense point is behind a horizon because $\rho \le \sigma\sup\lvert V\rvert^2$, and outside a horizon
+$\rho \le \sigma(1 + O(\ell/r_h))$ by M. Riesz's interpolation formula** (Proposition 40.3b's last clause, §76.1, W6 Theorem 2.3
+and Proposition 2.6; Hexagon's note on W6). *Repaired.*
+*Why it fails.* The bound is by the largest fall speed on the leaf, not at the point, so $\rho > \sigma$ says only that some sphere
+is trapped: the sharp example $\psi = (s/\Lambda)\cos\Lambda\lvert x\rvert$, $s > 1$, has $V = 0$ and $\rho = \sigma s^2$ at its untrapped centre.
+The Riesz estimate took every sample inside the horizon to lie in the interpolation sum's far tail, but for a point just
+outside it an inward sample crosses within about $\ell$, and the mass bound on $\sup\lvert V\rvert$ gives no tail estimate.
+*The repair.* At an untrapped sphere two of the fall's three rates are $V/R$ with $\lvert V\rvert < 1$, so
+$\rho(R) \le \sigma[\tfrac23\sup\lvert V\rvert\lvert V\rvert/\Lambda R + \lvert V\rvert^2/3(\Lambda R)^2]$; outside a horizon that holds the mass it is below
+$0.54\,\sigma$, and the density passes $\sigma$ only behind the horizon; the example's centre is enclosed by its trapped sphere at
+$\Lambda R = \pi/2$ (Proposition 40.3c, `test_798`). Beyond spherical symmetry the location is ledger row 25.
+
+**F40. Every level set of proper time is the first leaf carried forward, from the level sets being smooth hypersurfaces
+with $d\tau/dn \ge 1$** (Corollary 31.1a, §41.4, W7 Proposition 5.1a; Hexagon's note on W7). *Repaired.*
+*Why it fails.* The flow of $\nabla\tau/|\nabla\tau|^2$ moves levels onto levels where it exists, but nothing in the level-set
+description keeps a trajectory in the region: $\tau = |x|$ on $\{1 \le |x| < 3\}$ less the point $2e_1$ has every level a smooth
+hypersurface and $|\nabla\tau| = 1$, and the trajectory from $e_1$ ends at the missing point.
+*The repair.* The model's history is the one leaf's advance, a smooth family of embeddings of the first leaf (§2, Theorem 3.1),
+hypothesis (H); its levels are compact and connected, $\tau$ is proper on every slab, and Ehresmann gives the collar. The
+example's level $\tau = 2$ is not compact, so it fails (H) (Corollary 31.1a, `test_797`).
+
 ## Mathematics
 
 **M1. The inverse-free symbol's rank rises to 3 at the degenerate locus** (`test_233` P3).

@@ -69,8 +69,9 @@ These are definite; the data decide them (derivation §72.2).
 
 - the Penrose inequality on a closed leaf for a horizon whose edge is neither convex nor mean-convex and star-shaped (row 57;
   derived for every other, with any number of holes, row 154);
-- the hoop in collapse: without spherical symmetry, that a place where the fall reaches light's speed is trapped (row 25);
-  the density passes $\sigma$ only there (Proposition 40.3b). For a leaf
+- the hoop in collapse: without spherical symmetry, that a place where the fall reaches light's speed is trapped and encloses
+  the dense region (row 25); the density passes $\sigma$ only on a leaf where the fall somewhere reaches light's speed
+  (Proposition 40.3b), and in spherical symmetry only behind a horizon that holds the mass (Proposition 40.3c). For a leaf
   at rest the hoop conjecture is a theorem, for any matter (Proposition 76.6);
 - how a flow approaches the kernel's stress cap (row 66).
 
@@ -97,7 +98,6 @@ These are definite; the data decide them (derivation §72.2).
 - the Standard Model fibre algebra's identification (row 42);
 - the reflection amplitude that meets $\zeta$, the theta group's cusp scattering (row 52);
 - the primordial lift inside the ceiling down to the lumps' funnels (row 56);
-- an inhomogeneous slip's helicity as a quantized Chern–Simons level (row 72; an even slip has a leaf only when its threads spiral);
 - the inflaton as the field that thaws today (row 81).
 
 ### Steps inside derived rows
