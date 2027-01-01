@@ -2453,7 +2453,7 @@ quadrupole (§33).
 | 12 | the exact Kerr leaf: no drift, three squares, $R = -4Ma^2rP_2/\Sigma^3$, not conformally flat, and $\det\mathbb M < 0$ at every point for $a \ne 0$, so its content is corrugation | derived | own Christoffels; untwisted BL; vacuum Hamiltonian constraint; Cotton tensor; $\mathbb M$ in closed form |
 | 13 | the star's drift is $\propto Q - Q_{\rm Kerr}$ | derived | Hartle–Thorne in one chart |
 | 176 | the star's far leaf reads the quadrupole: at $O(1/r^5)$, $\mathbb M = Q\,\mathbb M_{\rm closed}$ for every slowly rotating body, $R = 4QP_2/r^5$; the free-fall leaf stays radially flat at $O(J^2)$ | derived | the eikonal with $g_{tt}g_{rr} = -1$; the Hartle–Thorne and Doran leaves at $O(1/r^5)$ |
-| 80 | Kerr at fast spin: Kerr's two leaves are Schwarzschild's plus spin. The infalling leaf crosses every horizon and carries Smarr's metric there; it is outside the Gauss gate at every spin, so all of its spin is corrugation. The bridge's throat is Smarr's horizon, totally geodesic, with $\det\mathbb M = \tfrac14K_S^2(K_S - R)$ there and $K_S^3/4$ at its poles, so the bridge is inside the Gauss gate for $a \le (\sqrt3/2)M$ and a polar cap leaves it above; at $O(a^2)$ about Flamm one function is left for the corrugation, $a^2M(8M - 3r)P_2/r^4$ ; on both leaves the corrugation stays under Condition 18.1 at every $a < M$, with one bound, slope $\le V a/r \le a/r_+$, $V$ the free-fall speed (Props 32.8, 32.10) | derived | Doran's leaf at $r_+$; the Boyer–Lindquist leaf through its throat; Gauss for a totally geodesic surface; the lift along Flamm's normal; the oblate–Flamm base |
+| 80 | Kerr at fast spin: Kerr's two leaves are Schwarzschild's plus spin. The infalling leaf crosses every horizon and carries Smarr's metric there; it is outside the Gauss gate at every spin, so all of its spin is corrugation. The bridge's throat is Smarr's horizon, totally geodesic, with $\det\mathbb M = \tfrac14K_S^2(K_S - R)$ there and $K_S^3/4$ at its poles, so the bridge is inside the Gauss gate for $a \le (\sqrt3/2)M$ and a polar cap leaves it above; at $O(a^2)$ about Flamm one function is left for the corrugation, $a^2M(8M - 3r)P_2/r^4$ ; on both leaves the corrugation stays under Condition 18.1 at every $a < M$, with one bound, slope $\le V a/r \le a/r_+$, $V$ the free-fall speed (Props 32.8, 32.10); with a charge and a positive cosmological term the same bound with the axis fall $V_{\rm eff}$, between the hole's horizon and the cosmological one (Remark 32.12) | derived | Doran's leaf at $r_+$; the Boyer–Lindquist leaf through its throat; Gauss for a totally geodesic surface; the lift along Flamm's normal; the oblate–Flamm base |
 | 14 | the truncated metric's $O(J^2)$ drift | artefact | — |
 | 103 | van Stockum and Gödel carry no leaf, and are excluded twice over, independently of their closed timelike curves | forbidden | vorticity; causality |
 
@@ -2653,6 +2653,28 @@ translation-invariant base cannot go below 1, and a meander of curvature $23/M$ 
 horizon's equator (Proposition 32.8). A curved axisymmetric base in $E^4$, built numerically on that proposition's and checked on a
 grid to $r = 1000M$, lowers it to $s_{\max} = 0.796$.* A rank-one base with $c^2 = 16/27$ (`test_706`) does not exist: where $c^2$ fits the
 meridian, $R_\theta^2 = \Sigma$, and the residual $(r, \theta)$ metric has $\det q = -8/81$ at $r = M$, $\cos^2\theta = 1/3$. (`test_3115`)
+
+**Remark 32.12 (a charge and a cosmological term).** *Let $\ell = \Lambda/3 > 0$, $\Xi = 1 + \ell a^2$,
+$\Delta_\theta = 1 + \ell a^2\cos^2\theta$, $\Delta_r = (r^2 + a^2)(1 - \ell r^2) - 2Mr + q^2$, and*
+$$V^2 = 1 - \frac{\Delta_r}{r^2 + a^2} = \ell r^2 + V_M^2,\quad V_M^2 = \frac{2Mr - q^2}{r^2 + a^2},\qquad
+V_{\rm eff}^2 = 1 - \frac{\Delta_r}{\Xi(r^2 + a^2)} = \frac{V^2 + \ell a^2}\Xi .$$
+*Kerr–Newman–de Sitter's bridge over the oblate base rescaled by $\Xi$, $g = \Xi^{-1}g_{\rm oblate} + W'^2dr^2$ with
+$W'^2 = r^2V_{\rm eff}^2/\Delta_r$, is short between the hole's horizon and the cosmological one, $r_+ \le r \le r_c$, with*
+$$\lambda_r = \frac1{1 - V_{\rm eff}^2a^2\cos^2\theta/\Sigma},\qquad \lambda_\theta - 1 = \frac{\ell a^2\sin^2\theta}{\Delta_\theta},\qquad
+\lambda_\phi - 1 = \frac{V_M^2a^2\sin^2\theta}{\Xi\Sigma},$$
+*so $s \le V_{\rm eff}\,a/r$ there, and $V = V_{\rm eff} = 1$ on every horizon, $r_-$, $r_+$ and $r_c$.* (Gemini, `test_3134` K1–K3, K5)
+
+- *The speed is a fall.* On the axis, with $T = t/\Xi$, the metric is $-f\,dT^2 + dr^2/f$, $f = \Delta_r/(r^2 + a^2)$. So $V^2 = 1 - f$
+  is the unit-energy fall, the hole's pull and the expansion added in quadrature ($Hr$ with no hole), and $V_{\rm eff}$ is the fall with
+  $E^2 = \Xi$; at $a = 0$ they agree. The bound of Proposition 32.10 keeps its form: the slope is at most a free-fall speed times $a/r$.
+- *What the cosmological term adds.* The charge enters through $V$ alone, as on Kerr–Newman; the cosmological term enters the angular
+  part too, through $\Delta_\theta$, and the rescaling by $\Xi$ absorbs it ($\ell r^2$ cancels from $\lambda_\phi$). Without the rescaling
+  $\lambda_\theta = 1/\Delta_\theta < 1$; with $V$ in place of $V_{\rm eff}$ the bound fails, by $1.000011$ at $M = 1$, $a = 0.99$, $\ell = 10^{-4}$,
+  $r = 46$, $\cos^2\theta = \tfrac25$, in exact rationals; and for $\Lambda < 0$ the rescaled base is not short, $\lambda_\theta = \Xi/\Delta_\theta$
+  (C1–C3). KS's cosmological term is positive (row 209).
+- *The de Sitter leaf.* With $M = q = 0$ the slice is the round $S^3(1/\sqrt\ell)$ in $E^4$; lifted radially into $E^5$ by
+  $W_5'^2 = r^2/\Delta_r - r^2/\Delta_r^{(0)}$, $\Delta_r^{(0)} = (r^2 + a^2)(1 - \ell r^2)$, it gives the same bound with
+  $V_{\rm dS}^2 = 1 - \Delta_r/\Delta_r^{(0)}$, zero on pure de Sitter (K4).
 
 ---
 
