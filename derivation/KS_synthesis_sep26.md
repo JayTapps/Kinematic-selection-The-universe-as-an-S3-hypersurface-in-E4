@@ -767,10 +767,11 @@ wall): no anisotropic operator exists through dimension 6, so the first Lorentz 
 scalars and gauge fields are reflection positive by site reflection with Celmaster's triangle action, and precision QED
 stays unchanged to $O(m^2/\Lambda^2)$ *(§74, §109.2–109.4, rows 132, 162, 163, `test_656`, `test_3030`, `test_3031`)*.
 Its fermions are the overlap Dirac fermion with the advance along a Hurwitz unit, reflection positive for
-$0 < M_0 < 0.58852587$, free and in every symmetric SU(2) background tried, though its Wilson kernel is not. With
+$0 < M_0 < 0.58852587$, free at every leaf momentum and in every symmetric SU(2) background tried, though its Wilson kernel is not. With
 the leaf in the sum, at one bare $M_0$ for every particle, every quantum up to $\tfrac38\Lambda$ has positive weight in every gauge
-field; the overlap's hidden partner, which carries the wrong sign, stays virtual, and a real one comes only in a pair inside its
-own horizon (row 163, `test_657`, `test_700`, `test_735`–`test_738`, `test_781`–`test_783`). **CPT is exact with the wall and at
+field constant along the advance, and at the wall's couplings every light quantum keeps its weight after the gauge average, at one
+loop; the overlap's hidden partner, which carries the wrong sign, stays virtual, and a real one comes only in a pair inside its
+own horizon (row 163, `test_657`, `test_700`, `test_735`–`test_738`, `test_781`–`test_783`, `test_806`–`test_808`, `test_3132`). **CPT is exact with the wall and at
 finite spacing**: $-I_4 \in W(F_4)$ is a rotation of $E^4$, and with the reflection it is an exact antiunitary symmetry of the
 transfer matrix. **One rotation has three outputs**: the quarter turn is $i$, the half turn CPT and the full turn the exchange
 sign, so spin and statistics come with it *(§107, row 158, `test_3022`, `test_710`)*. That there are two kinds of particle and no

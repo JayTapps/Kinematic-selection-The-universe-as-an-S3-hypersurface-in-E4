@@ -112,7 +112,7 @@ Gravity in KS is one Euclidean action, one wall and the reconstruction, with no 
 
 | file | what it holds |
 |---|---|
-| `STATUS_LEDGER.md` | the status of every result (212 rows: 190 derived, forced or forbidden; 13 unsolved, 3 leads, and 6 others: the postulate, three hosted, one allowed, one artefact), with its routes, its checks and every place it is stated; every other document is written from it |
+| `STATUS_LEDGER.md` | the status of every result (213 rows: 191 derived, forced or forbidden; 13 unsolved, 3 leads, and 6 others: the postulate, three hosted, one allowed, one artefact), with its routes, its checks and every place it is stated; every other document is written from it |
 | `OPEN_PROBLEMS.md` | the problems the programme has not solved and its leads, each a ledger row, and the work the archive carries |
 | `RETRACTIONS_sep26.md` | the ideas that failed, why they fail, and what stands in their place; the deposits that carry one |
 | `derivation/KS_complete_mathematical_derivation_v4.md` | the master derivation: every result with its proof |
@@ -223,7 +223,7 @@ anisotropic operator through dimension 6, so the first Lorentz violation is $O((
 fields are reflection positive by site reflection, and precision QED (tree amplitudes, optical theorem, $g - 2$, Lamb
 shift) stays unchanged to $O(m^2/\Lambda^2)$ [162, 163]; its fermions are the overlap with the advance along a Hurwitz
 unit, reflection positive free and in every symmetric background tried, and with the leaf in the sum, for
-every quantum up to $\tfrac38\Lambda$ in every gauge field, its wrong-sign partner virtual, for every particle at one bare $M_0$ [163]. The closed leaf's neutrality forces $N_cy_Q + y_L = 0$ [144]. The Standard Model's fibre
+every quantum up to $\tfrac38\Lambda$ in every gauge field constant along the advance, keeping its weight at the wall's couplings at one loop, its wrong-sign partner virtual, for every particle at one bare $M_0$ [163]. The closed leaf's neutrality forces $N_cy_Q + y_L = 0$ [144]. The Standard Model's fibre
 algebra is derived on the leaf, with $B - L$ as the winding, odd on exactly the spin-½ fields because the leaf has three
 directions, and its identification is a lead [42]. Given three copies the leaf cannot tell apart, each charge has one heavy
 and two at zero, because a particle's left–right overlap is a flux; why there are three is row 20, with winding three round the Hopf
@@ -238,7 +238,9 @@ information is superadditive, Tsirelson's bound holds, configuration-by-configur
 gives the closed-leaf Diósi–Penrose energy [159], and BMV gravitational entanglement is positive,
 full only after each mass has been held in two places for longer than $\hbar/E_G$ [160]. Identical nodes have two statistics
 and no others [207]. The node-to-lift Jacobian is Madelung's quantum pressure [123, 29], and Thomas–Fermi on the leaf is exact to
-$25/12K^2$ with curvature correction $-\tfrac5{48}\int R\rho$ [32, 51]. The wall is the step, maximum entropy under the
+$25/12K^2$ with curvature correction $-\tfrac5{48}\int R\rho$ [32, 51]. Charges on the leaf have three exact crystals, the 4-simplex,
+the 16-cell and the 600-cell, because the leaf's Coulomb kernel is completely monotone, five charges lock in continuously, and the
+filled shells' exchange energy carries a logarithmic curvature term [213]. The wall is the step, maximum entropy under the
 hard bound [128], and Shannon's and Dyson's structures sit on the history [142], which is Markov along the advance
 [167]. The lift's fourth-order kernel has spectral dimension 2 at short scales [145], and the leaf's free energy has
 closed form as a Bose or Fermi integral [146, 166].

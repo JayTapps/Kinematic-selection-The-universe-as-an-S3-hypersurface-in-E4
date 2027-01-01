@@ -318,10 +318,11 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   the first Lorentz violation is $O((E/\Lambda)^4)$, scalars and gauge fields are reflection positive by site reflection
   with Celmaster's triangle action, and precision QED (tree amplitudes, optical theorem, $g - 2$, Lamb shift) stays
   unchanged to $O(m^2/\Lambda^2)$ (`test_656`, `test_3030`, `test_3031`) [162, 163]. Its fermions are the overlap
-  Dirac fermion with the advance along a Hurwitz unit, reflection positive for $0 < M_0 < 0.58852587$, free and in every
-  reflection-symmetric SU(2) background tried, though its Wilson kernel is not (`test_657`, `test_700`). With
-  the leaf in the sum, at one bare $M_0$ for every particle, every quantum up to $\tfrac38\Lambda$ has positive weight in every
-  gauge field; the hidden partner that carries the wrong sign stays virtual, and a real one comes only in a pair, 2.9 times
+  Dirac fermion with the advance along a Hurwitz unit, reflection positive for $0 < M_0 < 0.58852587$, free at every leaf
+  momentum and in every reflection-symmetric SU(2) background tried, though its Wilson kernel is not (`test_657`, `test_700`,
+  `test_3132`). With the leaf in the sum, at one bare $M_0$ for every particle, every quantum up to $\tfrac38\Lambda$ has positive
+  weight in every gauge field constant along the advance, and at the wall's couplings every light quantum keeps its weight after
+  the gauge average, at one loop (`test_808`); the hidden partner that carries the wrong sign stays virtual, and a real one comes only in a pair, 2.9 times
   what one point of the leaf can hold, inside its own horizon (`test_735`–`test_738`, `test_781`–`test_783`) [163].
 - **Neutrality and the Standard Model** [144, 42, 43]. The closed leaf's neutrality and the admitted sectors force
   $N_cy_Q + y_L = 0$, the same equation as $\mathrm{tr}(B - L) = 0$ [144] (`test_634`). The Standard Model's fibre
@@ -342,7 +343,11 @@ expansion, the cutoff is the causal ceiling, and the tension is forced.
   there is no fundamental collapse rate, no localising noise, no smearing length, and no spontaneous collapse radiation
   in underground experiments at any sensitivity (`test_655`) [26]. The node-to-lift Jacobian [123]: in $n = 3$,
   $W_2(\rho^2\gamma) = 3\int\rho + I_{\rm Fisher}[\rho]$, whose variation is Bohm's $Q$ [29]. Thomas–Fermi on the leaf
-  is exact to $25/12K^2$ [32], with fermion Jacobian curvature correction $-\tfrac5{48}\int R\rho$ [51].
+  is exact to $25/12K^2$ [32], with fermion Jacobian curvature correction $-\tfrac5{48}\int R\rho$ [51]. Charges on the leaf:
+  the neutral-background Coulomb kernel $(\pi - \chi)\cot\chi$ is completely monotone, so the 4-simplex, the 16-cell and the
+  600-cell are exact crystals (Cohn and Kumar); five like charges leave the even spread at $a = 8.97$ continuously; and the
+  filled shells' exchange energy has a closed form whose curvature term is logarithmic, $R\ln(4k_Fa)$ (`test_3133`,
+  `test_809`) [213].
 - **Several nodes on one leaf** [159, 160]. Fisher information is superadditive on $(\Sigma^3)^N$; Tsirelson's bound
   holds; sourcing the lift configuration by configuration prevents signalling (where a gravitating collapsing bundle
   would signal) and gives the closed-leaf Diósi–Penrose energy $\tfrac12(E - 2TS)[\Delta\zeta] = (G/3\pi a)\,\mathcal C_2[\Delta\zeta]$

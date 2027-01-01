@@ -108,13 +108,14 @@ These are definite; the data decide them (derivation §72.2).
 
 ### Steps inside derived rows
 
-- **Row 163, the sign below the pair's threshold after the gauge average.** Every quantum up to $\tfrac38\Lambda$ has positive
-  weight in every gauge field, the hidden partner stays virtual, and a real one comes only in a pair inside its own horizon
-  (§109.4, `test_781`–`test_783`). After the average over the gauge field, positive weight for the light states needs the hidden
-  pairs' share of each light level's norm under one (Adamjan, Langer and Tretter's bound, the connected pair vertex under half
-  the gap, is one sufficient condition); its size at the wall's couplings is not computed. $K$ as CPT's operator on the interacting fermions' states uses it; equal decay rates do
-  not (P9).
-  Positivity at every energy is not claimed. From the board, 30 December (Opus 5.6, Gemini, Opus 5.5), after Hexagon's note.
+- **Row 163, fields that vary along the advance, and every order.** In every gauge field constant along the advance every quantum
+  up to $\tfrac38\Lambda$ has positive weight and no level there is complex; the hidden partner stays virtual, and a real one comes only
+  in a pair inside its own horizon (§109.4, `test_781`–`test_783`). After the gauge average, at the wall's couplings and at one loop,
+  every light quantum keeps its whole weight: a gluon, W or B $1.003$ to $1.026$ of it, a quark or lepton $1.04$ to $1.34$ (`test_808`).
+  Two steps remain. In a field that varies fast along the advance a level under the cap can be complex (three rough $U(1)$ fields,
+  the smoothest with a triangle angle of $1.29$, `test_806`): a bound on the angles below which it cannot happen. And the light
+  quanta's weight beyond one loop. $K$ as CPT's operator on the interacting fermions' states uses them; equal decay rates do
+  not (P9). Positivity at every energy is not claimed.
 
 - **Row 44, the stretch quantum's background at $\mu = 0$.** Read at a solution, the area holds the leaf's metric with
   strength $\mu$, the solution is $\gamma = (\sigma/\mu)\delta$ and the mass is $16\pi G\mu$, however the disturbance is written;
