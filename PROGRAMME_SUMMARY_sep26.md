@@ -621,15 +621,15 @@ places are listed in `links/links.json` and on its page at research.jtapps.co.uk
 | **P1** — Charge on a closed leaf: Maxwell and gravitoelectromagnetism as one split, no net monopole or NUT charge, and why a neutral universe has three colours | [10.5281/zenodo.25716887](https://doi.org/10.5281/zenodo.25716887) |
 | **P2** — One lattice for the wall: Hurwitz quaternions, reflection-positive gauge fields and fermions on a closed leaf, and the couplings measured at the cutoff | [10.5281/zenodo.25716893](https://doi.org/10.5281/zenodo.25716893) |
 | **P4** — Strong CP without an axion: θ̄ = 0 from a positive Euclidean measure, no elementary pseudoscalar, and the smallest instanton | [10.5281/zenodo.25716897](https://doi.org/10.5281/zenodo.25716897) |
-| **P5** — Neutrinos on a closed leaf: one length for every oscillation phase, no CP violation from heavy partners, and the mass sum in a closed universe | [10.5281/zenodo.25716902](https://doi.org/10.5281/zenodo.25716902) |
-| **P8** — The entropy of a leaf is the charge of its advance: an area law from the first moment of the mass, the sign of clumping, and a first law for stars at rest | [10.5281/zenodo.25716926](https://doi.org/10.5281/zenodo.25716926) |
+| **P5** — Neutrinos on a closed leaf: one length for every oscillation phase, no net CP asymmetry from heavy partners, and the mass sum in a closed universe | [10.5281/zenodo.25716902](https://doi.org/10.5281/zenodo.25716902) |
+| **P8** — The entropy of a leaf is the charge of its dilation: an area law from the first moment of the mass, the sign of clumping, and a first law for stars at rest | [10.5281/zenodo.25716926](https://doi.org/10.5281/zenodo.25716926) |
 | **P9** — CPT and spin–statistics from the turns of a square: two theorems at finite lattice spacing, and exact CPT at an ultraviolet wall | [10.5281/zenodo.25716947](https://doi.org/10.5281/zenodo.25716947) |
 | **P11** — A logarithm for every rigid motion: what two positions of a closed universe share in light and in gravity, and a near–far duality that only three dimensions allow | [10.5281/zenodo.25716953](https://doi.org/10.5281/zenodo.25716953) |
 | **P12** — Three hints, one number: DESI DR2 and the CMB against a closed universe with a fixed cosmological constant | [10.5281/zenodo.25716955](https://doi.org/10.5281/zenodo.25716955) |
 | **P14** — One light cone in four places: an expanding leaf, crossing shells, Buchdahl's bound and the translations of null infinity | [10.5281/zenodo.25716965](https://doi.org/10.5281/zenodo.25716965) |
 | **F1** — The turn, the edge and the two sides of a leaf: time's arrow, heat, horizons, gravity, a black hole's life and Born's rule in flat four-space | [10.5281/zenodo.25722577](https://doi.org/10.5281/zenodo.25722577) |
 | **P13** — What would show it wrong: fifteen tests of one leaf in flat four-space, and a new one from the first black holes | [10.5281/zenodo.25722579](https://doi.org/10.5281/zenodo.25722579) |
-| **F6** — No singularity anywhere: one wall, and the four places where general relativity breaks down | [10.5281/zenodo.25722581](https://doi.org/10.5281/zenodo.25722581) |
+| **F6** — No singularity anywhere on the leaf: one wall, and the four places where general relativity breaks down | [10.5281/zenodo.25722581](https://doi.org/10.5281/zenodo.25722581) |
 | **F7** — The nine fourths: one number in four fields, and why it belongs to three dimensions | [10.5281/zenodo.25722583](https://doi.org/10.5281/zenodo.25722583) |
 | Paper I — the postulate and its forced consequences | [10.5281/zenodo.20946486](https://doi.org/10.5281/zenodo.20946486) |
 | Paper II — what can be a leaf (with the mathematical appendix) | [10.5281/zenodo.20946777](https://doi.org/10.5281/zenodo.20946777) |
@@ -642,8 +642,8 @@ places are listed in `links/links.json` and on its page at research.jtapps.co.uk
 | Paper 9 — the quermassintegral ladder and the parts of the gravitational action (replaced by G1) | [10.5281/zenodo.22844252](https://doi.org/10.5281/zenodo.22844252) |
 | Paper 10 — the thermodynamics of the quermassintegral ladder (replaced by G1) | [10.5281/zenodo.22844277](https://doi.org/10.5281/zenodo.22844277) |
 | Paper 11 — the Euclidean measure: tension, the causal ceiling, reconstruction | [10.5281/zenodo.22844308](https://doi.org/10.5281/zenodo.22844308) |
-| Master derivation — the complete mathematical derivation, with the status ledger (concept; current version 4.6, [10.5281/zenodo.25701138](https://doi.org/10.5281/zenodo.25701138)) | [10.5281/zenodo.22260676](https://doi.org/10.5281/zenodo.22260676) |
-| Synthesis — the framework stated, with the complete derivation (concept; current version 3.6, [10.5281/zenodo.25701163](https://doi.org/10.5281/zenodo.25701163)) | [10.5281/zenodo.22844356](https://doi.org/10.5281/zenodo.22844356) |
+| Master derivation — the complete mathematical derivation, with the status ledger (concept; current version 4.7, [10.5281/zenodo.25868485](https://doi.org/10.5281/zenodo.25868485)) | [10.5281/zenodo.22260676](https://doi.org/10.5281/zenodo.22260676) |
+| Synthesis — the framework stated, with the complete derivation (concept; current version 3.7, [10.5281/zenodo.25868491](https://doi.org/10.5281/zenodo.25868491)) | [10.5281/zenodo.22844356](https://doi.org/10.5281/zenodo.22844356) |
 | Mathematics paper 1 — the Einstein adjugate and the Codazzi obstruction (replaced by MA) | [10.5281/zenodo.21978286](https://doi.org/10.5281/zenodo.21978286) |
 | Mathematics paper 2 — meagerness of the realizable set (replaced by MA and MB) | [10.5281/zenodo.22171949](https://doi.org/10.5281/zenodo.22171949) |
 | Mathematics paper 3 — an exclusion atlas for the Thurston geometries (replaced by MB) | [10.5281/zenodo.22172083](https://doi.org/10.5281/zenodo.22172083) |
